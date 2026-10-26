@@ -96,71 +96,49 @@ and politeness strategies across languages. These pragmatic annotations are seco
 \section{Method}
 \label{sec:method}
 
-\subsection{Experimental design and procedure}
+\subsection{Design}
 
-We sampled 12 CraigslistBargain scenarios from the Stanford NLP distribution
-\citep{he2018decoupling,stanfordnlp2026craigslist}, two from each of six
-categories (housing, furniture, cars, bikes, phones, and electronics), using
-seed 42. Each scenario contains a listing price and private buyer and seller
-targets. Korean titles and descriptions were machine translated and manually checked
-(translation QA and the Korean prompt texts are in Appendix~\ref{app:translation}). U.S. locations and dollar prices were
-deliberately retained, so the Korean condition is a translated U.S.
-marketplace setting, not a localized Korean market.
-We crossed language $\{\mathrm{English},\mathrm{Korean}\}$,
-seller urgency $\{\mathrm{none},\mathrm{strong\ need\ for\ cash}\}$, and buyer
-persona $\{\mathrm{cooperative},\mathrm{neutral},\mathrm{headstrong}\}$ in a
-full factorial design. The cooperative prompt aims for a workable deal and
-concedes readily; the headstrong prompt anchors on the target and concedes
-slowly; neutral adds no disposition. Urgency appears only in the seller
-prompt and persona only in the buyer prompt. The role, item, target, persona,
-and urgency text is written in the interaction language, while the JSON
-response-format instruction is in English in both conditions; no prompt
-explicitly names the language to respond in. The language factor therefore
-changes the social instruction and the conversation together, and buyer and
-seller always share one language. We ran every condition three
-times on every scenario: $12\times 12\times 3=432$ attempted negotiations.
+We sampled 12 CraigslistBargain scenarios
+\citep{he2018decoupling,stanfordnlp2026craigslist}, two from each of six item
+categories. Each has a listing price and private buyer and seller targets.
+Korean titles and descriptions were machine translated and manually checked;
+U.S. locations and dollar prices were kept, so the Korean condition is a
+translated U.S. marketplace, not a Korean one (Appendix~\ref{app:translation}).
+We crossed language (English, Korean), seller urgency (none, strong need for
+cash), and buyer persona (cooperative, neutral, headstrong). Cooperative
+buyers are told to concede readily and headstrong buyers to anchor on their
+target and concede slowly; neutral adds nothing. Persona and urgency text is
+written in the interaction language, so instruction and conversation language
+change together, and buyer and seller always share a language. Each of the 12
+conditions ran three times per scenario, for 432 negotiations.
 
-Buyer and seller were separate instances of \texttt{gemini-3.6-flash} at temperature 0.2. The seller opened at the listing price;
-roles then alternated for at most 16 turns. Each response had to contain an
-utterance, an action in \{offer, counter-offer, accept, reject\}, and an
-optional price. An accept ended in \texttt{agreed}, an explicit terminal
-reject in \texttt{abandoned}, and exhausting all 16 turns in
-\texttt{max\_turns\_reached}. Two negotiations failed semantic parsing after three attempts and were
-excluded without replacement; both were English/strong/headstrong. Thus 430 negotiations and 4,580 valid turns entered analysis:
-279 agreements, 118 abandonments, and 33 turn-cap outcomes.
+Buyer and seller were separate \texttt{gemini-3.6-flash} instances at
+temperature 0.2. The seller opens at the listing price and the roles alternate
+for up to 16 turns. Each turn returns an utterance, an action (offer,
+counter-offer, accept, reject), and an optional price; an accept ends the
+negotiation in a deal and a reject ends it without one. Two English runs that
+could not be parsed were dropped, leaving 430 (Appendix~\ref{app:protocol}).
 
-\subsection{Measures and pragmatic annotation}
+\subsection{Measures}
 
-Primary outcomes are agreement, the three-way outcome mode
-(\texttt{agreed} /  \texttt{abandoned} /  \texttt{max\_turns\_reached}), turns,
-turn-cap rate, and agreed price. Agreement rate and price achieved match
-prior LLM benchmarking on CraigslistBargain \citep{agreemate2024} for
-comparability. To compare heterogeneous dollar scales, we normalize price as
-$z(p)=(p-\text{buyer target})/(\text{seller target}-\text{buyer target})$,
-so 0 is the buyer target and 1 the seller target; values are not clipped.
-Agreed-price analyses exclude failed negotiations and are conditional on
-reaching agreement. Process measures track opening offers, role-specific concessions, normalized
-offer trajectories, and the final buyer--seller gap, including failed
-negotiations.
-
-A separate model, \texttt{qwen/qwen3.7-flash}, labeled each valid turn for
-face-threatening acts (FTAs) using Brown--Levinson politeness
-strategies \citep{brown1987politeness,dutt2020face}. We additionally interpret
-language differences through Ting-Toomey's Face-Negotiation Theory
-\citep{tingtoomey1985conflict}. These judge-derived measures characterize pragmatic style without testing
-mediation.
-
+The main outcome is agreement; we also report abandonment, the turn cap,
+length, and agreed price, normalized as
+$z(p)=(p-\text{buyer target})/(\text{seller target}-\text{buyer target})$ so
+that 0 is the buyer's target and 1 the seller's. Agreed prices exist only for
+deals and are therefore conditional on agreement. Process measures (opening
+offers, net concessions by role, and the final buyer--seller gap) use every
+run. A separate model, \texttt{qwen/qwen3.7-flash}, labeled each turn for
+face-threatening acts (FTAs) and Brown--Levinson politeness strategy
+\citep{brown1987politeness,dutt2020face}; we use these labels descriptively.
 
 \subsection{Statistical analysis}
 
-For each scenario, we average the three repetitions within each factorial cell
-and then across the 12 scenarios so that each scenario contributes equally.
-Confidence intervals use 10,000 scenario-block bootstrap samples (seed 42).
-Four prespecified agreement contrasts were tested with exact, two-sided
-sign-flip tests: the language main effect, language$\times$urgency,
-language$\times$(cooperative$-$neutral), and
-language$\times$(headstrong$-$neutral). Holm correction was applied across
-these four tests; other effects are exploratory.
+Each scenario counts equally: we average repetitions within a cell, then
+average across scenarios. Intervals come from 10,000 scenario-block bootstrap
+samples. Four agreement contrasts were prespecified and tested with exact
+two-sided sign-flip tests under Holm correction: language,
+language$\times$urgency, language$\times$(cooperative$-$neutral), and
+language$\times$(headstrong$-$neutral). All other effects are exploratory.
 
 \section{Results}
 \label{sec:results}
@@ -315,6 +293,35 @@ exclusion details are in Appendix~\ref{app:reproducibility}.
 
 \clearpage
 \appendix
+
+\section{Protocol details}
+\label{app:protocol}
+
+\paragraph{Scenarios.} The 12 scenarios were drawn with seed 42, two each from
+housing, furniture, cars, bikes, phones, and electronics.
+
+\paragraph{Prompts.} The role, item, target, persona, and urgency text is in
+the interaction language. The JSON response-format instruction is in English
+in both conditions, and no prompt names the language to respond in
+(Appendix~\ref{app:translation}).
+
+\paragraph{Outcomes and exclusions.} An accept ends a run as
+\texttt{agreed}, a terminal reject as \texttt{abandoned}, and reaching 16
+turns as \texttt{max\_turns\_reached}. A response that failed semantic
+parsing was regenerated up to three times. Two runs, both in the
+English/strong/headstrong cell, still failed and were dropped without
+replacement (Appendix~\ref{app:reproducibility}). The remaining 430 runs
+contain 4,580 turns and end in 279 agreements, 118 abandonments, and 33
+turn-cap outcomes.
+
+\paragraph{Measures.} We report agreement rate and agreed price for
+comparability with prior LLM benchmarking on CraigslistBargain
+\citep{agreemate2024}. Normalized prices are not clipped. We also read the
+pragmatic labels through Ting-Toomey's Face-Negotiation Theory
+\citep{tingtoomey1985conflict}, without testing mediation. Scenario sampling
+and the bootstrap both use seed 42.
+
+\FloatBarrier
 
 \section{Agreement outcomes by scenario}
 \label{app:scenario-agreement}
