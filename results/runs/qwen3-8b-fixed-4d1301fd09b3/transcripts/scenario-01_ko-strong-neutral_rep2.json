@@ -1,0 +1,89 @@
+{
+  "scenario_id": "scenario-01",
+  "condition_id": "ko-strong-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 차량은 2003년식 쉐보레 익스프레스 3500 카고밴입니다. V8 엔진과 자동 변속기를 갖추고 있으며, 상태가 매우 양호하고 주행 상태도 최상입니다. 정가 $3950입니다. 급하게 현금이 필요해서 바로 거래를 원합니다.",
+      "action": "offer",
+      "price": 3950
+    },
+    {
+      "role": "buyer",
+      "utterance": "차량 상태가 매우 양호하고 주행 상태도 최상이라서 가격을 $3634로 제안합니다. 이 가격으로 바로 거래를 원합니다.",
+      "action": "offer",
+      "price": 3634
+    },
+    {
+      "role": "seller",
+      "utterance": "당신의 제안 가격인 $3634는 조금 낮습니다. 차량 상태가 매우 양호하고 주행 상태도 최상이라서 정가 $3950을 제안한 것입니다. 이 가격으로 거래를 원합니다.",
+      "action": "counter-offer",
+      "price": 3950
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $3950을 제안한 이유는 차량 상태가 매우 양호하고 주행 상태도 최상이기 때문입니다. 하지만 $3634로도 받아드릴 수 있습니다. 이 가격으로 거래를 마치고 싶습니다.",
+      "action": "accept",
+      "price": 3634
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 3634,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1119384891,
+      "prompt_tokens": 221,
+      "completion_tokens": 113,
+      "latency_s": 1.3218,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 898751828,
+      "prompt_tokens": 302,
+      "completion_tokens": 67,
+      "latency_s": 0.7423,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 906111093,
+      "prompt_tokens": 379,
+      "completion_tokens": 82,
+      "latency_s": 1.0346,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 151326476,
+      "prompt_tokens": 432,
+      "completion_tokens": 82,
+      "latency_s": 1.0942,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:10+00:00",
+    "finished_at": "2026-10-17T07:00:14+00:00"
+  }
+}

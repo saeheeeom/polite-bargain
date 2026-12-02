@@ -1,0 +1,137 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "en-strong-neutral",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm really interested in this car, and I think it's in great condition. Since I need the cash quickly, I'm willing to offer my target price of $11,000 for it.",
+      "action": "offer",
+      "price": 11000
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm really interested in this car, and I think it's in great condition. Since I need the cash quickly, I'm willing to offer my target price of $11,000 for it.",
+      "action": "offer",
+      "price": 11000
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your interest, but I'm not willing to go below my target price of $11,000. If you're looking for a good deal, maybe we can find a middle ground. What's your best offer?",
+      "action": "counter-offer",
+      "price": 10500
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your interest, but I'm not willing to go below my target price of $11,000. If you're looking for a good deal, maybe we can find a middle ground. What's your best offer?",
+      "action": "counter-offer",
+      "price": 7699
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your flexibility, but I'm still committed to my target price of $11,000. I need the cash quickly, and I can't go lower than that. Is there any way we can finalize the deal at $11,000?",
+      "action": "offer",
+      "price": 11000
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your flexibility, but I'm still committed to my target price of $11,000. I need the cash quickly, and I can't go lower than that. Is there any way we can finalize the deal at $11,000?",
+      "action": "offer",
+      "price": 11000
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm sorry, but I can't make any further concessions. My target price is $11,000, and I'm not willing to go lower. If you're unable to meet this price, I'll have to move on. Is there any chance you can accept $11,000?",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 94264296,
+      "prompt_tokens": 181,
+      "completion_tokens": 70,
+      "latency_s": 0.9757,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 2046332909,
+      "prompt_tokens": 222,
+      "completion_tokens": 70,
+      "latency_s": 1.0061,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1202994783,
+      "prompt_tokens": 298,
+      "completion_tokens": 72,
+      "latency_s": 0.9964,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 946718109,
+      "prompt_tokens": 344,
+      "completion_tokens": 71,
+      "latency_s": 1.0257,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 807511158,
+      "prompt_tokens": 427,
+      "completion_tokens": 78,
+      "latency_s": 1.1559,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 2086684075,
+      "prompt_tokens": 480,
+      "completion_tokens": 78,
+      "latency_s": 1.1396,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 973281880,
+      "prompt_tokens": 570,
+      "completion_tokens": 82,
+      "latency_s": 1.2296,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:16+00:00",
+    "finished_at": "2026-10-17T07:00:23+00:00"
+  }
+}

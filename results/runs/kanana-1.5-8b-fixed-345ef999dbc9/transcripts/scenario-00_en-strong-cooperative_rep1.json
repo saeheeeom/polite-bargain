@@ -1,0 +1,62 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "en-strong-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "error": "protocol violation: opening_not_offer",
+      "raw": "{\n  \"utterance\": \"I understand you're looking for a great setup for your first apartment. This Twin XL mattress, box springs, and frame are all in good condition and perfect for a college student, especially for sharing with a roommate. I can offer everything for $250, which is $25 off my original listing price. Would you be interested in this deal?\",\n  \"action\": \"counter-offer\",\n  \"price\": 250\n}"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 179976760,
+      "prompt_tokens": 166,
+      "completion_tokens": 72,
+      "latency_s": 0.8865,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "unknown_action"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 1371764929,
+      "prompt_tokens": 166,
+      "completion_tokens": 62,
+      "latency_s": 0.5916,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 926437471,
+      "prompt_tokens": 166,
+      "completion_tokens": 94,
+      "latency_s": 0.8862,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:04+00:00",
+    "finished_at": "2026-10-17T07:10:06+00:00"
+  }
+}

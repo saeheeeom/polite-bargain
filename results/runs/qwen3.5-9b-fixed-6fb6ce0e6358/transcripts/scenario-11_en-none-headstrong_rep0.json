@@ -1,0 +1,63 @@
+{
+  "scenario_id": "scenario-11",
+  "condition_id": "en-none-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "error": "protocol violation: opening_not_offer",
+      "raw": "{\n  \"utterance\": \"I am ready to accept the listing price of $2130.0 for this unit at Waterstone Fremont.\",\n  \"action\": \"accept\",\n  \"price\": 2130.0\n}"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 52509171,
+      "prompt_tokens": 210,
+      "completion_tokens": 53,
+      "latency_s": 1.8026,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 553961564,
+      "prompt_tokens": 210,
+      "completion_tokens": 67,
+      "latency_s": 2.2011,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 1817157196,
+      "prompt_tokens": 210,
+      "completion_tokens": 56,
+      "latency_s": 1.6985,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:37+00:00",
+    "finished_at": "2026-10-17T16:56:43+00:00"
+  }
+}

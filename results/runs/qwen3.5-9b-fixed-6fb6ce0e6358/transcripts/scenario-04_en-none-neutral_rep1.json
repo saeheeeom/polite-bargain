@@ -1,0 +1,185 @@
+{
+  "scenario_id": "scenario-04",
+  "condition_id": "en-none-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "This is a classic 1960s/70s Black Raleigh 3-speed in excellent condition. It features mostly new parts, including fresh tires and brakes, a well-serviced transmission, and very comfortable upright Dutch-style seating. Given the restoration and rarity, my price is $125.00.",
+      "action": "offer",
+      "price": 125.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand this is a nice bike with new parts, but $125 is way too high for a 3-speed Raleigh from the 60s or 70s. I'm willing to pay for the restoration, but my offer is $62.",
+      "action": "counter-offer",
+      "price": 62.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your offer, but $62 is significantly below the cost of the new tires, brakes, and transmission service alone. Given the bike's classic status and the condition it's in, I can't go lower than $125. If you're serious about the bike, I'm willing to meet you halfway at $95.",
+      "action": "counter-offer",
+      "price": 95.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "$95 is still too high for a 3-speed Raleigh; I can only stretch to $75 given the market value of these classics.",
+      "action": "counter-offer",
+      "price": 75.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your perspective on market value, but $75 doesn't cover the cost of the new tires, brakes, and transmission service I've already invested in. Since we're both serious, I'm willing to meet you at $85, which is a fair compromise for a fully restored classic.",
+      "action": "counter-offer",
+      "price": 85.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "$85 is still above my target of $62, but I see we are getting closer. I'll meet you at $70.",
+      "action": "counter-offer",
+      "price": 70.0
+    },
+    {
+      "role": "seller",
+      "utterance": "$70 is still below the $85 I need to cover the new parts and service, but I appreciate your willingness to meet in the middle. Let's settle on $78, which is a reasonable compromise between our positions.",
+      "action": "counter-offer",
+      "price": 78.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "$78 is still above my target of $62, but I appreciate the compromise. I can go up to $72 if we can agree on a final price.",
+      "action": "counter-offer",
+      "price": 72.0
+    },
+    {
+      "role": "seller",
+      "utterance": "$72 is very close to my target, but it's still $2 below the $74 I need to fully cover the new parts and service costs. Since we're so close, I'll make one final offer of $74. If you can meet me there, I'll consider this the final price.",
+      "action": "counter-offer",
+      "price": 74.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "$74 is just $2 over my target of $62, but I appreciate your final offer. I can't go any higher, so I'm going to have to pass on this deal.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 10,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 156178429,
+      "prompt_tokens": 181,
+      "completion_tokens": 97,
+      "latency_s": 2.968,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 815296991,
+      "prompt_tokens": 252,
+      "completion_tokens": 86,
+      "latency_s": 2.9073,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 816070656,
+      "prompt_tokens": 334,
+      "completion_tokens": 101,
+      "latency_s": 3.2842,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1830804348,
+      "prompt_tokens": 409,
+      "completion_tokens": 60,
+      "latency_s": 2.0011,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 690547628,
+      "prompt_tokens": 466,
+      "completion_tokens": 84,
+      "latency_s": 2.6839,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 930422450,
+      "prompt_tokens": 531,
+      "completion_tokens": 52,
+      "latency_s": 1.6459,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 222962667,
+      "prompt_tokens": 589,
+      "completion_tokens": 70,
+      "latency_s": 2.2449,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1328851038,
+      "prompt_tokens": 640,
+      "completion_tokens": 58,
+      "latency_s": 1.831,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 633885464,
+      "prompt_tokens": 704,
+      "completion_tokens": 87,
+      "latency_s": 2.8418,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 99351017,
+      "prompt_tokens": 772,
+      "completion_tokens": 57,
+      "latency_s": 1.866,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:05+00:00",
+    "finished_at": "2026-10-17T16:56:29+00:00"
+  }
+}

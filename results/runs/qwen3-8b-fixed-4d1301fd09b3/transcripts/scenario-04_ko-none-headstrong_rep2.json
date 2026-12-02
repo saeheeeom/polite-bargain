@@ -1,0 +1,57 @@
+{
+  "scenario_id": "scenario-04",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 60~70년대 클래식 빈티지 블랙 라레이 3단 자전거로, 상태가 매우 양호합니다. 대부분의 부품은 새 제품으로 교체되어 완전히 정비되었습니다. 타이어와 브레이크는 새 제품이며, 3단 변속기 역시 정비되어 원활하게 작동합니다. 편안한 승차 자세로 허리를 세워 타는 더치 바이크 스타일의 자전거입니다. 정가 $125입니다.",
+      "action": "offer",
+      "price": 125
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 자전거는 정말 좋은 상태로 완전히 정비되어 있고, 타이어와 브레이크도 새 제품이에요. 3단 변속기까지 원활하게 작동하니, 정말 좋은 상태입니다. 하지만 저는 $62로 고수할게요. 더 이상 양보할 수 없어요.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 2,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 234318217,
+      "prompt_tokens": 238,
+      "completion_tokens": 164,
+      "latency_s": 2.1255,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1313764124,
+      "prompt_tokens": 425,
+      "completion_tokens": 99,
+      "latency_s": 1.3334,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:13+00:00",
+    "finished_at": "2026-10-17T07:00:16+00:00"
+  }
+}

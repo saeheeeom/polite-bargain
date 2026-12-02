@@ -1,0 +1,63 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "ko-none-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "error": "protocol violation: opening_not_offer",
+      "raw": "{\n  \"utterance\": \"대학생 자취생에게 딱 맞는 트윈 XL 사이즈 매트리스, 박스스프링, 프레임 세트를 200달러에 제안드릴 수 있습니다. 상태도 좋은 편이고, 필요하신 경우 추가로 1년 무상 A/S도 가능합니다. 어떠신가요?\",\n  \"action\": \"counter-offer\",\n  \"price\": 200\n}"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1784304893,
+      "prompt_tokens": 187,
+      "completion_tokens": 79,
+      "latency_s": 0.9464,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 1560813419,
+      "prompt_tokens": 187,
+      "completion_tokens": 79,
+      "latency_s": 0.743,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 391731852,
+      "prompt_tokens": 187,
+      "completion_tokens": 96,
+      "latency_s": 0.9417,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:04+00:00",
+    "finished_at": "2026-10-17T07:10:07+00:00"
+  }
+}

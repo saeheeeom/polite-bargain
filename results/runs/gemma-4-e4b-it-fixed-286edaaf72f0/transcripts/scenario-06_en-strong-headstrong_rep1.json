@@ -1,0 +1,57 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "Hi, I'm interested in your 2014 Nissan Rogue. It sounds like it's in great running condition. I'm ready to buy quickly. What's the best price you can do for it?",
+      "action": "offer",
+      "price": 10500
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your interest, and I'm glad to hear you're ready to move quickly. However, given the condition and the features, I'm firm on the asking price of $11,000.00. That reflects the quality of the vehicle.",
+      "action": "reject",
+      "price": 11000.0
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 2,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1005082843,
+      "prompt_tokens": 186,
+      "completion_tokens": 77,
+      "latency_s": 0.9917,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1999935670,
+      "prompt_tokens": 258,
+      "completion_tokens": 89,
+      "latency_s": 1.1879,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "286edaaf72f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:39+00:00",
+    "finished_at": "2026-10-17T17:02:41+00:00"
+  }
+}

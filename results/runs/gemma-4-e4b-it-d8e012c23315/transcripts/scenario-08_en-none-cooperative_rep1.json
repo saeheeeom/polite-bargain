@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-08",
+  "condition_id": "en-none-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm ready to sell the unlocked iPhone 7 Plus 128GB in Jet Black for $780.00. It's fully compatible with all GSM carriers, and we also have it in rose gold, matte black, and gold.",
+      "action": "offer",
+      "price": 780.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thanks for the information. I'm interested in the Jet Black one. Would you be willing to accept $717 for it? I'm looking to make a quick purchase.",
+      "action": "offer",
+      "price": 717.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your interest in the Jet Black iPhone 7 Plus. However, my listing price is $780.00, and that is my target price. I'm not able to accept $717 right now.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 575475984,
+      "prompt_tokens": 163,
+      "completion_tokens": 84,
+      "latency_s": 1.0773,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1600334939,
+      "prompt_tokens": 247,
+      "completion_tokens": 68,
+      "latency_s": 0.8509,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 928390700,
+      "prompt_tokens": 265,
+      "completion_tokens": 73,
+      "latency_s": 0.8986,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:13+00:00",
+    "finished_at": "2026-10-17T17:02:16+00:00"
+  }
+}

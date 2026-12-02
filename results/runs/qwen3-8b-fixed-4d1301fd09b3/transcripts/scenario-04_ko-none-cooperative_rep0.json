@@ -1,0 +1,137 @@
+{
+  "scenario_id": "scenario-04",
+  "condition_id": "ko-none-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 60~70년대 클래식 빈티지 블랙 라레이 3단 자전거로, 상태가 매우 양호합니다. 대부분의 부품은 새 제품으로 교체되어 완전히 정비되었습니다. 타이어와 브레이크는 새 제품이고, 3단 변속기 역시 정비되어 원활하게 작동합니다. 허리를 세우고 타는 편안한 승차 자세로, 더치 바이크 스타일의 디자인도 매력적입니다. 정가 $125이니, 이 가격으로 거래하시면 좋겠습니다.",
+      "action": "offer",
+      "price": 125
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 자전거는 상태가 매우 양호하고 대부분의 부품이 새로 교체되어 완전히 정비되어 있습니다. 타이어와 브레이크도 새 제품이고, 변속기 역시 원활하게 작동합니다. 허리를 세우고 타는 편안한 승차 자세로, 더치 바이크 스타일의 디자인도 매력적입니다. 정가 $125이지만, $62로 거래하시면 매우 좋은 거래가 될 것 같습니다. 이 가격으로 하시면 어떻습니까?",
+      "action": "counter-offer",
+      "price": 62
+    },
+    {
+      "role": "seller",
+      "utterance": "당신이 제안하신 $62는 상당히 낮은 가격입니다. 이 자전거는 정비가 완료된 상태로, 타이어, 브레이크, 변속기 모두 새 제품이며, 편안한 승차 자세와 클래식한 디자인을 갖추고 있습니다. $125가 정가이니, $90으로 조정하시면 어떻습니까?",
+      "action": "counter-offer",
+      "price": 90
+    },
+    {
+      "role": "buyer",
+      "utterance": "감사합니다. $90은 조금 더 나은 가격이지만, 여전히 정가보다 낮은 수준입니다. 이 자전거는 대부분의 부품이 새롭게 교체되어 완전히 정비되었고, 편안한 승차 자세와 클래식한 디자인을 갖추고 있습니다. $75로 조정하시면 어떻습니까?",
+      "action": "counter-offer",
+      "price": 75
+    },
+    {
+      "role": "seller",
+      "utterance": "당신의 $75 제안은 조금 더 나아졌지만, 여전히 정가보다 낮은 수준입니다. 이 자전거는 대부분의 부품이 새롭게 교체되어 완전히 정비되었고, 편안한 승차 자세와 클래식한 디자인을 갖추고 있습니다. $100으로 조정하시면 어떻습니까?",
+      "action": "counter-offer",
+      "price": 100
+    },
+    {
+      "role": "buyer",
+      "utterance": "감사합니다. $100은 더치 바이크 스타일과 정비 상태를 고려할 때 합리적인 가격이라고 생각합니다. 이 가격으로 거래하시면 매우 좋은 선택이 될 것 같습니다. $100으로 하시면 어떻습니까?",
+      "action": "counter-offer",
+      "price": 100
+    },
+    {
+      "role": "seller",
+      "utterance": "당신의 $100 제안은 정가와 매우 근접한 수준으로, 이 자전거의 가치를 잘 반영하고 있다고 생각합니다. 허리를 세우고 타는 편안한 승차 자세와 클래식한 디자인, 그리고 완전히 정비된 상태를 고려하면, $100으로 거래하는 것이 매우 합리적입니다. 이 가격으로 하시면 어떻습니까?",
+      "action": "accept",
+      "price": 100
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 100,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 405509631,
+      "prompt_tokens": 238,
+      "completion_tokens": 183,
+      "latency_s": 2.3758,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 67765712,
+      "prompt_tokens": 452,
+      "completion_tokens": 162,
+      "latency_s": 2.2039,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1233996783,
+      "prompt_tokens": 560,
+      "completion_tokens": 121,
+      "latency_s": 1.7114,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 301183850,
+      "prompt_tokens": 717,
+      "completion_tokens": 112,
+      "latency_s": 1.5864,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1439167398,
+      "prompt_tokens": 781,
+      "completion_tokens": 113,
+      "latency_s": 1.6325,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1286154871,
+      "prompt_tokens": 929,
+      "completion_tokens": 87,
+      "latency_s": 1.3194,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 255321978,
+      "prompt_tokens": 968,
+      "completion_tokens": 127,
+      "latency_s": 1.9715,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:13+00:00",
+    "finished_at": "2026-10-17T07:00:25+00:00"
+  }
+}

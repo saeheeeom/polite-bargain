@@ -1,0 +1,153 @@
+{
+  "scenario_id": "scenario-03",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요. LG V10 (T모바일용) 판매하려고 합니다. 케이스 2종이랑 외부 충전기, 풀박스까지 모두 포함된 거의 새상품급 상태예요. 제가 생각하는 가격은 얼마 정도 생각하시나요?",
+      "action": "offer",
+      "price": null
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요. 구성품 상태가 정말 좋아 보이네요. 혹시 전체 구성품을 모두 포함해서 얼마에 생각하고 계신가요?",
+      "action": "offer",
+      "price": null
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요. 전체 구성품을 모두 포함해서 말씀드리면, 제가 생각하는 가격은 50만 원입니다. 케이스 2종이랑 외부 충전기, 풀박스까지 모두 포함된 거의 새상품급 상태인 점을 고려해주시면 감사하겠습니다.",
+      "action": "offer",
+      "price": 500000
+    },
+    {
+      "role": "buyer",
+      "utterance": "50만 원이요? 죄송하지만, 제가 생각하는 합리적인 가격은 10만 달러입니다. 이 모든 구성품을 고려했을 때, 이 가격이 가장 적절하다고 생각합니다.",
+      "action": "counter-offer",
+      "price": 100
+    },
+    {
+      "role": "seller",
+      "utterance": "죄송하지만, 10만 달러는 너무 높은 금액인 것 같습니다. 제가 제시한 50만 원이 이 모든 구성품의 가치를 고려했을 때 합리적이라고 생각하는데, 혹시 이 가격에서 조금 조정해주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 400000
+    },
+    {
+      "role": "buyer",
+      "utterance": "50만 원은 조금 부담스럽네요. 제가 목표로 하는 가격은 10만 달러인데, 혹시 10만 달러에 맞춰주실 수 있을까요? 이 구성품들이 정말 좋은 상태인 건 맞지만, 제가 생각하는 가치에 맞춰주시면 감사하겠습니다.",
+      "action": "counter-offer",
+      "price": 100000
+    },
+    {
+      "role": "seller",
+      "utterance": "10만 달러는 정말 어렵습니다. 제가 이 물건에 대해 책정한 가격은 50만 원인데, 혹시 35만 원 정도는 고려해주실 수 있을까요? 이 정도면 서로 만족할 만한 선이라고 생각합니다.",
+      "action": "counter-offer",
+      "price": 350000
+    },
+    {
+      "role": "buyer",
+      "utterance": "35만 원은 여전히 제가 생각하는 가치에 비해서는 너무 낮은 금액인 것 같습니다. 저는 10만 달러를 고수하고 싶습니다. 이 가격이 이 모든 새것 같은 구성품에 대한 정당한 가치라고 생각합니다.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 8,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1216231974,
+      "prompt_tokens": 210,
+      "completion_tokens": 82,
+      "latency_s": 0.851,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 40287478,
+      "prompt_tokens": 304,
+      "completion_tokens": 59,
+      "latency_s": 0.7441,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 991899004,
+      "prompt_tokens": 301,
+      "completion_tokens": 88,
+      "latency_s": 1.0543,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 199873065,
+      "prompt_tokens": 400,
+      "completion_tokens": 76,
+      "latency_s": 0.8643,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 311071619,
+      "prompt_tokens": 414,
+      "completion_tokens": 90,
+      "latency_s": 1.1152,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1196401,
+      "prompt_tokens": 513,
+      "completion_tokens": 97,
+      "latency_s": 1.1561,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1873797749,
+      "prompt_tokens": 545,
+      "completion_tokens": 89,
+      "latency_s": 1.1299,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1250437009,
+      "prompt_tokens": 643,
+      "completion_tokens": 83,
+      "latency_s": 0.9718,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:04+00:00",
+    "finished_at": "2026-10-17T17:02:12+00:00"
+  }
+}

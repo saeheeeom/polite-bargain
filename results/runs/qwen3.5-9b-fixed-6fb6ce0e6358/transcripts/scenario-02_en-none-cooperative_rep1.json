@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-02",
+  "condition_id": "en-none-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "This is a 2014 Specialized Fate Expert with carbon wheels, carbon cranks, XTR rear derailleur, RockShox SID w/ Brain, and Magura brakes. It's in like-new condition, never raced, and includes the rare front through-axle from its first year of production. Given the high-end components and pristine state, $2600 is a fair price. Are you ready to buy it at that amount?",
+      "action": "offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate the bike's excellent condition and unique features like the front through-axle, but $2600 is significantly above my budget. Given that it's a 2014 model and I'm looking for a quick, straightforward deal, I can offer $1560 right now. If that works for you, I'm ready to close immediately.",
+      "action": "offer",
+      "price": 1560
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you're looking for a quick deal, but $1560 is far below the value of this bike. With the XTR rear derailleur, RockShox SID w/ Brain, Magura brakes, and the rare 2014 front through-axle, this is a high-end machine in like-new condition. I can't go lower than $2600. If you're serious about buying, let's stick to my price.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1089645529,
+      "prompt_tokens": 206,
+      "completion_tokens": 123,
+      "latency_s": 3.8478,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1760557642,
+      "prompt_tokens": 330,
+      "completion_tokens": 105,
+      "latency_s": 2.8239,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1403473567,
+      "prompt_tokens": 406,
+      "completion_tokens": 121,
+      "latency_s": 3.7752,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:55:56+00:00",
+    "finished_at": "2026-10-17T16:56:07+00:00"
+  }
+}

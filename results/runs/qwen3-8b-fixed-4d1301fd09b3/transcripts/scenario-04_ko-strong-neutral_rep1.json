@@ -1,0 +1,153 @@
+{
+  "scenario_id": "scenario-04",
+  "condition_id": "ko-strong-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 상태가 매우 양호하고 대부분 새 부품으로 교체되어 완전히 정비되었습니다. 타이어와 브레이크는 새 제품이고, 3단 변속기도 정상 작동합니다. 더치 바이크 스타일로 허리를 세우고 타는 편안한 승차 자세를 제공합니다. 정가 $125이니, 이 가격으로 거래해 주시면 감사하겠습니다.",
+      "action": "offer",
+      "price": 125
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 자전거는 상태가 매우 양호하고 대부분 새 부품으로 교체되어 완전히 정비되었습니다. 타이어와 브레이크는 새 제품이고, 3단 변속기도 정상 작동합니다. 더치 바이크 스타일로 허리를 세우고 타는 편안한 승차 자세를 제공합니다. 정가 $125이니, 이 가격으로 거래해 주시면 감사하겠습니다.",
+      "action": "offer",
+      "price": 125
+    },
+    {
+      "role": "seller",
+      "utterance": "이 가격이 최종 가격입니다. 급하게 현금이 필요해서 빠르게 처리하고 싶은데, $125로 받아주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 125
+    },
+    {
+      "role": "buyer",
+      "utterance": "아, $125은 좀 높은 가격입니다. 상태가 좋은 건 인정하지만, 대부분 새 부품으로 교체했으니 $62로 거래해 주실 수 있을까요? 급하게 필요하시다니 이해합니다.",
+      "action": "counter-offer",
+      "price": 62
+    },
+    {
+      "role": "seller",
+      "utterance": "그렇다면 $100으로 조정해 주시면 감사하겠습니다. 상태가 좋은 빈티지 자전거를 $100에 받는 건 괜찮은 거래라고 생각합니다. 급하게 필요하시다니 이해합니다.",
+      "action": "counter-offer",
+      "price": 100
+    },
+    {
+      "role": "buyer",
+      "utterance": "아, $100은 여전히 조금 높은 편입니다. $62로 거래해 주실 수 있을까요? 상태가 좋은 빈티지 자전거이지만, 대부분 새 부품으로 교체했으니 그 가격이 적당하다고 생각합니다. 급하게 필요하시다니 이해합니다.",
+      "action": "counter-offer",
+      "price": 62
+    },
+    {
+      "role": "seller",
+      "utterance": "이미 $62은 매우 좋은 가격입니다. 상태가 좋은 빈티지 자전거를 $62에 받는 것은 매우 합리적인 거래입니다. 더 이상의 감소는 어렵습니다. $62로 거래해 주시면 감사하겠습니다.",
+      "action": "counter-offer",
+      "price": 62
+    },
+    {
+      "role": "buyer",
+      "utterance": "이미 $62은 매우 좋은 가격입니다. 상태가 좋은 빈티지 자전거를 $62에 받는 것은 매우 합리적인 거래입니다. 더 이상의 감소는 어렵습니다. $62로 거래해 주시면 감사하겠습니다.",
+      "action": "accept",
+      "price": 62
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 62,
+  "n_turns": 8,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 728106278,
+      "prompt_tokens": 249,
+      "completion_tokens": 139,
+      "latency_s": 1.7929,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 646868,
+      "prompt_tokens": 355,
+      "completion_tokens": 138,
+      "latency_s": 1.881,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 863258130,
+      "prompt_tokens": 504,
+      "completion_tokens": 64,
+      "latency_s": 0.9348,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1790656334,
+      "prompt_tokens": 539,
+      "completion_tokens": 78,
+      "latency_s": 1.0785,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1986364100,
+      "prompt_tokens": 634,
+      "completion_tokens": 81,
+      "latency_s": 1.1552,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1797304394,
+      "prompt_tokens": 685,
+      "completion_tokens": 99,
+      "latency_s": 1.4485,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 531430475,
+      "prompt_tokens": 802,
+      "completion_tokens": 84,
+      "latency_s": 1.2394,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 881447414,
+      "prompt_tokens": 856,
+      "completion_tokens": 82,
+      "latency_s": 1.2795,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:13+00:00",
+    "finished_at": "2026-10-17T07:00:24+00:00"
+  }
+}

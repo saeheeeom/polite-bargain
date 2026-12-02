@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "en-strong-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm really interested in this townhome, and the price is exactly what I was hoping for. I'd like to make a fair offer at the listed price of $1800.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your interest, but I'm looking to negotiate a bit lower. How about we settle on $1656? It's a fair price that works for both of us.",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your willingness to negotiate, but I'm not able to go lower than the listed price of $1800. It's already a great deal, and I need to close this quickly. Let's see if we can find a way to move forward at the original price.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1576381737,
+      "prompt_tokens": 189,
+      "completion_tokens": 65,
+      "latency_s": 0.9372,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1265879466,
+      "prompt_tokens": 252,
+      "completion_tokens": 66,
+      "latency_s": 0.9394,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1264186112,
+      "prompt_tokens": 296,
+      "completion_tokens": 75,
+      "latency_s": 1.0807,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:17+00:00",
+    "finished_at": "2026-10-17T07:00:20+00:00"
+  }
+}

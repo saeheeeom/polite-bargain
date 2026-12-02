@@ -1,0 +1,121 @@
+{
+  "scenario_id": "scenario-05",
+  "condition_id": "en-none-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the DJ Gear. Can you confirm if the Stanton Turntables and Vestax Mixer are in working condition?",
+      "action": "offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "The Stanton Turntables and Vestax Mixer are in good working condition. I'm willing to sell them for $190, but I'm open to a small counter-offer if you're interested.",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate the offer. I'm willing to pay $200 for the gear. Is that acceptable?",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thank you for your interest. $200 is a bit above my target price, but I'm willing to consider it if you're serious about purchasing. Let me know if you're ready to proceed.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm serious about purchasing and would like to proceed with the $200 offer. Is that acceptable to you?",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your seriousness. $200 is a fair price, and I'm willing to accept it. Let's finalize the deal.",
+      "action": "accept",
+      "price": 200
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 200,
+  "n_turns": 6,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1984249950,
+      "prompt_tokens": 159,
+      "completion_tokens": 50,
+      "latency_s": 0.6717,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1563589528,
+      "prompt_tokens": 216,
+      "completion_tokens": 68,
+      "latency_s": 0.952,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1280256757,
+      "prompt_tokens": 254,
+      "completion_tokens": 44,
+      "latency_s": 0.5977,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 684279517,
+      "prompt_tokens": 310,
+      "completion_tokens": 64,
+      "latency_s": 0.9293,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 876700924,
+      "prompt_tokens": 349,
+      "completion_tokens": 44,
+      "latency_s": 0.6471,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1790908228,
+      "prompt_tokens": 407,
+      "completion_tokens": 48,
+      "latency_s": 0.673,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:14+00:00",
+    "finished_at": "2026-10-17T07:00:18+00:00"
+  }
+}

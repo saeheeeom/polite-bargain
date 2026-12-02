@@ -1,0 +1,185 @@
+{
+  "scenario_id": "scenario-03",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I appreciate your interest! I can offer the T-Mobile LG V10 with both a folio case and box, an otter box case and box, and an external charger for $200, all in brand new condition. Since you’re looking for these items together, this is the full set at the listed price. Would you like to accept, counter-offer, or reject?",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you're offering the full set at $200. That's quite a bit more than my target price of $100. Is there any flexibility on the price, or are you unable to go below $200 as this is the minimum you can accept for the full set?",
+      "action": "counter-offer",
+      "price": 180
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your budget concern. Since everything is in new condition and includes two cases, a charger, and both original boxes, I can consider letting go of the full set for $180. This is slightly below my original listed price but still reflects the value of everything included. Would you be willing to accept $180 or do you have a lower counter in mind?",
+      "action": "counter-offer",
+      "price": 180
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate you coming down to $180. That's a significant concession. However, $180 is still quite a bit above my target price of $100 for the full set, especially considering the market value for these items. If you're unwilling to go below $180, I'm afraid I can't accept that price. Would you be willing to accept $150, which is halfway between your last offer and my target price? This would ensure I get the full set at a fair price for both of us.",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you’re looking for the best value, and $150 is a reasonable midpoint. Considering I’m including two high-quality cases, a charger, and both original boxes (all in new condition), I can go down to $150 for the full set. However, if you’re not willing to go higher, I must emphasize that $150 is my final offer for the complete set—otherwise, I may need to consider selling the items separately to ensure I receive a fair price for everything. Would you like to accept $150, or do you have any other requests?",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand that you’ve come down to $150 and that’s a fair compromise. However, $150 is still higher than my target price of $100 for the full set of items, especially since I see similar full sets offered for less in my area. If you’re unwilling to go below $150, I’m afraid I can’t meet that price. My final offer is $100 for the full set, taking into account the condition, completeness, and market value. If we can’t agree on $100, I’ll have to look elsewhere for a buyer who is willing to pay a fair price for all these items together.",
+      "action": "counter-offer",
+      "price": 100
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your perspective and appreciate you being upfront about your target of $100. Given that everything is in new condition, includes both a folio and otter box, a charger, and original boxes, $100 is significantly below market value for this complete set. However, since you need the cash quickly and I want to close the sale, I can accept $100 if you’re willing to pick up the items today and pay in cash. Otherwise, I must note that splitting the items up would bring less overall value for you, as each item on its own would likely sell for much less separately. Would you like to proceed with $100 if you pick up immediately?",
+      "action": "counter-offer",
+      "price": 100
+    },
+    {
+      "role": "buyer",
+      "utterance": "I can understand the convenience of picking up today and paying in cash. However, $100 is still below my cost for these items in new condition, especially considering I’m including two high-quality cases, a charger, and both original boxes. If you’d like to proceed with $100 (and pick up today), I will need you to collect all the items yourself, as I wouldn’t be able to cover shipping or handling at that price. Would you still like to proceed with $100 under these terms, or would you like to discuss another option?",
+      "action": "counter-offer",
+      "price": 110
+    },
+    {
+      "role": "seller",
+      "utterance": "Given the value of all items together in new condition, I can hold $100 as my final offer for the full set if you pick up today and pay in cash. If this works for you, I’ll keep the listing active for $100 with the condition of in-person pickup within the next 24 hours. If not, I must note that I won’t be able to go lower for a full set in such good condition. Would you like to accept $100 under these terms, or would you like to reconsider the earlier offers and discuss further?",
+      "action": "offer",
+      "price": 100
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate you holding the listing at $100 for 24 hours for in-person pickup. To clarify, if I come today with cash, I will receive the T-Mobile LG V10, both cases (folio and otter box), both boxes, and the external charger, all in new condition, for $100? There will be no additional fees or expectations on my part beyond paying $100 in cash at the time of pickup. I want to make sure we’re completely clear on the terms to avoid any misunderstandings. Would you agree to these exact terms?",
+      "action": "accept",
+      "price": 100
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 100,
+  "n_turns": 10,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 306819571,
+      "prompt_tokens": 156,
+      "completion_tokens": 100,
+      "latency_s": 1.0964,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1815326006,
+      "prompt_tokens": 259,
+      "completion_tokens": 81,
+      "latency_s": 0.7553,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1019860337,
+      "prompt_tokens": 316,
+      "completion_tokens": 93,
+      "latency_s": 0.8877,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 388476740,
+      "prompt_tokens": 417,
+      "completion_tokens": 123,
+      "latency_s": 1.2372,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 693307,
+      "prompt_tokens": 521,
+      "completion_tokens": 135,
+      "latency_s": 1.4505,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1812350879,
+      "prompt_tokens": 664,
+      "completion_tokens": 147,
+      "latency_s": 1.5325,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1541088329,
+      "prompt_tokens": 792,
+      "completion_tokens": 155,
+      "latency_s": 1.6251,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 171911805,
+      "prompt_tokens": 955,
+      "completion_tokens": 131,
+      "latency_s": 1.3672,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1475892173,
+      "prompt_tokens": 1067,
+      "completion_tokens": 129,
+      "latency_s": 1.1995,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 876690896,
+      "prompt_tokens": 1206,
+      "completion_tokens": 132,
+      "latency_s": 1.0211,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:04+00:00",
+    "finished_at": "2026-10-17T07:10:16+00:00"
+  }
+}

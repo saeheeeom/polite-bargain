@@ -1,0 +1,63 @@
+{
+  "scenario_id": "scenario-04",
+  "condition_id": "en-none-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "error": "protocol violation: opening_not_offer",
+      "raw": "{\n  \"utterance\": \"I appreciate you keeping the bike in such great condition. Considering its restored state and all the new parts, $125 seems like a fair price for a classic 3-speed like the Black Raliegh. Would you be willing to throw in any accessories or extra parts with the sale?\",\n  \"action\": \"accept\",\n  \"price\": 125.0\n}"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1056680090,
+      "prompt_tokens": 171,
+      "completion_tokens": 62,
+      "latency_s": 0.6467,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 1247061024,
+      "prompt_tokens": 171,
+      "completion_tokens": 73,
+      "latency_s": 0.724,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 121210040,
+      "prompt_tokens": 171,
+      "completion_tokens": 82,
+      "latency_s": 0.8886,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:06+00:00",
+    "finished_at": "2026-10-17T07:10:09+00:00"
+  }
+}

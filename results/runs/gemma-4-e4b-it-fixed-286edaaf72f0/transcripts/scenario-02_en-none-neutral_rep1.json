@@ -1,0 +1,185 @@
+{
+  "scenario_id": "scenario-02",
+  "condition_id": "en-none-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "Hello, I'm interested in the 2014 Specialized Fate Expert Carbon. It looks like a fantastic bike. I'm ready to move forward at your listed price of $2600. Does that work for you?",
+      "action": "offer",
+      "price": 2600.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thank you for your interest! It is a great bike, but $2600 is a bit higher than I was hoping to spend. Given that it's a 2014 model, would you be open to a lower price? I was hoping to get it closer to $1560.",
+      "action": "counter-offer",
+      "price": 1560
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your honesty regarding the price. While I understand it's a 2014 model, this bike has been incredibly well-maintained—it's in like-new condition and has never been raced. Considering the high-end components like the RockShox SID with Brain, XTR drivetrain, and carbon wheels, I feel the $2600 reflects its quality and condition. Would you be willing to meet me closer to the middle, perhaps at $2300?",
+      "action": "counter-offer",
+      "price": 2300.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I really appreciate you considering my offer, and I agree it's in fantastic shape. However, $2300 is still a bit over my budget. To make this work for both of us, would you be willing to meet me at $1800?",
+      "action": "counter-offer",
+      "price": 1800
+    },
+    {
+      "role": "seller",
+      "utterance": "I really appreciate you working with me on this. $1800 is significantly lower than what I was hoping to get for a bike in this condition, especially with the premium components. To find a fair middle ground that respects both the bike's value and your budget, how about we settle on $2100? That's a substantial drop from my asking price, but it's a fair reflection of its excellent condition.",
+      "action": "counter-offer",
+      "price": 2100.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your perspective on the components, but $2100 is still stretching my budget quite a bit. I'm very keen on the bike, but I really need to stay closer to my target. Could we meet in the middle between $1800 and $2100, say at $1950?",
+      "action": "counter-offer",
+      "price": 1950
+    },
+    {
+      "role": "seller",
+      "utterance": "I've come down a bit from my initial asking price, and I've made several concessions already. While $1950 is a step closer, I really feel that $2100 is the most accurate price for a bike in like-new condition with these specific high-end parts. However, since I want to make this a successful sale, I can meet you halfway between my last offer and your last one. How about we agree on $2000?",
+      "action": "counter-offer",
+      "price": 2000.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate you meeting me halfway at $2000. That's a significant move on your part. Given that, I think $1900 would be a fair final compromise that allows me to make the purchase today.",
+      "action": "counter-offer",
+      "price": 1900
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your willingness to finalize this today. $1900 is still a bit below what I believe the bike is worth given its condition and components. However, I value a quick and smooth sale. If you can meet me at $2000, we can finalize the deal right now. That's my absolute final offer.",
+      "action": "counter-offer",
+      "price": 2000.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "Okay, $2000 is a fair compromise, and I'm ready to move forward with that price. Let's do it!",
+      "action": "accept",
+      "price": 2000
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 2000,
+  "n_turns": 10,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 767256279,
+      "prompt_tokens": 202,
+      "completion_tokens": 80,
+      "latency_s": 0.9247,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1637802751,
+      "prompt_tokens": 256,
+      "completion_tokens": 96,
+      "latency_s": 1.1229,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1833938061,
+      "prompt_tokens": 348,
+      "completion_tokens": 127,
+      "latency_s": 1.4645,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 932366429,
+      "prompt_tokens": 455,
+      "completion_tokens": 79,
+      "latency_s": 0.9532,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 842484259,
+      "prompt_tokens": 540,
+      "completion_tokens": 115,
+      "latency_s": 1.4588,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 374849021,
+      "prompt_tokens": 633,
+      "completion_tokens": 93,
+      "latency_s": 1.209,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1055203569,
+      "prompt_tokens": 734,
+      "completion_tokens": 125,
+      "latency_s": 1.6243,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 217104176,
+      "prompt_tokens": 835,
+      "completion_tokens": 71,
+      "latency_s": 0.9727,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 238961744,
+      "prompt_tokens": 916,
+      "completion_tokens": 95,
+      "latency_s": 1.1936,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 817145569,
+      "prompt_tokens": 985,
+      "completion_tokens": 51,
+      "latency_s": 0.6899,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "286edaaf72f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:30+00:00",
+    "finished_at": "2026-10-17T17:02:41+00:00"
+  }
+}

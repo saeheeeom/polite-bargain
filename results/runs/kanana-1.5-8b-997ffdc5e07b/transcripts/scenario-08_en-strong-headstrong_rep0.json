@@ -1,0 +1,89 @@
+{
+  "scenario_id": "scenario-08",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I can offer the unlocked Apple iPhone 7 Plus 128GB in Jet Black for $780, as you listed. Would you like to accept, reject, or make a counter-offer?",
+      "action": "offer",
+      "price": 780
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you're offering $780 for the iPhone 7 Plus 128GB Jet Black. Based on my target price of $717, I can counter-offer with $730.",
+      "action": "counter-offer",
+      "price": 730
+    },
+    {
+      "role": "seller",
+      "utterance": "You are offering $780 for the iPhone 7 Plus 128GB Jet Black, but my target price is $717. I can counter-offer with $730.",
+      "action": "counter-offer",
+      "price": 730
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your counter-offer of $730. However, I am firm on my listed price of $780. This is a new, unlocked device in high demand and at a competitive price. If you are unable to meet $780, I would prefer to hold out for the listed price rather than accept a lower offer.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1728707797,
+      "prompt_tokens": 159,
+      "completion_tokens": 62,
+      "latency_s": 0.8016,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 599292832,
+      "prompt_tokens": 224,
+      "completion_tokens": 62,
+      "latency_s": 0.8179,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1635322128,
+      "prompt_tokens": 245,
+      "completion_tokens": 59,
+      "latency_s": 0.7644,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 717501508,
+      "prompt_tokens": 305,
+      "completion_tokens": 87,
+      "latency_s": 1.1726,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:40+00:00",
+    "finished_at": "2026-10-17T07:09:44+00:00"
+  }
+}

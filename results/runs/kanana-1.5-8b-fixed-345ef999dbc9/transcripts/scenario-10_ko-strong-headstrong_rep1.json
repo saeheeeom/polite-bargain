@@ -1,0 +1,63 @@
+{
+  "scenario_id": "scenario-10",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "error": "protocol violation: opening_not_offer",
+      "raw": "{\n  \"utterance\": \"The vintage kitchen cabinet looks lovely and compact. I appreciate the condition and the gray finish. Considering I need to pick it up, would you be willing to accept $250? I understand if that's below your cost, but I am a bit tight for cash at the moment.\",\n  \"action\": \"counter-offer\",\n  \"price\": 250\n}"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1962807588,
+      "prompt_tokens": 243,
+      "completion_tokens": 67,
+      "latency_s": 0.683,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "unknown_action"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 1191408752,
+      "prompt_tokens": 243,
+      "completion_tokens": 59,
+      "latency_s": 0.6288,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "offer_without_price"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 1597781704,
+      "prompt_tokens": 243,
+      "completion_tokens": 81,
+      "latency_s": 0.7252,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:13+00:00",
+    "finished_at": "2026-10-17T07:10:15+00:00"
+  }
+}

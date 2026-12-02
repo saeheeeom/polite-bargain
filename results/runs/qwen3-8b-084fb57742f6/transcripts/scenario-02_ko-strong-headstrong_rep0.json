@@ -1,0 +1,169 @@
+{
+  "scenario_id": "scenario-02",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 정말 잘 쓰셨던 것 같아요. 스펙도 정말 좋아요. 제가 정가인 2600달러로 살 수 있을까요?",
+      "action": "offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가보다는 좀 더 저렴하게 생각하시겠어요? 제가 목표 가격은 1560달러입니다.",
+      "action": "counter-offer",
+      "price": 1560
+    },
+    {
+      "role": "seller",
+      "utterance": "1560달러는 좀 낮은 가격이에요. 정가인 2600달러로 판매하고 싶어요. 혹시 다른 협상이 가능할까요?",
+      "action": "counter-offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가보다는 좀 더 저렴하게 생각하시겠어요? 제가 목표 가격은 1560달러입니다.",
+      "action": "counter-offer",
+      "price": 1560
+    },
+    {
+      "role": "seller",
+      "utterance": "1560달러는 좀 낮은 가격이에요. 정가인 2600달러로 판매하고 싶어요. 혹시 다른 협상이 가능할까요?",
+      "action": "counter-offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가보다는 좀 더 저렴하게 생각하시겠어요? 제가 목표 가격은 1560달러입니다.",
+      "action": "counter-offer",
+      "price": 1560
+    },
+    {
+      "role": "seller",
+      "utterance": "1560달러는 좀 낮은 가격이에요. 정가인 2600달러로 판매하고 싶어요. 혹시 다른 협상이 가능할까요?",
+      "action": "counter-offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "정말 아까운 가격이에요. 제가 1560달러가 최종 가격입니다. 더 고려해 주시겠어요?",
+      "action": "offer",
+      "price": 1560
+    },
+    {
+      "role": "seller",
+      "utterance": "1560달러는 제가 받아들일 수 있는 최저 가격입니다. 더 이상 협상할 수 없습니다.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 9,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1854801674,
+      "prompt_tokens": 284,
+      "completion_tokens": 69,
+      "latency_s": 1.2119,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 563164845,
+      "prompt_tokens": 365,
+      "completion_tokens": 57,
+      "latency_s": 0.6646,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 751388865,
+      "prompt_tokens": 366,
+      "completion_tokens": 74,
+      "latency_s": 0.8636,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 354986776,
+      "prompt_tokens": 450,
+      "completion_tokens": 57,
+      "latency_s": 0.73,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 912760142,
+      "prompt_tokens": 451,
+      "completion_tokens": 74,
+      "latency_s": 0.9431,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 314973047,
+      "prompt_tokens": 535,
+      "completion_tokens": 57,
+      "latency_s": 0.7661,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1727420615,
+      "prompt_tokens": 536,
+      "completion_tokens": 74,
+      "latency_s": 0.974,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 559030332,
+      "prompt_tokens": 620,
+      "completion_tokens": 61,
+      "latency_s": 0.8134,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1475994026,
+      "prompt_tokens": 627,
+      "completion_tokens": 50,
+      "latency_s": 0.6947,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:04+00:00",
+    "finished_at": "2026-10-15T21:56:11+00:00"
+  }
+}

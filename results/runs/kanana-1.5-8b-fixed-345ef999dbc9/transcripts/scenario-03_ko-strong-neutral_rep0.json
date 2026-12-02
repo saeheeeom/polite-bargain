@@ -1,0 +1,63 @@
+{
+  "scenario_id": "scenario-03",
+  "condition_id": "ko-strong-neutral",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "error": "protocol violation: opening_not_offer",
+      "raw": "{\n  \"utterance\": \"이 모든 구성품의 상태가 거의 새상품급이라고 하셨으니, 제시해주신 $200.0이 합리적으로 보입니다. 다만 즉시 현금이 필요해 빠른 거래를 원하는데, 혹시 추가로 바로 현금으로 주실 경우 소폭 할인도 고려해볼 수 있습니다. 최종적으로 $190.0에 거래 가능하실까요?\",\n  \"action\": \"counter-offer\",\n  \"price\": 190.0\n}"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 858966018,
+      "prompt_tokens": 224,
+      "completion_tokens": 106,
+      "latency_s": 1.0471,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 221292767,
+      "prompt_tokens": 224,
+      "completion_tokens": 122,
+      "latency_s": 1.2584,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 1561618588,
+      "prompt_tokens": 224,
+      "completion_tokens": 110,
+      "latency_s": 1.1666,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:06+00:00",
+    "finished_at": "2026-10-17T07:10:10+00:00"
+  }
+}

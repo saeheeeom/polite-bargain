@@ -1,0 +1,89 @@
+{
+  "scenario_id": "scenario-11",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요. 워터스톤 프리몬트 매물에 관심이 많습니다. 현재 제시해주신 가격이 정가인 것 같은데, 혹시 조금 더 협상의 여지가 있을까요? 첫 입주 할인 혜택 외에 추가적인 할인을 받을 수 있을지 궁금합니다.",
+      "action": "counter-offer",
+      "price": 2050.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요. 워터스톤 프리몬트 매물에 관심 가져주셔서 감사합니다. 현재 제시된 가격은 이미 첫 입주 시 $500 할인이 적용된 가격입니다. 하지만 저희가 드릴 수 있는 최선의 제안은 $1959입니다. 이 가격으로 진행하는 것을 고려해 주시겠어요?",
+      "action": "offer",
+      "price": 1959.0
+    },
+    {
+      "role": "seller",
+      "utterance": "제안해주신 $1959에 대해 긍정적으로 검토하고 있습니다. 이 가격이 최종적인 최선이라고 하셨는데, 혹시 이 가격에서 조금 더 조정이 가능할까요? 예를 들어 $1900 정도는 어떨까요?",
+      "action": "counter-offer",
+      "price": 1900
+    },
+    {
+      "role": "buyer",
+      "utterance": "죄송하지만, $1959가 저희가 드릴 수 있는 가장 좋은 조건입니다. 이 가격을 고수하고 있습니다.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 973491701,
+      "prompt_tokens": 237,
+      "completion_tokens": 94,
+      "latency_s": 1.0608,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 228557163,
+      "prompt_tokens": 340,
+      "completion_tokens": 101,
+      "latency_s": 1.154,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1358908643,
+      "prompt_tokens": 378,
+      "completion_tokens": 94,
+      "latency_s": 0.9489,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1589509034,
+      "prompt_tokens": 478,
+      "completion_tokens": 53,
+      "latency_s": 0.4331,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:19+00:00",
+    "finished_at": "2026-10-17T17:02:23+00:00"
+  }
+}

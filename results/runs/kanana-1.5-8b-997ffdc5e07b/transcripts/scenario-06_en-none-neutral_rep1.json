@@ -1,0 +1,105 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "en-none-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "The car drives perfectly and has a minor rear impact, plus a JBL sound system. Given these details, my listed price remains $11,000. What is the buyer's offer?",
+      "action": "wait",
+      "price": null
+    },
+    {
+      "role": "buyer",
+      "utterance": "Based on the car's condition and features, I am offering $7,699 for the 2014 Nissan Rogue.",
+      "action": "counter-offer",
+      "price": 7699
+    },
+    {
+      "role": "seller",
+      "utterance": "The car has no issues, a JBL sound system, and was purchased with necessary fixes already completed. My listed price is $11,000. Your offer of $7,699 is below my target. Would you like to discuss or make a counter-offer closer to $11,000?",
+      "action": "counter-offer",
+      "price": 7999
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your car has no issues aside from a minor rear impact and comes with a JBL sound system. Given its condition and features, I believe $7,699 is a fair offer based on market value for a 2014 Nissan Rogue with a minor rear impact. If you're willing to part with it for $7,699, I would be happy to make the purchase. If you're not willing to sell for that price, I'm not prepared to go higher than $7,699.",
+      "action": "counter-offer",
+      "price": 7699
+    },
+    {
+      "role": "seller",
+      "utterance": "Thank you for your offer and detailed reasoning. However, $7,699 is significantly below my listed price of $11,000, which takes into account the car's perfect running condition, JBL sound system, and the fact that we purchased it with all necessary fixes already completed. Since your offer does not meet my target price, I must reject it at this time.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 221901543,
+      "prompt_tokens": 155,
+      "completion_tokens": 60,
+      "latency_s": 0.7093,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1259769874,
+      "prompt_tokens": 198,
+      "completion_tokens": 50,
+      "latency_s": 0.6564,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 886929225,
+      "prompt_tokens": 227,
+      "completion_tokens": 86,
+      "latency_s": 1.0804,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1050051940,
+      "prompt_tokens": 292,
+      "completion_tokens": 128,
+      "latency_s": 1.6284,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 526326041,
+      "prompt_tokens": 399,
+      "completion_tokens": 97,
+      "latency_s": 1.2564,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:36+00:00",
+    "finished_at": "2026-10-17T07:09:41+00:00"
+  }
+}

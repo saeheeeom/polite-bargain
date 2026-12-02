@@ -1,0 +1,121 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 타운하우스는 정말 훌륭한 기회라고 생각합니다. 방 2개, 욕실 1.5개에 전용 차고와 뒷마당까지 갖추고 있고, 모든 가전제품이 구비되어 있으며, 수도세와 쓰레기 처리비까지 집주인께서 부담하신다니 정말 매력적이죠. 저희는 정가인 $1800에 계약하고 싶습니다.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 모든 장점에도 불구하고, 저희 예산 범위 내에서 이 집을 구매하고 싶습니다. 저희가 생각하는 합리적인 가격은 $1656입니다.",
+      "action": "offer",
+      "price": 1656.0
+    },
+    {
+      "role": "seller",
+      "utterance": "제안해주신 가격은 저희가 기대했던 수준보다 상당히 낮은 것 같습니다. 이 타운하우스의 위치적 이점, 모든 편의시설, 그리고 집주인께서 부담하시는 공과금까지 고려하면, $1800이 이 가치에 가장 적합하다고 생각합니다. 혹시 중간 지점인 $1750 정도는 고려해 주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 1750
+    },
+    {
+      "role": "buyer",
+      "utterance": "저는 이 집을 정말 원하고 있고, 이 모든 훌륭한 조건들을 고려할 때, $1656이 저희가 지불할 수 있는 최대치입니다. 이 가격을 받아주시면 바로 계약할 준비가 되어 있습니다.",
+      "action": "counter-offer",
+      "price": 1656.0
+    },
+    {
+      "role": "seller",
+      "utterance": "저희도 이 집을 정말 마음에 들어 하고, 바로 계약할 준비가 되어 있다는 점은 이해합니다. 하지만 $1656은 저희가 이 집의 가치를 고려했을 때 너무 낮은 금액이라고 생각합니다. 저희의 목표 가격은 $1800이지만, 귀하의 입장을 고려하여 마지막으로 $1700까지는 맞춰드릴 수 있습니다. 이 가격으로 최종 결정해 주시면 감사하겠습니다.",
+      "action": "counter-offer",
+      "price": 1700
+    },
+    {
+      "role": "buyer",
+      "utterance": "죄송하지만, $1700도 저희가 제시할 수 있는 최대치를 넘어서는 금액입니다. 저희의 확고한 입장은 $1656입니다. 이 가격이 저희가 이 멋진 타운하우스를 소유할 수 있는 유일한 방법입니다.",
+      "action": "reject",
+      "price": 1656.0
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 6,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1153522920,
+      "prompt_tokens": 261,
+      "completion_tokens": 122,
+      "latency_s": 1.723,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1848075571,
+      "prompt_tokens": 396,
+      "completion_tokens": 68,
+      "latency_s": 0.8116,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 129044371,
+      "prompt_tokens": 421,
+      "completion_tokens": 108,
+      "latency_s": 1.3259,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 185192407,
+      "prompt_tokens": 550,
+      "completion_tokens": 77,
+      "latency_s": 1.0298,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 107971038,
+      "prompt_tokens": 590,
+      "completion_tokens": 115,
+      "latency_s": 1.4455,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 353884503,
+      "prompt_tokens": 728,
+      "completion_tokens": 85,
+      "latency_s": 1.1177,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "286edaaf72f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:42+00:00",
+    "finished_at": "2026-10-17T17:02:50+00:00"
+  }
+}

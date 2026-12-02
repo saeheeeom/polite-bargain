@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 매트리스 + 박스스프링 + 프레임 세트는 트윈 XL 사이즈로, 룸메이트와 함께 쓰기에도 공간이 넉넉해요. 자취 시작하는 대학생에게 딱 좋은 제품입니다. 정가 $275이지만, 지금 바로 $275로 판매합니다.",
+      "action": "offer",
+      "price": 275
+    },
+    {
+      "role": "buyer",
+      "utterance": "트윈 XL 사이즈라 룸메이트와 함께 쓰기에도 넉넉하고, 자취 시작하는 대학생에게 딱 좋은 제품이에요. 하지만 정가 $275이지만, 지금 바로 $275로 판매합니다. 제가 $137으로 살 수 있을까요?",
+      "action": "counter-offer",
+      "price": 137
+    },
+    {
+      "role": "seller",
+      "utterance": "트윈 XL 사이즈라 룸메이트와 함께 쓰기에도 넉넉하고, 자취 시작하는 대학생에게 딱 좋은 제품이에요. 하지만 정가 $275이지만, 지금 바로 $275로 판매합니다. $137은 너무 낮은 가격이에요.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1068536422,
+      "prompt_tokens": 185,
+      "completion_tokens": 106,
+      "latency_s": 1.5895,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1853858954,
+      "prompt_tokens": 315,
+      "completion_tokens": 98,
+      "latency_s": 0.8434,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 956439039,
+      "prompt_tokens": 347,
+      "completion_tokens": 97,
+      "latency_s": 0.7612,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "8ce4a727db44",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a586b566fff7f3a08db58712a7ac543490cf5e2e",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T18:46:55+00:00",
+    "finished_at": "2026-10-15T18:46:58+00:00"
+  }
+}

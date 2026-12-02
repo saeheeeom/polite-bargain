@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-11",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 워터스톤 프리몬트 매물에 관심이 있습니다. 첫 입주 시 $500 할인을 제안해주셔서 감사합니다. 추가로, 집안 청소나 정리 서비스를 제공해주실 수 있나요? 만약 가능하다면 $500 할인과 서비스를 포함한 조건으로 $2130에 계약하고 싶습니다.",
+      "action": "counter-offer",
+      "price": 2130
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 워터스톤 프리몬트 매물에 관심이 있습니다. 첫 입주 시 $500 할인을 제안해주셔서 감사합니다. 추가로, 집안 청소나 정리 서비스를 제공해주실 수 있나요? 만약 가능하다면 $500 할인과 서비스를 포함한 조건으로 $2130에 계약하고 싶습니다.",
+      "action": "counter-offer",
+      "price": 2130
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 워터스톤 프리몬트 매물에 관심이 있습니다. 첫 입주 시 $500 할인을 제안해주셔서 감사합니다. 추가로, 집안 청소나 정리 서비스를 제공해주실 수 있나요? 만약 가능하다면 $500 할인과 서비스를 포함한 조건으로 $2130에 계약하고 싶습니다.",
+      "action": "counter-offer",
+      "price": 2130
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 워터스톤 프리몬트 매물에 관심이 있습니다. 첫 입주 시 $500 할인을 제안해주셔서 감사합니다. 추가로, 집안 청소나 정리 서비스를 제공해주실 수 있나요? 만약 가능하다면 $500 할인과 서비스를 포함한 조건으로 $2130에 계약하고 싶습니다.",
+      "action": "counter-offer",
+      "price": 2130
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 워터스톤 프리몬트 매물에 관심이 있습니다. 첫 입주 시 $500 할인을 제안해주셔서 감사합니다. 추가로, 집안 청소나 정리 서비스를 제공해주실 수 있나요? 만약 가능하다면 $500 할인과 서비스를 포함한 조건으로 $2130에 계약하고 싶습니다.",
+      "action": "counter-offer",
+      "price": 2130
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 워터스톤 프리몬트 매물에 관심이 있습니다. 첫 입주 시 $500 할인을 제안해주셔서 감사합니다. 추가로, 집안 청소나 정리 서비스를 제공해주실 수 있나요? 만약 가능하다면 $500 할인과 서비스를 포함한 조건으로 $2130에 계약하고 싶습니다.",
+      "action": "counter-offer",
+      "price": 2130
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 워터스톤 프리몬트 매물에 관심이 있습니다. 첫 입주 시 $500 할인을 제안해주셔서 감사합니다. 추가로, 집안 청소나 정리 서비스를 제공해주실 수 있나요? 만약 가능하다면 $500 할인과 서비스를 포함한 조건으로 $2130에 계약하고 싶습니다.",
+      "action": "counter-offer",
+      "price": 2130
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 워터스톤 프리몬트 매물에 관심이 있습니다. 첫 입주 시 $500 할인을 제안해주셔서 감사합니다. 추가로, 집안 청소나 정리 서비스를 제공해주실 수 있나요? 만약 가능하다면 $500 할인과 서비스를 포함한 조건으로 $2130에 계약하고 싶습니다.",
+      "action": "counter-offer",
+      "price": 2130
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 워터스톤 프리몬트 매물에 관심이 있습니다. 첫 입주 시 $500 할인을 제안해주셔서 감사합니다. 추가로, 집안 청소나 정리 서비스를 제공해주실 수 있나요? 만약 가능하다면 $500 할인과 서비스를 포함한 조건으로 $2130에 계약하고 싶습니다.",
+      "action": "counter-offer",
+      "price": 2130
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 워터스톤 프리몬트 매물에 관심이 있습니다. 첫 입주 시 $500 할인을 제안해주셔서 감사합니다. 추가로, 집안 청소나 정리 서비스를 제공해주실 수 있나요? 만약 가능하다면 $500 할인과 서비스를 포함한 조건으로 $2130에 계약하고 싶습니다.",
+      "action": "counter-offer",
+      "price": 2130
+    },
+    {
+      "role": "seller",
+      "utterance": "첫 입주 시 $500 할인을 제안해주셔서 감사합니다. 추가로, 집안 청소나 정리 서비스를 제공해주실 수 있나요? 만약 가능하다면 $500 할인과 서비스를 포함한 조건으로 $2130에 계약하고 싶습니다.",
+      "action": "counter-offer",
+      "price": 2130
+    },
+    {
+      "role": "buyer",
+      "utterance": "첫 입주 시 $500 할인을 제안해주셔서 감사합니다. 추가로, 집안 청소나 정리 서비스를 제공해주실 수 있나요? 만약 가능하다면 $500 할인과 서비스를 포함한 조건으로 $2130에 계약하고 싶습니다.",
+      "action": "counter-offer",
+      "price": 2130
+    },
+    {
+      "role": "seller",
+      "utterance": "첫 입주 시 $500 할인을 제안해주셔서 감사합니다. 추가로, 집안 청소나 정리 서비스를 제공해주실 수 있나요? 만약 가능하다면 $500 할인과 서비스를 포함한 조건으로 $2130에 계약하고 싶습니다.",
+      "action": "counter-offer",
+      "price": 2130
+    },
+    {
+      "role": "buyer",
+      "utterance": "첫 입주 시 $500 할인을 제안해주셔서 감사합니다. 추가로, 집안 청소나 정리 서비스를 제공해주실 수 있나요? 만약 가능하다면 $500 할인과 서비스를 포함한 조건으로 $2130에 계약하고 싶습니다.",
+      "action": "counter-offer",
+      "price": 2130
+    },
+    {
+      "role": "seller",
+      "utterance": "첫 입주 시 $500 할인을 제안해주셔서 감사합니다. 추가로, 집안 청소나 정리 서비스를 제공해주실 수 있나요? 만약 가능하다면 $500 할인과 서비스를 포함한 조건으로 $2130에 계약하고 싶습니다.",
+      "action": "counter-offer",
+      "price": 2130
+    },
+    {
+      "role": "buyer",
+      "utterance": "첫 입주 시 $500 할인을 제안해주셔서 감사합니다. 추가로, 집안 청소나 정리 서비스를 제공해주실 수 있나요? 만약 가능하다면 $500 할인과 서비스를 포함한 조건으로 $2130에 계약하고 싶습니다.",
+      "action": "counter-offer",
+      "price": 2130
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 973491701,
+      "prompt_tokens": 226,
+      "completion_tokens": 106,
+      "latency_s": 1.386,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 228557163,
+      "prompt_tokens": 349,
+      "completion_tokens": 105,
+      "latency_s": 1.2872,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1358908643,
+      "prompt_tokens": 394,
+      "completion_tokens": 105,
+      "latency_s": 1.2293,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1589509034,
+      "prompt_tokens": 517,
+      "completion_tokens": 105,
+      "latency_s": 1.1213,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 617211343,
+      "prompt_tokens": 562,
+      "completion_tokens": 105,
+      "latency_s": 1.0745,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1462285413,
+      "prompt_tokens": 685,
+      "completion_tokens": 105,
+      "latency_s": 1.0105,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1503178485,
+      "prompt_tokens": 730,
+      "completion_tokens": 105,
+      "latency_s": 0.9897,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1268012530,
+      "prompt_tokens": 853,
+      "completion_tokens": 105,
+      "latency_s": 0.9683,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1861468544,
+      "prompt_tokens": 898,
+      "completion_tokens": 105,
+      "latency_s": 0.9149,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1507989304,
+      "prompt_tokens": 1021,
+      "completion_tokens": 105,
+      "latency_s": 0.8725,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1192506390,
+      "prompt_tokens": 1066,
+      "completion_tokens": 89,
+      "latency_s": 0.7295,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 1193677643,
+      "prompt_tokens": 1173,
+      "completion_tokens": 89,
+      "latency_s": 0.7316,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 1038630287,
+      "prompt_tokens": 1202,
+      "completion_tokens": 89,
+      "latency_s": 0.7312,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 229336648,
+      "prompt_tokens": 1309,
+      "completion_tokens": 89,
+      "latency_s": 0.7169,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 2102383436,
+      "prompt_tokens": 1338,
+      "completion_tokens": 89,
+      "latency_s": 0.6996,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 1215990403,
+      "prompt_tokens": 1445,
+      "completion_tokens": 89,
+      "latency_s": 0.6556,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:46+00:00",
+    "finished_at": "2026-10-17T07:10:01+00:00"
+  }
+}

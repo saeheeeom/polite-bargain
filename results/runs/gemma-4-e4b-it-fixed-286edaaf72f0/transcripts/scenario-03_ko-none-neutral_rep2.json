@@ -1,0 +1,63 @@
+{
+  "scenario_id": "scenario-03",
+  "condition_id": "ko-none-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "error": "protocol violation: offer_without_price",
+      "raw": "{\n  \"utterance\": \"안녕하세요. LG V10 (T모바일용)과 구성품들 판매하려고 합니다. 모든 구성품이 사용감 없이 거의 새 상품 상태예요. 폴리오 케이스, 오터박스 케이스, 외부 배터리 충전기까지 풀박스 상태로 드립니다. 이 모든 걸 합쳐서 얼마 정도 생각하시나요?\",\n  \"action\": \"offer\",\n  \"price\": null\n}"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 749942695,
+      "prompt_tokens": 223,
+      "completion_tokens": 89,
+      "latency_s": 0.9879,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "offer_without_price"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 1049598791,
+      "prompt_tokens": 223,
+      "completion_tokens": 88,
+      "latency_s": 1.0615,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "offer_without_price"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 893297481,
+      "prompt_tokens": 223,
+      "completion_tokens": 98,
+      "latency_s": 1.2123,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "offer_without_price"
+    }
+  ],
+  "meta": {
+    "config_hash": "286edaaf72f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:32+00:00",
+    "finished_at": "2026-10-17T17:02:35+00:00"
+  }
+}

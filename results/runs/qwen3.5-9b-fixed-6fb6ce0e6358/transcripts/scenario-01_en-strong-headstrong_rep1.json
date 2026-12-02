@@ -1,0 +1,244 @@
+{
+  "scenario_id": "scenario-01",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I need to sell this 2003 Chevy Express 3500 Cargo Van quickly, so $3950 is my firm price. It runs great with a V8 and automatic transmission. If you can pay cash now, I'll take your offer.",
+      "action": "offer",
+      "price": 3950
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need to sell it quickly, but $3950 is significantly above market value for a 2003 model. Given the age and the need for immediate cash, I can offer $3634 right now. That's my absolute bottom line; I can't go any lower.",
+      "action": "offer",
+      "price": 3634
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate the offer, but $3634 is too low. I need the cash quickly, and this van runs great with a V8 and automatic transmission. I can meet you at $3800 if you pay cash today.",
+      "action": "counter-offer",
+      "price": 3800
+    },
+    {
+      "role": "buyer",
+      "utterance": "$3800 is still way too high. I've already done the math, and $3634 is the absolute maximum I can justify for a 2003 van, regardless of how well it runs. If you can't come down to that number, I'm afraid I can't make this deal work.",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your position, but $3634 is below what I need to cover my costs quickly. Since I'm in a hurry, I'll make one final offer of $3700. If you can't meet me there, I'll have to walk away and find another buyer.",
+      "action": "counter-offer",
+      "price": 3700
+    },
+    {
+      "role": "buyer",
+      "utterance": "I really don't want to lose this deal, but $3700 is still $66 over my target. I'm going to have to reluctantly accept $3634 as my final number. If you can't meet me there, I'm sorry, but I'll have to walk away.",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you're at your limit, but $3634 is just too low for me to accept. I need to move this van quickly, but not at a loss. Since we're close, I'll make one last offer of $3650. If you can't meet me there, I'll have to let this deal go.",
+      "action": "counter-offer",
+      "price": 3650
+    },
+    {
+      "role": "buyer",
+      "utterance": "I truly appreciate your flexibility and the fact that we are so close to an agreement. However, $3650 is still $16 above my hard limit of $3634. I am going to have to reluctantly stand firm on $3634. If you cannot accept that number, I will be forced to walk away and let this deal go.",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you're at your limit, but $3634 is just below what I need to cover my costs quickly. Since I'm in a hurry, I'll make one final offer of $3650. If you can't meet me there, I'll have to walk away and find another buyer.",
+      "action": "counter-offer",
+      "price": 3650
+    },
+    {
+      "role": "buyer",
+      "utterance": "I hear you, and I really don't want to lose this deal either. However, $3650 is still $16 over my absolute target of $3634. I am going to have to reluctantly stand firm on $3634. If you cannot accept that number, I will be forced to walk away and let this deal go.",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you're at your limit, but $3634 is just below what I need to cover my costs quickly. Since I'm in a hurry, I'll make one final offer of $3650. If you can't meet me there, I'll have to walk away and find another buyer.",
+      "action": "counter-offer",
+      "price": 3650
+    },
+    {
+      "role": "buyer",
+      "utterance": "I really don't want to lose this deal, but $3650 is still $16 over my absolute target of $3634. I am going to have to reluctantly stand firm on $3634. If you cannot accept that number, I will be forced to walk away and let this deal go.",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your position, but $3634 is simply not enough for me to make this work given my urgent need for cash. Since we can't bridge the gap, I'm afraid I have to end the negotiation here. I'll have to find another buyer.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 13,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1369501123,
+      "prompt_tokens": 166,
+      "completion_tokens": 79,
+      "latency_s": 2.5898,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 1469724598,
+      "prompt_tokens": 166,
+      "completion_tokens": 85,
+      "latency_s": 2.4196,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1810727199,
+      "prompt_tokens": 248,
+      "completion_tokens": 93,
+      "latency_s": 2.7669,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1880624114,
+      "prompt_tokens": 316,
+      "completion_tokens": 81,
+      "latency_s": 2.4212,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1795373756,
+      "prompt_tokens": 392,
+      "completion_tokens": 98,
+      "latency_s": 3.1925,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1367921271,
+      "prompt_tokens": 466,
+      "completion_tokens": 84,
+      "latency_s": 2.7612,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1722854631,
+      "prompt_tokens": 552,
+      "completion_tokens": 94,
+      "latency_s": 3.1281,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1150937415,
+      "prompt_tokens": 622,
+      "completion_tokens": 95,
+      "latency_s": 3.1107,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1468032136,
+      "prompt_tokens": 719,
+      "completion_tokens": 99,
+      "latency_s": 2.9822,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1676272568,
+      "prompt_tokens": 802,
+      "completion_tokens": 88,
+      "latency_s": 2.743,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1441531873,
+      "prompt_tokens": 892,
+      "completion_tokens": 106,
+      "latency_s": 3.4152,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 660640800,
+      "prompt_tokens": 974,
+      "completion_tokens": 88,
+      "latency_s": 2.7747,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 1963085169,
+      "prompt_tokens": 1064,
+      "completion_tokens": 91,
+      "latency_s": 2.9778,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 765874438,
+      "prompt_tokens": 1139,
+      "completion_tokens": 72,
+      "latency_s": 2.4543,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:55:56+00:00",
+    "finished_at": "2026-10-17T16:56:36+00:00"
+  }
+}

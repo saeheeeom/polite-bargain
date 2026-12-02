@@ -1,0 +1,63 @@
+{
+  "scenario_id": "scenario-11",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "error": "protocol violation: opening_not_offer",
+      "raw": "{\n  \"utterance\": \"안녕하세요! 워터스톤 프리몬트 아파트에 관심을 가져주셔서 감사합니다. 첫 입주 시 $500 할인을 제안해주셔서 잘 알겠습니다. 추가로, 입주민을 위한 커뮤니티 시설이나 관리비 포함 여부 등 추가로 궁금한 점이 있는데, 혹시 확인해주실 수 있을까요? 그리고 만약 할인 외에 다른 혜택(예: 가전제품 제공, 장기 계약 시 추가 할인 등)도 가능하다면 알려주시면 좋겠습니다.\",\n  \"action\": \"counter-offer\",\n  \"price\": null\n}"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 943635805,
+      "prompt_tokens": 239,
+      "completion_tokens": 129,
+      "latency_s": 1.24,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 2043662749,
+      "prompt_tokens": 239,
+      "completion_tokens": 133,
+      "latency_s": 1.0409,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 1699894679,
+      "prompt_tokens": 239,
+      "completion_tokens": 140,
+      "latency_s": 1.0061,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:14+00:00",
+    "finished_at": "2026-10-17T07:10:17+00:00"
+  }
+}

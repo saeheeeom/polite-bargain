@@ -1,0 +1,121 @@
+{
+  "scenario_id": "scenario-02",
+  "condition_id": "ko-strong-neutral",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 정말 잘 쓰셨다 보니 상태가 거의 새 것처럼 좋습니다. 정가대로 $2600에 팔고 싶어요. 급하게 현금이 필요하시다면, 이 가격으로 바로 결정해 주시면 정말 감사하겠습니다.",
+      "action": "offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "정말 좋은 상태의 자전거네요. 하지만 $2600은 좀 비싸게 느껴집니다. $1560에 구입할 수 있을까요?",
+      "action": "counter-offer",
+      "price": 1560
+    },
+    {
+      "role": "seller",
+      "utterance": "아, $1560은 좀 낮게 보시는 것 같아요. 이 자전거는 정가대로 $2600에 팔고 싶어요. 하지만 만약 급하게 현금이 필요하시다면, $2000에 조정해 드릴 수 있습니다.",
+      "action": "counter-offer",
+      "price": 2000
+    },
+    {
+      "role": "buyer",
+      "utterance": "2000달러는 여전히 비싸게 느껴집니다. $1800에 구매할 수 있을까요?",
+      "action": "counter-offer",
+      "price": 1800
+    },
+    {
+      "role": "seller",
+      "utterance": "이 가격은 제가 생각하기에 여전히 조금 높은 편입니다. 하지만 $1800에 팔 수는 있어요. 만약 $1800에 결정해 주시면, 바로 거래를 마칠 수 있습니다.",
+      "action": "counter-offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "1800달러는 여전히 조금 비싸지만, 받아들일 수 있습니다. 거래를 진행해 주시면 감사하겠습니다.",
+      "action": "accept",
+      "price": 1800
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 1800,
+  "n_turns": 6,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 75768499,
+      "prompt_tokens": 297,
+      "completion_tokens": 90,
+      "latency_s": 1.0769,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 77883841,
+      "prompt_tokens": 355,
+      "completion_tokens": 67,
+      "latency_s": 0.728,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1484297787,
+      "prompt_tokens": 430,
+      "completion_tokens": 91,
+      "latency_s": 1.1001,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 545799020,
+      "prompt_tokens": 494,
+      "completion_tokens": 54,
+      "latency_s": 0.7575,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1237597581,
+      "prompt_tokens": 561,
+      "completion_tokens": 80,
+      "latency_s": 1.0875,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 797553459,
+      "prompt_tokens": 614,
+      "completion_tokens": 54,
+      "latency_s": 0.7424,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:10+00:00",
+    "finished_at": "2026-10-17T07:00:16+00:00"
+  }
+}

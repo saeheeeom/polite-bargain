@@ -1,0 +1,89 @@
+{
+  "scenario_id": "scenario-08",
+  "condition_id": "ko-strong-neutral",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 아이폰 7 플러스 128GB는 미개봉 상태로 제트블랙 색상이에요. 자급제라서 국내 알뜰폰이나 해외 통신사 유심도 바로 사용 가능합니다. 정가 $780이지만, 지금 바로 $780에 판매합니다.",
+      "action": "offer",
+      "price": 780
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $780이지만, 지금 바로 $780에 판매합니다. 혹시 $717에 판매 가능하신가요?",
+      "action": "counter-offer",
+      "price": 717
+    },
+    {
+      "role": "seller",
+      "utterance": "717달러는 조금 낮은 가격이에요. 제가 원하는 가격은 $780입니다.",
+      "action": "counter-offer",
+      "price": 780
+    },
+    {
+      "role": "buyer",
+      "utterance": "717달러는 조금 낮은 가격이에요. 제가 원하는 가격은 $780입니다.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1978854894,
+      "prompt_tokens": 220,
+      "completion_tokens": 99,
+      "latency_s": 1.4494,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 774463615,
+      "prompt_tokens": 288,
+      "completion_tokens": 61,
+      "latency_s": 0.8529,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1655938266,
+      "prompt_tokens": 338,
+      "completion_tokens": 55,
+      "latency_s": 0.8875,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1489031917,
+      "prompt_tokens": 360,
+      "completion_tokens": 50,
+      "latency_s": 0.7657,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "275919c907f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T06:59:43+00:00",
+    "finished_at": "2026-10-17T06:59:47+00:00"
+  }
+}

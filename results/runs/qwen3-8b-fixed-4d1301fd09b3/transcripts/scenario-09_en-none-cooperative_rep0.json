@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-09",
+  "condition_id": "en-none-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm willing to offer $50 for the Sony iPhone Alarm Clock Dock. It seems like a fair price for the product in good condition.",
+      "action": "offer",
+      "price": 50
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your point, but I was hoping we could come to an agreement closer to my target price of $46. It's a great product and I'd love to get it at a reasonable price.",
+      "action": "counter-offer",
+      "price": 46
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your interest, but I'm already at my target price of $50. I'm happy to discuss further if you're open to that price.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 709185163,
+      "prompt_tokens": 129,
+      "completion_tokens": 53,
+      "latency_s": 0.784,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1029375371,
+      "prompt_tokens": 188,
+      "completion_tokens": 68,
+      "latency_s": 1.0536,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 414339583,
+      "prompt_tokens": 228,
+      "completion_tokens": 49,
+      "latency_s": 0.7701,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:21+00:00",
+    "finished_at": "2026-10-17T07:00:24+00:00"
+  }
+}

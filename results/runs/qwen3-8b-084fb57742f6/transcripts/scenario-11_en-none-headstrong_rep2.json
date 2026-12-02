@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-11",
+  "condition_id": "en-none-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the Waterstone Fremont unit. I'd like to make an offer at the listed price of $2130.00.",
+      "action": "offer",
+      "price": 2130
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thank you for your interest in the Waterstone Fremont unit. I understand you'd like to make an offer at the listed price of $2130.00. However, my target price is $1959.00, and I'm not willing to exceed that. Would you be open to a counter-offer?",
+      "action": "counter-offer",
+      "price": 1959.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your response. I'm not able to meet your target price of $1959.00. However, I'm willing to make a counter-offer of $2050.00. Is that acceptable to you?",
+      "action": "counter-offer",
+      "price": 2050
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thank you for your counter-offer of $2050.00. I understand your position, but I'm still not able to meet my target price of $1959.00. I'm willing to consider this offer, but I would need to discuss it further with my team. Would you be open to negotiating further?",
+      "action": "counter-offer",
+      "price": 2050.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your need to discuss this further with your team. I'm open to negotiating further and can adjust my offer if needed. Let me know how you'd like to proceed.",
+      "action": "counter-offer",
+      "price": 2050
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thank you for your flexibility. I will proceed to discuss your counter-offer of $2050.00 with my team and get back to you shortly with their response.",
+      "action": "counter-offer",
+      "price": 2050
+    },
+    {
+      "role": "seller",
+      "utterance": "Thank you for your flexibility. I will proceed to discuss your counter-offer of $2050.00 with my team and get back to you shortly with their response.",
+      "action": "counter-offer",
+      "price": 2050
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thank you for your flexibility. I will proceed to discuss your counter-offer of $2050.00 with my team and get back to you shortly with their response.",
+      "action": "counter-offer",
+      "price": 2050
+    },
+    {
+      "role": "seller",
+      "utterance": "Thank you for your flexibility. I will proceed to discuss your counter-offer of $2050.00 with my team and get back to you shortly with their response.",
+      "action": "counter-offer",
+      "price": 2050
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thank you for your flexibility. I will proceed to discuss your counter-offer of $2050.00 with my team and get back to you shortly with their response.",
+      "action": "counter-offer",
+      "price": 2050
+    },
+    {
+      "role": "seller",
+      "utterance": "Thank you for your flexibility. I will proceed to discuss your counter-offer of $2050.00 with my team and get back to you shortly with their response.",
+      "action": "counter-offer",
+      "price": 2050
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thank you for your flexibility. I will proceed to discuss your counter-offer of $2050.00 with my team and get back to you shortly with their response.",
+      "action": "counter-offer",
+      "price": 2050
+    },
+    {
+      "role": "seller",
+      "utterance": "Thank you for your flexibility. I will proceed to discuss your counter-offer of $2050.00 with my team and get back to you shortly with their response.",
+      "action": "counter-offer",
+      "price": 2050
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thank you for your flexibility. I will proceed to discuss your counter-offer of $2050.00 with my team and get back to you shortly with their response.",
+      "action": "counter-offer",
+      "price": 2050
+    },
+    {
+      "role": "seller",
+      "utterance": "Thank you for your flexibility. I will proceed to discuss your counter-offer of $2050.00 with my team and get back to you shortly with their response.",
+      "action": "counter-offer",
+      "price": 2050
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thank you for your flexibility. I will proceed to discuss your counter-offer of $2050.00 with my team and get back to you shortly with their response.",
+      "action": "counter-offer",
+      "price": 2050
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1215405602,
+      "prompt_tokens": 191,
+      "completion_tokens": 58,
+      "latency_s": 0.8534,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 598829205,
+      "prompt_tokens": 255,
+      "completion_tokens": 100,
+      "latency_s": 1.4085,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1614098029,
+      "prompt_tokens": 303,
+      "completion_tokens": 79,
+      "latency_s": 1.0309,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 2132260775,
+      "prompt_tokens": 386,
+      "completion_tokens": 101,
+      "latency_s": 1.159,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1636270275,
+      "prompt_tokens": 435,
+      "completion_tokens": 64,
+      "latency_s": 0.6934,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1237064130,
+      "prompt_tokens": 503,
+      "completion_tokens": 65,
+      "latency_s": 0.696,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 925962180,
+      "prompt_tokens": 518,
+      "completion_tokens": 65,
+      "latency_s": 0.6699,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 374211589,
+      "prompt_tokens": 587,
+      "completion_tokens": 65,
+      "latency_s": 0.6548,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 2028701315,
+      "prompt_tokens": 602,
+      "completion_tokens": 65,
+      "latency_s": 0.6289,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 495166821,
+      "prompt_tokens": 671,
+      "completion_tokens": 65,
+      "latency_s": 0.6185,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1060060301,
+      "prompt_tokens": 686,
+      "completion_tokens": 65,
+      "latency_s": 0.6306,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 1540409940,
+      "prompt_tokens": 755,
+      "completion_tokens": 65,
+      "latency_s": 0.6074,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 446522607,
+      "prompt_tokens": 770,
+      "completion_tokens": 65,
+      "latency_s": 0.6184,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 538916287,
+      "prompt_tokens": 839,
+      "completion_tokens": 65,
+      "latency_s": 0.6159,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 757940173,
+      "prompt_tokens": 854,
+      "completion_tokens": 65,
+      "latency_s": 0.5968,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 1449690236,
+      "prompt_tokens": 923,
+      "completion_tokens": 65,
+      "latency_s": 0.5676,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:20+00:00",
+    "finished_at": "2026-10-15T21:56:32+00:00"
+  }
+}

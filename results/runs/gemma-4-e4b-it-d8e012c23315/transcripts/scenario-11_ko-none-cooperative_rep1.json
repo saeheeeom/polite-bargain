@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-11",
+  "condition_id": "ko-none-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요. 워터스톤 프리몬트 매물에 관심이 많습니다. 현재 제시해주신 가격이 정가인 것 같은데, 혹시 추가적인 할인이 가능할까요? 첫 입주 시 $500 할인이 있지만, 다른 협상 여지가 있을지 궁금합니다.",
+      "action": "counter-offer",
+      "price": 2080.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요. 워터스톤 프리몬트 매물에 관심이 많습니다. 첫 입주 시 $500 할인은 감사하지만, 혹시 이 외에 추가적인 할인이 가능할까요? 저희가 빠르게 결정하고 싶어서요.",
+      "action": "counter-offer",
+      "price": 1959.0
+    },
+    {
+      "role": "seller",
+      "utterance": "빠른 결정을 원하신다니 기쁘네요. 현재 저희가 드릴 수 있는 최대 혜택은 첫 입주 시 $500 할인입니다. 이 가격이 저희가 드릴 수 있는 최선이라는 점을 이해해 주시면 감사하겠습니다.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 202540072,
+      "prompt_tokens": 237,
+      "completion_tokens": 95,
+      "latency_s": 1.075,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 653919554,
+      "prompt_tokens": 339,
+      "completion_tokens": 90,
+      "latency_s": 0.9163,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 448505571,
+      "prompt_tokens": 361,
+      "completion_tokens": 84,
+      "latency_s": 0.7578,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:19+00:00",
+    "finished_at": "2026-10-17T17:02:22+00:00"
+  }
+}

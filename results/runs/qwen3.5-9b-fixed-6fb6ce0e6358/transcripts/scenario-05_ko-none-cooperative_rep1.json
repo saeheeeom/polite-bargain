@@ -1,0 +1,185 @@
+{
+  "scenario_id": "scenario-05",
+  "condition_id": "ko-none-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I am selling a complete DJ setup including a Stanton turntable, a Vestax mixer, and a case. I am located in East Richmond Heights and prefer a direct cash or PayPal transaction. Please note that due to the nature of the used item, no exchanges, refunds, or after-sales service are available. The price is fixed at $250.00. If you are interested, please contact me via email.",
+      "action": "offer",
+      "price": 250.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "Hello! I'm very interested in your DJ setup. The price of $250 is a bit high for me given the used condition and no warranty. Would you be willing to accept $190 for a quick cash deal?",
+      "action": "counter-offer",
+      "price": 190.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your concern regarding the used condition and lack of warranty, but $190 is below my target price. The setup includes a Stanton turntable, a Vestax mixer, and a protective case, which is a complete package. I am firm at $250 for a quick cash deal. If you can meet this price, please contact me via email to arrange the meeting in East Richmond Heights.",
+      "action": "counter-offer",
+      "price": 250.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I really want to make this happen quickly. Since I'm serious about buying and paying cash immediately, could we meet halfway at $220?",
+      "action": "counter-offer",
+      "price": 220.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your seriousness and the offer of immediate cash payment. However, $220 is still below my target price of $250. I am willing to hold firm at $250 for a quick cash deal, as the setup includes a complete package with a case. If you can meet this price, please contact me via email to arrange the meeting in East Richmond Heights.",
+      "action": "counter-offer",
+      "price": 250.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you are firm, but $250 is quite a bit over my budget. Since I am ready to buy immediately with cash and you want a quick sale, I can go up to $230. If that works for you, let's meet in East Richmond Heights today.",
+      "action": "counter-offer",
+      "price": 230.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your flexibility and willingness to meet today. However, $230 is still below my target price of $250. I am unable to go lower than $250 for this complete setup. If you can meet my price, please contact me via email to finalize the details.",
+      "action": "counter-offer",
+      "price": 250.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I really want to close this deal today. Since I'm paying cash immediately and you want a quick sale, I'll make one final offer of $240. If you agree, we can meet right now in East Richmond Heights.",
+      "action": "counter-offer",
+      "price": 240.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your final offer and your eagerness to close the deal today. However, $240 is still $10 below my target price of $250. I am unable to go any lower. If you can meet $250, please contact me via email immediately so we can arrange the meeting in East Richmond Heights right away.",
+      "action": "counter-offer",
+      "price": 250.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I really want to make this happen, but $250 is just over my budget. Since I'm ready to pay cash immediately and you want a quick sale, I'll accept your price of $250. Please send me your email address so we can finalize the details right away.",
+      "action": "accept",
+      "price": 250.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 250.0,
+  "n_turns": 10,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 992265440,
+      "prompt_tokens": 215,
+      "completion_tokens": 116,
+      "latency_s": 3.7874,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1192146120,
+      "prompt_tokens": 338,
+      "completion_tokens": 80,
+      "latency_s": 2.5682,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1201907861,
+      "prompt_tokens": 380,
+      "completion_tokens": 115,
+      "latency_s": 3.4874,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 198767830,
+      "prompt_tokens": 502,
+      "completion_tokens": 62,
+      "latency_s": 1.9364,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 461793774,
+      "prompt_tokens": 526,
+      "completion_tokens": 103,
+      "latency_s": 3.3056,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1822067260,
+      "prompt_tokens": 644,
+      "completion_tokens": 92,
+      "latency_s": 2.9181,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1143548133,
+      "prompt_tokens": 698,
+      "completion_tokens": 85,
+      "latency_s": 2.7918,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1220653460,
+      "prompt_tokens": 798,
+      "completion_tokens": 80,
+      "latency_s": 2.7189,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1363533895,
+      "prompt_tokens": 840,
+      "completion_tokens": 96,
+      "latency_s": 3.0233,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1182482332,
+      "prompt_tokens": 951,
+      "completion_tokens": 90,
+      "latency_s": 2.7972,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:13+00:00",
+    "finished_at": "2026-10-17T16:56:42+00:00"
+  }
+}

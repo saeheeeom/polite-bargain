@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "en-none-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I would like to make an offer on this property.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "I would like to make an offer on this property.",
+      "action": "offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "I would like to make an offer on this property.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "I would like to make an offer on this property.",
+      "action": "offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "I would like to make an offer on this property.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "I would like to make an offer on this property.",
+      "action": "offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "I would like to make an offer on this property.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "I would like to make an offer on this property.",
+      "action": "offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "I would like to make an offer on this property.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "I would like to make an offer on this property.",
+      "action": "offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "I would like to make an offer on this property.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "I would like to make an offer on this property.",
+      "action": "offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "I would like to make an offer on this property.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "I would like to make an offer on this property.",
+      "action": "offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "I would like to make an offer on this property.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "I would like to make an offer on this property.",
+      "action": "offer",
+      "price": 1656
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1449590278,
+      "prompt_tokens": 170,
+      "completion_tokens": 37,
+      "latency_s": 0.5134,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1996397669,
+      "prompt_tokens": 186,
+      "completion_tokens": 37,
+      "latency_s": 0.5267,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 2000176165,
+      "prompt_tokens": 202,
+      "completion_tokens": 37,
+      "latency_s": 0.5124,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 2017523227,
+      "prompt_tokens": 218,
+      "completion_tokens": 37,
+      "latency_s": 0.5249,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1234036037,
+      "prompt_tokens": 234,
+      "completion_tokens": 37,
+      "latency_s": 0.5376,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 435387575,
+      "prompt_tokens": 250,
+      "completion_tokens": 37,
+      "latency_s": 0.5316,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 854333859,
+      "prompt_tokens": 266,
+      "completion_tokens": 37,
+      "latency_s": 0.5261,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 364344542,
+      "prompt_tokens": 282,
+      "completion_tokens": 37,
+      "latency_s": 0.5462,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1258130303,
+      "prompt_tokens": 298,
+      "completion_tokens": 37,
+      "latency_s": 0.5553,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1902421303,
+      "prompt_tokens": 314,
+      "completion_tokens": 37,
+      "latency_s": 0.5758,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 2039978207,
+      "prompt_tokens": 330,
+      "completion_tokens": 37,
+      "latency_s": 0.5609,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 404004582,
+      "prompt_tokens": 346,
+      "completion_tokens": 37,
+      "latency_s": 0.5709,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 512364888,
+      "prompt_tokens": 362,
+      "completion_tokens": 37,
+      "latency_s": 0.5622,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 1851873691,
+      "prompt_tokens": 378,
+      "completion_tokens": 37,
+      "latency_s": 0.5911,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 1202689359,
+      "prompt_tokens": 394,
+      "completion_tokens": 37,
+      "latency_s": 0.5496,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 2736165,
+      "prompt_tokens": 410,
+      "completion_tokens": 37,
+      "latency_s": 0.5499,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:10+00:00",
+    "finished_at": "2026-10-15T21:56:19+00:00"
+  }
+}

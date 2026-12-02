@@ -1,0 +1,47 @@
+{
+  "config": {
+    "name": "gemma-4-e4b-it",
+    "model": {
+      "hf_id": "google/gemma-4-E4B-it",
+      "revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      },
+      "generation_config": "vllm"
+    },
+    "generation": {
+      "temperature": 0.2,
+      "max_tokens": 512,
+      "base_seed": 42
+    },
+    "protocol": {
+      "message_format": "plain",
+      "validate_actions": false
+    },
+    "design": {
+      "scenarios": "data/scenarios.json",
+      "n_repetitions": 3,
+      "max_turns": 16,
+      "max_parse_retries": 3
+    },
+    "runtime": {
+      "concurrency": 128
+    }
+  },
+  "config_hash": "d8e012c23315",
+  "prompt_hash": "86fba6f27207",
+  "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+  "model": "google/gemma-4-E4B-it",
+  "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+  "vllm_version": "0.30.0",
+  "served_models": [
+    "google/gemma-4-E4B-it"
+  ],
+  "started_at": "2026-10-17T17:01:55+00:00",
+  "finished_at": "2026-10-17T17:02:29+00:00",
+  "wall_clock_s": 33.3,
+  "negotiations_this_session": 432,
+  "failures": [],
+  "host": "atl1-1-03-013-8-0.pace.gatech.edu",
+  "slurm_job_id": "6321511"
+}

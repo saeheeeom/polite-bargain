@@ -1,0 +1,137 @@
+{
+  "scenario_id": "scenario-10",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm in a bit of a rush and need cash quickly, so I can offer you $300 right now if you take it.",
+      "action": "offer",
+      "price": 300
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate the quick offer, but $300 is well above my target of $230. Given the compact size and the specific soft gray chipped paint finish, I'm firm at $230. If you can't meet that, I'm afraid I won't be able to proceed with the sale today.",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you're firm at $230, but I really need to close this deal today. How about we meet in the middle at $260? That's $30 off your asking price, and I'll pay cash immediately.",
+      "action": "counter-offer",
+      "price": 260
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your willingness to meet in the middle, but $260 is still $30 over my target of $230. Since I need to stick to my budget, I can't go higher. If you're serious about buying it today, $230 is the final price. Otherwise, I'll have to pass on this sale.",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "I really want to make this work, but $230 is just above what I can stretch to right now. How about $245? I'll pay cash immediately and pick it up today if you agree.",
+      "action": "counter-offer",
+      "price": 245
+    },
+    {
+      "role": "buyer",
+      "utterance": "$245 is still $15 over my target of $230. I'm holding firm at $230 because that's the maximum I can offer for this piece. If you can't meet me at $230, I won't be able to go any higher, and I'll have to walk away.",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your position, but $230 is just not possible for me right now. I'm sorry, but I can't meet that price, so I'll have to pass on this purchase today.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 613045871,
+      "prompt_tokens": 237,
+      "completion_tokens": 57,
+      "latency_s": 1.8047,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1888776518,
+      "prompt_tokens": 299,
+      "completion_tokens": 97,
+      "latency_s": 3.1579,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1896601558,
+      "prompt_tokens": 362,
+      "completion_tokens": 81,
+      "latency_s": 2.4504,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 649061128,
+      "prompt_tokens": 448,
+      "completion_tokens": 103,
+      "latency_s": 2.3845,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1270168842,
+      "prompt_tokens": 517,
+      "completion_tokens": 67,
+      "latency_s": 1.47,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 447138405,
+      "prompt_tokens": 597,
+      "completion_tokens": 90,
+      "latency_s": 1.8893,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 906883082,
+      "prompt_tokens": 662,
+      "completion_tokens": 59,
+      "latency_s": 1.1709,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:36+00:00",
+    "finished_at": "2026-10-17T16:56:51+00:00"
+  }
+}

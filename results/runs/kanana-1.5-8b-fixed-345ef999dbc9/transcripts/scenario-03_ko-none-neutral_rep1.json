@@ -1,0 +1,63 @@
+{
+  "scenario_id": "scenario-03",
+  "condition_id": "ko-none-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "error": "protocol violation: unknown_action",
+      "raw": "{\n  \"utterance\": \"이 모든 구성품의 상태가 거의 새상품급이라고 하셨는데, 모든 케이스와 충전기가 정상적으로 포장되어 있고, 박스와 설명서도 전부 포함된 상태인가요? 혹시 추가로 제공할 수 있는 것이나, 구매자가 확인해야 할 사항이 있으면 알려주세요.\",\n  \"action\": \"ask\",\n  \"price\": null\n}"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 904343518,
+      "prompt_tokens": 214,
+      "completion_tokens": 156,
+      "latency_s": 1.5179,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 1676145940,
+      "prompt_tokens": 214,
+      "completion_tokens": 192,
+      "latency_s": 2.0056,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 1455259142,
+      "prompt_tokens": 214,
+      "completion_tokens": 90,
+      "latency_s": 0.9483,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "unknown_action"
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:06+00:00",
+    "finished_at": "2026-10-17T07:10:10+00:00"
+  }
+}

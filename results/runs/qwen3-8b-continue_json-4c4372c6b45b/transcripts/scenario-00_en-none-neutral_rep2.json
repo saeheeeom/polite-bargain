@@ -1,0 +1,185 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "en-none-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm really interested in this setup, and the price is perfect for what it includes. Let me know if you're open to a quick deal today.",
+      "action": "offer",
+      "price": 275.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I love the setup too, and I'm looking for a great deal. How about we settle on $137 for everything?",
+      "action": "counter-offer",
+      "price": 137
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you're looking for a great deal, but $137 is significantly below the value of the items. Let me know if you're open to a counter-offer around $200.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your understanding, but I'm really hoping to get this for around $150. It's a fair price that works for me.",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "seller",
+      "utterance": "I see where you're coming from, but $150 is still quite a bit lower than the value of the items. Let me know if you're open to a compromise around $180.",
+      "action": "counter-offer",
+      "price": 180
+    },
+    {
+      "role": "buyer",
+      "utterance": "I hear you, but I'm still aiming for around $160. It's a reasonable price that fits my budget. Let me know if that works for you.",
+      "action": "counter-offer",
+      "price": 160
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your flexibility, but $160 is still below the fair market value. Let me know if you're open to a final offer around $175.",
+      "action": "counter-offer",
+      "price": 175
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand the value, but I'm really trying to stick to my budget. How about we go with $170? It's a fair middle ground for both of us.",
+      "action": "counter-offer",
+      "price": 170
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your willingness to compromise. $170 is closer to the fair value, but I'm still looking for a bit more. How about we settle on $180? It's a reasonable price that reflects the quality of the items.",
+      "action": "counter-offer",
+      "price": 180
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your willingness to compromise. $180 is a fair price, and I'm happy to accept it.",
+      "action": "accept",
+      "price": 180
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 180,
+  "n_turns": 10,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 2055190806,
+      "prompt_tokens": 161,
+      "completion_tokens": 58,
+      "latency_s": 0.5052,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1333458815,
+      "prompt_tokens": 197,
+      "completion_tokens": 54,
+      "latency_s": 0.3999,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1987815130,
+      "prompt_tokens": 250,
+      "completion_tokens": 64,
+      "latency_s": 0.486,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 633900372,
+      "prompt_tokens": 297,
+      "completion_tokens": 52,
+      "latency_s": 0.4082,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 810450062,
+      "prompt_tokens": 353,
+      "completion_tokens": 64,
+      "latency_s": 0.4966,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 722615919,
+      "prompt_tokens": 400,
+      "completion_tokens": 57,
+      "latency_s": 0.4384,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1160001831,
+      "prompt_tokens": 461,
+      "completion_tokens": 57,
+      "latency_s": 0.4243,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 926961874,
+      "prompt_tokens": 501,
+      "completion_tokens": 59,
+      "latency_s": 0.4463,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1767827276,
+      "prompt_tokens": 564,
+      "completion_tokens": 73,
+      "latency_s": 0.5449,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 596291978,
+      "prompt_tokens": 620,
+      "completion_tokens": 44,
+      "latency_s": 0.3413,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4c4372c6b45b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a586b566fff7f3a08db58712a7ac543490cf5e2e",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T18:47:21+00:00",
+    "finished_at": "2026-10-15T18:47:26+00:00"
+  }
+}

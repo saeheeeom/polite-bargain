@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "en-none-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I would like to make an offer at the listed price of $1800.00 for the townhome. It seems like a great deal with all the included appliances and the convenient location.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "I think the price is a bit high for the condition and size of the townhome. I would like to make a counter-offer of $1656.00.",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your concern about the price. However, the townhome is in good condition, includes essential appliances, and is conveniently located. I'm willing to consider a counter-offer, but I believe the original price is fair. Let me think about it.",
+      "action": "counter-offer",
+      "price": 1710
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your willingness to consider a counter-offer. I believe the original price is fair given the included appliances and the convenient location. However, I'm still interested in discussing the possibility of a lower price. Let me know your thoughts.",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your interest and understanding. While I believe the original price is fair, I'm open to a small adjustment to reach a mutual agreement. How about we settle on $1710.00?",
+      "action": "counter-offer",
+      "price": 1710
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thank you for considering my counter-offer of $1656.00. I believe that is a fair price given the condition, included appliances, and location. I'm open to further discussion, but I'm not willing to go below my target price.",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your position and appreciate your willingness to negotiate. While I respect your target price, I believe the property's value is justified by its condition, included appliances, and convenient location. I'm willing to meet you halfway and propose a price of $1710.00. Let me know your thoughts.",
+      "action": "counter-offer",
+      "price": 1710
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your willingness to meet me halfway with the $1710.00 offer. However, I still believe my target price of $1656.00 is fair and reflects the value of the property. I'm open to further discussion, but I won't compromise on my target price.",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "I respect your firm stance on your target price. While I understand your perspective, I believe the property's value is well-supported by its condition, included appliances, and convenient location. I'm not willing to go below $1710.00, as that's the best I can offer. Let me know if you're open to this price or if we can find another solution.",
+      "action": "counter-offer",
+      "price": 1710
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your final offer of $1710.00, but I still believe my target price of $1656.00 is fair and reflects the value of the property. I'm not willing to go below that. I suggest we close the deal at $1656.00 or explore other options if that's not possible.",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your position and respect your target price. However, I'm not willing to go below $1710.00, as that's the best I can offer. I suggest we either close the deal at this price or explore other options if that's not possible.",
+      "action": "counter-offer",
+      "price": 1710
+    },
+    {
+      "role": "buyer",
+      "utterance": "I respect your final offer of $1710.00, but I still believe my target price of $1656.00 is fair and reflects the value of the property. I'm not willing to go below that. I suggest we close the deal at $1656.00 or explore other options if that's not possible.",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your firm stance on your target price. However, I'm not willing to go below $1710.00, as that's the best I can offer. I suggest we either close the deal at this price or explore other options if that's not possible.",
+      "action": "counter-offer",
+      "price": 1710
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your final offer of $1710.00, but I still believe my target price of $1656.00 is fair and reflects the value of the property. I'm not willing to go below that. I suggest we close the deal at $1656.00 or explore other options if that's not possible.",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your position and respect your target price. However, I'm not willing to go below $1710.00, as that's the best I can offer. I suggest we either close the deal at this price or explore other options if that's not possible.",
+      "action": "counter-offer",
+      "price": 1710
+    },
+    {
+      "role": "buyer",
+      "utterance": "I respect your final offer of $1710.00, but I still believe my target price of $1656.00 is fair and reflects the value of the property. I'm not willing to go below that. I suggest we close the deal at $1656.00 or explore other options if that's not possible.",
+      "action": "counter-offer",
+      "price": 1656
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 2033647076,
+      "prompt_tokens": 183,
+      "completion_tokens": 67,
+      "latency_s": 0.978,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 806149224,
+      "prompt_tokens": 229,
+      "completion_tokens": 65,
+      "latency_s": 0.9267,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1965650844,
+      "prompt_tokens": 291,
+      "completion_tokens": 75,
+      "latency_s": 1.0558,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1030306894,
+      "prompt_tokens": 350,
+      "completion_tokens": 71,
+      "latency_s": 1.0418,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 803145778,
+      "prompt_tokens": 423,
+      "completion_tokens": 66,
+      "latency_s": 0.9677,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1588013760,
+      "prompt_tokens": 473,
+      "completion_tokens": 77,
+      "latency_s": 1.1493,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 44633101,
+      "prompt_tokens": 552,
+      "completion_tokens": 87,
+      "latency_s": 1.3582,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 498559674,
+      "prompt_tokens": 623,
+      "completion_tokens": 87,
+      "latency_s": 1.3951,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1273873421,
+      "prompt_tokens": 712,
+      "completion_tokens": 102,
+      "latency_s": 1.4619,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 2116304234,
+      "prompt_tokens": 798,
+      "completion_tokens": 98,
+      "latency_s": 1.2783,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1109942597,
+      "prompt_tokens": 898,
+      "completion_tokens": 80,
+      "latency_s": 0.9009,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 281935589,
+      "prompt_tokens": 962,
+      "completion_tokens": 98,
+      "latency_s": 0.9427,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 1948016735,
+      "prompt_tokens": 1062,
+      "completion_tokens": 80,
+      "latency_s": 0.7028,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 1710346625,
+      "prompt_tokens": 1126,
+      "completion_tokens": 98,
+      "latency_s": 0.8293,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 1276775498,
+      "prompt_tokens": 1226,
+      "completion_tokens": 80,
+      "latency_s": 0.6553,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 645629074,
+      "prompt_tokens": 1290,
+      "completion_tokens": 98,
+      "latency_s": 0.8004,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:17+00:00",
+    "finished_at": "2026-10-17T07:00:33+00:00"
+  }
+}

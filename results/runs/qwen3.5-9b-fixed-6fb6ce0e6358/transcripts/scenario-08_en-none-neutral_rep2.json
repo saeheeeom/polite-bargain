@@ -1,0 +1,137 @@
+{
+  "scenario_id": "scenario-08",
+  "condition_id": "en-none-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "This is an unlocked, brand new Apple iPhone 7 Plus in Jet Black with 128GB of storage. We also have Rose Gold, Matte Black, and Gold available. Since it is unlocked, you can use it on any GSM carrier like AT&T or T-Mobile, or internationally. Our target price is $780.00.",
+      "action": "offer",
+      "price": 780.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand the phone is unlocked and brand new, which is great. However, $780 is significantly above the current market value for a used iPhone 7 Plus. I am willing to pay a fair price for a working device, but $717 is my maximum offer. Can you meet me there?",
+      "action": "counter-offer",
+      "price": 717.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your offer, but since this is brand new and unlocked, it holds significant value compared to used devices. We can't go below $780, but we are willing to meet you halfway at $748.50.",
+      "action": "counter-offer",
+      "price": 748.5
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your position on the phone being brand new and unlocked, but $748.50 is still quite high for a model that is several years old. I am prepared to go up to $735 to close this deal quickly, but that is my absolute limit. Let's meet at $735.",
+      "action": "counter-offer",
+      "price": 735.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your willingness to move forward, but $735 is below our minimum threshold for a brand new, unlocked device. We can meet you at $750, which is a fair compromise given the condition and versatility of the phone. Let's finalize the deal at $750.",
+      "action": "counter-offer",
+      "price": 750.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you want to stick to $750, but my target price is $717. I cannot go any higher than that. If you are willing to accept $717, I am ready to complete the purchase immediately.",
+      "action": "counter-offer",
+      "price": 717.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your position, but $717 is significantly below our target price for a brand new, unlocked device. We cannot accept that offer. Our final standing offer remains $750. If you are not willing to meet us there, we respectfully decline to proceed with this sale.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1380106935,
+      "prompt_tokens": 175,
+      "completion_tokens": 102,
+      "latency_s": 3.2446,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 187827523,
+      "prompt_tokens": 252,
+      "completion_tokens": 96,
+      "latency_s": 3.0901,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1600069615,
+      "prompt_tokens": 342,
+      "completion_tokens": 82,
+      "latency_s": 2.5956,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 617038558,
+      "prompt_tokens": 399,
+      "completion_tokens": 99,
+      "latency_s": 3.2465,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 924066619,
+      "prompt_tokens": 492,
+      "completion_tokens": 85,
+      "latency_s": 2.8178,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 397857567,
+      "prompt_tokens": 560,
+      "completion_tokens": 74,
+      "latency_s": 2.2296,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 399449660,
+      "prompt_tokens": 636,
+      "completion_tokens": 76,
+      "latency_s": 1.9658,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:26+00:00",
+    "finished_at": "2026-10-17T16:56:46+00:00"
+  }
+}

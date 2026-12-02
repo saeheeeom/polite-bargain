@@ -1,0 +1,148 @@
+{
+  "scenario_id": "scenario-02",
+  "condition_id": "ko-none-neutral",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "This bike is in pristine, race-ready condition with a full carbon build (wheels, crank, SID Brain, XTR rear derailleur) and the rare 2014 front thru-axle. It has zero race history and was carefully maintained. Since the original price is $2600 and it includes high-end components like the RockShox SID and XTR, I am firm on my asking price of $2600. Please let me know if you are ready to buy at this price.",
+      "action": "offer",
+      "price": 2600.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand the bike is in excellent condition with those high-end specs like the carbon wheels and XTR components, which is great. However, since the pedals are not included and it's a 2014 model, $2600 is significantly above the current market value for a used bike in this category. I'm willing to pay a fair price for a race-ready machine, but $1560 reflects a more realistic valuation given the age and the missing pedals. Can you meet me at $1560?",
+      "action": "counter-offer",
+      "price": 1560.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your offer of $1560, but I have to be honest: this bike is in truly pristine, race-ready condition with zero race history, and it features a complete high-end carbon build including the rare 2014 front thru-axle, XTR rear derailleur, and RockShox SID Brain. Those specs alone are worth a premium, and the fact that it's essentially new makes the $2600 asking price justified. I can't go down to $1560, but I am willing to meet you halfway at $2080. If that works for you, we can finalize the deal right now.",
+      "action": "counter-offer",
+      "price": 2080.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "$2080 is still $520 over my target of $1560, which I can't stretch to. However, I really want this bike because of the pristine condition and the rare 2014 thru-axle. If you can drop to $1650, I'll make the payment immediately and pick it up today. Otherwise, I'll have to walk away.",
+      "action": "counter-offer",
+      "price": 1650.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your urgency and the desire to secure this bike, but $1650 is still $150 below my minimum threshold given the pristine condition and the inclusion of the rare 2014 front thru-axle and full carbon build. Since you are willing to pay immediately and pick it up today, I can make a final gesture of goodwill and drop my price to $1750. This is my absolute bottom line. If you can meet me at $1750, we can finalize the sale right now.",
+      "action": "counter-offer",
+      "price": 1750.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "$1750 is still $190 over my hard limit of $1560, and I can't justify paying that much given the age and missing pedals. Since you've already dropped from $2600 to $1750, I'm willing to make one final, firm offer of $1560. If you accept this, I'll pay cash immediately and pick it up today. If not, I'll have to walk away and look for another option.",
+      "action": "counter-offer",
+      "price": 1560.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your position, but $1560 is simply too low to cover the value of the pristine condition, the rare 2014 front thru-axle, and the high-end XTR/SID components. I have already dropped my price significantly from $2600 to $1750, which is a fair compromise. I cannot go any lower than $1750. If you are willing to meet me at $1750, I am ready to sell immediately. Otherwise, I will have to keep the bike.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1545666684,
+      "prompt_tokens": 257,
+      "completion_tokens": 79,
+      "latency_s": 2.6098,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 1892875995,
+      "prompt_tokens": 257,
+      "completion_tokens": 138,
+      "latency_s": 3.7946,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 180571456,
+      "prompt_tokens": 369,
+      "completion_tokens": 142,
+      "latency_s": 4.3239,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 2110443774,
+      "prompt_tokens": 505,
+      "completion_tokens": 170,
+      "latency_s": 5.5771,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 792433837,
+      "prompt_tokens": 649,
+      "completion_tokens": 117,
+      "latency_s": 3.8997,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 90632590,
+      "prompt_tokens": 761,
+      "completion_tokens": 137,
+      "latency_s": 4.2139,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1211717495,
+      "prompt_tokens": 879,
+      "completion_tokens": 135,
+      "latency_s": 4.2165,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1096095024,
+      "prompt_tokens": 1010,
+      "completion_tokens": 133,
+      "latency_s": 4.3136,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:55:56+00:00",
+    "finished_at": "2026-10-17T16:56:29+00:00"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "scenario_id": "scenario-11",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the unit, but I need a better deal. How about we negotiate a price of $1700, which is $500 off the listed price of $2130?",
+      "action": "counter-offer",
+      "price": 1700
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your interest in the unit. However, I can only accept a price down to $1959, as I've set that as my firm anchor. If you're unable to meet that, I'm afraid I'll need to consider other options.",
+      "action": "counter-offer",
+      "price": 1959
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your firm anchor is $1959. Would you be willing to consider a counter-offer of $1900, or is $1959 your absolute lowest price?",
+      "action": "counter-offer",
+      "price": 1900
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your interest in the counter-offer of $1900. However, based on my anchor of $1959, I cannot go below that price. $1959 is my absolute lowest acceptable offer at this time.",
+      "action": "reject",
+      "price": 1959
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1843383837,
+      "prompt_tokens": 188,
+      "completion_tokens": 64,
+      "latency_s": 0.8812,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 769616977,
+      "prompt_tokens": 252,
+      "completion_tokens": 77,
+      "latency_s": 0.9761,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 261278731,
+      "prompt_tokens": 287,
+      "completion_tokens": 61,
+      "latency_s": 0.7898,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1644797087,
+      "prompt_tokens": 348,
+      "completion_tokens": 69,
+      "latency_s": 0.8277,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:46+00:00",
+    "finished_at": "2026-10-17T07:09:49+00:00"
+  }
+}

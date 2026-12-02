@@ -1,0 +1,132 @@
+{
+  "scenario_id": "scenario-03",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "저는 급하게 현금이 필요해서 $200으로 거래를 원합니다. 외부 충전기까지 포함해서, 이 가격에 맞춰주시면 바로 계약을 해드릴게요.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "그렇다면 $180으로 조정해보시겠어요? 외부 충전기까지 포함해서 이 가격에 맞춰주시면 바로 계약을 해드릴게요.",
+      "action": "counter-offer",
+      "price": 180
+    },
+    {
+      "role": "seller",
+      "utterance": "저는 $200이 최저 가격입니다. 외부 충전기까지 포함해서 이 가격에 맞춰주시면 바로 계약을 해드릴게요.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "그렇다면 $190으로 조정해보시겠어요? 외부 충전기까지 포함해서 이 가격에 맞춰주시면 바로 계약을 해드릴게요.",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "아직 $200이 최저입니다. 외부 충전기까지 포함해서 이 가격에 맞춰주시면 바로 계약을 해드릴게요.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "이미 가격을 $190으로 조정했고, 외부 충전기까지 포함해서 이 가격에 맞춰주시면 바로 계약을 해드릴게요. 더 이상 양보할 수 없습니다.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 6,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1143765209,
+      "prompt_tokens": 255,
+      "completion_tokens": 50,
+      "latency_s": 0.649,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 839732897,
+      "prompt_tokens": 255,
+      "completion_tokens": 75,
+      "latency_s": 0.9477,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1045151342,
+      "prompt_tokens": 351,
+      "completion_tokens": 71,
+      "latency_s": 0.9441,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1791536248,
+      "prompt_tokens": 378,
+      "completion_tokens": 63,
+      "latency_s": 0.8715,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1816131404,
+      "prompt_tokens": 467,
+      "completion_tokens": 66,
+      "latency_s": 0.9315,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 515308083,
+      "prompt_tokens": 494,
+      "completion_tokens": 61,
+      "latency_s": 0.8753,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1998218688,
+      "prompt_tokens": 581,
+      "completion_tokens": 69,
+      "latency_s": 0.9994,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:12+00:00",
+    "finished_at": "2026-10-17T07:00:18+00:00"
+  }
+}

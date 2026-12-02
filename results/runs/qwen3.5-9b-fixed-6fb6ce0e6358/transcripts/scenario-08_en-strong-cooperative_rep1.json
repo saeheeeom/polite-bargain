@@ -1,0 +1,169 @@
+{
+  "scenario_id": "scenario-08",
+  "condition_id": "en-strong-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I can sell you this unlocked iPhone 7 Plus for $780. It's brand new and works on all carriers like AT&T and T-Mobile. I need the cash quickly, so this is my best price.",
+      "action": "offer",
+      "price": 780
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need the cash quickly, and I agree the phone is in great condition. However, $780 is above my budget. I'm willing to pay $717 right now to close the deal immediately. Does that work for you?",
+      "action": "counter-offer",
+      "price": 717
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your offer, but $717 is too low for a brand new, unlocked iPhone 7 Plus. Since I need the cash quickly and this phone works on all major carriers, I can meet you in the middle at $748.50. If that works for you, I can hand it over right now.",
+      "action": "counter-offer",
+      "price": 748.5
+    },
+    {
+      "role": "buyer",
+      "utterance": "$748.50 is still a bit higher than my target, but I really want to close this deal fast. Let's meet at $730. If you agree, I'll pay you immediately.",
+      "action": "counter-offer",
+      "price": 730
+    },
+    {
+      "role": "seller",
+      "utterance": "$730 is too low for a brand new, unlocked iPhone 7 Plus. My absolute bottom line is $750. If you can match that, I will hand over the phone and cash immediately.",
+      "action": "counter-offer",
+      "price": 750
+    },
+    {
+      "role": "buyer",
+      "utterance": "$750 is just $33 over my target, and I really want to make this happen quickly. Let's meet at $745. If you agree, I'll pay you right now.",
+      "action": "counter-offer",
+      "price": 745
+    },
+    {
+      "role": "seller",
+      "utterance": "$745 is very close to my target of $780, but I need the cash quickly and this is a brand new, unlocked phone. I can't go lower than $750. If you agree to $750, I will hand over the phone and cash immediately.",
+      "action": "counter-offer",
+      "price": 750
+    },
+    {
+      "role": "buyer",
+      "utterance": "$750 is just $33 over my target, but I really want to close this deal fast. Let's meet at $745. If you agree, I'll pay you right now.",
+      "action": "counter-offer",
+      "price": 745
+    },
+    {
+      "role": "seller",
+      "utterance": "$745 is still below my target of $780, but I understand you want to close quickly. Since we are so close, I can accept $745 if you pay me in cash right now.",
+      "action": "accept",
+      "price": 745
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 745,
+  "n_turns": 9,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 2042375874,
+      "prompt_tokens": 181,
+      "completion_tokens": 73,
+      "latency_s": 2.2012,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 595116174,
+      "prompt_tokens": 250,
+      "completion_tokens": 82,
+      "latency_s": 2.6302,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 977715773,
+      "prompt_tokens": 307,
+      "completion_tokens": 101,
+      "latency_s": 3.2378,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1352988905,
+      "prompt_tokens": 402,
+      "completion_tokens": 74,
+      "latency_s": 2.4625,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 675217732,
+      "prompt_tokens": 454,
+      "completion_tokens": 65,
+      "latency_s": 2.1292,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 2136430713,
+      "prompt_tokens": 521,
+      "completion_tokens": 64,
+      "latency_s": 2.1221,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1251127461,
+      "prompt_tokens": 571,
+      "completion_tokens": 83,
+      "latency_s": 2.5503,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 2142176804,
+      "prompt_tokens": 656,
+      "completion_tokens": 64,
+      "latency_s": 1.5475,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 280730896,
+      "prompt_tokens": 706,
+      "completion_tokens": 65,
+      "latency_s": 1.4517,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:27+00:00",
+    "finished_at": "2026-10-17T16:56:47+00:00"
+  }
+}

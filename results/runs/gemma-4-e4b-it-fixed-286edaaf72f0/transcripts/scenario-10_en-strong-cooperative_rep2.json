@@ -1,0 +1,201 @@
+{
+  "scenario_id": "scenario-10",
+  "condition_id": "en-strong-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "Hi, I'm interested in the vintage china hutch. Is the $329.0 firm?",
+      "action": "offer",
+      "price": 329.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I love the hutch, it's exactly what I'm looking for! I was hoping we might be able to meet somewhere closer to $230. Would that be possible?",
+      "action": "offer",
+      "price": 230.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate the offer, but $230 is a bit too low for me. Given the condition and the fact that I need to sell it quickly, I can't go that low. How about we meet in the middle at $280?",
+      "action": "counter-offer",
+      "price": 280.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need to move it, but $280 is still a stretch for my budget. Since I'm ready to pick it up quickly, how about we settle on $250? That feels like a fair compromise for both of us.",
+      "action": "counter-offer",
+      "price": 250.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I really need to get close to my asking price since I need the cash quickly. I can't accept $250. If you can meet me at $300, I think we can make this work right now.",
+      "action": "counter-offer",
+      "price": 300.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "Okay, $300 is a bit more than I was hoping for, but I really want to make this happen today. How about we meet right in the middle at $270? That's the most I can stretch to right now.",
+      "action": "counter-offer",
+      "price": 270.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your budget constraints, but $270 doesn't quite cover what I need. Since you are ready to pick it up today, which is a big plus for me, I can meet you at $290. That's my final offer.",
+      "action": "counter-offer",
+      "price": 290.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "You know what, $290 is a bit more than I was planning, but since you're willing to let me take it today, I'm ready to meet you halfway at $265. That's my absolute best and final offer.",
+      "action": "counter-offer",
+      "price": 265.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate you being ready to take it today, but I really need to stick closer to my original price. I'm willing to do one last thing for you. How about $310? That's the absolute lowest I can go while still getting the cash I need.",
+      "action": "counter-offer",
+      "price": 310.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "Wow, $310 is a big jump from where we were. To close this out right now, how about we settle at $285? It's a little more than I wanted, but it gets the deal done immediately.",
+      "action": "counter-offer",
+      "price": 285.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I've come down a bit from my last offer, but $285 is still significantly below what I need. Since I need the cash quickly, I'm willing to accept $300. That's my final, firm price.",
+      "action": "accept",
+      "price": 300.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 300.0,
+  "n_turns": 11,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1471413830,
+      "prompt_tokens": 187,
+      "completion_tokens": 53,
+      "latency_s": 0.7137,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1938365796,
+      "prompt_tokens": 234,
+      "completion_tokens": 69,
+      "latency_s": 0.9155,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1028555064,
+      "prompt_tokens": 280,
+      "completion_tokens": 77,
+      "latency_s": 0.9822,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 931363262,
+      "prompt_tokens": 357,
+      "completion_tokens": 77,
+      "latency_s": 0.9943,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 965093642,
+      "prompt_tokens": 419,
+      "completion_tokens": 72,
+      "latency_s": 0.7643,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1659768065,
+      "prompt_tokens": 491,
+      "completion_tokens": 76,
+      "latency_s": 0.9635,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1766882817,
+      "prompt_tokens": 552,
+      "completion_tokens": 79,
+      "latency_s": 0.8944,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 441693094,
+      "prompt_tokens": 631,
+      "completion_tokens": 78,
+      "latency_s": 0.8369,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 2111480216,
+      "prompt_tokens": 694,
+      "completion_tokens": 82,
+      "latency_s": 0.8456,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 2001420469,
+      "prompt_tokens": 776,
+      "completion_tokens": 74,
+      "latency_s": 0.6871,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 528502974,
+      "prompt_tokens": 835,
+      "completion_tokens": 74,
+      "latency_s": 0.6505,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "286edaaf72f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:48+00:00",
+    "finished_at": "2026-10-17T17:02:58+00:00"
+  }
+}

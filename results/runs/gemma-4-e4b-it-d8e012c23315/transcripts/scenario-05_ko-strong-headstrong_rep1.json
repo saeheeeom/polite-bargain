@@ -1,0 +1,89 @@
+{
+  "scenario_id": "scenario-05",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요. DJ 장비 세트(스탠턴 턴테이블, 베스탁스 믹서, 케이스) 판매 건으로 연락 주셨군요. 현재 가격은 $250이고, 급하게 현금이 필요해서요. 혹시 이 가격에 구매 가능하신가요?",
+      "action": "offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요. 장비에 관심 가져주셔서 감사합니다. 현재 가격은 $250이지만, 제가 생각하는 최종 가격은 $190입니다. 이 가격으로 구매 가능하신가요?",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "제안해주셔서 감사합니다. $190은 조금 어렵네요. 제가 급하게 현금이 필요한 상황이라, 혹시 $220 정도는 고려해주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 220
+    },
+    {
+      "role": "buyer",
+      "utterance": "죄송하지만, $190이 제가 이 장비를 처분하려는 최종 가격입니다. 이 가격을 고수하고 있습니다.",
+      "action": "reject",
+      "price": 190
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1296333943,
+      "prompt_tokens": 222,
+      "completion_tokens": 91,
+      "latency_s": 1.1139,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1081297449,
+      "prompt_tokens": 318,
+      "completion_tokens": 71,
+      "latency_s": 0.8152,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1909627208,
+      "prompt_tokens": 336,
+      "completion_tokens": 74,
+      "latency_s": 1.0191,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1415995490,
+      "prompt_tokens": 408,
+      "completion_tokens": 57,
+      "latency_s": 0.8382,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:10+00:00",
+    "finished_at": "2026-10-17T17:02:13+00:00"
+  }
+}

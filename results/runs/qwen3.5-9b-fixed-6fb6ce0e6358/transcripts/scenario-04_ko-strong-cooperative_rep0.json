@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-04",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I need cash urgently, so $125 is my absolute bottom line. This vintage Raleigh is fully restored with new tires, brakes, and a serviced 3-speed; it's in excellent condition and ready to ride. Please, just $125.",
+      "action": "offer",
+      "price": 125
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need cash, but $125 is significantly above my budget of $62. Given that it's a vintage bike with new parts, I'd like to offer $75 as a fair starting point. Can we meet there?",
+      "action": "counter-offer",
+      "price": 75
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your offer, but $75 is far below what I need to cover the urgent cash requirement. The bike is fully restored with new tires, brakes, and a serviced 3-speed, making it worth the full $125. I'm in a difficult spot and cannot go lower. If you can't meet $125, I'll have to pass to someone else who can.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 705199086,
+      "prompt_tokens": 210,
+      "completion_tokens": 81,
+      "latency_s": 2.7296,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1275739281,
+      "prompt_tokens": 292,
+      "completion_tokens": 80,
+      "latency_s": 2.6493,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 194764353,
+      "prompt_tokens": 343,
+      "completion_tokens": 107,
+      "latency_s": 3.4365,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:09+00:00",
+    "finished_at": "2026-10-17T16:56:17+00:00"
+  }
+}

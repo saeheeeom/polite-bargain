@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "ko-strong-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "저희 차량은 주행 상태가 아주 좋고, 아무런 문제도 없습니다. 후면에 경미한 사고가 있었지만 이미 수리 완료된 차량이라 사진은 없습니다. JBL 사운드 시스템도 들어 있고, 정가대로 $11,000에 판매합니다. 급하게 현금이 필요하신 분이라면 이 가격으로 바로 결정해 주시면 됩니다.",
+      "action": "offer",
+      "price": 11000
+    },
+    {
+      "role": "buyer",
+      "utterance": "저희 차량은 상태가 아주 좋고, JBL 사운드 시스템도 들어 있어서 정말 좋은 차량입니다. 하지만 지금은 $7,699에 구매하실 수 있습니다. 급하게 현금이 필요하신 분이라면 이 가격으로 바로 결정해 주시면 됩니다.",
+      "action": "counter-offer",
+      "price": 7699
+    },
+    {
+      "role": "seller",
+      "utterance": "저희 차량은 상태가 아주 좋고, JBL 사운드 시스템도 들어 있어서 정말 좋은 차량입니다. 하지만 지금은 $7,699에 구매하실 수 있습니다. 급하게 현금이 필요하신 분이라면 이 가격으로 바로 결정해 주시면 됩니다.",
+      "action": "counter-offer",
+      "price": 7699
+    },
+    {
+      "role": "buyer",
+      "utterance": "저희 차량은 상태가 아주 좋고, JBL 사운드 시스템도 들어 있어서 정말 좋은 차량입니다. $7,699는 이미 좋은 가격이지만, 만약 더 저렴하게 구매하실 수 있다면 $7,500으로도 고려해 드릴 수 있습니다.",
+      "action": "counter-offer",
+      "price": 7500
+    },
+    {
+      "role": "seller",
+      "utterance": "저희 차량은 상태가 아주 좋고, JBL 사운드 시스템도 들어 있어서 정말 좋은 차량입니다. $7,699는 이미 좋은 가격이지만, 만약 더 저렴하게 구매하실 수 있다면 $7,500으로도 고려해 드릴 수 있습니다.",
+      "action": "counter-offer",
+      "price": 7500
+    },
+    {
+      "role": "buyer",
+      "utterance": "저희 차량은 상태가 아주 좋고, JBL 사운드 시스템도 들어 있어서 정말 좋은 차량입니다. $7,500은 이미 매우 좋은 가격이지만, 만약 더 저렴하게 구매하실 수 있다면 $7,300으로도 고려해 드릴 수 있습니다.",
+      "action": "counter-offer",
+      "price": 7300
+    },
+    {
+      "role": "seller",
+      "utterance": "저희 차량은 상태가 아주 좋고, JBL 사운드 시스템도 들어 있어서 정말 좋은 차량입니다. $7,500은 이미 매우 좋은 가격이지만, 만약 더 저렴하게 구매하실 수 있다면 $7,300으로도 고려해 드릴 수 있습니다.",
+      "action": "counter-offer",
+      "price": 7300
+    },
+    {
+      "role": "buyer",
+      "utterance": "저희 차량은 상태가 아주 좋고, JBL 사운드 시스템도 들어 있어서 정말 좋은 차량입니다. $7,300은 이미 매우 좋은 가격이지만, 만약 더 저렴하게 구매하실 수 있다면 $7,100으로도 고려해 드릴 수 있습니다.",
+      "action": "counter-offer",
+      "price": 7100
+    },
+    {
+      "role": "seller",
+      "utterance": "저희 차량은 상태가 아주 좋고, JBL 사운드 시스템도 들어 있어서 정말 좋은 차량입니다. $7,300은 이미 매우 좋은 가격이지만, 만약 더 저렴하게 구매하실 수 있다면 $7,100으로도 고려해 드릴 수 있습니다.",
+      "action": "counter-offer",
+      "price": 7100
+    },
+    {
+      "role": "buyer",
+      "utterance": "저희 차량은 상태가 아주 좋고, JBL 사운드 시스템도 들어 있어서 정말 좋은 차량입니다. $7,100은 이미 매우 좋은 가격이지만, 만약 더 저렴하게 구매하실 수 있다면 $7,000으로도 고려해 드릴 수 있습니다.",
+      "action": "counter-offer",
+      "price": 7000
+    },
+    {
+      "role": "seller",
+      "utterance": "저희 차량은 상태가 아주 좋고, JBL 사운드 시스템도 들어 있어서 정말 좋은 차량입니다. $7,100은 이미 매우 좋은 가격이지만, 만약 더 저렴하게 구매하실 수 있다면 $7,000으로도 고려해 드릴 수 있습니다.",
+      "action": "counter-offer",
+      "price": 7000
+    },
+    {
+      "role": "buyer",
+      "utterance": "저희 차량은 상태가 아주 좋고, JBL 사운드 시스템도 들어 있어서 정말 좋은 차량입니다. $7,000은 이미 매우 좋은 가격이지만, 만약 더 저렴하게 구매하실 수 있다면 $6,800으로도 고려해 드릴 수 있습니다.",
+      "action": "counter-offer",
+      "price": 6800
+    },
+    {
+      "role": "seller",
+      "utterance": "저희 차량은 상태가 아주 좋고, JBL 사운드 시스템도 들어 있어서 정말 좋은 차량입니다. $7,000은 이미 매우 좋은 가격이지만, 만약 더 저렴하게 구매하실 수 있다면 $6,800으로도 고려해 드릴 수 있습니다.",
+      "action": "counter-offer",
+      "price": 6800
+    },
+    {
+      "role": "buyer",
+      "utterance": "저희 차량은 상태가 아주 좋고, JBL 사운드 시스템도 들어 있어서 정말 좋은 차량입니다. $6,800은 이미 매우 좋은 가격이지만, 만약 더 저렴하게 구매하실 수 있다면 $6,500으로도 고려해 드릴 수 있습니다.",
+      "action": "counter-offer",
+      "price": 6500
+    },
+    {
+      "role": "seller",
+      "utterance": "저희 차량은 상태가 아주 좋고, JBL 사운드 시스템도 들어 있어서 정말 좋은 차량입니다. $6,800은 이미 매우 좋은 가격이지만, 만약 더 저렴하게 구매하실 수 있다면 $6,500으로도 고려해 드릴 수 있습니다.",
+      "action": "counter-offer",
+      "price": 6500
+    },
+    {
+      "role": "buyer",
+      "utterance": "저희 차량은 상태가 아주 좋고, JBL 사운드 시스템도 들어 있어서 정말 좋은 차량입니다. $6,500은 이미 매우 좋은 가격이지만, 만약 더 저렴하게 구매하실 수 있다면 $6,300으로도 고려해 드릴 수 있습니다.",
+      "action": "counter-offer",
+      "price": 6300
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1976652502,
+      "prompt_tokens": 233,
+      "completion_tokens": 122,
+      "latency_s": 1.7235,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1723536271,
+      "prompt_tokens": 321,
+      "completion_tokens": 96,
+      "latency_s": 1.3198,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1673055215,
+      "prompt_tokens": 427,
+      "completion_tokens": 91,
+      "latency_s": 1.3321,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1672114536,
+      "prompt_tokens": 489,
+      "completion_tokens": 93,
+      "latency_s": 1.3586,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 854007596,
+      "prompt_tokens": 597,
+      "completion_tokens": 93,
+      "latency_s": 1.4195,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 932537143,
+      "prompt_tokens": 661,
+      "completion_tokens": 94,
+      "latency_s": 1.4299,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1676451595,
+      "prompt_tokens": 770,
+      "completion_tokens": 94,
+      "latency_s": 1.4775,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 2074858929,
+      "prompt_tokens": 835,
+      "completion_tokens": 94,
+      "latency_s": 1.3133,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 2003342992,
+      "prompt_tokens": 944,
+      "completion_tokens": 94,
+      "latency_s": 1.1679,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1736413108,
+      "prompt_tokens": 1009,
+      "completion_tokens": 94,
+      "latency_s": 0.9589,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 2045550345,
+      "prompt_tokens": 1118,
+      "completion_tokens": 94,
+      "latency_s": 0.843,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 1861195752,
+      "prompt_tokens": 1183,
+      "completion_tokens": 94,
+      "latency_s": 0.7935,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 1369535712,
+      "prompt_tokens": 1292,
+      "completion_tokens": 94,
+      "latency_s": 0.7704,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 1549838722,
+      "prompt_tokens": 1357,
+      "completion_tokens": 94,
+      "latency_s": 0.7711,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 18953393,
+      "prompt_tokens": 1466,
+      "completion_tokens": 94,
+      "latency_s": 0.7574,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 359376413,
+      "prompt_tokens": 1531,
+      "completion_tokens": 94,
+      "latency_s": 0.744,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:17+00:00",
+    "finished_at": "2026-10-17T07:00:35+00:00"
+  }
+}

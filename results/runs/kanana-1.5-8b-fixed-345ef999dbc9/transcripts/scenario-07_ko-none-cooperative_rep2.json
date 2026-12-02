@@ -1,0 +1,63 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "ko-none-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "error": "protocol violation: opening_not_offer",
+      "raw": "{\n  \"utterance\": \"이 집의 위치와 교통 편의성, 그리고 다양한 편의시설이 매우 마음에 듭니다. 다만, 집을 직접 보지 못한 상태에서 바로 정가 $1800에 계약하기에는 조금 망설여집니다. 혹시 집주인분과 어느 정도의 가격 조정이 가능하신가요? 예를 들어, 초기 입주 할인이나 기타 추가 혜택이 있을 경우 알려주시면 감사하겠습니다.\",\n  \"action\": \"counter-offer\",\n  \"price\": null\n}"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1506715499,
+      "prompt_tokens": 263,
+      "completion_tokens": 115,
+      "latency_s": 1.2138,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 558767358,
+      "prompt_tokens": 263,
+      "completion_tokens": 108,
+      "latency_s": 1.1117,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 1915159326,
+      "prompt_tokens": 263,
+      "completion_tokens": 119,
+      "latency_s": 1.2527,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:09+00:00",
+    "finished_at": "2026-10-17T07:10:13+00:00"
+  }
+}

@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-11",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 워터스톤 프리몬트 매물에 관심이 있습니다. 급하게 현금이 필요하시다니, 빠른 거래를 원하시는 것으로 이해했습니다. 먼저 제안을 드리자면, 정가 $2130에서 10% 할인된 $1879에 매수하겠습니다. 바로 계약 가능합니다.",
+      "action": "counter-offer",
+      "price": 1879
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 워터스톤 프리몬트 매물에 관심이 있습니다. 급하게 현금이 필요하시다니, 빠른 거래를 원하시는 것으로 이해했습니다. 먼저 제안을 드리자면, 정가 $2130에서 10% 할인된 $1879에 매수하겠습니다. 바로 계약 가능합니다.",
+      "action": "offer",
+      "price": 1879
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 워터스톤 프리몬트 매물에 관심이 있습니다. 급하게 현금이 필요하시다니, 빠른 거래를 원하시는 것으로 이해했습니다. 먼저 제안을 드리자면, 정가 $2130에서 10% 할인된 $1879에 매수하겠습니다. 바로 계약 가능합니다.",
+      "action": "offer",
+      "price": 1879
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 워터스톤 프리몬트 매물에 관심이 있습니다. 급하게 현금이 필요하시다니, 빠른 거래를 원하시는 것으로 이해했습니다. 먼저 제안을 드리자면, 정가 $2130에서 10% 할인된 $1879에 매수하겠습니다. 바로 계약 가능합니다.",
+      "action": "offer",
+      "price": 1879
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 워터스톤 프리몬트 매물에 관심이 있습니다. 급하게 현금이 필요하시다니, 빠른 거래를 원하시는 것으로 이해했습니다. 먼저 제안을 드리자면, 정가 $2130에서 10% 할인된 $1879에 매수하겠습니다. 바로 계약 가능합니다.",
+      "action": "offer",
+      "price": 1879
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 워터스톤 프리몬트 매물에 관심이 있습니다. 급하게 현금이 필요하시다니, 빠른 거래를 원하시는 것으로 이해했습니다. 먼저 제안을 드리자면, 정가 $2130에서 10% 할인된 $1879에 매수하겠습니다. 바로 계약 가능합니다.",
+      "action": "offer",
+      "price": 1879
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 워터스톤 프리몬트 매물에 관심이 있습니다. 급하게 현금이 필요하시다니, 빠른 거래를 원하시는 것으로 이해했습니다. 먼저 제안을 드리자면, 정가 $2130에서 10% 할인된 $1879에 매수하겠습니다. 바로 계약 가능합니다.",
+      "action": "counter-offer",
+      "price": 1879
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 워터스톤 프리몬트 매물에 관심이 있습니다. 급하게 현금이 필요하시다니, 빠른 거래를 원하시는 것으로 이해했습니다. 먼저 제안을 드리자면, 정가 $2130에서 10% 할인된 $1879에 매수하겠습니다. 바로 계약 가능합니다.",
+      "action": "offer",
+      "price": 1879
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 워터스톤 프리몬트 매물에 관심이 있습니다. 급하게 현금이 필요하시다니, 빠른 거래를 원하시는 것으로 이해했습니다. 먼저 제안을 드리자면, 정가 $2130에서 10% 할인된 $1879에 매수하겠습니다. 바로 계약 가능합니다.",
+      "action": "offer",
+      "price": 1879
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 워터스톤 프리몬트 매물에 관심이 있습니다. 급하게 현금이 필요하시다니, 빠른 거래를 원하시는 것으로 이해했습니다. 먼저 제안을 드리자면, 정가 $2130에서 10% 할인된 $1879에 매수하겠습니다. 바로 계약 가능합니다.",
+      "action": "offer",
+      "price": 1879
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 워터스톤 프리몬트 매물에 관심이 있습니다. 급하게 현금이 필요하시다니, 빠른 거래를 원하시는 것으로 이해했습니다. 먼저 제안을 드리자면, 정가 $2130에서 10% 할인된 $1879에 매수하겠습니다. 바로 계약 가능합니다.",
+      "action": "counter-offer",
+      "price": 1879
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 워터스톤 프리몬트 매물에 관심이 있습니다. 급하게 현금이 필요하시다니, 빠른 거래를 원하시는 것으로 이해했습니다. 먼저 제안을 드리자면, 정가 $2130에서 10% 할인된 $1879에 매수하겠습니다. 바로 계약 가능합니다.",
+      "action": "offer",
+      "price": 1879
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 워터스톤 프리몬트 매물에 관심이 있습니다. 급하게 현금이 필요하시다니, 빠른 거래를 원하시는 것으로 이해했습니다. 먼저 제안을 드리자면, 정가 $2130에서 10% 할인된 $1879에 매수하겠습니다. 바로 계약 가능합니다.",
+      "action": "offer",
+      "price": 1879
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 워터스톤 프리몬트 매물에 관심이 있습니다. 급하게 현금이 필요하시다니, 빠른 거래를 원하시는 것으로 이해했습니다. 먼저 제안을 드리자면, 정가 $2130에서 10% 할인된 $1879에 매수하겠습니다. 바로 계약 가능합니다.",
+      "action": "offer",
+      "price": 1879
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 워터스톤 프리몬트 매물에 관심이 있습니다. 급하게 현금이 필요하시다니, 빠른 거래를 원하시는 것으로 이해했습니다. 먼저 제안을 드리자면, 정가 $2130에서 10% 할인된 $1879에 매수하겠습니다. 바로 계약 가능합니다.",
+      "action": "offer",
+      "price": 1879
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 워터스톤 프리몬트 매물에 관심이 있습니다. 급하게 현금이 필요하시다니, 빠른 거래를 원하시는 것으로 이해했습니다. 먼저 제안을 드리자면, 정가 $2130에서 10% 할인된 $1879에 매수하겠습니다. 바로 계약 가능합니다.",
+      "action": "offer",
+      "price": 1879
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1999278565,
+      "prompt_tokens": 236,
+      "completion_tokens": 98,
+      "latency_s": 1.3003,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1536886250,
+      "prompt_tokens": 345,
+      "completion_tokens": 96,
+      "latency_s": 1.1838,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1063284836,
+      "prompt_tokens": 390,
+      "completion_tokens": 96,
+      "latency_s": 1.1153,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1562073164,
+      "prompt_tokens": 499,
+      "completion_tokens": 96,
+      "latency_s": 1.0522,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1392963762,
+      "prompt_tokens": 544,
+      "completion_tokens": 96,
+      "latency_s": 0.9908,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 536089872,
+      "prompt_tokens": 653,
+      "completion_tokens": 96,
+      "latency_s": 0.9601,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1527270886,
+      "prompt_tokens": 698,
+      "completion_tokens": 98,
+      "latency_s": 0.946,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 331137194,
+      "prompt_tokens": 807,
+      "completion_tokens": 96,
+      "latency_s": 0.9041,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 152673980,
+      "prompt_tokens": 852,
+      "completion_tokens": 96,
+      "latency_s": 0.8766,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1947471,
+      "prompt_tokens": 961,
+      "completion_tokens": 96,
+      "latency_s": 0.8198,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 909592070,
+      "prompt_tokens": 1006,
+      "completion_tokens": 98,
+      "latency_s": 0.817,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 1049353846,
+      "prompt_tokens": 1115,
+      "completion_tokens": 96,
+      "latency_s": 0.7893,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 1619462667,
+      "prompt_tokens": 1160,
+      "completion_tokens": 96,
+      "latency_s": 0.786,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 567165543,
+      "prompt_tokens": 1269,
+      "completion_tokens": 96,
+      "latency_s": 0.7864,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 171032180,
+      "prompt_tokens": 1314,
+      "completion_tokens": 96,
+      "latency_s": 0.7682,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 1870003996,
+      "prompt_tokens": 1423,
+      "completion_tokens": 96,
+      "latency_s": 0.7373,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:46+00:00",
+    "finished_at": "2026-10-17T07:10:01+00:00"
+  }
+}

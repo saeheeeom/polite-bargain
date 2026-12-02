@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-08",
+  "condition_id": "en-strong-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I can sell you this unlocked iPhone 7 Plus in Jet Black, Rose Gold, Matte Black, or Gold for $780. It's brand new and works on all GSM carriers like AT&T and T-Mobile. I need the cash quickly, so $780 is my final price.",
+      "action": "offer",
+      "price": 780
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need the cash quickly, which is why I'm interested. However, $780 is above my budget of $717. Since I'm ready to close the deal immediately and you mentioned the need for speed, can we meet at $717?",
+      "action": "counter-offer",
+      "price": 717
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your interest and willingness to close quickly. However, $717 is below my target price of $780. Since I need the cash immediately, I cannot go lower than $780. If you can meet that price, I can have the phone ready for you right now.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1603905456,
+      "prompt_tokens": 181,
+      "completion_tokens": 89,
+      "latency_s": 2.8021,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 645268349,
+      "prompt_tokens": 266,
+      "completion_tokens": 87,
+      "latency_s": 2.7406,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 2091555184,
+      "prompt_tokens": 328,
+      "completion_tokens": 87,
+      "latency_s": 2.8233,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:27+00:00",
+    "finished_at": "2026-10-17T16:56:35+00:00"
+  }
+}

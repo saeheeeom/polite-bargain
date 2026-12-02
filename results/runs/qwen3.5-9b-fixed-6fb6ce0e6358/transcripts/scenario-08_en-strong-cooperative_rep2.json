@@ -1,0 +1,137 @@
+{
+  "scenario_id": "scenario-08",
+  "condition_id": "en-strong-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I can sell you the unlocked iPhone 7 Plus for $780. This is my target price and I need the cash quickly, so I won't go lower. Please pay the full amount now.",
+      "action": "offer",
+      "price": 780
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need the cash quickly, but $780 is significantly above my budget of $717. Since I'm ready to close the deal immediately and you mentioned you need the funds, I'll offer you $725. That's only $55 off your target, and I can pay in full right now. If that works for you, we can finalize this in the next few minutes.",
+      "action": "counter-offer",
+      "price": 725
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your offer of $725, but since I need the cash urgently and $780 is my target price, I cannot go any lower. I am willing to accept $780 immediately if you can pay the full amount now.",
+      "action": "counter-offer",
+      "price": 780
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your urgency, but $780 is still $63 over my target of $717. Since I am ready to pay immediately and close this deal right now, I can meet you in the middle at $745. This is a fair compromise that gets you the cash quickly while keeping the price reasonable for me. Shall we proceed at $745?",
+      "action": "counter-offer",
+      "price": 745
+    },
+    {
+      "role": "seller",
+      "utterance": "$745 is still too low for me since I need the full $780 urgently. I cannot go any lower. If you can pay $780 now, I will sell it to you immediately.",
+      "action": "counter-offer",
+      "price": 780
+    },
+    {
+      "role": "buyer",
+      "utterance": "I hear you, but $780 is simply not within my budget. Since we both want to close this deal quickly and I am ready to pay cash right now, I am willing to make one final offer of $750. If you agree to this, I will transfer the funds immediately. If not, I will have to walk away.",
+      "action": "counter-offer",
+      "price": 750
+    },
+    {
+      "role": "seller",
+      "utterance": "$750 is still below my target of $780, but since you are ready to close immediately and I need the cash, I will accept $750. Please transfer the funds now so we can finalize the sale.",
+      "action": "accept",
+      "price": 750
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 750,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1955327557,
+      "prompt_tokens": 181,
+      "completion_tokens": 70,
+      "latency_s": 2.2188,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1521471359,
+      "prompt_tokens": 247,
+      "completion_tokens": 115,
+      "latency_s": 3.734,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 2139482958,
+      "prompt_tokens": 337,
+      "completion_tokens": 82,
+      "latency_s": 2.603,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 974654428,
+      "prompt_tokens": 415,
+      "completion_tokens": 109,
+      "latency_s": 3.6245,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 529369102,
+      "prompt_tokens": 499,
+      "completion_tokens": 66,
+      "latency_s": 2.2028,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1476082581,
+      "prompt_tokens": 570,
+      "completion_tokens": 94,
+      "latency_s": 2.8415,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 762651173,
+      "prompt_tokens": 646,
+      "completion_tokens": 68,
+      "latency_s": 1.639,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:27+00:00",
+    "finished_at": "2026-10-17T16:56:46+00:00"
+  }
+}

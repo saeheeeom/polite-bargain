@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "en-none-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm really interested in this car, and the price seems fair. Let me just confirm if there are any additional features or details I should know about before making a decision.",
+      "action": "offer",
+      "price": 11000
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand, and I'm glad you're interested. The car has a JBL sound system and drives perfectly with no issues. It had a minor hit in the rear, but it's already been fixed. I'm open to discussing the price further if you're interested in moving forward.",
+      "action": "counter-offer",
+      "price": 7699
+    },
+    {
+      "role": "seller",
+      "utterance": "Thanks for the details. The JBL sound system and the fact that it's been fixed are great points. I'm happy with the price as it is, so I'll accept your offer.",
+      "action": "accept",
+      "price": 11000
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 11000,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1136915120,
+      "prompt_tokens": 175,
+      "completion_tokens": 62,
+      "latency_s": 0.8563,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 2119259515,
+      "prompt_tokens": 214,
+      "completion_tokens": 86,
+      "latency_s": 1.1793,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 207497528,
+      "prompt_tokens": 299,
+      "completion_tokens": 61,
+      "latency_s": 0.9058,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:15+00:00",
+    "finished_at": "2026-10-17T07:00:18+00:00"
+  }
+}

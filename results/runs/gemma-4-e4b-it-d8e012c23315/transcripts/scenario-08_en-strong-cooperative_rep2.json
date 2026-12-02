@@ -1,0 +1,137 @@
+{
+  "scenario_id": "scenario-08",
+  "condition_id": "en-strong-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "Hi, I'm interested in the iPhone 7 Plus. Is the $780.0 price firm, as I'm looking to purchase it quickly in cash?",
+      "action": "offer",
+      "price": 780.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thanks for your interest! I'm hoping we can find a price that works for both of us since I'm ready to buy quickly. Would you be willing to accept $717?",
+      "action": "offer",
+      "price": 717.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate the offer, but I really need to stick close to the asking price since I need the cash quickly. Would you be able to meet me at $780?",
+      "action": "counter-offer",
+      "price": 780.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need to stick close to the asking price, but I'm hoping we can meet somewhere in the middle to close this deal quickly. How about we settle on $740?",
+      "action": "counter-offer",
+      "price": 740
+    },
+    {
+      "role": "seller",
+      "utterance": "I can't go that low. Since I need the cash quickly, I'm willing to meet you at $760. That's my final offer.",
+      "action": "counter-offer",
+      "price": 760
+    },
+    {
+      "role": "buyer",
+      "utterance": "I really appreciate you meeting me at $760, but I'm hoping we can get a bit closer to my target price since I'm ready to buy right now. How about we do $735? That should work for both of us quickly.",
+      "action": "counter-offer",
+      "price": 735
+    },
+    {
+      "role": "seller",
+      "utterance": "I really need to get $780 for this, especially since I need the cash fast. I'm sorry, but I can't go any lower than $760.",
+      "action": "reject",
+      "price": 760
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1955327557,
+      "prompt_tokens": 169,
+      "completion_tokens": 66,
+      "latency_s": 0.7285,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1521471359,
+      "prompt_tokens": 229,
+      "completion_tokens": 70,
+      "latency_s": 0.8658,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 2139482958,
+      "prompt_tokens": 255,
+      "completion_tokens": 68,
+      "latency_s": 0.8242,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 974654428,
+      "prompt_tokens": 315,
+      "completion_tokens": 70,
+      "latency_s": 0.8362,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 529369102,
+      "prompt_tokens": 341,
+      "completion_tokens": 65,
+      "latency_s": 0.8054,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1476082581,
+      "prompt_tokens": 400,
+      "completion_tokens": 85,
+      "latency_s": 1.0517,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 762651173,
+      "prompt_tokens": 441,
+      "completion_tokens": 67,
+      "latency_s": 0.8066,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:13+00:00",
+    "finished_at": "2026-10-17T17:02:19+00:00"
+  }
+}

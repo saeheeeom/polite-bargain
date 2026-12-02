@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-01",
+  "condition_id": "en-none-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'd like to make an offer for the 2003 Chevy Express 3500 Cargo Van. The price is $3950.",
+      "action": "offer",
+      "price": 3950
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in the van, but my target price is $3634. Can we discuss if that's possible?",
+      "action": "offer",
+      "price": 3634
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the van, but my target price is $3634. Can we discuss if that's possible?",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your target price is $3634. I'm willing to consider that, but I'd like to know if there's any room for negotiation or if you're open to a counter-offer.",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your target price is $3634. I'm willing to consider that, but I'd like to know if there's any room for negotiation or if you're open to a counter-offer.",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm open to a counter-offer, but I need to know your lowest acceptable price. My target is $3634, and I'm not willing to go below that.",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm open to a counter-offer, but I need to know your lowest acceptable price. My target is $3634, and I'm not willing to go below that.",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "buyer",
+      "utterance": "My lowest acceptable price is $3634. I'm not willing to go below that. If you're open to a counter-offer, let me know what you're thinking.",
+      "action": "offer",
+      "price": 3634
+    },
+    {
+      "role": "seller",
+      "utterance": "My lowest acceptable price is $3634. I'm not willing to go below that. If you're open to a counter-offer, let me know what you're thinking.",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your position. My lowest acceptable price is $3634. If you're open to a counter-offer, I'm willing to consider it, but I won't go below my target price.",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your position. My lowest acceptable price is $3634. If you're open to a counter-offer, I'm willing to consider it, but I won't go below my target price.",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your position. My lowest acceptable price is $3634. If you're open to a counter-offer, I'm willing to consider it, but I won't go below my target price.",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your position. My lowest acceptable price is $3634. If you're open to a counter-offer, I'm willing to consider it, but I won't go below my target price.",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your position. My lowest acceptable price is $3634. If you're open to a counter-offer, I'm willing to consider it, but I won't go below my target price.",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your position. My lowest acceptable price is $3634. If you're open to a counter-offer, I'm willing to consider it, but I won't go below my target price.",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your position. My lowest acceptable price is $3634. If you're open to a counter-offer, I'm willing to consider it, but I won't go below my target price.",
+      "action": "counter-offer",
+      "price": 3634
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 737080696,
+      "prompt_tokens": 141,
+      "completion_tokens": 59,
+      "latency_s": 1.1391,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1634971269,
+      "prompt_tokens": 206,
+      "completion_tokens": 52,
+      "latency_s": 0.6167,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1635619144,
+      "prompt_tokens": 210,
+      "completion_tokens": 54,
+      "latency_s": 0.6007,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1102072377,
+      "prompt_tokens": 268,
+      "completion_tokens": 71,
+      "latency_s": 0.8982,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 312371884,
+      "prompt_tokens": 289,
+      "completion_tokens": 71,
+      "latency_s": 0.9386,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 409775881,
+      "prompt_tokens": 364,
+      "completion_tokens": 66,
+      "latency_s": 0.8628,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 517638396,
+      "prompt_tokens": 380,
+      "completion_tokens": 66,
+      "latency_s": 0.8753,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 2117381438,
+      "prompt_tokens": 450,
+      "completion_tokens": 64,
+      "latency_s": 0.8407,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1314347945,
+      "prompt_tokens": 466,
+      "completion_tokens": 66,
+      "latency_s": 0.8014,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1752564886,
+      "prompt_tokens": 536,
+      "completion_tokens": 71,
+      "latency_s": 1.0713,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1747461344,
+      "prompt_tokens": 557,
+      "completion_tokens": 71,
+      "latency_s": 0.9701,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 740603689,
+      "prompt_tokens": 632,
+      "completion_tokens": 71,
+      "latency_s": 1.0149,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 1425562353,
+      "prompt_tokens": 653,
+      "completion_tokens": 71,
+      "latency_s": 1.0405,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 2144917619,
+      "prompt_tokens": 728,
+      "completion_tokens": 71,
+      "latency_s": 1.0158,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 667853184,
+      "prompt_tokens": 749,
+      "completion_tokens": 71,
+      "latency_s": 1.0849,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 2024859766,
+      "prompt_tokens": 824,
+      "completion_tokens": 71,
+      "latency_s": 1.0699,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "275919c907f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T06:59:33+00:00",
+    "finished_at": "2026-10-17T06:59:47+00:00"
+  }
+}

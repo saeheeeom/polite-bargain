@@ -1,0 +1,233 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "en-none-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm very interested in this townhome. Given the location and features, I'm prepared to offer $1800.",
+      "action": "offer",
+      "price": 1800.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your enthusiasm, but $1800 is the asking price. Considering the current market and what we're looking for, I was hoping we could start a bit lower. I'm prepared to offer $1656.",
+      "action": "offer",
+      "price": 1656.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your position, but $1800 is what I was hoping to meet. How about we meet in the middle at $1725?",
+      "action": "counter-offer",
+      "price": 1725.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I really do want to make this work, but $1725 is still a bit higher than I was hoping to go. To be completely upfront, my budget is firm around the $1656 mark. Could you see if there's any flexibility to get closer to that figure?",
+      "action": "counter-offer",
+      "price": 1680.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your honesty about your budget. While $1656 is below my target, I see the value in the property. If we could agree on $1750, would that be a number you could work with?",
+      "action": "counter-offer",
+      "price": 1750.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "Honestly, $1750 is still stretching my budget quite a bit. I've been very clear about my target, and I really feel that $1656 is a fair reflection of what I'm looking to spend for this property. If we could meet closer to my initial offer, I think we could finalize this today.",
+      "action": "counter-offer",
+      "price": 1675.0
+    },
+    {
+      "role": "seller",
+      "utterance": "Okay, I hear you on the budget constraint. Since you're firm at $1656, and I'm aiming for $1800, how about this: I can agree to $1700, provided we can close within the next 30 days?",
+      "action": "counter-offer",
+      "price": 1700.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "A 30-day closing is something I could potentially work with, but $1700 is still a significant jump from my target. I'm really trying to keep this as close to $1656 as possible. If you could meet me at $1685, I think we could find a middle ground that works for both of us.",
+      "action": "counter-offer",
+      "price": 1685.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate you meeting me at $1685. That's a significant move on your part. Given that you're willing to move up from your initial offer, I can agree to $1725, provided we finalize the paperwork by the end of the week.",
+      "action": "counter-offer",
+      "price": 1725.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "While I appreciate the urgency on the paperwork, $1725 is still more than I was prepared to go. I've already stretched quite a bit from my initial offer. If we could settle at $1695, I think that would be a fair compromise that allows us to move forward quickly.",
+      "action": "counter-offer",
+      "price": 1695.0
+    },
+    {
+      "role": "seller",
+      "utterance": "Let's do $1700. That's the highest I can go while still feeling like a fair deal for both of us, and we can move forward with the 30-day closing timeline we discussed.",
+      "action": "counter-offer",
+      "price": 1700.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "You know, $1700 is a bit more than I was hoping to settle on, but I do want to secure this townhome. If we could meet right in the middle of that last offer, at $1690, I think we can make this happen right now.",
+      "action": "counter-offer",
+      "price": 1690.0
+    },
+    {
+      "role": "seller",
+      "utterance": "How about this: I'll accept $1700, but we need to lock in the closing date within the next 15 days to make this work for both of us.",
+      "action": "accept",
+      "price": 1700.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 1700.0,
+  "n_turns": 13,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 932175130,
+      "prompt_tokens": 185,
+      "completion_tokens": 59,
+      "latency_s": 0.8036,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 2086823987,
+      "prompt_tokens": 245,
+      "completion_tokens": 81,
+      "latency_s": 0.8551,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 617092968,
+      "prompt_tokens": 295,
+      "completion_tokens": 58,
+      "latency_s": 0.8042,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1947137496,
+      "prompt_tokens": 360,
+      "completion_tokens": 86,
+      "latency_s": 1.1268,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 881499633,
+      "prompt_tokens": 423,
+      "completion_tokens": 73,
+      "latency_s": 0.9119,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 133233051,
+      "prompt_tokens": 503,
+      "completion_tokens": 95,
+      "latency_s": 1.2167,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 822952124,
+      "prompt_tokens": 575,
+      "completion_tokens": 85,
+      "latency_s": 1.0919,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 478561570,
+      "prompt_tokens": 667,
+      "completion_tokens": 101,
+      "latency_s": 1.2922,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 833579928,
+      "prompt_tokens": 745,
+      "completion_tokens": 83,
+      "latency_s": 1.1073,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 831841111,
+      "prompt_tokens": 835,
+      "completion_tokens": 89,
+      "latency_s": 1.1343,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 386959437,
+      "prompt_tokens": 901,
+      "completion_tokens": 72,
+      "latency_s": 0.9189,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 1788665456,
+      "prompt_tokens": 980,
+      "completion_tokens": 85,
+      "latency_s": 1.0305,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 953147882,
+      "prompt_tokens": 1042,
+      "completion_tokens": 62,
+      "latency_s": 0.6704,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "286edaaf72f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:41+00:00",
+    "finished_at": "2026-10-17T17:02:54+00:00"
+  }
+}

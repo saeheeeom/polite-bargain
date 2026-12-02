@@ -1,0 +1,121 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 집은 정말 좋은 위치에 있어요. 학교와 쇼핑몰이 가까워서 생활하기에 편리하고, 고속도로도 가까워 교통이 편리해요. 수리비도 집주인이 부담해주고, 세탁 시설도 있어요. 제가 급하게 현금이 필요해서, 정가 $1800에 바로 매수하고 싶어요.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "저는 이 집에 대한 관심은 있지만, 정가 $1800은 조금 높은 편입니다. 제가 제안하는 가격은 $1656입니다. 이 가격은 집의 상태와 위치를 고려해도 합리적인 수준이라고 생각합니다.",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "당신의 제안인 $1656은 조금 낮은 편이에요. 집의 위치와 시설을 고려하면 $1800이 적절한 가격이라고 생각해요. 하지만 제가 급하게 현금이 필요해서, $1700에 받아들일 수 있어요. 어떻게 생각하시나요?",
+      "action": "counter-offer",
+      "price": 1700
+    },
+    {
+      "role": "buyer",
+      "utterance": "감사합니다. $1700은 조금 더 가까운 가격이긴 하지만, 여전히 제 목표 가격인 $1656보다는 높습니다. 제가 $1656에 매수하고자 하는데, 혹시 이 가격에서 협상이 가능할까요?",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "당신의 $1656에 대한 제안은 이해합니다. 하지만 제가 이 집을 팔고 싶은 마음이 강해서, $1656에 협상은 어렵습니다. $1700은 제가 최종적으로 받아들일 수 있는 가격입니다. 혹시 $1700에 합의할 수 있을까요?",
+      "action": "counter-offer",
+      "price": 1700
+    },
+    {
+      "role": "buyer",
+      "utterance": "제가 $1700에 합의할 수는 없어요. 제 목표 가격인 $1656은 여전히 최종 제안입니다. 만약 $1656에 협상이 어렵다면, 이 협상은 여기서 마칠 수밖에 없겠네요.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 6,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 910882783,
+      "prompt_tokens": 299,
+      "completion_tokens": 124,
+      "latency_s": 1.771,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 956167164,
+      "prompt_tokens": 435,
+      "completion_tokens": 94,
+      "latency_s": 1.3659,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1202478603,
+      "prompt_tokens": 493,
+      "completion_tokens": 102,
+      "latency_s": 1.4898,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1187421314,
+      "prompt_tokens": 612,
+      "completion_tokens": 93,
+      "latency_s": 1.454,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 489016457,
+      "prompt_tokens": 674,
+      "completion_tokens": 103,
+      "latency_s": 1.5915,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1348521750,
+      "prompt_tokens": 794,
+      "completion_tokens": 84,
+      "latency_s": 1.2065,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:18+00:00",
+    "finished_at": "2026-10-17T07:00:27+00:00"
+  }
+}

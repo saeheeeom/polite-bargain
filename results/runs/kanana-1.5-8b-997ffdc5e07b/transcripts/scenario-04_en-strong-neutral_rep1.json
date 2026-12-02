@@ -1,0 +1,137 @@
+{
+  "scenario_id": "scenario-04",
+  "condition_id": "en-strong-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I appreciate your interest in the Black Raliegh 3-speed. It's a great classic bike with mostly new parts and a comfortable ride. Given my need for quick cash, I'm willing to sell it for $120.00.",
+      "action": "counter-offer",
+      "price": 120.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand the bike is in good condition, but $120.00 is higher than my target price of $62.00. Would you be willing to consider my offer or come down in price?",
+      "action": "counter-offer",
+      "price": 62.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your budget, but this bike has mostly new parts, including tires, brakes, and a well-serviced transmission. It's close to my target price of $125.00. I can't accept $62.00, but I'm willing to consider a counter-offer closer to my target. Perhaps we can meet in the middle at $100.00?",
+      "action": "counter-offer",
+      "price": 100
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand the bike has been well-maintained, and $100.00 is a more reasonable compromise. However, I am still aiming for $62.00, which is half of your listed price. Would you be willing to accept $87.50 as a midpoint, or do you have a specific reason why $62.00 isn't feasible for you?",
+      "action": "counter-offer",
+      "price": 87.5
+    },
+    {
+      "role": "seller",
+      "utterance": "I can see why you're aiming for $62.00, but this bike has significant value due to its mostly new parts and classic condition. $87.50 is a reasonable counter, but $62.00 is quite below my cash needs and the bike's worth. If you can meet $87.50 or offer a compelling reason, I can discuss further, but I cannot go much lower than that.",
+      "action": "counter-offer",
+      "price": 87.5
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand the bike's value, and $87.50 is a fair compromise given the new parts and classic condition. This is my final offer in the middle ground: I will meet at $87.50 if you are willing to accept. Let me know if that works for you, or if we need to discuss further.",
+      "action": "counter-offer",
+      "price": 87.5
+    },
+    {
+      "role": "seller",
+      "utterance": "I can accept $87.50. The bike is ready to ride and comes with mostly new parts, making it a great value at this price. Let me know if you are ready to proceed, and we can discuss pickup details.",
+      "action": "accept",
+      "price": 87.5
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 87.5,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 891846607,
+      "prompt_tokens": 164,
+      "completion_tokens": 75,
+      "latency_s": 0.8538,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 324628261,
+      "prompt_tokens": 211,
+      "completion_tokens": 67,
+      "latency_s": 0.7759,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1881758131,
+      "prompt_tokens": 262,
+      "completion_tokens": 101,
+      "latency_s": 1.2081,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1414143568,
+      "prompt_tokens": 337,
+      "completion_tokens": 101,
+      "latency_s": 1.2277,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1970343078,
+      "prompt_tokens": 422,
+      "completion_tokens": 110,
+      "latency_s": 1.3933,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 336812675,
+      "prompt_tokens": 504,
+      "completion_tokens": 93,
+      "latency_s": 1.2218,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1327327823,
+      "prompt_tokens": 581,
+      "completion_tokens": 72,
+      "latency_s": 0.9395,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:34+00:00",
+    "finished_at": "2026-10-17T07:09:41+00:00"
+  }
+}

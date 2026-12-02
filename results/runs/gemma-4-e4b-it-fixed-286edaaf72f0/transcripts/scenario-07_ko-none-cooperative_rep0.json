@@ -1,0 +1,137 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "ko-none-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 타운하우스는 정말 훌륭한 기회라고 생각합니다. 방 2개, 욕실 1.5개에 전용 차고와 뒷마당까지 갖추고 있고, 주방 가전제품과 세탁 시설까지 완비되어 있죠. 게다가 수도세와 쓰레기 처리비까지 집주인께서 부담하신다니 정말 매력적입니다. 정가인 $1800에 계약하고 싶습니다.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 모든 장점들을 고려했을 때, 저는 $1800보다는 조금 더 합리적인 가격을 생각하고 있습니다. 혹시 $1700 정도는 가능하실까요? 빠른 합의를 원하기 때문에 유연하게 생각하고 있습니다.",
+      "action": "counter-offer",
+      "price": 1700
+    },
+    {
+      "role": "seller",
+      "utterance": "제안해주신 가격에 대해 고려해 보겠습니다. 하지만 이 집의 가치와 제가 제공할 수 있는 모든 편의 시설(특히 수도세와 쓰레기 처리비 부담)을 생각하면, $1700은 조금 어렵습니다. 혹시 $1750 정도는 어떠신가요? 이 가격이라면 양측 모두 만족할 수 있는 합리적인 지점이 될 것 같습니다.",
+      "action": "counter-offer",
+      "price": 1750
+    },
+    {
+      "role": "buyer",
+      "utterance": "제가 목표로 하는 가격은 $1656.0인데, $1750도 매력적이지만 조금 부담이 되네요. 저희가 서로 만족할 수 있는 지점을 찾고 싶으니, $1680 정도는 어떨까요? 이 정도면 서로 양보하는 선이라고 생각합니다.",
+      "action": "counter-offer",
+      "price": 1680
+    },
+    {
+      "role": "seller",
+      "utterance": "음... $1680도 고려해 볼 만한 금액이긴 합니다. 하지만 제가 이 집을 임대하는 데 드는 비용과 시장 가치를 고려했을 때, $1800이 가장 적절하다고 생각합니다. 하지만 빠른 계약을 원하신다면, 마지막으로 $1775까지는 맞춰드릴 수 있습니다. 이 가격이 최종 제안입니다.",
+      "action": "counter-offer",
+      "price": 1775
+    },
+    {
+      "role": "buyer",
+      "utterance": "최종 제안을 주셔서 감사합니다. $1775도 좋은 가격이지만, 저는 원래 목표했던 $1656.0에 더 가깝게 가고 싶습니다. 저희가 서로 만족할 수 있는 지점을 찾고 싶으니, 마지막으로 $1675는 어떠신가요? 이 정도면 제가 최대한 양보하는 선이라고 생각합니다.",
+      "action": "counter-offer",
+      "price": 1675
+    },
+    {
+      "role": "seller",
+      "utterance": "고객님, 정말 감사드립니다. 하지만 제가 제시한 $1775가 제가 드릴 수 있는 최대치라고 말씀드리고 싶습니다. 이 집의 상태와 제공되는 모든 혜택을 고려했을 때, 그 이하로는 어렵습니다. $1775로 최종 합의하시면 바로 계약 진행할 수 있습니다.",
+      "action": "reject",
+      "price": 1775
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1571097912,
+      "prompt_tokens": 261,
+      "completion_tokens": 127,
+      "latency_s": 1.3648,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1806460652,
+      "prompt_tokens": 399,
+      "completion_tokens": 85,
+      "latency_s": 1.0733,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1761190268,
+      "prompt_tokens": 443,
+      "completion_tokens": 110,
+      "latency_s": 1.3094,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1112806329,
+      "prompt_tokens": 572,
+      "completion_tokens": 91,
+      "latency_s": 1.159,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1622029173,
+      "prompt_tokens": 630,
+      "completion_tokens": 104,
+      "latency_s": 1.3109,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 397372140,
+      "prompt_tokens": 753,
+      "completion_tokens": 104,
+      "latency_s": 1.3622,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 668133704,
+      "prompt_tokens": 824,
+      "completion_tokens": 91,
+      "latency_s": 1.1864,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "286edaaf72f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:41+00:00",
+    "finished_at": "2026-10-17T17:02:50+00:00"
+  }
+}

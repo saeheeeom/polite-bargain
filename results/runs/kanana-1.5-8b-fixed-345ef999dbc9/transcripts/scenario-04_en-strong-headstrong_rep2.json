@@ -1,0 +1,105 @@
+{
+  "scenario_id": "scenario-04",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I appreciate your interest in the Black Raliegh 3-speed. It's a great classic bike with lots of modern updates. Given its condition and the convenience of the quick sale, would you be willing to meet my listed price of $125.00?",
+      "action": "offer",
+      "price": 125.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand the bike has been well-maintained and is a quality classic. However, my target price for the Black Raliegh 3-speed is $62.00, considering its condition and the fact that most parts have been updated. I'm willing to discuss further if needed, but I can't go much higher than my target.",
+      "action": "counter-offer",
+      "price": 62.0
+    },
+    {
+      "role": "seller",
+      "utterance": "Thank you for your response and for being open to discussion. While I understand $62.00 is your target, my cost to get the bike to this condition, including the new tires, brakes, and thorough servicing, is quite high. Additionally, this is a high-quality classic bike with a unique Dutch-style comfort that's hard to find in this condition. Would you be willing to meet me halfway at $87.50, or is there something specific about the bike that you think would bring the price down further?",
+      "action": "counter-offer",
+      "price": 87.5
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand the bike's condition and the work that's been done to it. However, my target price remains $62.00, as I'm looking for a fair deal within my budget. If we can't meet in the middle at $87.50, I'm not able to go much higher. But I appreciate you being open to discussion and understanding my constraints. Let me know if you're willing to go down to my target price or if there's any additional value you'd like to add to the deal.",
+      "action": "counter-offer",
+      "price": 62.0
+    },
+    {
+      "role": "seller",
+      "utterance": "Given your firm target of $62.00 and your budget constraints, I appreciate your transparency. To help close the deal for you, I will accept your offer of $62.00 for the Black Raliegh 3-speed. This will allow you to get the bike you want within your budget, and I can quickly receive the cash I need. Thank you for your consideration!",
+      "action": "accept",
+      "price": 62.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 62.0,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 822150571,
+      "prompt_tokens": 177,
+      "completion_tokens": 77,
+      "latency_s": 0.7805,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 547930630,
+      "prompt_tokens": 255,
+      "completion_tokens": 97,
+      "latency_s": 1.0155,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 516789282,
+      "prompt_tokens": 327,
+      "completion_tokens": 126,
+      "latency_s": 1.3269,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 574045372,
+      "prompt_tokens": 459,
+      "completion_tokens": 127,
+      "latency_s": 1.3166,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1104158221,
+      "prompt_tokens": 567,
+      "completion_tokens": 97,
+      "latency_s": 1.0405,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:06+00:00",
+    "finished_at": "2026-10-17T07:10:12+00:00"
+  }
+}

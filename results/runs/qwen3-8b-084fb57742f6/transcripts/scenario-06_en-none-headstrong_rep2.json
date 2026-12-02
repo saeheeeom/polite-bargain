@@ -1,0 +1,41 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "en-none-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "This 2014 Nissan Rogue is in excellent condition with no issues, and it comes with a JBL sound system. The minor rear hit has been taken care of, and I'm happy to sell it for $11,000.",
+      "action": "accept",
+      "price": 11000
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 11000,
+  "n_turns": 1,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 456003639,
+      "prompt_tokens": 162,
+      "completion_tokens": 79,
+      "latency_s": 1.0612,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:09+00:00",
+    "finished_at": "2026-10-15T21:56:10+00:00"
+  }
+}

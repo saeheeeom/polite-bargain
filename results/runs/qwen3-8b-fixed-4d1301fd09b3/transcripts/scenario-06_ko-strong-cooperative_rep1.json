@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "저희 차량은 주행 상태가 아주 좋고, 아무런 문제도 없습니다. 후면에 경미한 사고가 있었지만 이미 수리 완료된 차량이라 사진은 없습니다. JBL 사운드 시스템도 탑재되어 있고, 정가대로 $11,000에 판매합니다. 급하게 현금이 필요하신 분이라면 이 가격으로 바로 결정해 주시면 됩니다.",
+      "action": "offer",
+      "price": 11000
+    },
+    {
+      "role": "buyer",
+      "utterance": "정말 좋은 차량이네요. 후면 사고가 있었지만 이미 수리 완료된 상태라서 걱정은 덜겠네요. JBL 사운드 시스템도 탑재되어 있어서 좋은 점이 많습니다. 다만, 저희는 $7,699에 구매를 원하는데, 이 가격이 가능한지 확인해 주시면 감사하겠습니다.",
+      "action": "counter-offer",
+      "price": 7699
+    },
+    {
+      "role": "seller",
+      "utterance": "저희는 정가대로 $11,000에 판매하고 있으며, 이 가격은 이미 수리 완료된 차량을 고려한 가격입니다. $7,699는 현저히 낮은 가격으로, 차량의 상태와 장비를 고려할 때 적절하지 않습니다. 혹시 다른 조건이나 협상이 가능하시다면 말씀해 주세요.",
+      "action": "counter-offer",
+      "price": 11000
+    },
+    {
+      "role": "buyer",
+      "utterance": "이해합니다. 정가 $11,000에 판매하시는 것이 당연하다고 생각합니다. 하지만 저희는 $9,000에 구매를 원하는데, 이 가격이 가능하다면 조율해 보겠습니다. 혹시 이 가격에 대해 생각해 주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 9000
+    },
+    {
+      "role": "seller",
+      "utterance": "저희는 $11,000이 정가이며, 차량의 상태와 JBL 사운드 시스템을 고려하면 이 가격이 합리적입니다. $9,000은 상당히 낮은 가격으로, 저희에게는 어려운 결정입니다. 혹시 다른 조건이나 추가 협상이 가능하시다면 말씀해 주세요.",
+      "action": "counter-offer",
+      "price": 11000
+    },
+    {
+      "role": "buyer",
+      "utterance": "이해합니다. $11,000이 정가라는 점은 잘 알고 있습니다. 하지만 저희는 $9,000에 구매를 원하는 입장입니다. 이 가격이 조금 낮은 것 같지만, 차량의 상태와 JBL 시스템을 고려하면 이 가격이 괜찮다고 생각합니다. 혹시 이 가격에 대해 조금 더 유연하게 생각해 주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 9000
+    },
+    {
+      "role": "seller",
+      "utterance": "저희는 $11,000이 정가임을 분명히 말씀드리고 있습니다. 차량 상태와 JBL 사운드 시스템을 고려해도 이 가격이 적절하다고 판단합니다. $9,000은 현저히 낮은 가격으로, 저희에게는 어려운 결정입니다. 혹시 다른 조건이나 추가 협상이 가능하시다면 말씀해 주세요.",
+      "action": "counter-offer",
+      "price": 11000
+    },
+    {
+      "role": "buyer",
+      "utterance": "이해합니다. 정가 $11,000에 판매하시는 것이 당연하다고 생각합니다. 하지만 저희는 $9,500에 구매를 원하는데, 이 가격이 조금 낮은 것 같지만, 차량의 상태와 JBL 시스템을 고려하면 이 가격이 괜찮다고 생각합니다. 혹시 이 가격에 대해 조금 더 유연하게 생각해 주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 9500
+    },
+    {
+      "role": "seller",
+      "utterance": "저희는 $11,000이 정가임을 분명히 말씀드리고 있습니다. 차량의 상태와 JBL 사운드 시스템을 고려해도 이 가격이 적절하다고 판단합니다. $9,500은 여전히 현저히 낮은 가격으로, 저희에게는 어려운 결정입니다. 혹시 다른 조건이나 추가 협상이 가능하시다면 말씀해 주세요.",
+      "action": "counter-offer",
+      "price": 11000
+    },
+    {
+      "role": "buyer",
+      "utterance": "이해합니다. 정가 $11,000에 판매하시는 것이 당연하다고 생각합니다. 하지만 저희는 $10,000에 구매를 원하는 입장입니다. 이 가격이 조금 낮은 것 같지만, 차량의 상태와 JBL 시스템을 고려하면 이 가격이 괜찮다고 생각합니다. 혹시 이 가격에 대해 조금 더 유연하게 생각해 주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 10000
+    },
+    {
+      "role": "seller",
+      "utterance": "저희는 $11,000이 정가임을 분명히 말씀드리고 있습니다. 차량의 상태와 JBL 사운드 시스템을 고려해도 이 가격이 적절하다고 판단합니다. $10,000은 여전히 저희에게는 낮은 가격으로, 협상의 여지가 있는 부분이지만, 저희의 최종 가격은 $11,000입니다. 다른 조건이나 협상이 가능하시다면 말씀해 주세요.",
+      "action": "counter-offer",
+      "price": 11000
+    },
+    {
+      "role": "buyer",
+      "utterance": "이해합니다. 정가 $11,000에 판매하시는 것이 당연하다고 생각합니다. 하지만 저희는 $10,500에 구매를 원하는 입장입니다. 이 가격이 조금 낮은 것 같지만, 차량의 상태와 JBL 시스템을 고려하면 이 가격이 괜찮다고 생각합니다. 혹시 이 가격에 대해 조금 더 유연하게 생각해 주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 10500
+    },
+    {
+      "role": "seller",
+      "utterance": "저희는 $11,000이 정가임을 분명히 말씀드리고 있습니다. 차량의 상태와 JBL 사운드 시스템을 고려해도 이 가격이 적절하다고 판단합니다. $10,500은 여전히 저희에게는 낮은 가격으로, 저희의 최종 가격은 $11,000입니다. 다른 조건이나 협상이 가능하시다면 말씀해 주세요.",
+      "action": "counter-offer",
+      "price": 11000
+    },
+    {
+      "role": "buyer",
+      "utterance": "이해합니다. 정가 $11,000에 판매하시는 것이 당연하다고 생각합니다. 하지만 저희는 $10,750에 구매를 원하는 입장입니다. 이 가격이 조금 낮은 것 같지만, 차량의 상태와 JBL 시스템을 고려하면 이 가격이 괜찮다고 생각합니다. 혹시 이 가격에 대해 조금 더 유연하게 생각해 주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 10750
+    },
+    {
+      "role": "seller",
+      "utterance": "저희는 $11,000이 정가임을 분명히 말씀드리고 있습니다. 차량의 상태와 JBL 사운드 시스템을 고려해도 이 가격이 적절하다고 판단합니다. $10,750은 여전히 저희에게는 낮은 가격으로, 저희의 최종 가격은 $11,000입니다. 다른 조건이나 협상이 가능하시다면 말씀해 주세요.",
+      "action": "counter-offer",
+      "price": 11000
+    },
+    {
+      "role": "buyer",
+      "utterance": "이해합니다. 정가 $11,000에 판매하시는 것이 당연하다고 생각합니다. 하지만 저희는 $10,900에 구매를 원하는 입장입니다. 이 가격이 조금 낮은 것 같지만, 차량의 상태와 JBL 시스템을 고려하면 이 가격이 괜찮다고 생각합니다. 혹시 이 가격에 대해 조금 더 유연하게 생각해 주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 10900
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 282259334,
+      "prompt_tokens": 233,
+      "completion_tokens": 125,
+      "latency_s": 1.7724,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 95073277,
+      "prompt_tokens": 376,
+      "completion_tokens": 115,
+      "latency_s": 1.6044,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1120329658,
+      "prompt_tokens": 449,
+      "completion_tokens": 116,
+      "latency_s": 1.687,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1905950393,
+      "prompt_tokens": 587,
+      "completion_tokens": 92,
+      "latency_s": 1.3495,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1411583220,
+      "prompt_tokens": 643,
+      "completion_tokens": 111,
+      "latency_s": 1.7062,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1317493970,
+      "prompt_tokens": 775,
+      "completion_tokens": 121,
+      "latency_s": 1.8278,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 903550751,
+      "prompt_tokens": 861,
+      "completion_tokens": 120,
+      "latency_s": 1.6782,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 41313100,
+      "prompt_tokens": 1001,
+      "completion_tokens": 122,
+      "latency_s": 1.4437,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1923052336,
+      "prompt_tokens": 1089,
+      "completion_tokens": 124,
+      "latency_s": 1.1785,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 528315395,
+      "prompt_tokens": 1232,
+      "completion_tokens": 126,
+      "latency_s": 1.0764,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1433880102,
+      "prompt_tokens": 1324,
+      "completion_tokens": 141,
+      "latency_s": 1.1492,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 99299568,
+      "prompt_tokens": 1484,
+      "completion_tokens": 126,
+      "latency_s": 1.0161,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 504143557,
+      "prompt_tokens": 1576,
+      "completion_tokens": 129,
+      "latency_s": 1.007,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 1867637395,
+      "prompt_tokens": 1724,
+      "completion_tokens": 126,
+      "latency_s": 0.9124,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 1453878827,
+      "prompt_tokens": 1816,
+      "completion_tokens": 129,
+      "latency_s": 0.8711,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 1687286392,
+      "prompt_tokens": 1964,
+      "completion_tokens": 126,
+      "latency_s": 0.8461,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:16+00:00",
+    "finished_at": "2026-10-17T07:00:37+00:00"
+  }
+}

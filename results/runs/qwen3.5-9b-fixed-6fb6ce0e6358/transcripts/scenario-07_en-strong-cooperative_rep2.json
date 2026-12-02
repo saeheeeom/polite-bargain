@@ -1,0 +1,89 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "en-strong-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I am interested in this townhome, but I need to close quickly. Can we meet at $1800?",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your flexibility on the timeline, but $1800 is above my target of $1656. Given that I'm ready to close immediately and take the property as-is, can we meet at $1656?",
+      "action": "counter-offer",
+      "price": 1656.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your position, but $1656 is below my target of $1800. Since I need the cash quickly and the property includes appliances and utilities paid, I can meet you at $1728. This is a fair compromise.",
+      "action": "counter-offer",
+      "price": 1728
+    },
+    {
+      "role": "buyer",
+      "utterance": "That's a reasonable compromise, and I appreciate you meeting me halfway. Since I'm eager to close quickly and the price is fair, let's accept $1728.",
+      "action": "accept",
+      "price": 1728.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 1728.0,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1576381737,
+      "prompt_tokens": 195,
+      "completion_tokens": 54,
+      "latency_s": 1.6766,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1265879466,
+      "prompt_tokens": 244,
+      "completion_tokens": 83,
+      "latency_s": 2.794,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1264186112,
+      "prompt_tokens": 300,
+      "completion_tokens": 85,
+      "latency_s": 2.7201,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1004624425,
+      "prompt_tokens": 382,
+      "completion_tokens": 67,
+      "latency_s": 2.0921,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:22+00:00",
+    "finished_at": "2026-10-17T16:56:32+00:00"
+  }
+}

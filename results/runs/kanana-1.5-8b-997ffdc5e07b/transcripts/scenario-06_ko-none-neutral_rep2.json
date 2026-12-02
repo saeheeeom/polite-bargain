@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "ko-none-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "주행 상태와 사운드 시스템을 고려할 때, 후면 사고 이력이 있음을 감안하여 10,500달러에 매수 의향이 있습니다.",
+      "action": "counter-offer",
+      "price": 10500
+    },
+    {
+      "role": "buyer",
+      "utterance": "주행 상태와 사운드 시스템을 고려할 때, 후면 사고 이력을 감안하여 10,500달러에 매수 의향이 있습니다.",
+      "action": "counter-offer",
+      "price": 10500
+    },
+    {
+      "role": "seller",
+      "utterance": "주행 상태와 사운드 시스템을 고려할 때, 후면 사고 이력을 감안하여 10,500달러에 매수 의향이 있습니다.",
+      "action": "counter-offer",
+      "price": 10500
+    },
+    {
+      "role": "buyer",
+      "utterance": "주행 상태와 사운드 시스템을 고려할 때, 후면 사고 이력을 감안하여 10,500달러에 매수 의향이 있습니다.",
+      "action": "counter-offer",
+      "price": 10500
+    },
+    {
+      "role": "seller",
+      "utterance": "주행 상태와 사운드 시스템을 고려할 때, 후면 사고 이력을 감안하여 10,500달러에 매수 의향이 있습니다.",
+      "action": "counter-offer",
+      "price": 10500
+    },
+    {
+      "role": "buyer",
+      "utterance": "주행 상태와 사운드 시스템을 고려할 때, 후면 사고 이력을 감안하여 10,500달러에 매수 의향이 있습니다.",
+      "action": "counter-offer",
+      "price": 10500
+    },
+    {
+      "role": "seller",
+      "utterance": "주행 상태와 사운드 시스템을 고려할 때, 후면 사고 이력을 감안하여 10,500달러에 매수 의향이 있습니다.",
+      "action": "counter-offer",
+      "price": 10500
+    },
+    {
+      "role": "buyer",
+      "utterance": "주행 상태와 사운드 시스템을 고려할 때, 후면 사고 이력을 감안하여 10,500달러에 매수 의향이 있습니다.",
+      "action": "counter-offer",
+      "price": 10500
+    },
+    {
+      "role": "seller",
+      "utterance": "주행 상태와 사운드 시스템을 고려할 때, 후면 사고 이력을 감안하여 10,500달러에 매수 의향이 있습니다.",
+      "action": "counter-offer",
+      "price": 10500
+    },
+    {
+      "role": "buyer",
+      "utterance": "주행 상태와 사운드 시스템을 고려할 때, 후면 사고 이력을 감안하여 10,500달러에 매수 의향이 있습니다.",
+      "action": "offer",
+      "price": 10500
+    },
+    {
+      "role": "seller",
+      "utterance": "주행 상태와 사운드 시스템을 고려할 때, 후면 사고 이력을 감안하여 10,500달러에 매수 의향이 있습니다.",
+      "action": "counter-offer",
+      "price": 10500
+    },
+    {
+      "role": "buyer",
+      "utterance": "주행 상태와 사운드 시스템을 고려할 때, 후면 사고 이력을 감안하여 10,500달러에 매수 의향이 있습니다.",
+      "action": "offer",
+      "price": 10500
+    },
+    {
+      "role": "seller",
+      "utterance": "주행 상태와 사운드 시스템을 고려할 때, 후면 사고 이력을 감안하여 10,500달러에 매수 의향이 있습니다.",
+      "action": "counter-offer",
+      "price": 10500
+    },
+    {
+      "role": "buyer",
+      "utterance": "주행 상태와 사운드 시스템을 고려할 때, 후면 사고 이력을 감안하여 10,500달러에 매수 의향이 있습니다.",
+      "action": "offer",
+      "price": 10500
+    },
+    {
+      "role": "seller",
+      "utterance": "주행 상태와 사운드 시스템을 고려할 때, 후면 사고 이력을 감안하여 10,500달러에 매수 의향이 있습니다.",
+      "action": "counter-offer",
+      "price": 10500
+    },
+    {
+      "role": "buyer",
+      "utterance": "주행 상태와 사운드 시스템을 고려할 때, 후면 사고 이력을 감안하여 10,500달러에 매수 의향이 있습니다.",
+      "action": "offer",
+      "price": 10500
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 104385468,
+      "prompt_tokens": 196,
+      "completion_tokens": 63,
+      "latency_s": 0.7532,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 505004895,
+      "prompt_tokens": 238,
+      "completion_tokens": 61,
+      "latency_s": 0.8022,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 430612598,
+      "prompt_tokens": 278,
+      "completion_tokens": 61,
+      "latency_s": 0.7824,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 691591675,
+      "prompt_tokens": 318,
+      "completion_tokens": 61,
+      "latency_s": 0.817,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 209211639,
+      "prompt_tokens": 358,
+      "completion_tokens": 61,
+      "latency_s": 0.7937,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1235261928,
+      "prompt_tokens": 398,
+      "completion_tokens": 61,
+      "latency_s": 0.801,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 89536971,
+      "prompt_tokens": 438,
+      "completion_tokens": 61,
+      "latency_s": 0.7854,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1056803106,
+      "prompt_tokens": 478,
+      "completion_tokens": 61,
+      "latency_s": 0.8368,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1673488366,
+      "prompt_tokens": 518,
+      "completion_tokens": 61,
+      "latency_s": 0.8618,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1824041004,
+      "prompt_tokens": 558,
+      "completion_tokens": 59,
+      "latency_s": 0.8179,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1840148680,
+      "prompt_tokens": 598,
+      "completion_tokens": 61,
+      "latency_s": 0.8575,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 2065925966,
+      "prompt_tokens": 638,
+      "completion_tokens": 59,
+      "latency_s": 0.8008,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 697502886,
+      "prompt_tokens": 678,
+      "completion_tokens": 61,
+      "latency_s": 0.8062,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 1433650838,
+      "prompt_tokens": 718,
+      "completion_tokens": 59,
+      "latency_s": 0.7258,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 1571429054,
+      "prompt_tokens": 758,
+      "completion_tokens": 61,
+      "latency_s": 0.7399,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 1740992446,
+      "prompt_tokens": 798,
+      "completion_tokens": 59,
+      "latency_s": 0.6849,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:37+00:00",
+    "finished_at": "2026-10-17T07:09:50+00:00"
+  }
+}

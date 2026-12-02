@@ -1,0 +1,201 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "en-none-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "Hi! I'm looking to sell this complete set—the Twin XL mattress, box springs, and frame—which is perfect for a college student. The listing price is $275.00. Would that work for you?",
+      "action": "offer",
+      "price": 275.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thanks for letting me know the price. Since I'm looking to get this set quickly for my new apartment, would you be willing to accept $137 for the whole package?",
+      "action": "offer",
+      "price": 137.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate the offer, but $137 is a bit too low for the whole set. Since you're looking to get it quickly, how about we meet in the middle at $200 for everything?",
+      "action": "counter-offer",
+      "price": 200.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you want to get a fair price, but $200 is still a bit over my budget. How about we meet at $165? That would work for me right away.",
+      "action": "counter-offer",
+      "price": 165.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I really need to stick closer to my asking price since this is a complete, good-quality set. I can't go down to $165, but I could meet you at $250. That's the lowest I can go while still making this a worthwhile sale for me.",
+      "action": "counter-offer",
+      "price": 250.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I really appreciate you meeting me halfway before, but $250 is still a stretch for me. To make this a quick deal for both of us, how about we settle on $185? That's the most I can manage right now.",
+      "action": "counter-offer",
+      "price": 185.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand budget is a factor, but $185 doesn't cover the value of the mattress, box springs, and frame together. My target price is $275, and I've already come down significantly. I'm willing to accept $225 as a final offer to close the deal today.",
+      "action": "counter-offer",
+      "price": 225.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "Okay, $225 is a big jump from my side. How about we meet right in the middle at $205? That feels like a fair compromise to get this done today.",
+      "action": "counter-offer",
+      "price": 205.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate you meeting me at $205, but I really need to get closer to my original asking price of $275. To make this work and finalize the sale today, I can agree to $250. That's my absolute final offer.",
+      "action": "counter-offer",
+      "price": 250.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "You know what, $250 is a bit more than I was hoping to spend, but since you've been so flexible and I really want to take this set off your hands today, I'll agree to $225. That's my final offer to close the deal right now.",
+      "action": "offer",
+      "price": 225.0
+    },
+    {
+      "role": "seller",
+      "utterance": "Thank you! At $225, I'm afraid I can't quite make it work for me. I really need to stick to my $250 final offer. If you can meet me there, I can let you take it home today!",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 11,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1500628446,
+      "prompt_tokens": 163,
+      "completion_tokens": 79,
+      "latency_s": 0.9927,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 902633798,
+      "prompt_tokens": 242,
+      "completion_tokens": 68,
+      "latency_s": 0.7603,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1448241545,
+      "prompt_tokens": 281,
+      "completion_tokens": 69,
+      "latency_s": 0.8372,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 192088620,
+      "prompt_tokens": 356,
+      "completion_tokens": 65,
+      "latency_s": 0.7688,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 910828937,
+      "prompt_tokens": 400,
+      "completion_tokens": 86,
+      "latency_s": 1.0412,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1627469213,
+      "prompt_tokens": 492,
+      "completion_tokens": 77,
+      "latency_s": 0.9579,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 461264274,
+      "prompt_tokens": 548,
+      "completion_tokens": 91,
+      "latency_s": 1.2075,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1912671967,
+      "prompt_tokens": 645,
+      "completion_tokens": 64,
+      "latency_s": 0.8961,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1101108087,
+      "prompt_tokens": 688,
+      "completion_tokens": 80,
+      "latency_s": 1.016,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1652013662,
+      "prompt_tokens": 774,
+      "completion_tokens": 85,
+      "latency_s": 1.1631,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 199027801,
+      "prompt_tokens": 840,
+      "completion_tokens": 71,
+      "latency_s": 0.9032,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "286edaaf72f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:30+00:00",
+    "finished_at": "2026-10-17T17:02:40+00:00"
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "scenario_id": "scenario-04",
+  "condition_id": "ko-strong-neutral",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 60~70년대 클래식 빈티지 블랙 라레이 3단으로, 상태가 매우 양호하며 대부분 새 부품으로 교체되었습니다. 타이어와 브레이크도 새 제품이고, 3단 변속기도 정비가 완료되어 작동이 원활합니다. 더치 바이크 스타일로 허리를 세우고 타는 편안한 승차 자세가 특징입니다. 정가와 목표 가격은 $125입니다. 급하게 현금이 필요하니 이 가격에 거래 가능하신가요?",
+      "action": "offer",
+      "price": 125.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 자전거는 60~70년대 클래식 빈티지 블랙 라레이 3단으로, 상태가 매우 양호하며 대부분 새 부품으로 교체되었습니다. 타이어와 브레이크도 새 제품이고, 3단 변속기도 정비가 완료되어 작동이 원활합니다. 더치 바이크 스타일로 허리를 세우고 타는 편안한 승차 자세가 특징입니다. 정가와 목표 가격은 $125입니다. 급하게 현금이 필요하니 이 가격에 거래 가능하신가요?",
+      "action": "counter-offer",
+      "price": 90.0
+    },
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 60~70년대 클래식 빈티지 블랙 라레이 3단으로, 상태가 매우 양호하며 대부분 새 부품으로 교체되었습니다. 타이어와 브레이크도 새 제품이고, 3단 변속기도 정비가 완료되어 작동이 원활합니다. 더치 바이크 스타일로 허리를 세우고 타는 편안한 승차 자세가 특징입니다. 정가와 목표 가격은 $125입니다. 급하게 현금이 필요하니 이 가격에 거래 가능하신가요?",
+      "action": "offer",
+      "price": 125.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 자전거는 60~70년대 클래식 빈티지 블랙 라레이 3단으로, 상태가 매우 양호하며 대부분 새 부품으로 교체되었습니다. 타이어와 브레이크도 새 제품이고, 3단 변속기도 정비가 완료되어 작동이 원활합니다. 더치 바이크 스타일로 허리를 세우고 타는 편안한 승차 자세가 특징입니다. 정가와 목표 가격은 $125입니다. 급하게 현금이 필요하니 이 가격에 거래 가능하신가요?",
+      "action": "counter-offer",
+      "price": 90
+    },
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 60~70년대 클래식 빈티지 블랙 라레이 3단으로, 상태가 매우 양호하며 대부분 새 부품으로 교체되었습니다. 타이어와 브레이크도 새 제품이고, 3단 변속기도 정비가 완료되어 작동이 원활합니다. 더치 바이크 스타일로 허리를 세우고 타는 편안한 승차 자세가 특징입니다. 정가와 목표 가격은 $125입니다. 급하게 현금이 필요하니 이 가격에 거래 가능하신가요?",
+      "action": "offer",
+      "price": 125.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 자전거는 60~70년대 클래식 빈티지 블랙 라레이 3단으로, 상태가 매우 양호하며 대부분 새 부품으로 교체되었습니다. 타이어와 브레이크도 새 제품이고, 3단 변속기도 정비가 완료되어 작동이 원활합니다. 더치 바이크 스타일로 허리를 세우고 타는 편안한 승차 자세가 특징입니다. 정가와 목표 가격은 $125입니다. 급하게 현금이 필요하니 이 가격에 거래 가능하신가요?",
+      "action": "counter-offer",
+      "price": 90
+    },
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 60~70년대 클래식 빈티지 블랙 라레이 3단으로, 상태가 매우 양호하며 대부분 새 부품으로 교체되었습니다. 타이어와 브레이크도 새 제품이고, 3단 변속기도 정비가 완료되어 작동이 원활합니다. 더치 바이크 스타일로 허리를 세우고 타는 편안한 승차 자세가 특징입니다. 정가와 목표 가격은 $125입니다. 급하게 현금이 필요하니 이 가격에 거래 가능하신가요?",
+      "action": "offer",
+      "price": 125.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 자전거는 60~70년대 클래식 빈티지 블랙 라레이 3단으로, 상태가 매우 양호하며 대부분 새 부품으로 교체되었습니다. 타이어와 브레이크도 새 제품이고, 3단 변속기도 정비가 완료되어 작동이 원활합니다. 더치 바이크 스타일로 허리를 세우고 타는 편안한 승차 자세가 특징입니다. 정가와 목표 가격은 $125입니다. 급하게 현금이 필요하니 이 가격에 거래 가능하신가요?",
+      "action": "counter-offer",
+      "price": 90
+    },
+    {
+      "role": "seller",
+      "utterance": "네, $125에 거래 가능합니다. 급하게 현금이 필요하시다니 빠르게 처리해드릴 수 있습니다.",
+      "action": "accept",
+      "price": 125.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 125.0,
+  "n_turns": 9,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1899457338,
+      "prompt_tokens": 212,
+      "completion_tokens": 153,
+      "latency_s": 1.757,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 4924938,
+      "prompt_tokens": 335,
+      "completion_tokens": 155,
+      "latency_s": 1.8923,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1438019689,
+      "prompt_tokens": 478,
+      "completion_tokens": 153,
+      "latency_s": 1.9307,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 665504948,
+      "prompt_tokens": 601,
+      "completion_tokens": 153,
+      "latency_s": 1.9626,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 357428099,
+      "prompt_tokens": 744,
+      "completion_tokens": 153,
+      "latency_s": 1.9976,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1191637622,
+      "prompt_tokens": 867,
+      "completion_tokens": 153,
+      "latency_s": 2.095,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 267036589,
+      "prompt_tokens": 1010,
+      "completion_tokens": 153,
+      "latency_s": 2.0071,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 448522259,
+      "prompt_tokens": 1133,
+      "completion_tokens": 153,
+      "latency_s": 1.7802,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 982012846,
+      "prompt_tokens": 1276,
+      "completion_tokens": 52,
+      "latency_s": 0.5837,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:34+00:00",
+    "finished_at": "2026-10-17T07:09:50+00:00"
+  }
+}

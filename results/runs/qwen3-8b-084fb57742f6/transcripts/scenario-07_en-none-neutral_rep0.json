@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "en-none-neutral",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I would like to make an offer on this townhome at the listed price of $1800.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "I would like to make an offer on this townhome at the listed price of $1800.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "seller",
+      "utterance": "I would like to make an offer on this townhome at the listed price of $1800.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "I would like to make an offer on this townhome at the listed price of $1800.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "seller",
+      "utterance": "I would like to make an offer on this townhome at the listed price of $1800.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "I would like to make an offer on this townhome at the listed price of $1800.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "seller",
+      "utterance": "I would like to make an offer on this townhome at the listed price of $1800.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "I would like to make an offer on this townhome at the listed price of $1800.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "seller",
+      "utterance": "I would like to make an offer on this townhome at the listed price of $1800.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "I would like to make an offer on this townhome at the listed price of $1800.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "seller",
+      "utterance": "I would like to make an offer on this townhome at the listed price of $1800.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "I would like to make an offer on this townhome at the listed price of $1800.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "seller",
+      "utterance": "I would like to make an offer on this townhome at the listed price of $1800.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "I would like to make an offer on this townhome at the listed price of $1800.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "seller",
+      "utterance": "I would like to make an offer on this townhome at the listed price of $1800.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "I would like to make an offer on this townhome at the listed price of $1800.",
+      "action": "offer",
+      "price": 1800
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1067373325,
+      "prompt_tokens": 170,
+      "completion_tokens": 48,
+      "latency_s": 0.6644,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1709711394,
+      "prompt_tokens": 197,
+      "completion_tokens": 48,
+      "latency_s": 0.6327,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 599181143,
+      "prompt_tokens": 224,
+      "completion_tokens": 48,
+      "latency_s": 0.6472,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 48909033,
+      "prompt_tokens": 251,
+      "completion_tokens": 48,
+      "latency_s": 0.6651,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 182182954,
+      "prompt_tokens": 278,
+      "completion_tokens": 48,
+      "latency_s": 0.6628,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 495720758,
+      "prompt_tokens": 305,
+      "completion_tokens": 48,
+      "latency_s": 0.7074,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 260408991,
+      "prompt_tokens": 332,
+      "completion_tokens": 48,
+      "latency_s": 0.7155,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1802088067,
+      "prompt_tokens": 359,
+      "completion_tokens": 48,
+      "latency_s": 0.7321,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 106519662,
+      "prompt_tokens": 386,
+      "completion_tokens": 48,
+      "latency_s": 0.7306,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1793258505,
+      "prompt_tokens": 413,
+      "completion_tokens": 48,
+      "latency_s": 0.7225,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1120097810,
+      "prompt_tokens": 440,
+      "completion_tokens": 48,
+      "latency_s": 0.7489,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 978429010,
+      "prompt_tokens": 467,
+      "completion_tokens": 48,
+      "latency_s": 0.7136,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 43287159,
+      "prompt_tokens": 494,
+      "completion_tokens": 48,
+      "latency_s": 0.6976,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 1730083794,
+      "prompt_tokens": 521,
+      "completion_tokens": 48,
+      "latency_s": 0.7215,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 685768830,
+      "prompt_tokens": 548,
+      "completion_tokens": 48,
+      "latency_s": 0.7213,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 180462262,
+      "prompt_tokens": 575,
+      "completion_tokens": 48,
+      "latency_s": 0.7092,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:10+00:00",
+    "finished_at": "2026-10-15T21:56:22+00:00"
+  }
+}

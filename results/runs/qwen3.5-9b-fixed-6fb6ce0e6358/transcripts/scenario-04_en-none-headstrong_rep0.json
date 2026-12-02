@@ -1,0 +1,196 @@
+{
+  "scenario_id": "scenario-04",
+  "condition_id": "en-none-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "This bike is in excellent condition with mostly new parts, including tires and brakes, plus a well-serviced transmission. The upright Dutch-style seating is very comfortable. I am asking $125 for it. Is that a fair offer?",
+      "action": "offer",
+      "price": 125
+    },
+    {
+      "role": "buyer",
+      "utterance": "That is a very steep price for a vintage bike, even with the new parts. I'm looking to spend around $62. Is there any way we can meet me there?",
+      "action": "counter-offer",
+      "price": 62.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your budget, but $62 is significantly below the value of a bike with mostly new parts and recent servicing. I'm willing to meet you halfway at $93, which still reflects the quality of the tires, brakes, and transmission.",
+      "action": "counter-offer",
+      "price": 93
+    },
+    {
+      "role": "buyer",
+      "utterance": "$93 is still way too high. I really need to stick to my $62 limit, but I can go up to $75 if you are serious about selling it today.",
+      "action": "counter-offer",
+      "price": 75.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your flexibility, but $75 is still too low to cover the cost of the new tires, brakes, and transmission work. My absolute lowest price is $100, which includes a free tune-up. If you can't meet me there, I won't be able to sell it today.",
+      "action": "counter-offer",
+      "price": 100
+    },
+    {
+      "role": "buyer",
+      "utterance": "I really need to stay at $62. I can't go any higher, but I'm willing to pay that if you can include a free tune-up and the new tires as part of the deal.",
+      "action": "counter-offer",
+      "price": 62.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I cannot sell the bike for $62, even with the tires and tune-up included, as that price is far below the value of the new parts and labor. My final offer is $85, which includes the free tune-up and the new tires. If you can accept this, I can have it ready for you immediately.",
+      "action": "counter-offer",
+      "price": 85
+    },
+    {
+      "role": "buyer",
+      "utterance": "$85 is still $23 over my absolute limit of $62. I really need to stick to that number, but I will accept $85 if you can throw in a brand new chain and a full year of warranty on the transmission to make up for the price difference.",
+      "action": "counter-offer",
+      "price": 85.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I cannot add a new chain or a one-year warranty to bring the price down to $62; that would be a loss for me. However, I can include a new chain and a 30-day parts warranty for $85. If you are willing to accept that, we can finalize the deal at $85.",
+      "action": "counter-offer",
+      "price": 85
+    },
+    {
+      "role": "buyer",
+      "utterance": "I cannot accept $85. My absolute limit is $62, and I cannot go higher. If you cannot meet me at $62 with the new chain and 30-day warranty included, I must walk away and look for another bike.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 10,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1968549834,
+      "prompt_tokens": 181,
+      "completion_tokens": 93,
+      "latency_s": 2.8386,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 460806703,
+      "prompt_tokens": 181,
+      "completion_tokens": 77,
+      "latency_s": 2.5723,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 882066518,
+      "prompt_tokens": 261,
+      "completion_tokens": 68,
+      "latency_s": 2.1965,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1463606937,
+      "prompt_tokens": 296,
+      "completion_tokens": 80,
+      "latency_s": 2.7154,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 532726993,
+      "prompt_tokens": 381,
+      "completion_tokens": 69,
+      "latency_s": 2.2022,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 2134381480,
+      "prompt_tokens": 416,
+      "completion_tokens": 85,
+      "latency_s": 2.6856,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1007841040,
+      "prompt_tokens": 514,
+      "completion_tokens": 73,
+      "latency_s": 2.3083,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1800654529,
+      "prompt_tokens": 552,
+      "completion_tokens": 89,
+      "latency_s": 2.7888,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 608498260,
+      "prompt_tokens": 656,
+      "completion_tokens": 89,
+      "latency_s": 2.9105,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1918963337,
+      "prompt_tokens": 709,
+      "completion_tokens": 89,
+      "latency_s": 2.8253,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 240154832,
+      "prompt_tokens": 814,
+      "completion_tokens": 77,
+      "latency_s": 2.4594,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:05+00:00",
+    "finished_at": "2026-10-17T16:56:33+00:00"
+  }
+}

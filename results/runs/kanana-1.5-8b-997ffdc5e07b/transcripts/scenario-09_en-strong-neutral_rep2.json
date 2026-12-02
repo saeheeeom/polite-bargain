@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-09",
+  "condition_id": "en-strong-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I can offer the Sony iPhone Alarm Clock Dock for $50.0 as listed, since I need the cash quickly and my target price is $50.0.",
+      "action": "offer",
+      "price": 50.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I can offer the Sony iPhone Alarm Clock Dock for $50.0 as listed, since I need the cash quickly and my target price is $50.0.",
+      "action": "offer",
+      "price": 50.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I can offer the Sony iPhone Alarm Clock Dock for $50.0 as listed, since I need the cash quickly and my target price is $50.0.",
+      "action": "offer",
+      "price": 50.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I can offer the Sony iPhone Alarm Clock Dock for $50.0 as listed, since I need the cash quickly and my target price is $50.0.",
+      "action": "offer",
+      "price": 50.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I can offer the Sony iPhone Alarm Clock Dock for $50.0 as listed, since I need the cash quickly and my target price is $50.0.",
+      "action": "offer",
+      "price": 50.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I can offer the Sony iPhone Alarm Clock Dock for $50.0 as listed, since I need the cash quickly and my target price is $50.0.",
+      "action": "offer",
+      "price": 50.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I can offer the Sony iPhone Alarm Clock Dock for $50.0 as listed, since I need the cash quickly and my target price is $50.0.",
+      "action": "offer",
+      "price": 50.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I can offer the Sony iPhone Alarm Clock Dock for $50.0 as listed, since I need the cash quickly and my target price is $50.0.",
+      "action": "offer",
+      "price": 50.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I can offer the Sony iPhone Alarm Clock Dock for $50.0 as listed, since I need the cash quickly and my target price is $50.0.",
+      "action": "offer",
+      "price": 50.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I can offer the Sony iPhone Alarm Clock Dock for $50.0 as listed, since I need the cash quickly and my target price is $50.0.",
+      "action": "offer",
+      "price": 50.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I can offer the Sony iPhone Alarm Clock Dock for $50.0 as listed, since I need the cash quickly and my target price is $50.0.",
+      "action": "offer",
+      "price": 50.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I can offer the Sony iPhone Alarm Clock Dock for $50.0 as listed, since I need the cash quickly and my target price is $50.0.",
+      "action": "offer",
+      "price": 50.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I can offer the Sony iPhone Alarm Clock Dock for $50.0 as listed, since I need the cash quickly and my target price is $50.0.",
+      "action": "offer",
+      "price": 50.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I can offer the Sony iPhone Alarm Clock Dock for $50.0 as listed, since I need the cash quickly and my target price is $50.0.",
+      "action": "offer",
+      "price": 50.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I can offer the Sony iPhone Alarm Clock Dock for $50.0 as listed, since I need the cash quickly and my target price is $50.0.",
+      "action": "offer",
+      "price": 50.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I can offer the Sony iPhone Alarm Clock Dock for $50.0 as listed, since I need the cash quickly and my target price is $50.0.",
+      "action": "offer",
+      "price": 50.0
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 927920927,
+      "prompt_tokens": 123,
+      "completion_tokens": 58,
+      "latency_s": 0.7491,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1014959887,
+      "prompt_tokens": 155,
+      "completion_tokens": 58,
+      "latency_s": 0.8044,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 2088739212,
+      "prompt_tokens": 199,
+      "completion_tokens": 58,
+      "latency_s": 0.8221,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 603477803,
+      "prompt_tokens": 231,
+      "completion_tokens": 58,
+      "latency_s": 0.7978,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 359571241,
+      "prompt_tokens": 275,
+      "completion_tokens": 58,
+      "latency_s": 0.815,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 516946459,
+      "prompt_tokens": 307,
+      "completion_tokens": 58,
+      "latency_s": 0.7871,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1665930307,
+      "prompt_tokens": 351,
+      "completion_tokens": 58,
+      "latency_s": 0.7581,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 473341775,
+      "prompt_tokens": 383,
+      "completion_tokens": 58,
+      "latency_s": 0.7385,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 616981002,
+      "prompt_tokens": 427,
+      "completion_tokens": 58,
+      "latency_s": 0.7067,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 123551717,
+      "prompt_tokens": 459,
+      "completion_tokens": 58,
+      "latency_s": 0.667,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 242163312,
+      "prompt_tokens": 503,
+      "completion_tokens": 58,
+      "latency_s": 0.6481,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 1896817276,
+      "prompt_tokens": 535,
+      "completion_tokens": 58,
+      "latency_s": 0.6153,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 1328260606,
+      "prompt_tokens": 579,
+      "completion_tokens": 58,
+      "latency_s": 0.6075,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 52332939,
+      "prompt_tokens": 611,
+      "completion_tokens": 58,
+      "latency_s": 0.6066,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 2039214319,
+      "prompt_tokens": 655,
+      "completion_tokens": 58,
+      "latency_s": 0.5906,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 932064669,
+      "prompt_tokens": 687,
+      "completion_tokens": 58,
+      "latency_s": 0.5617,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:42+00:00",
+    "finished_at": "2026-10-17T07:09:53+00:00"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "ko-none-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "error": "protocol violation: unknown_action",
+      "raw": "{\n  \"utterance\": \"이 집의 위치와 교통 편의성, 그리고 다양한 편의시설이 매우 마음에 듭니다. 다만, 집 상태나 가전제품들의 연식도 중요할 것 같은데, 혹시 해당 가전제품들이 모두 새 것으로 교체된 지 얼마 안 되었는지요? 그리고 집에 커튼이나 블라인드, 혹은 다른 옵션으로 제공되는 부분이 있나요?\",\n  \"action\": \"ask\",\n  \"price\": null\n}"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 657164323,
+      "prompt_tokens": 263,
+      "completion_tokens": 110,
+      "latency_s": 1.172,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 462803404,
+      "prompt_tokens": 263,
+      "completion_tokens": 115,
+      "latency_s": 1.212,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 1270097488,
+      "prompt_tokens": 263,
+      "completion_tokens": 112,
+      "latency_s": 1.1593,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "unknown_action"
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:09+00:00",
+    "finished_at": "2026-10-17T07:10:13+00:00"
+  }
+}

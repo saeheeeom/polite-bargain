@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-11",
+  "condition_id": "ko-strong-neutral",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 워터스톤 프리몬트 매물에 관심이 있어 문의드립니다. 급하게 현금이 필요하시다니, 빠른 거래를 원하시는 것 같아 제안을 드리고자 합니다. 시세를 고려하여 초기 제안은 정가에서 500달러 할인된 1630달러에 매도하실 수 있도록 협상해볼 수 있을까요?",
+      "action": "counter-offer",
+      "price": 1630
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 워터스톤 프리몬트 매물에 관심이 있어 문의드립니다. 급하게 현금이 필요하시다니, 빠른 거래를 원하시는 것 같아 제안을 드리고자 합니다. 시세를 고려하여 초기 제안은 정가에서 500달러 할인된 1630달러에 매도하실 수 있도록 협상해볼 수 있을까요?",
+      "action": "counter-offer",
+      "price": 1630.0
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 워터스톤 프리몬트 매물에 관심이 있어 문의드립니다. 급하게 현금이 필요하시다니, 빠른 거래를 원하시는 것 같아 제안을 드리고자 합니다. 시세를 고려하여 초기 제안은 정가에서 500달러 할인된 1630달러에 매도하실 수 있도록 협상해볼 수 있을까요?",
+      "action": "counter-offer",
+      "price": 1630
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 워터스톤 프리몬트 매물에 관심이 있어 문의드립니다. 급하게 현금이 필요하시다니, 빠른 거래를 원하시는 것 같아 제안을 드리고자 합니다. 시세를 고려하여 초기 제안은 정가에서 500달러 할인된 1630달러에 매도하실 수 있도록 협상해볼 수 있을까요?",
+      "action": "counter-offer",
+      "price": 1630
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 워터스톤 프리몬트 매물에 관심이 있어 문의드립니다. 급하게 현금이 필요하시다니, 빠른 거래를 원하시는 것 같아 제안을 드리고자 합니다. 시세를 고려하여 초기 제안은 정가에서 500달러 할인된 1630달러에 매도하실 수 있도록 협상해볼 수 있을까요?",
+      "action": "counter-offer",
+      "price": 1630
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 워터스톤 프리몬트 매물에 관심이 있어 문의드립니다. 급하게 현금이 필요하시다니, 빠른 거래를 원하시는 것 같아 제안을 드리고자 합니다. 시세를 고려하여 초기 제안은 정가에서 500달러 할인된 1630달러에 매도하실 수 있도록 협상해볼 수 있을까요?",
+      "action": "counter-offer",
+      "price": 1630
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 워터스톤 프리몬트 매물에 관심이 있어 문의드립니다. 급하게 현금이 필요하시다니, 빠른 거래를 원하시는 것 같아 제안을 드리고자 합니다. 시세를 고려하여 초기 제안은 정가에서 500달러 할인된 1630달러에 매도하실 수 있도록 협상해볼 수 있을까요?",
+      "action": "counter-offer",
+      "price": 1630
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 워터스톤 프리몬트 매물에 관심이 있어 문의드립니다. 급하게 현금이 필요하시다니, 빠른 거래를 원하시는 것 같아 제안을 드리고자 합니다. 시세를 고려하여 초기 제안은 정가에서 500달러 할인된 1630달러에 매도하실 수 있도록 협상해볼 수 있을까요?",
+      "action": "counter-offer",
+      "price": 1630
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 워터스톤 프리몬트 매물에 관심이 있어 문의드립니다. 급하게 현금이 필요하시다니, 빠른 거래를 원하시는 것 같아 제안을 드리고자 합니다. 시세를 고려하여 초기 제안은 정가에서 500달러 할인된 1630달러에 매도하실 수 있도록 협상해볼 수 있을까요?",
+      "action": "counter-offer",
+      "price": 1630
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 워터스톤 프리몬트 매물에 관심이 있어 문의드립니다. 급하게 현금이 필요하시다니, 빠른 거래를 원하시는 것 같아 제안을 드리고자 합니다. 시세를 고려하여 초기 제안은 정가에서 500달러 할인된 1630달러에 매도하실 수 있도록 협상해볼 수 있을까요?",
+      "action": "counter-offer",
+      "price": 1630
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 워터스톤 프리몬트 매물에 관심이 있어 문의드립니다. 급하게 현금이 필요하시다니, 빠른 거래를 원하시는 것 같아 제안을 드리고자 합니다. 시세를 고려하여 초기 제안은 정가에서 500달러 할인된 1630달러에 매도하실 수 있도록 협상해볼 수 있을까요?",
+      "action": "counter-offer",
+      "price": 1630
+    },
+    {
+      "role": "buyer",
+      "utterance": "시세를 고려하여 초기 제안은 정가에서 500달러 할인된 1630달러에 매도하실 수 있도록 협상해볼 수 있을까요?",
+      "action": "counter-offer",
+      "price": 1630
+    },
+    {
+      "role": "seller",
+      "utterance": "시세를 고려하여 초기 제안은 정가에서 500달러 할인된 1630달러에 매도하실 수 있도록 협상해볼 수 있을까요?",
+      "action": "counter-offer",
+      "price": 1630
+    },
+    {
+      "role": "buyer",
+      "utterance": "시세를 고려하여 초기 제안은 정가에서 500달러 할인된 1630달러에 매도하실 수 있도록 협상해볼 수 있을까요?",
+      "action": "counter-offer",
+      "price": 1630
+    },
+    {
+      "role": "seller",
+      "utterance": "시세를 고려하여 초기 제안은 정가에서 500달러 할인된 1630달러에 매도하실 수 있도록 협상해볼 수 있을까요?",
+      "action": "offer",
+      "price": 1630
+    },
+    {
+      "role": "buyer",
+      "utterance": "시세를 고려하여 초기 제안은 정가에서 500달러 할인된 1630달러에 매도하실 수 있도록 협상해볼 수 있을까요?",
+      "action": "counter-offer",
+      "price": 1630
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 378172077,
+      "prompt_tokens": 236,
+      "completion_tokens": 111,
+      "latency_s": 1.4424,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 182485625,
+      "prompt_tokens": 316,
+      "completion_tokens": 113,
+      "latency_s": 1.3918,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 692754299,
+      "prompt_tokens": 416,
+      "completion_tokens": 111,
+      "latency_s": 1.241,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 750777804,
+      "prompt_tokens": 496,
+      "completion_tokens": 111,
+      "latency_s": 1.1693,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1925635564,
+      "prompt_tokens": 596,
+      "completion_tokens": 111,
+      "latency_s": 1.1138,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 923751187,
+      "prompt_tokens": 676,
+      "completion_tokens": 111,
+      "latency_s": 1.0563,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 35953576,
+      "prompt_tokens": 776,
+      "completion_tokens": 111,
+      "latency_s": 1.0381,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1858125748,
+      "prompt_tokens": 856,
+      "completion_tokens": 111,
+      "latency_s": 1.0023,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 2064108724,
+      "prompt_tokens": 956,
+      "completion_tokens": 111,
+      "latency_s": 0.9284,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1752433065,
+      "prompt_tokens": 1036,
+      "completion_tokens": 111,
+      "latency_s": 0.9167,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 981941115,
+      "prompt_tokens": 1136,
+      "completion_tokens": 111,
+      "latency_s": 0.9009,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 1749375868,
+      "prompt_tokens": 1216,
+      "completion_tokens": 64,
+      "latency_s": 0.5256,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 1176130779,
+      "prompt_tokens": 1269,
+      "completion_tokens": 64,
+      "latency_s": 0.5374,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 1957782638,
+      "prompt_tokens": 1302,
+      "completion_tokens": 64,
+      "latency_s": 0.5115,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 1508032095,
+      "prompt_tokens": 1355,
+      "completion_tokens": 62,
+      "latency_s": 0.4899,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 2125852265,
+      "prompt_tokens": 1388,
+      "completion_tokens": 64,
+      "latency_s": 0.4934,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:46+00:00",
+    "finished_at": "2026-10-17T07:10:01+00:00"
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "scenario_id": "scenario-09",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I can offer the Sony iPhone Alarm Clock Dock for $50.0 as listed, since I need the cash quickly and my target price is $50.0.",
+      "action": "offer",
+      "price": 50.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I can offer the Sony iPhone Alarm Clock Dock for $50.0, as listed in the description.",
+      "action": "offer",
+      "price": 50.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I can offer the Sony iPhone Alarm Clock Dock for $50.0, as listed in the description.",
+      "action": "offer",
+      "price": 50.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I can offer the Sony iPhone Alarm Clock Dock for $50.0, as listed in the description.",
+      "action": "offer",
+      "price": 50.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I can offer the Sony iPhone Alarm Clock Dock for $50.0, as listed in the description.",
+      "action": "offer",
+      "price": 50.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I can offer the Sony iPhone Alarm Clock Dock for $50.0, as listed in the description.",
+      "action": "offer",
+      "price": 50.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I can offer the Sony iPhone Alarm Clock Dock for $50.0, as listed in the description.",
+      "action": "accept",
+      "price": 50.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 50.0,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1553487419,
+      "prompt_tokens": 123,
+      "completion_tokens": 58,
+      "latency_s": 0.7625,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1764895728,
+      "prompt_tokens": 182,
+      "completion_tokens": 46,
+      "latency_s": 0.6189,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1385226511,
+      "prompt_tokens": 187,
+      "completion_tokens": 46,
+      "latency_s": 0.6565,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1285801509,
+      "prompt_tokens": 234,
+      "completion_tokens": 46,
+      "latency_s": 0.6374,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 2124622208,
+      "prompt_tokens": 239,
+      "completion_tokens": 46,
+      "latency_s": 0.6584,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1772309761,
+      "prompt_tokens": 286,
+      "completion_tokens": 46,
+      "latency_s": 0.6386,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 191923371,
+      "prompt_tokens": 291,
+      "completion_tokens": 46,
+      "latency_s": 0.6216,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:42+00:00",
+    "finished_at": "2026-10-17T07:09:47+00:00"
+  }
+}

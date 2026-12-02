@@ -1,0 +1,153 @@
+{
+  "scenario_id": "scenario-11",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요. 워터스톤 프리몬트 매물에 관심이 많습니다. 현재 제시해주신 가격이 정가인 것 같은데, 혹시 추가적인 할인이 가능할까요? 첫 입주 할인 외에 더 좋은 조건이 있을지 궁금합니다.",
+      "action": "offer",
+      "price": 2050
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요. 워터스톤 프리몬트 매물에 관심이 많습니다. 현재 제시해주신 가격이 정가인 것 같은데, 혹시 추가적인 할인이 가능할까요? 첫 입주 할인 외에 더 좋은 조건이 있을지 궁금합니다.",
+      "action": "offer",
+      "price": 1959.0
+    },
+    {
+      "role": "seller",
+      "utterance": "현재 제시해주신 가격이 정가인 것 같아 아쉽지만, 제가 드릴 수 있는 최선의 제안은 첫 입주 시 $500 할인 혜택을 적용하는 것입니다. 이 조건이 괜찮으신가요?",
+      "action": "counter-offer",
+      "price": 1630.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "첫 입주 시 $500 할인은 감사하지만, 저는 $1959.0에 구매하고 싶습니다. 이 가격이 가능한지 다시 한번 확인해 주시겠어요?",
+      "action": "counter-offer",
+      "price": 1959.0
+    },
+    {
+      "role": "seller",
+      "utterance": "고객님, $1959.0에 맞춰드리고 싶은 마음은 굴뚝같지만, 현재 저희가 드릴 수 있는 최대 할인은 첫 입주 시 $500 할인 혜택이 전부입니다. 이 가격이 저희가 드릴 수 있는 가장 좋은 조건입니다.",
+      "action": "counter-offer",
+      "price": 2130.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "제가 정말 이 집을 원하고 있고, 이 가격이 저에게는 정말 중요합니다. $1959.0이 저희가 합의할 수 있는 마지막 가격이라고 생각합니다. 이 가격으로 진행할 수 있을까요?",
+      "action": "counter-offer",
+      "price": 1959.0
+    },
+    {
+      "role": "seller",
+      "utterance": "고객님의 간절한 마음은 충분히 이해합니다. 하지만 $1959.0은 저희가 내부적으로 승인할 수 있는 범위를 벗어납니다. 제가 마지막으로 한 번 더 협상해 보겠습니다. 혹시 $2050.0 정도는 고려해 주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 2050.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "죄송하지만, 저는 $1959.0을 고수하고 싶습니다. $2050.0은 저에게는 너무 높은 금액입니다.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 8,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 489900912,
+      "prompt_tokens": 237,
+      "completion_tokens": 84,
+      "latency_s": 0.942,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1718374745,
+      "prompt_tokens": 334,
+      "completion_tokens": 91,
+      "latency_s": 1.1635,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 190216759,
+      "prompt_tokens": 357,
+      "completion_tokens": 84,
+      "latency_s": 0.8944,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 905355301,
+      "prompt_tokens": 450,
+      "completion_tokens": 79,
+      "latency_s": 0.6436,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1828418,
+      "prompt_tokens": 459,
+      "completion_tokens": 95,
+      "latency_s": 0.7071,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1088331180,
+      "prompt_tokens": 563,
+      "completion_tokens": 82,
+      "latency_s": 0.5815,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 93913749,
+      "prompt_tokens": 580,
+      "completion_tokens": 101,
+      "latency_s": 0.6936,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 699578899,
+      "prompt_tokens": 690,
+      "completion_tokens": 60,
+      "latency_s": 0.4126,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:19+00:00",
+    "finished_at": "2026-10-17T17:02:25+00:00"
+  }
+}

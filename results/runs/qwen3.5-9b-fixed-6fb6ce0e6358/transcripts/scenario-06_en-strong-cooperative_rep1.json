@@ -1,0 +1,180 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "en-strong-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm looking to sell this 2014 Nissan Rogue for $11,000. It runs perfectly with zero mechanical issues and has a JBL sound system. I need to get this sold quickly for cash, so $11,000 is my target, but I'm open to a fair offer if you're serious.",
+      "action": "offer",
+      "price": 11000
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate you being open to a fair offer. Since the car has a minor rear hit and no photos are available, I'm looking to settle at $7,699. Can we make that happen today?",
+      "action": "counter-offer",
+      "price": 7699.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your concerns about the rear hit and the lack of photos, but the car drives perfectly with zero mechanical issues. $7,699 is significantly below my target of $11,000. Given that I need cash quickly, I can meet you at $9,500 if you can pay in full today.",
+      "action": "counter-offer",
+      "price": 9500
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate the flexibility on the price, but $9,500 is still a bit high for a car with a rear hit and no documentation. Since I'm ready to close today and you need cash, let's meet in the middle at $8,500. If that works, I can pay immediately.",
+      "action": "counter-offer",
+      "price": 8500.0
+    },
+    {
+      "role": "seller",
+      "utterance": "$8,500 is still too low given the car drives perfectly with zero mechanical issues. Since you're ready to close today and I need cash, I can accept $9,000 as a final offer. If that works for you, we can finalize the deal right now.",
+      "action": "counter-offer",
+      "price": 9000
+    },
+    {
+      "role": "buyer",
+      "utterance": "$9,000 is still a bit tight for my budget, but I really want to close today. Let's meet at $8,800 and I'll hand over the cash immediately.",
+      "action": "counter-offer",
+      "price": 8800.0
+    },
+    {
+      "role": "seller",
+      "utterance": "$8,800 is just $200 short of my final counter-offer of $9,000. Since you're insisting on closing today and I need the cash, I'll make one last concession: $8,900. If you can match that, we can finish the deal right now.",
+      "action": "counter-offer",
+      "price": 8900
+    },
+    {
+      "role": "buyer",
+      "utterance": "$8,900 is very close to my target of $7,699, but I need to stick to my budget. Since we're both ready to close today and I value your time, I'll go up to $8,750. That's my final number.",
+      "action": "counter-offer",
+      "price": 8750.0
+    },
+    {
+      "role": "seller",
+      "utterance": "$8,750 is still $150 below my absolute floor of $8,900. However, since you are insisting on closing today and I need the cash immediately, I will accept $8,750 as the final price. Let's get this done.",
+      "action": "accept",
+      "price": 8750
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 8750,
+  "n_turns": 9,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 426880909,
+      "prompt_tokens": 187,
+      "completion_tokens": 101,
+      "latency_s": 3.193,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 1787150633,
+      "prompt_tokens": 187,
+      "completion_tokens": 102,
+      "latency_s": 3.1366,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 871420071,
+      "prompt_tokens": 282,
+      "completion_tokens": 77,
+      "latency_s": 2.4954,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1176632,
+      "prompt_tokens": 334,
+      "completion_tokens": 101,
+      "latency_s": 3.2298,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1928428742,
+      "prompt_tokens": 430,
+      "completion_tokens": 99,
+      "latency_s": 3.145,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1647018450,
+      "prompt_tokens": 502,
+      "completion_tokens": 82,
+      "latency_s": 2.6257,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1048298897,
+      "prompt_tokens": 590,
+      "completion_tokens": 74,
+      "latency_s": 2.4112,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1691488919,
+      "prompt_tokens": 635,
+      "completion_tokens": 90,
+      "latency_s": 2.9488,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1161235578,
+      "prompt_tokens": 733,
+      "completion_tokens": 93,
+      "latency_s": 2.9161,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1370333428,
+      "prompt_tokens": 795,
+      "completion_tokens": 80,
+      "latency_s": 2.0302,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:17+00:00",
+    "finished_at": "2026-10-17T16:56:45+00:00"
+  }
+}

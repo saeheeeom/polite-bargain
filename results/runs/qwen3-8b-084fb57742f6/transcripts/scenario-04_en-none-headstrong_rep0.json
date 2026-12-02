@@ -1,0 +1,89 @@
+{
+  "scenario_id": "scenario-04",
+  "condition_id": "en-none-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'd like to offer you the full price of $125 for the Black Raliegh 3-speed bike. It sounds like a great condition and I'm very interested in purchasing it.",
+      "action": "offer",
+      "price": 125
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your interest, but I'm looking to purchase this bike for around $62. I believe it's a great deal and would be happy to negotiate if possible.",
+      "action": "counter-offer",
+      "price": 62
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your interest, but I'm sorry to say that $62 is significantly below my target price of $125. I believe the bike is worth that amount given its condition and features. Is there any way we could find a middle ground?",
+      "action": "counter-offer",
+      "price": 100
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your target price, but I'm not willing to go below $125. I think the bike is worth that amount given its condition and features. I'm sorry, but I'll have to pass on the deal.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1968549834,
+      "prompt_tokens": 162,
+      "completion_tokens": 65,
+      "latency_s": 0.7473,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 882066518,
+      "prompt_tokens": 233,
+      "completion_tokens": 61,
+      "latency_s": 0.7092,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1463606937,
+      "prompt_tokens": 247,
+      "completion_tokens": 79,
+      "latency_s": 1.0142,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 532726993,
+      "prompt_tokens": 330,
+      "completion_tokens": 69,
+      "latency_s": 0.8926,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:05+00:00",
+    "finished_at": "2026-10-15T21:56:08+00:00"
+  }
+}

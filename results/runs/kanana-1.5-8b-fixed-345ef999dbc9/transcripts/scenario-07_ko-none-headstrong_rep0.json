@@ -1,0 +1,63 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "error": "protocol violation: opening_not_offer",
+      "raw": "{\n  \"utterance\": \"이 집의 위치와 교통 편의성, 그리고 다양한 편의시설이 매우 마음에 듭니다. 다만, 집 상태나 추가로 제공될 수 있는 서비스(예: 관리비 지원, 가전제품의 연한 등)에 대해 조금 더 자세히 알 수 있을까요? 이러한 정보를 바탕으로 합리적인 가격을 제안드릴 수 있을 것 같습니다.\",\n  \"action\": \"counter-offer\",\n  \"price\": null\n}"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1349679996,
+      "prompt_tokens": 263,
+      "completion_tokens": 146,
+      "latency_s": 1.5184,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "offer_without_price"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 105692293,
+      "prompt_tokens": 263,
+      "completion_tokens": 113,
+      "latency_s": 1.196,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 972205022,
+      "prompt_tokens": 263,
+      "completion_tokens": 108,
+      "latency_s": 1.135,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:09+00:00",
+    "finished_at": "2026-10-17T07:10:13+00:00"
+  }
+}

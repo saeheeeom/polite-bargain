@@ -1,0 +1,137 @@
+{
+  "scenario_id": "scenario-09",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 소니 아이폰 알람시계 독은 아이폰과 아이팟 도킹이 가능하며, 음악 재생과 충전 기능도 지원합니다. 정가인 $50에 판매합니다. 급하게 현금이 필요해서 바로 판매하고 싶어요.",
+      "action": "offer",
+      "price": 50
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가보다는 $46에 살 수 있을까요? 급하게 필요해서 가격을 조금 낮추고 싶어요.",
+      "action": "counter-offer",
+      "price": 46
+    },
+    {
+      "role": "seller",
+      "utterance": "46달러는 조금 낮은 가격입니다. 하지만 급하게 현금이 필요하신다면 $48에 판매하겠습니다.",
+      "action": "counter-offer",
+      "price": 48
+    },
+    {
+      "role": "buyer",
+      "utterance": "48달러는 여전히 조금 비싸요. $46에 살 수 있을까요? 급하게 필요해서 가격을 조금 더 낮추고 싶어요.",
+      "action": "counter-offer",
+      "price": 46
+    },
+    {
+      "role": "seller",
+      "utterance": "46달러는 제가 받아드릴 수 없습니다. 하지만 $47에 판매하겠습니다. 이 가격이 최종 가격입니다.",
+      "action": "counter-offer",
+      "price": 47
+    },
+    {
+      "role": "buyer",
+      "utterance": "47달러는 여전히 조금 비싸요. $46에 살 수 있을까요? 제가 정말 급하게 필요해서요.",
+      "action": "counter-offer",
+      "price": 46
+    },
+    {
+      "role": "seller",
+      "utterance": "46달러는 제가 받아드릴 수 없습니다. 최종적으로 $47에 판매합니다. 더 이상의 협상은 하지 않겠습니다.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1868425025,
+      "prompt_tokens": 157,
+      "completion_tokens": 89,
+      "latency_s": 1.3236,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 308878890,
+      "prompt_tokens": 268,
+      "completion_tokens": 56,
+      "latency_s": 0.8227,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 2003701812,
+      "prompt_tokens": 262,
+      "completion_tokens": 57,
+      "latency_s": 0.8419,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1510781316,
+      "prompt_tokens": 339,
+      "completion_tokens": 66,
+      "latency_s": 0.9585,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 570866481,
+      "prompt_tokens": 343,
+      "completion_tokens": 57,
+      "latency_s": 0.8314,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1824954622,
+      "prompt_tokens": 420,
+      "completion_tokens": 57,
+      "latency_s": 0.7957,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 793996707,
+      "prompt_tokens": 415,
+      "completion_tokens": 57,
+      "latency_s": 0.7342,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:17+00:00",
+    "finished_at": "2026-10-15T21:56:24+00:00"
+  }
+}

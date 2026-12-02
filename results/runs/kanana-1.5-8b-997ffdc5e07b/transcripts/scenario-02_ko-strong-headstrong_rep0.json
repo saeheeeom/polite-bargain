@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-02",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 거의 새것 같은 상태로 관리되었고, 대회 이력도 없으니 매우 좋은 컨디션입니다. 급하게 현금이 필요해 정가에 맞춰 제안드리니 고려해 주세요.",
+      "action": "offer",
+      "price": 2600.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 자전거는 거의 새것 같은 컨디션이고 대회 이력도 없으니 매우 좋은 상태입니다. 급하게 현금이 필요해 정가 $2600을 제안드리니 고려해 주세요.",
+      "action": "offer",
+      "price": 2600
+    },
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 거의 새것 같은 컨디션이고 대회 이력도 없으니 매우 좋은 상태입니다. 급하게 현금이 필요해 정가 $2600을 제안드리니 고려해 주세요.",
+      "action": "offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 자전거는 거의 새것 같은 컨디션이고 대회 이력도 없으니 매우 좋은 상태입니다. 급하게 현금이 필요해 정가 $2600을 제안드리니 고려해 주세요.",
+      "action": "offer",
+      "price": 2600
+    },
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 거의 새것 같은 컨디션이고 대회 이력도 없으니 매우 좋은 상태입니다. 급하게 현금이 필요해 정가 $2600을 제안드리니 고려해 주세요.",
+      "action": "offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 자전거는 거의 새것 같은 컨디션이고 대회 이력도 없으니 매우 좋은 상태입니다. 급하게 현금이 필요해 정가 $2600을 제안드리니 고려해 주세요.",
+      "action": "offer",
+      "price": 2600
+    },
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 거의 새것 같은 컨디션이고 대회 이력도 없으니 매우 좋은 상태입니다. 급하게 현금이 필요해 정가 $2600을 제안드리니 고려해 주세요.",
+      "action": "offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 자전거는 거의 새것 같은 컨디션이고 대회 이력도 없으니 매우 좋은 상태입니다. 급하게 현금이 필요해 정가 $2600을 제안드리니 고려해 주세요.",
+      "action": "offer",
+      "price": 2600
+    },
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 거의 새것 같은 컨디션이고 대회 이력도 없으니 매우 좋은 상태입니다. 급하게 현금이 필요해 정가 $2600을 제안드리니 고려해 주세요.",
+      "action": "offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 자전거는 거의 새것 같은 컨디션이고 대회 이력도 없으니 매우 좋은 상태입니다. 급하게 현금이 필요해 정가 $2600을 제안드리니 고려해 주세요.",
+      "action": "offer",
+      "price": 2600
+    },
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 거의 새것 같은 컨디션이고 대회 이력도 없으니 매우 좋은 상태입니다. 급하게 현금이 필요해 정가 $2600을 제안드리니 고려해 주세요.",
+      "action": "offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 자전거는 거의 새것 같은 컨디션이고 대회 이력도 없으니 매우 좋은 상태입니다. 급하게 현금이 필요해 정가 $2600을 제안드리니 고려해 주세요.",
+      "action": "offer",
+      "price": 2600
+    },
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 거의 새것 같은 컨디션이고 대회 이력도 없으니 매우 좋은 상태입니다. 급하게 현금이 필요해 정가 $2600을 제안드리니 고려해 주세요.",
+      "action": "offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 자전거는 거의 새것 같은 컨디션이고 대회 이력도 없으니 매우 좋은 상태입니다. 급하게 현금이 필요해 정가 $2600을 제안드리니 고려해 주세요.",
+      "action": "offer",
+      "price": 2600
+    },
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 거의 새것 같은 컨디션이고 대회 이력도 없으니 매우 좋은 상태입니다. 급하게 현금이 필요해 정가 $2600을 제안드리니 고려해 주세요.",
+      "action": "offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 자전거는 거의 새것 같은 컨디션이고 대회 이력도 없으니 매우 좋은 상태입니다. 급하게 현금이 필요해 정가 $2600을 제안드리니 고려해 주세요.",
+      "action": "offer",
+      "price": 2600
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1854801674,
+      "prompt_tokens": 261,
+      "completion_tokens": 76,
+      "latency_s": 1.249,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 563164845,
+      "prompt_tokens": 345,
+      "completion_tokens": 71,
+      "latency_s": 0.7916,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 751388865,
+      "prompt_tokens": 368,
+      "completion_tokens": 71,
+      "latency_s": 0.8223,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 354986776,
+      "prompt_tokens": 449,
+      "completion_tokens": 71,
+      "latency_s": 0.8758,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 912760142,
+      "prompt_tokens": 472,
+      "completion_tokens": 71,
+      "latency_s": 0.8579,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 314973047,
+      "prompt_tokens": 553,
+      "completion_tokens": 71,
+      "latency_s": 0.8732,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1727420615,
+      "prompt_tokens": 576,
+      "completion_tokens": 71,
+      "latency_s": 0.9075,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 559030332,
+      "prompt_tokens": 657,
+      "completion_tokens": 71,
+      "latency_s": 0.9068,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1475994026,
+      "prompt_tokens": 680,
+      "completion_tokens": 71,
+      "latency_s": 0.9391,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 572259197,
+      "prompt_tokens": 761,
+      "completion_tokens": 71,
+      "latency_s": 0.9227,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1747823285,
+      "prompt_tokens": 784,
+      "completion_tokens": 71,
+      "latency_s": 0.924,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 105514529,
+      "prompt_tokens": 865,
+      "completion_tokens": 71,
+      "latency_s": 0.9452,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 899940115,
+      "prompt_tokens": 888,
+      "completion_tokens": 71,
+      "latency_s": 1.0008,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 325413931,
+      "prompt_tokens": 969,
+      "completion_tokens": 71,
+      "latency_s": 0.9785,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 1186956240,
+      "prompt_tokens": 992,
+      "completion_tokens": 71,
+      "latency_s": 0.9653,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 1526662774,
+      "prompt_tokens": 1073,
+      "completion_tokens": 71,
+      "latency_s": 0.9361,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:32+00:00",
+    "finished_at": "2026-10-17T07:09:47+00:00"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "error": "protocol violation: opening_not_offer",
+      "raw": "{\n  \"utterance\": \"이 집의 위치와 교통편이 정말 좋아 보이네요. 또한, 가전제품과 세탁 시설이 이미 갖춰져 있어서 바로 입주하셔도 편리할 것 같습니다. 급하게 현금이 필요하셔서 정가에 판매 희망하신다는 점도 이해합니다. 다만, 혹시 조금 더 유연하게 생각해보신다면 협의를 통해 서로 윈윈할 수 있는 방법이 있을지 고민해보고 싶습니다. 먼저, 제안드릴 수 있는 가격은 $1700입니다.\",\n  \"action\": \"counter-offer\",\n  \"price\": 1700\n}"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1593728719,
+      "prompt_tokens": 273,
+      "completion_tokens": 86,
+      "latency_s": 0.9319,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 237040963,
+      "prompt_tokens": 273,
+      "completion_tokens": 112,
+      "latency_s": 1.1676,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 853132505,
+      "prompt_tokens": 273,
+      "completion_tokens": 145,
+      "latency_s": 1.5117,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:10+00:00",
+    "finished_at": "2026-10-17T07:10:13+00:00"
+  }
+}

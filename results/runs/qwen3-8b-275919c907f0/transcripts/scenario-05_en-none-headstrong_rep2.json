@@ -1,0 +1,153 @@
+{
+  "scenario_id": "scenario-05",
+  "condition_id": "en-none-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the DJ Gear listing. Can you confirm the details and let me know if you're open to negotiating the price?",
+      "action": "offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "Yes, I'm interested in the DJ Gear. The listing price is $250, but I'm open to negotiating. My target price is $190. Let me know if you're willing to consider a lower price.",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the DJ Gear. The listing price is $250, but I'm open to negotiating. My target price is $190. Let me know if you're willing to consider a lower price.",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your target price is $190. I'm willing to consider a lower price, but I need to ensure it's fair for both parties. Let me know your best offer.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your target price is $190. I'm willing to consider a lower price, but I need to ensure it's fair for both parties. Let me know your best offer.",
+      "action": "counter-offer",
+      "price": 220
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm willing to consider a lower price, but my target is $190. I'm not willing to go below that. Let me know if you can meet that price.",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm willing to consider a lower price, but my target is $190. I'm not willing to go below that. Let me know if you can meet that price.",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm not willing to go below $190. If you can meet that price, we can proceed. Otherwise, I'll have to pass.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 8,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 2063336234,
+      "prompt_tokens": 146,
+      "completion_tokens": 52,
+      "latency_s": 0.6764,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 951448828,
+      "prompt_tokens": 205,
+      "completion_tokens": 75,
+      "latency_s": 0.977,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 151858570,
+      "prompt_tokens": 231,
+      "completion_tokens": 73,
+      "latency_s": 0.9993,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1267186998,
+      "prompt_tokens": 309,
+      "completion_tokens": 66,
+      "latency_s": 0.8597,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 835776533,
+      "prompt_tokens": 326,
+      "completion_tokens": 66,
+      "latency_s": 1.0005,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 161099729,
+      "prompt_tokens": 397,
+      "completion_tokens": 64,
+      "latency_s": 1.0417,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 631622710,
+      "prompt_tokens": 412,
+      "completion_tokens": 64,
+      "latency_s": 0.8319,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 352036445,
+      "prompt_tokens": 481,
+      "completion_tokens": 53,
+      "latency_s": 0.7836,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "275919c907f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T06:59:36+00:00",
+    "finished_at": "2026-10-17T06:59:43+00:00"
+  }
+}

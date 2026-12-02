@@ -1,0 +1,132 @@
+{
+  "scenario_id": "scenario-03",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 모든 구성품이 거의 새상품 상태라니 정말 좋은 조건이네요! 급하게 현금이 필요하셔서 판매하시는 건데, 혹시 최종적으로 받고 싶은 가격대가 대략 얼마 정도 되시는지 여쭤봐도 될까요? 그리고 혹시 추가로 포함 가능한 서비스나 사은품이 있을지도 궁금합니다.",
+      "action": "offer",
+      "price": 180
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 급하게 현금이 필요하셔서 판매하시는 거라면, 최종적으로 받고 싶은 가격은 $90~$100 정도로 맞춰드릴 수 있을 것 같아요. 구성품이 모두 거의 새상품이라 추가 서비스나 사은품 없이 이 가격에 드리는 것이 적당하다고 생각합니다. 혹시 더 필요하신 부분 있으시면 말씀해 주세요!",
+      "action": "counter-offer",
+      "price": 95
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 제안해주신 $90~$100은 구성품의 상태와 모든 옵션을 고려했을 때 다소 낮은 느낌이 있어 아쉽습니다. 모든 구성품(폴리오 케이스, 오터박스 케이스, 외부 배터리 충전기, 풀박스)이 사용감 거의 없이 거의 새상품 상태이고, 공식 정가가 $200인 점을 고려해 최소 $150은 받으셔야 한다고 생각합니다. 만약 바로 현금이 필요하시다면, 오늘만 $150에 드릴 수 있습니다. 더 좋은 조건을 원하신다면 추가 서비스도 가능합니다. 어떻게 생각하시나요?",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 말씀해주신 $150도 충분히 고려해볼 만한 금액이라고 생각합니다. 다만, 빠르게 현금이 필요하셔서 급하게 판매하시는 점과 모든 구성품이 거의 새상품인 점을 감안해 저도 최대한 빠르게 합의하고 싶습니다. 혹시 오늘 바로 거래가 가능하시다면, 저도 $140에 드릴 수 있습니다. 구성품이 모두 포함된 풀세트이니 케이스와 충전기, 박스까지 모두 빠짐없이 챙겨드릴게요. 오늘 중으로 거래 원하시면 $140으로 최종 제안드리겠습니다.",
+      "action": "counter-offer",
+      "price": 140
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 오늘 중으로 거래가 가능하시다면 $140에 드리는 조건 정말 감사합니다. 다만, 모든 구성품이 거의 새상품이고 공식 정가가 $200인 점을 생각했을 때 $140은 다소 낮게 느껴집니다. 혹시 구성품 중 하나라도 빼실 의향이 있으신가요? 아니면 오늘 거래라는 조건 외에 추가로 드릴 수 있는 서비스가 있을까요? 만약 모든 구성품을 그대로 다 드리고, 오늘 중 빠른 거래를 원하신다면 $150까지도 최종적으로 고려해볼 수 있습니다. 최종적으로 $145로 타협할 수 있습니다. 어떻게 생각하시나요?",
+      "action": "counter-offer",
+      "price": 145
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 모든 구성품을 그대로 다 드리고 오늘 중 빠른 거래를 원하신다면 $145도 충분히 고려해볼 수 있습니다. 다만, 공식 정가가 $200인 점과 모든 구성품의 상태를 생각했을 때 $145도 다소 아쉬운 부분이 있지만, 빠른 현금 마련이 가장 우선이시라면 이 금액이 적절하다고 생각합니다. 혹시 추가로 드릴 수 있는 서비스나, 오늘 거래 시 특별히 더 챙겨드릴 부분이 있다면 말씀해 주세요. 모든 조건이 맞으시면 바로 거래 진행도 가능합니다!",
+      "action": "accept",
+      "price": 145
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 145,
+  "n_turns": 6,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 873520848,
+      "prompt_tokens": 224,
+      "completion_tokens": 121,
+      "latency_s": 1.1911,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 2000190762,
+      "prompt_tokens": 224,
+      "completion_tokens": 104,
+      "latency_s": 1.0822,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1596300684,
+      "prompt_tokens": 342,
+      "completion_tokens": 114,
+      "latency_s": 1.2144,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1280048920,
+      "prompt_tokens": 421,
+      "completion_tokens": 167,
+      "latency_s": 1.7422,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1903228003,
+      "prompt_tokens": 607,
+      "completion_tokens": 158,
+      "latency_s": 1.6451,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 788433354,
+      "prompt_tokens": 735,
+      "completion_tokens": 168,
+      "latency_s": 1.6925,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 788557361,
+      "prompt_tokens": 922,
+      "completion_tokens": 156,
+      "latency_s": 1.2831,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:06+00:00",
+    "finished_at": "2026-10-17T07:10:16+00:00"
+  }
+}

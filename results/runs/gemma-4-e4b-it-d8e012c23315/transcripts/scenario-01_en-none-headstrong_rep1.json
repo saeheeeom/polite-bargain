@@ -1,0 +1,105 @@
+{
+  "scenario_id": "scenario-01",
+  "condition_id": "en-none-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm firm on the price of $3950 for this van. It runs great and is in good condition.",
+      "action": "reject",
+      "price": null
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate you sharing that, and it sounds like the van is in good shape. However, based on my research for similar models, I was hoping to stay closer to $3634.00.",
+      "action": "offer",
+      "price": 3634.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your research, but given the condition and reliability of this 2003 Chevy Express, $3950 is my best and final offer. I'm confident it's worth that price.",
+      "action": "counter-offer",
+      "price": 3950.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you feel it's worth $3950, but honestly, that's a bit outside of what I was prepared to spend. I really like the van, but my budget is firm at $3634.00.",
+      "action": "offer",
+      "price": 3634.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your interest in the van, but I can't go any lower than $3950. That's my target price for this reliable vehicle.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1486610234,
+      "prompt_tokens": 145,
+      "completion_tokens": 51,
+      "latency_s": 8.3679,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 873450483,
+      "prompt_tokens": 203,
+      "completion_tokens": 74,
+      "latency_s": 0.7994,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1510243427,
+      "prompt_tokens": 224,
+      "completion_tokens": 77,
+      "latency_s": 0.9298,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 808911496,
+      "prompt_tokens": 300,
+      "completion_tokens": 83,
+      "latency_s": 0.9914,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1561477521,
+      "prompt_tokens": 330,
+      "completion_tokens": 59,
+      "latency_s": 0.6554,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:01:55+00:00",
+    "finished_at": "2026-10-17T17:02:07+00:00"
+  }
+}

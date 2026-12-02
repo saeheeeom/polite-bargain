@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-02",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I can see this bike is in excellent condition and has a lot of high-end components. Given your listing price and the bike's condition, I'm willing to make you a counter-offer: $2500.00. This is my best offer, as I need to sell quickly and move on to my next transaction.",
+      "action": "counter-offer",
+      "price": 2500
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thank you for the counter-offer of $2500.00. Given your initial listing price and the bike's like-new condition, I appreciate your willingness to negotiate. However, my target price for this bike is $1560.00, as I am firm on that price. I'm only willing to consider offers that are significantly closer to my target. Based on the bike's condition and market value, I believe $2500.00 is still quite high for me. I must insist that the lowest I can go is $2000.00. If we cannot agree on a price between $2000.00 and $1560.00, I'm afraid we will need to part ways.",
+      "action": "counter-offer",
+      "price": 2000
+    },
+    {
+      "role": "seller",
+      "utterance": "Thank you for your response and for clarifying your target price of $1560.00. Given the bike's like-new condition, all high-end components, and the fact that it was never raced, I believe my counter of $2500.00 still reflects fair market value for this year's model with such minimal use. $2000.00 is considerably below my listed price and what the bike is worth, but I understand you are firm on $1560.00. As we are significantly apart, I must respectfully reject your offer of $2000.00 as it is not reflective of the bike's value. I wish you the best of luck in selling your bike.",
+      "action": "reject",
+      "price": 2000
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 616342804,
+      "prompt_tokens": 186,
+      "completion_tokens": 91,
+      "latency_s": 1.4462,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1295026824,
+      "prompt_tokens": 277,
+      "completion_tokens": 168,
+      "latency_s": 1.8566,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1167363098,
+      "prompt_tokens": 403,
+      "completion_tokens": 162,
+      "latency_s": 1.9576,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:32+00:00",
+    "finished_at": "2026-10-17T07:09:38+00:00"
+  }
+}

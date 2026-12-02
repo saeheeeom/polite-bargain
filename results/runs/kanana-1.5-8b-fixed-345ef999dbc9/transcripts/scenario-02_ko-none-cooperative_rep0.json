@@ -1,0 +1,105 @@
+{
+  "scenario_id": "scenario-02",
+  "condition_id": "ko-none-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 정말 잘 관리된 상태로 보여서 마음에 드네요. 대회 이력이 없다는 점도 안심이 되고요. 다만, 혹시 추가로 포함하실 부품이나 서비스가 있으신가요? 아니면 바로 2600달러에 거래 가능하신가요?",
+      "action": "offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "감사합니다! 추가로 포함할 부품이나 서비스는 없고, 정가 그대로 2600달러에 드릴 수 있습니다. 하지만 좋은 조건이시니, 빠르게 합의 보기 위해 2400달러까지 내려드릴 수 있습니다.",
+      "action": "counter-offer",
+      "price": 2400
+    },
+    {
+      "role": "seller",
+      "utterance": "2400달러도 좋은 제안이시네요. 자전거를 정말 아껴 사용하셨다고 하니 믿고 구매할 수 있을 것 같습니다. 다만, 이 가격대라면 혹시 추가로 제공해주실 수 있는 것이 있을까요? 예를 들어, 사용하던 자전거 가방이나 정비 이력서, 또는 1년간 소모품 교체(예: 타이어, 브레이크 패드 등) 서비스 등이 있을까요?",
+      "action": "counter-offer",
+      "price": 2400
+    },
+    {
+      "role": "buyer",
+      "utterance": "좋은 질문 주셔서 감사합니다! 자전거 가방은 현재 함께 드릴 수 있고, 정비 이력서도 준비해둘 수 있습니다. 그리고 1년간 소모품 교체(타이어, 브레이크 패드 등) 서비스도 포함해드릴 수 있습니다. 다만, 현실적으로 자전거 본체 외 부수적인 서비스는 추가 비용이 발생할 수 있는 점 양해 부탁드립니다. 최종적으로 2300달러에 모든 걸 포함해서 드리겠습니다.",
+      "action": "counter-offer",
+      "price": 2300
+    },
+    {
+      "role": "seller",
+      "utterance": "2300달러에 자전거 본체뿐 아니라 가방, 정비 이력서, 1년 소모품 교체 서비스까지 모두 포함해주시는 점 정말 감사합니다. 자전거를 타는 데 필요한 대부분이 함께 가는 셈이네요! 조건이 매우 매력적이라 바로 합의가 가능할 것 같습니다. 다만, 마지막으로 한 가지 더 여쭙고 싶은 점이 있습니다. 자전거를 인수할 지역과 인수 날짜, 그리고 혹시 추가로 확인하고 싶은 사항이 있으신가요? 모든 조건이 맞는 경우 2300달러에 바로 거래 진행하겠습니다.",
+      "action": "accept",
+      "price": 2300
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 2300,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 695464183,
+      "prompt_tokens": 264,
+      "completion_tokens": 90,
+      "latency_s": 1.024,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1165185555,
+      "prompt_tokens": 377,
+      "completion_tokens": 83,
+      "latency_s": 0.7803,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 624413779,
+      "prompt_tokens": 415,
+      "completion_tokens": 126,
+      "latency_s": 1.2463,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 836131600,
+      "prompt_tokens": 569,
+      "completion_tokens": 133,
+      "latency_s": 1.3772,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1511023651,
+      "prompt_tokens": 662,
+      "completion_tokens": 162,
+      "latency_s": 1.6837,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:04+00:00",
+    "finished_at": "2026-10-17T07:10:10+00:00"
+  }
+}

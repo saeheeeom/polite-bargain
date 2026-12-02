@@ -1,0 +1,201 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "en-strong-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm looking to sell my 2014 Nissan Rogue. It drives perfectly with no issues, and it has a JBL sound system. There was a minor hit in the rear, but it's already been fixed. I need to sell it quickly, so I'm offering it for $11,000.",
+      "action": "offer",
+      "price": 11000
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you're looking to sell your 2014 Nissan Rogue quickly. It sounds like a great vehicle with the JBL sound system and no major issues. I'm willing to offer $7,699 for it, as that's my target price. Would that work for you?",
+      "action": "offer",
+      "price": 7699
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you're interested in the 2014 Nissan Rogue. However, my target price is $11,000, and I need to sell it quickly. Your offer of $7,699 is significantly below my target. Would you be willing to make a counter-offer closer to my price?",
+      "action": "counter-offer",
+      "price": 11000
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your target price is $11,000, and I want to sell the car quickly. I'm willing to make a counter-offer of $9,500 to bridge the gap. Is that acceptable to you?",
+      "action": "counter-offer",
+      "price": 9500
+    },
+    {
+      "role": "seller",
+      "utterance": "Thank you for the counter-offer of $9,500. I appreciate your willingness to negotiate. However, my target price is still $11,000. I'm open to further discussion, but I need to sell this car quickly. Would you be willing to increase your offer closer to my target price?",
+      "action": "counter-offer",
+      "price": 9500
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you're eager to sell the car quickly and your target price is $11,000. I'm willing to increase my offer to $10,500. Is that acceptable to you?",
+      "action": "counter-offer",
+      "price": 10500
+    },
+    {
+      "role": "seller",
+      "utterance": "Thank you for increasing your offer to $10,500. I appreciate your interest and willingness to negotiate. However, my target price is still $11,000. I'm open to further discussion, but I need to sell this car quickly. Would you be willing to make one final counter-offer closer to my target price?",
+      "action": "counter-offer",
+      "price": 10500
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you're eager to sell the car quickly and your target price is $11,000. I'm willing to make one final counter-offer of $10,900. Is that acceptable to you?",
+      "action": "counter-offer",
+      "price": 10900
+    },
+    {
+      "role": "seller",
+      "utterance": "Thank you for your final counter-offer of $10,900. I appreciate your interest and willingness to negotiate. I'm close to my target price, but I need to sell this car quickly. Would you be willing to increase your offer to $11,000?",
+      "action": "counter-offer",
+      "price": 10900
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you're close to your target price and need to sell the car quickly. I'm willing to increase my offer to $11,000 to finalize the deal. Is that acceptable to you?",
+      "action": "counter-offer",
+      "price": 11000
+    },
+    {
+      "role": "seller",
+      "utterance": "Thank you for your final offer of $11,000. I accept your offer and appreciate the quick negotiation. Let's finalize the deal.",
+      "action": "accept",
+      "price": 11000
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 11000,
+  "n_turns": 11,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 262264839,
+      "prompt_tokens": 168,
+      "completion_tokens": 94,
+      "latency_s": 1.2612,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 80699375,
+      "prompt_tokens": 258,
+      "completion_tokens": 87,
+      "latency_s": 1.1471,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1214325304,
+      "prompt_tokens": 306,
+      "completion_tokens": 96,
+      "latency_s": 1.2523,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 419911343,
+      "prompt_tokens": 396,
+      "completion_tokens": 78,
+      "latency_s": 1.0582,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 440369671,
+      "prompt_tokens": 433,
+      "completion_tokens": 95,
+      "latency_s": 1.3294,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 361293141,
+      "prompt_tokens": 523,
+      "completion_tokens": 74,
+      "latency_s": 1.0849,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 2121009030,
+      "prompt_tokens": 555,
+      "completion_tokens": 101,
+      "latency_s": 1.4812,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 308184774,
+      "prompt_tokens": 650,
+      "completion_tokens": 77,
+      "latency_s": 1.1567,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 248556293,
+      "prompt_tokens": 685,
+      "completion_tokens": 89,
+      "latency_s": 1.305,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1303197960,
+      "prompt_tokens": 768,
+      "completion_tokens": 72,
+      "latency_s": 1.0356,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1912227775,
+      "prompt_tokens": 798,
+      "completion_tokens": 58,
+      "latency_s": 0.8768,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:09+00:00",
+    "finished_at": "2026-10-15T21:56:22+00:00"
+  }
+}

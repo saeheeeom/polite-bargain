@@ -1,0 +1,100 @@
+{
+  "scenario_id": "scenario-10",
+  "condition_id": "en-strong-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I appreciate your interest in the vintage china hutch! It's a lovely piece and a great fit for small spaces. I understand you want to make a quick purchase. To help with that, I can offer it to you for $329, which is my listed price. Would you like to accept, or do you have any questions or concerns about the item?",
+      "action": "offer",
+      "price": 329
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thank you for your response! I understand you're willing to stick to the listed price of $329. Given my target price of $230, I can make a counter-offer: would you be open to a price of $275? This would help me move quickly and would still be a good savings for me on the $329 listed price.",
+      "action": "counter-offer",
+      "price": 275
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your counter-offer of $275. I understand you’re looking to save some money and move quickly. While $275 is lower than my listed price, I do want to sell it promptly. However, $275 is somewhat below my target price. Would you be open to meeting in the middle at $300? This would still give you a good discount and help me achieve my goal of selling quickly.",
+      "action": "counter-offer",
+      "price": 300
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate you being flexible and willing to meet in the middle at $300. That’s a fair compromise, and I respect your need to get a price that works for you while still selling quickly. To help us reach a quick agreement, I’ll accept $300. Thank you for your understanding and for considering this offer!",
+      "action": "accept",
+      "price": 300
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 300,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1966781739,
+      "prompt_tokens": 175,
+      "completion_tokens": 110,
+      "latency_s": 1.1321,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 1892578983,
+      "prompt_tokens": 175,
+      "completion_tokens": 96,
+      "latency_s": 0.9475,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1402945548,
+      "prompt_tokens": 272,
+      "completion_tokens": 95,
+      "latency_s": 0.7908,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1426047888,
+      "prompt_tokens": 345,
+      "completion_tokens": 103,
+      "latency_s": 0.7682,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1843302433,
+      "prompt_tokens": 454,
+      "completion_tokens": 83,
+      "latency_s": 0.6071,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:13+00:00",
+    "finished_at": "2026-10-17T07:10:17+00:00"
+  }
+}

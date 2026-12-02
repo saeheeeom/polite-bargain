@@ -1,0 +1,137 @@
+{
+  "scenario_id": "scenario-04",
+  "condition_id": "en-strong-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm interested in purchasing the Black Raliegh 3-speed bike. It looks great, and the condition seems excellent. I'm willing to pay the listed price of $125.",
+      "action": "offer",
+      "price": 125
+    },
+    {
+      "role": "buyer",
+      "utterance": "I really like the bike and think it's a great find. However, I'm looking to negotiate a lower price. How about we settle on $62?",
+      "action": "counter-offer",
+      "price": 62
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you're looking for a lower price, but $62 is significantly below my target. I'm willing to consider a counter-offer if you're open to something closer to my target price.",
+      "action": "counter-offer",
+      "price": 100
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your understanding. Let me see... How about we try $90? It's still below the listed price, but closer to your target.",
+      "action": "counter-offer",
+      "price": 90
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your willingness to negotiate. $90 is a reasonable offer, and I'm open to considering it. Let me check with the seller.",
+      "action": "counter-offer",
+      "price": 90
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm glad to hear that. I'll wait for your response and be ready to proceed with the deal if we can agree on $90.",
+      "action": "counter-offer",
+      "price": 90
+    },
+    {
+      "role": "seller",
+      "utterance": "I've checked with the seller, and we're happy to accept your offer of $90. Let's proceed with the deal.",
+      "action": "accept",
+      "price": 90
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 90,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 79493023,
+      "prompt_tokens": 168,
+      "completion_tokens": 64,
+      "latency_s": 0.7544,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 505804236,
+      "prompt_tokens": 230,
+      "completion_tokens": 59,
+      "latency_s": 0.6803,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 787301566,
+      "prompt_tokens": 250,
+      "completion_tokens": 68,
+      "latency_s": 0.8715,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 2034479218,
+      "prompt_tokens": 314,
+      "completion_tokens": 57,
+      "latency_s": 0.7634,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1725495279,
+      "prompt_tokens": 332,
+      "completion_tokens": 56,
+      "latency_s": 0.7096,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1345710003,
+      "prompt_tokens": 385,
+      "completion_tokens": 56,
+      "latency_s": 0.7635,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 771347083,
+      "prompt_tokens": 402,
+      "completion_tokens": 51,
+      "latency_s": 0.6741,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:05+00:00",
+    "finished_at": "2026-10-15T21:56:10+00:00"
+  }
+}

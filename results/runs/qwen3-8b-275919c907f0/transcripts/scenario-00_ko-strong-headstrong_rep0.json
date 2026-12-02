@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 매트리스, 박스스프링, 프레임 세트는 트윈 XL 사이즈라 룸메이트와 함께 쓰기에도 충분한 공간이 있어요. 자취 시작하는 대학생에게 딱 좋은 제품입니다. 정가로 $275에 판매합니다.",
+      "action": "offer",
+      "price": 275
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 제품은 트윈 XL 사이즈라 룸메이트와 함께 쓰기에도 충분한 공간이 있어요. 자취 시작하는 대학생에게 딱 좋은 제품입니다. 하지만 제가 제안하는 가격은 $137입니다. 이 가격으로 살 수 있겠습니까?",
+      "action": "offer",
+      "price": 137
+    },
+    {
+      "role": "seller",
+      "utterance": "제가 제안한 $137은 너무 낮은 가격입니다. 정가 $275에 판매하고 있으며, 급하게 현금이 필요해서 이 가격으로는 어렵습니다.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 2020653358,
+      "prompt_tokens": 196,
+      "completion_tokens": 98,
+      "latency_s": 1.5806,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1820718660,
+      "prompt_tokens": 307,
+      "completion_tokens": 94,
+      "latency_s": 1.0785,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 673756500,
+      "prompt_tokens": 348,
+      "completion_tokens": 68,
+      "latency_s": 0.8732,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "275919c907f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T06:59:33+00:00",
+    "finished_at": "2026-10-17T06:59:36+00:00"
+  }
+}

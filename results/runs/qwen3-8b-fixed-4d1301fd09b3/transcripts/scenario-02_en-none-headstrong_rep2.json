@@ -1,0 +1,148 @@
+{
+  "scenario_id": "scenario-02",
+  "condition_id": "en-none-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'd like to offer you $2600 for the bike as it's in excellent condition and matches my target price.",
+      "action": "offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your point, but I'm looking to negotiate a lower price. My target is $1560, and I'm willing to consider a counter-offer if you're open to it.",
+      "action": "counter-offer",
+      "price": 1560
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you're looking for a lower price, but $1560 is significantly below my target of $2600. The bike is in excellent condition and has all the original components. If you're open to it, I'm willing to consider a counter-offer around $2000.",
+      "action": "counter-offer",
+      "price": 2000
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your willingness to consider a counter-offer. However, $2000 is still above my target of $1560. I'm hoping we can find a middle ground. Perhaps $1800?",
+      "action": "counter-offer",
+      "price": 1800
+    },
+    {
+      "role": "seller",
+      "utterance": "I see where you're coming from, but $1800 is still quite a bit above my target. The bike is in excellent condition, and I'm not willing to go much lower than $1600. If you're open to it, I can consider $1650 as a final offer.",
+      "action": "counter-offer",
+      "price": 1650
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your position, but $1650 is still above my target of $1560. I'm willing to make one more concession and offer $1600 as my final counter. If you're not willing to accept that, I'll have to pass.",
+      "action": "counter-offer",
+      "price": 1600
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your final counter of $1600, but I'm not willing to go below my target of $1560. The bike is in excellent condition and has all the original components. I'm sorry, but I'll have to pass on this deal.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1482124700,
+      "prompt_tokens": 200,
+      "completion_tokens": 53,
+      "latency_s": 0.7097,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 414144751,
+      "prompt_tokens": 200,
+      "completion_tokens": 52,
+      "latency_s": 0.5642,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1229068627,
+      "prompt_tokens": 258,
+      "completion_tokens": 69,
+      "latency_s": 0.7745,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 144199515,
+      "prompt_tokens": 297,
+      "completion_tokens": 87,
+      "latency_s": 1.0963,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 534022349,
+      "prompt_tokens": 395,
+      "completion_tokens": 70,
+      "latency_s": 0.9359,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 456661227,
+      "prompt_tokens": 440,
+      "completion_tokens": 89,
+      "latency_s": 1.2479,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1462340130,
+      "prompt_tokens": 540,
+      "completion_tokens": 81,
+      "latency_s": 1.1396,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 835579190,
+      "prompt_tokens": 596,
+      "completion_tokens": 73,
+      "latency_s": 1.032,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:10+00:00",
+    "finished_at": "2026-10-17T07:00:18+00:00"
+  }
+}

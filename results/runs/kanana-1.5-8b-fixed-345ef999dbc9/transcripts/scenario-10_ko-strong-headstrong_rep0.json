@@ -1,0 +1,63 @@
+{
+  "scenario_id": "scenario-10",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "error": "protocol violation: opening_not_offer",
+      "raw": "{\n  \"utterance\": \"The vintage griddle looks lovely, but I'm under a bit of a time crunch and have a few other items to sell. Would you be willing to take the griddle home today and give me, say, $220 for it? I'd be happy to throw in a free recipe book with it.\",\n  \"action\": \"counter-offer\",\n  \"price\": 220\n}"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1790847120,
+      "prompt_tokens": 243,
+      "completion_tokens": 98,
+      "latency_s": 1.0158,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "offer_without_price"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 573186352,
+      "prompt_tokens": 243,
+      "completion_tokens": 70,
+      "latency_s": 0.6911,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 1460735422,
+      "prompt_tokens": 243,
+      "completion_tokens": 87,
+      "latency_s": 0.7307,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:13+00:00",
+    "finished_at": "2026-10-17T07:10:15+00:00"
+  }
+}

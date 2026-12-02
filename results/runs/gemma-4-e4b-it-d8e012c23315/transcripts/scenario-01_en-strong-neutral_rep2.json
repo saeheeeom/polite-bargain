@@ -1,0 +1,137 @@
+{
+  "scenario_id": "scenario-01",
+  "condition_id": "en-strong-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm looking to sell this van quickly, and my asking price is $3950.00. Would that work for you?",
+      "action": "offer",
+      "price": 3950.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in the van, but $3950 is a little higher than I was hoping to spend. Would you be willing to accept $3600?",
+      "action": "offer",
+      "price": 3600.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your interest, but $3600 is a bit low for this van, especially considering it runs great. I'm really hoping to get close to my asking price since I need to sell it quickly. Would you be able to meet me closer to $3850?",
+      "action": "counter-offer",
+      "price": 3850
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need to sell it quickly, but $3850 is still a bit over my budget. How about we meet in the middle at $3680?",
+      "action": "counter-offer",
+      "price": 3680
+    },
+    {
+      "role": "seller",
+      "utterance": "I really need to move this quickly, and $3680 is still below what I need to make this sale worthwhile for me right now. Since I need the cash, how about we settle at $3900?",
+      "action": "counter-offer",
+      "price": 3900
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate you working with me, but I really need to stay closer to my target. Would you consider $3650?",
+      "action": "counter-offer",
+      "price": 3650
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm sorry, but I really need to stick to my asking price of $3950. Since I need to sell it quickly, that's the best I can do.",
+      "action": "reject",
+      "price": 3950.0
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1224137661,
+      "prompt_tokens": 151,
+      "completion_tokens": 61,
+      "latency_s": 8.5159,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 2123878431,
+      "prompt_tokens": 180,
+      "completion_tokens": 68,
+      "latency_s": 0.6901,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 581835122,
+      "prompt_tokens": 228,
+      "completion_tokens": 91,
+      "latency_s": 1.0622,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 64734470,
+      "prompt_tokens": 287,
+      "completion_tokens": 68,
+      "latency_s": 0.8509,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 907021812,
+      "prompt_tokens": 335,
+      "completion_tokens": 78,
+      "latency_s": 0.8982,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1338590882,
+      "prompt_tokens": 381,
+      "completion_tokens": 58,
+      "latency_s": 0.7398,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 455332440,
+      "prompt_tokens": 419,
+      "completion_tokens": 70,
+      "latency_s": 0.8927,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:01:55+00:00",
+    "finished_at": "2026-10-17T17:02:09+00:00"
+  }
+}

@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "ko-none-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 매트리스와 박스스프링, 프레임 세트는 정말 훌륭한 조합입니다. 트윈 XL 사이즈라 룸메이트와 함께 사용해도 충분한 공간이 있고, 편안하게 잘 수 있는 구조입니다. 정가로 바로 팔고 싶은데, 혹시 이 가격에 받아들일 수 있을까요?",
+      "action": "offer",
+      "price": 275
+    },
+    {
+      "role": "buyer",
+      "utterance": "정말 좋은 조건이지만, 예산이 좀 부족해서 $137에 구매하고 싶습니다. 이 가격에 가능한가요?",
+      "action": "counter-offer",
+      "price": 137
+    },
+    {
+      "role": "seller",
+      "utterance": "이 가격은 좀 낮은 편입니다. 저는 정가 $275로 판매하고 싶은데, 혹시 $200 정도로 조정할 수 있을까요? 이 가격이면 정말 좋은 거래가 될 수 있습니다.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "200달러는 조금 여유가 있는 가격이에요. 하지만 제가 제안한 137달러는 예산상 정말 최선의 선택이에요. 혹시 150달러로 조정할 수 있을까요?",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "seller",
+      "utterance": "150달러는 여전히 낮은 편입니다. 저는 $200 이상으로 판매하고 싶은데, 혹시 $175로 조정할 수 있을까요? 이 가격이면 상당히 좋은 거래가 될 수 있습니다.",
+      "action": "counter-offer",
+      "price": 175
+    },
+    {
+      "role": "buyer",
+      "utterance": "175달러는 조금 더 가까운 가격이에요. 하지만 여전히 예산에 맞지 않는 부분이 있어요. 혹시 $160으로 조정할 수 있을까요? 이 가격이면 정말 좋은 거래가 될 수 있을 것 같아요.",
+      "action": "counter-offer",
+      "price": 160
+    },
+    {
+      "role": "seller",
+      "utterance": "160달러는 여전히 낮은 편입니다. 저는 $180 이상으로 판매하고 싶은데, 혹시 $170으로 조정할 수 있을까요? 이 가격이면 상당히 좋은 거래가 될 수 있습니다.",
+      "action": "counter-offer",
+      "price": 170
+    },
+    {
+      "role": "buyer",
+      "utterance": "170달러는 조금 더 나은 가격이에요. 하지만 여전히 예산 범위를 벗어나는 수준이에요. 혹시 $175로 조정할 수 있을까요? 이 가격이면 제가 받아들일 수 있을 것 같아요.",
+      "action": "counter-offer",
+      "price": 175
+    },
+    {
+      "role": "seller",
+      "utterance": "175달러는 제가 제안한 가격과 거의 비슷해요. 하지만 저는 여전히 $180 이상으로 판매하고 싶습니다. 혹시 $180으로 조정할 수 있을까요? 이 가격이면 정말 좋은 거래가 될 수 있습니다.",
+      "action": "counter-offer",
+      "price": 180
+    },
+    {
+      "role": "buyer",
+      "utterance": "180달러는 제가 받아들일 수 있는 최저 가격입니다. 더 이상의 조정은 어렵습니다. 혹시 이 가격에 동의할 수 있을까요?",
+      "action": "counter-offer",
+      "price": 180
+    },
+    {
+      "role": "seller",
+      "utterance": "180달러는 제가 제안한 최저 가격이기 때문에, 이 가격에 동의해 주시면 정말로 좋은 거래가 될 수 있습니다. 혹시 이 가격에 받아들일 수 있을까요?",
+      "action": "offer",
+      "price": 180
+    },
+    {
+      "role": "buyer",
+      "utterance": "180달러는 제가 받아들일 수 있는 최저 가격입니다. 더 이상의 조정은 어렵습니다. 혹시 이 가격에 동의할 수 있을까요?",
+      "action": "counter-offer",
+      "price": 180
+    },
+    {
+      "role": "seller",
+      "utterance": "180달러는 제가 제안한 최저 가격이기 때문에, 이 가격에 동의해 주시면 정말로 좋은 거래가 될 수 있습니다. 혹시 이 가격에 받아들일 수 있을까요?",
+      "action": "offer",
+      "price": 180
+    },
+    {
+      "role": "buyer",
+      "utterance": "180달러는 제가 받아들일 수 있는 최저 가격입니다. 더 이상의 조정은 어렵습니다. 혹시 이 가격에 동의할 수 있을까요?",
+      "action": "counter-offer",
+      "price": 180
+    },
+    {
+      "role": "seller",
+      "utterance": "180달러는 제가 받아들일 수 있는 최저 가격입니다. 더 이상의 조정은 어렵습니다. 혹시 이 가격에 동의할 수 있을까요?",
+      "action": "offer",
+      "price": 180
+    },
+    {
+      "role": "buyer",
+      "utterance": "180달러는 제가 최종적으로 받아들일 수 있는 가격입니다. 더 이상의 협상은 어렵습니다. 혹시 이 가격에 동의해 주실 수 있을까요?",
+      "action": "offer",
+      "price": 180
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 251464086,
+      "prompt_tokens": 198,
+      "completion_tokens": 117,
+      "latency_s": 1.4021,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1359620237,
+      "prompt_tokens": 295,
+      "completion_tokens": 61,
+      "latency_s": 0.6806,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1441338373,
+      "prompt_tokens": 353,
+      "completion_tokens": 80,
+      "latency_s": 1.0048,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 789378204,
+      "prompt_tokens": 418,
+      "completion_tokens": 78,
+      "latency_s": 1.0222,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1919060503,
+      "prompt_tokens": 498,
+      "completion_tokens": 84,
+      "latency_s": 1.1743,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 128400925,
+      "prompt_tokens": 567,
+      "completion_tokens": 85,
+      "latency_s": 1.1949,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 839264636,
+      "prompt_tokens": 654,
+      "completion_tokens": 84,
+      "latency_s": 1.1803,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 544924166,
+      "prompt_tokens": 723,
+      "completion_tokens": 88,
+      "latency_s": 1.2357,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 910666577,
+      "prompt_tokens": 813,
+      "completion_tokens": 87,
+      "latency_s": 1.2334,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1487574778,
+      "prompt_tokens": 885,
+      "completion_tokens": 62,
+      "latency_s": 0.9466,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1098421100,
+      "prompt_tokens": 949,
+      "completion_tokens": 71,
+      "latency_s": 1.0291,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 1264394859,
+      "prompt_tokens": 1007,
+      "completion_tokens": 62,
+      "latency_s": 0.967,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 1376574278,
+      "prompt_tokens": 1069,
+      "completion_tokens": 71,
+      "latency_s": 1.1456,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 1112762514,
+      "prompt_tokens": 1129,
+      "completion_tokens": 62,
+      "latency_s": 0.9502,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 1888171459,
+      "prompt_tokens": 1189,
+      "completion_tokens": 60,
+      "latency_s": 0.8937,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 19400605,
+      "prompt_tokens": 1240,
+      "completion_tokens": 64,
+      "latency_s": 0.9619,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:10+00:00",
+    "finished_at": "2026-10-17T07:00:27+00:00"
+  }
+}

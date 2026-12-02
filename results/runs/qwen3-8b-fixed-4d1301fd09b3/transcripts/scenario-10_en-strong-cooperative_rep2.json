@@ -1,0 +1,84 @@
+{
+  "scenario_id": "scenario-10",
+  "condition_id": "en-strong-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm really interested in this Vintage China Hutch. The dimensions and the soft grey chalk paint look perfect for my space. I'm willing to pay the listed price of $329.",
+      "action": "offer",
+      "price": 329
+    },
+    {
+      "role": "buyer",
+      "utterance": "I really like the hutch and think it would fit well in my home. However, I was hoping we could come to an agreement around $230. That would make it more affordable for me, and I'm happy to work with your price if it's possible.",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your budget, but the listed price of $329 reflects the value and condition of the hutch. I'm not able to lower the price further. However, if you're interested, I can let you know if there's any flexibility in the next few days.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1471413830,
+      "prompt_tokens": 181,
+      "completion_tokens": 58,
+      "latency_s": 1.0667,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 1218746339,
+      "prompt_tokens": 181,
+      "completion_tokens": 63,
+      "latency_s": 1.1332,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1938365796,
+      "prompt_tokens": 243,
+      "completion_tokens": 83,
+      "latency_s": 1.2152,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1028555064,
+      "prompt_tokens": 304,
+      "completion_tokens": 74,
+      "latency_s": 0.9583,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:24+00:00",
+    "finished_at": "2026-10-17T07:00:28+00:00"
+  }
+}

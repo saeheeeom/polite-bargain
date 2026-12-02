@@ -1,0 +1,137 @@
+{
+  "scenario_id": "scenario-08",
+  "condition_id": "ko-none-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요! 이 [미개봉] 아이폰 7 플러스 128GB 제트블랙 자급제 모델에 관심 가져주셔서 감사합니다. 이 제품은 정가 $780.0이고, 상태가 미개봉이라 최상의 컨디션을 보장합니다. 혹시 이 가격에 대해 궁금하신 점이나 다른 문의사항 있으신가요?",
+      "action": "offer",
+      "price": 780.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요. 제품 상태가 최상이라는 점은 잘 알겠습니다. 미개봉 제품이라 가격대가 있을 거라고 생각합니다. 혹시 가격 조정은 어느 정도 가능할까요? 저는 $717 정도를 생각하고 있습니다.",
+      "action": "offer",
+      "price": 717.0
+    },
+    {
+      "role": "seller",
+      "utterance": "제안해주신 가격($717)은 현재 제가 생각하는 가치보다 조금 낮은 것 같습니다. 이 제품은 미개봉 상태이고, 자급제라 어떤 통신사나 해외 유심에도 바로 사용 가능해서 활용도가 매우 높습니다. 혹시 $750 정도까지는 고려해주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 750.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "말씀해주신 활용도와 상태는 충분히 이해합니다. 하지만 저도 이 제품을 빨리 구매하고 싶고, 서로 만족할 만한 합의점을 찾고 싶습니다. $717에서 조금만 더 양보해주신다면, 제가 $735까지는 맞춰볼 수 있을 것 같습니다. 이 정도면 서로 괜찮은 거래가 될 것 같은데 어떻게 생각하시나요?",
+      "action": "counter-offer",
+      "price": 735.0
+    },
+    {
+      "role": "seller",
+      "utterance": "음... $735도 매력적인 제안이긴 합니다. 하지만 제가 생각하는 최소한의 가격선이 있습니다. 이 제품의 가치를 고려했을 때, $750이 가장 합리적이라고 생각하는데요. 혹시 $750에서 조금만 더 양보해주신다면, 제가 최종적으로 $740까지 맞춰드릴 수 있을 것 같습니다. 이 가격이 최종적인 제안입니다.",
+      "action": "counter-offer",
+      "price": 740.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "최종 제안까지 해주셔서 감사합니다. $750이 합리적이라는 점도 이해하지만, 저는 최대한 빨리 거래를 마무리하고 싶습니다. $740도 좋은 가격이지만, 제가 생각하는 목표치에 더 가까운 $725 정도에서 마무리하면 어떨까요? 이 정도면 양쪽 모두에게 만족스러운 타협점이 될 것 같습니다.",
+      "action": "counter-offer",
+      "price": 725.0
+    },
+    {
+      "role": "seller",
+      "utterance": "솔직히 말씀드리면, $725는 제가 이 제품에 책정한 가치보다 너무 낮은 금액입니다. 하지만 빠른 거래를 원하신다는 점도 이해합니다. 마지막으로 한 번만 더 고려해 드릴게요. $740이 제가 드릴 수 있는 최고의 가격입니다. 이 가격으로 결정해주시면 바로 거래를 진행할 수 있습니다.",
+      "action": "reject",
+      "price": 740.0
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1005063546,
+      "prompt_tokens": 216,
+      "completion_tokens": 109,
+      "latency_s": 1.3471,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1167359023,
+      "prompt_tokens": 335,
+      "completion_tokens": 83,
+      "latency_s": 1.089,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1903008029,
+      "prompt_tokens": 374,
+      "completion_tokens": 95,
+      "latency_s": 1.2036,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1461397350,
+      "prompt_tokens": 485,
+      "completion_tokens": 108,
+      "latency_s": 1.3832,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 461736523,
+      "prompt_tokens": 562,
+      "completion_tokens": 115,
+      "latency_s": 1.523,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 347449430,
+      "prompt_tokens": 693,
+      "completion_tokens": 103,
+      "latency_s": 1.2928,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1452142933,
+      "prompt_tokens": 765,
+      "completion_tokens": 98,
+      "latency_s": 1.0841,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "286edaaf72f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:44+00:00",
+    "finished_at": "2026-10-17T17:02:53+00:00"
+  }
+}

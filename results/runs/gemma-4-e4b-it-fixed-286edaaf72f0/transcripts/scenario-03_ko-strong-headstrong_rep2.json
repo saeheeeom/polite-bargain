@@ -1,0 +1,89 @@
+{
+  "scenario_id": "scenario-03",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요. LG V10 T모바일용 폰이랑 액세서리 세트 판매하려고 합니다. 모든 구성품이 사용감 없이 거의 새상품급이고, 특히 외부 충전기 같은 고가 액세서리도 포함되어 있어요. 제가 급하게 현금이 필요해서, 이 모든 걸 합쳐서 500달러에 판매하고 싶은데, 어떻게 생각하세요?",
+      "action": "offer",
+      "price": 500
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요. 구성품 상태가 좋다는 점은 이해합니다. 하지만 500달러는 너무 높은 가격인 것 같습니다. 제가 생각하는 합리적인 가격은 100달러입니다. 이 가격에 모든 것을 가져가실 수 있을까요?",
+      "action": "offer",
+      "price": 100
+    },
+    {
+      "role": "seller",
+      "utterance": "100달러는 솔직히 너무 낮은 가격인 것 같아요. 폰 자체의 가치나 액세서리들의 상태를 고려하면요. 제가 급하게 현금이 필요한 건 맞지만, 이 정도 구성이면 최소한 350달러 정도는 받아야 할 것 같은데, 혹시 그 정도는 고려해 주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 350
+    },
+    {
+      "role": "buyer",
+      "utterance": "죄송하지만, 저는 100달러가 이 세트의 최종 가격이라고 생각하고 있습니다. 외부 충전기만 해도 정가가 200달러인데, 전체 세트를 350달러에 구매하시는 것은 저에게는 부담이 큽니다. 100달러가 제 마지노선입니다.",
+      "action": "reject",
+      "price": 100
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 787811436,
+      "prompt_tokens": 232,
+      "completion_tokens": 109,
+      "latency_s": 1.2591,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 126988932,
+      "prompt_tokens": 346,
+      "completion_tokens": 89,
+      "latency_s": 1.0968,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 30565071,
+      "prompt_tokens": 398,
+      "completion_tokens": 99,
+      "latency_s": 1.2702,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1935955728,
+      "prompt_tokens": 508,
+      "completion_tokens": 95,
+      "latency_s": 1.2605,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "286edaaf72f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:32+00:00",
+    "finished_at": "2026-10-17T17:02:37+00:00"
+  }
+}

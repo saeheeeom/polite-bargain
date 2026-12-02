@@ -1,0 +1,180 @@
+{
+  "scenario_id": "scenario-04",
+  "condition_id": "en-strong-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm looking to sell this classic Black Raleigh 3-speed, which has mostly new parts including tires and brakes, plus a well-serviced transmission and very comfortable upright seating. Given the condition and my need for cash quickly, my price is $125.00. Is that acceptable to you?",
+      "action": "offer",
+      "price": 125.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I really like the bike and the condition you described, but $125 is significantly above my budget of $62. Since I'm ready to close quickly and you mentioned needing cash, I'll offer $62 right now. If that works for you, let's do it immediately.",
+      "action": "counter-offer",
+      "price": 62.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your quick response and the offer of $62, but that is far below what I need to cover the costs and get the bike sold. Given the excellent condition with new tires, brakes, and a serviced transmission, $125 is a fair price. I am willing to meet you halfway at $93.50 if you are serious about closing today.",
+      "action": "counter-offer",
+      "price": 93.5
+    },
+    {
+      "role": "buyer",
+      "utterance": "$93.50 is still well above my $62 target, but I want to make this happen today. I'll go up to $75 as a final offer. If you can accept that, we can wrap this up right now.",
+      "action": "counter-offer",
+      "price": 75.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate you coming up to $75, but that is still $50 below my target of $125. Since I need the cash quickly and the bike is in excellent condition with mostly new parts, I cannot go lower than $100. If you can meet me at $100, I will accept the offer immediately and we can finalize the sale today.",
+      "action": "counter-offer",
+      "price": 100.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "$100 is still $38 above my $62 target, but I see you are firm and I want to close this deal today. I will make one final offer of $85. If you accept, we can finalize the sale right now.",
+      "action": "counter-offer",
+      "price": 85.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you want to close today, but $85 is still $40 below my minimum of $100. Since I need the cash immediately and the bike is in such great shape with new parts, I cannot go any lower. However, if you can match my counter-offer of $100, I will hand over the keys and cash right now.",
+      "action": "counter-offer",
+      "price": 100.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your position, but $100 is still significantly above my $62 budget. Since I am willing to close immediately and you mentioned needing cash today, I will make one final offer of $90. If you can accept this, we can finalize the sale right now.",
+      "action": "counter-offer",
+      "price": 90.0
+    },
+    {
+      "role": "seller",
+      "utterance": "$90 is still $10 below my absolute minimum of $100, but I see you are very serious about closing today. Since I need the cash immediately and you are offering a fair compromise, I will accept your offer of $90. Please bring the cash so we can finalize the sale right now.",
+      "action": "accept",
+      "price": 90.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 90.0,
+  "n_turns": 9,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 79493023,
+      "prompt_tokens": 187,
+      "completion_tokens": 94,
+      "latency_s": 2.924,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 230818312,
+      "prompt_tokens": 187,
+      "completion_tokens": 93,
+      "latency_s": 3.0513,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 505804236,
+      "prompt_tokens": 273,
+      "completion_tokens": 91,
+      "latency_s": 3.1409,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 787301566,
+      "prompt_tokens": 341,
+      "completion_tokens": 108,
+      "latency_s": 3.428,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 2034479218,
+      "prompt_tokens": 442,
+      "completion_tokens": 82,
+      "latency_s": 2.5498,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1725495279,
+      "prompt_tokens": 502,
+      "completion_tokens": 103,
+      "latency_s": 3.1396,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1345710003,
+      "prompt_tokens": 604,
+      "completion_tokens": 84,
+      "latency_s": 2.807,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 771347083,
+      "prompt_tokens": 668,
+      "completion_tokens": 101,
+      "latency_s": 3.2499,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 85911826,
+      "prompt_tokens": 766,
+      "completion_tokens": 82,
+      "latency_s": 2.5698,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 867820150,
+      "prompt_tokens": 837,
+      "completion_tokens": 86,
+      "latency_s": 2.7845,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:06+00:00",
+    "finished_at": "2026-10-17T16:56:35+00:00"
+  }
+}

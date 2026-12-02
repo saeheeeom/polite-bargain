@@ -1,0 +1,89 @@
+{
+  "scenario_id": "scenario-04",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 정말 상태가 좋고, 제가 최근에 타이어랑 브레이크 같은 주요 부품들을 새것으로 교체했어요. 3단 변속기도 완벽하게 정비해서 바로 타실 수 있어요. 정가 $125인데, 혹시 이 가격에 맞춰주실 수 있을까요?",
+      "action": "offer",
+      "price": 125.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "솔직히 말씀드리면, $125는 저에게는 너무 높은 가격입니다. 이 자전거가 클래식 빈티지라는 점은 알지만, 저는 이 가격을 지불할 여력이 없습니다. 제가 생각하는 합리적인 가격은 $62입니다.",
+      "action": "offer",
+      "price": 62
+    },
+    {
+      "role": "seller",
+      "utterance": "음... $62는 제가 생각했던 것보다 좀 낮은데요. 이 자전거가 60~70년대 클래식 빈티지라는 점과, 제가 공들여서 대부분의 부품을 새것으로 교체했다는 점을 고려하면, 최소한 $100 정도는 생각하고 있었거든요. 혹시 $100에서 조금만 더 네고 해주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 100.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "저는 이 자전거에 대한 애정이 있지만, $100는 저에게는 여전히 부담이 됩니다. 저는 이 자전거를 정말 갖고 싶지만, 제 예산은 $62를 넘을 수가 없습니다. $62가 제가 드릴 수 있는 최고의 제안입니다.",
+      "action": "reject",
+      "price": 62
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1307099977,
+      "prompt_tokens": 219,
+      "completion_tokens": 99,
+      "latency_s": 1.3121,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 367445462,
+      "prompt_tokens": 320,
+      "completion_tokens": 86,
+      "latency_s": 1.0985,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 502203977,
+      "prompt_tokens": 378,
+      "completion_tokens": 112,
+      "latency_s": 1.4912,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 835730978,
+      "prompt_tokens": 495,
+      "completion_tokens": 79,
+      "latency_s": 1.0246,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "286edaaf72f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:35+00:00",
+    "finished_at": "2026-10-17T17:02:40+00:00"
+  }
+}

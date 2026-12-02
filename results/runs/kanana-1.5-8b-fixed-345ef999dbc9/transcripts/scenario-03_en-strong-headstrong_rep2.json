@@ -1,0 +1,116 @@
+{
+  "scenario_id": "scenario-03",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I appreciate your interest. I can offer the T-Mobile LG V10 with both a folio case and its box, an otter box case and its box, and an external charger for $200.0. I need the cash quickly, so I cannot wait for a lower offer. Would you like to accept, or do you have any questions?",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need the cash quickly, but I'm looking to purchase multiple items in new condition and I'm only able to afford $100.00 for everything combined. Is it possible to consider a lower price, or are you firm at $200.00?",
+      "action": "counter-offer",
+      "price": 100
+    },
+    {
+      "role": "seller",
+      "utterance": "Thank you for your offer. I understand you’re looking to save money and purchase everything together. However, given that all items are in new condition and I need the cash quickly, $100.00 is significantly below my cost basis and my target price. I can’t accept $100.00, but I am flexible up to $200.00. Would you like to counter with a different amount, or would you like to clarify if you’re interested in selecting one or more items instead?",
+      "action": "counter-offer",
+      "price": 100
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate you being flexible up to $200.00. To help move the deal forward, would you be willing to take the items home today in exchange for the full $200.00? I can also include the book box for free if that helps with your purchase. Let me know if this is a viable option for you.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "seller",
+      "utterance": "That sounds like a very fair and helpful offer—picking up today and including the book box for free. Since you’re willing to pay the full $200.00 and accommodate me with the quick sale, I’m happy to accept your offer. Everything will be ready for you to pick up today, and the book box will be included as discussed. Thank you for making this easy and speedy!",
+      "action": "accept",
+      "price": 200
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 200,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 513407316,
+      "prompt_tokens": 156,
+      "completion_tokens": 74,
+      "latency_s": 0.8684,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 1720547461,
+      "prompt_tokens": 156,
+      "completion_tokens": 94,
+      "latency_s": 0.873,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1445516689,
+      "prompt_tokens": 253,
+      "completion_tokens": 78,
+      "latency_s": 0.7752,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 861015178,
+      "prompt_tokens": 307,
+      "completion_tokens": 119,
+      "latency_s": 1.1926,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 2121434721,
+      "prompt_tokens": 434,
+      "completion_tokens": 87,
+      "latency_s": 0.9249,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 323670750,
+      "prompt_tokens": 502,
+      "completion_tokens": 98,
+      "latency_s": 1.0339,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:04+00:00",
+    "finished_at": "2026-10-17T07:10:10+00:00"
+  }
+}

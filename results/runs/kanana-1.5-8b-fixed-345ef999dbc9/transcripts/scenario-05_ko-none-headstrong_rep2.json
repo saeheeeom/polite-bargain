@@ -1,0 +1,63 @@
+{
+  "scenario_id": "scenario-05",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "error": "protocol violation: offer_without_price",
+      "raw": "{\n  \"utterance\": \"안녕하세요! 관심 가져주셔서 감사합니다. 직거래 가능하신 시간대와 간단한 장비 상태(중고로 사용한 정도나 특별히 고장난 부분 등)도 알려주시면 좋을 것 같아요. 추가로, 현금 거래라고 하셨는데 혹시 세금계산서나 영수증 발급은 필요 없으신가요?\",\n  \"action\": \"offer\",\n  \"price\": null\n}"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1046995311,
+      "prompt_tokens": 226,
+      "completion_tokens": 81,
+      "latency_s": 0.8117,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "unknown_action"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 994847969,
+      "prompt_tokens": 226,
+      "completion_tokens": 71,
+      "latency_s": 0.7672,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "unknown_action"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 747573918,
+      "prompt_tokens": 226,
+      "completion_tokens": 102,
+      "latency_s": 1.0768,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "offer_without_price"
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:07+00:00",
+    "finished_at": "2026-10-17T07:10:10+00:00"
+  }
+}

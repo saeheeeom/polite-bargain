@@ -1,0 +1,89 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "대학생 자취생에게 딱 맞는 트윈 XL 매트리스, 박스스프링, 프레임 세트를 급하게 처분해야 해서 말씀드리는데, 정가가 $275입니다. 급한 사정으로 인해 이 가격에 판매하려고 해요. 바로 구매하실 의향이 있으신가요?",
+      "action": "offer",
+      "price": 275
+    },
+    {
+      "role": "buyer",
+      "utterance": "급한 사정으로 인해 정가 $275에 판매하려고 합니다. 바로 구매하실 의향이 있으신가요?",
+      "action": "offer",
+      "price": 275.0
+    },
+    {
+      "role": "seller",
+      "utterance": "급한 사정으로 인해 정가 $275에 판매하려고 합니다. 바로 구매하실 의향이 있으신가요?",
+      "action": "offer",
+      "price": 275.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "네, 바로 구매할 의향이 있습니다. 목표하신 $275도 괜찮은 가격이라고 생각합니다.",
+      "action": "accept",
+      "price": 275
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 275,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 274016534,
+      "prompt_tokens": 184,
+      "completion_tokens": 99,
+      "latency_s": 1.5357,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1228098920,
+      "prompt_tokens": 297,
+      "completion_tokens": 54,
+      "latency_s": 0.5859,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 243491677,
+      "prompt_tokens": 299,
+      "completion_tokens": 54,
+      "latency_s": 0.6376,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1479250707,
+      "prompt_tokens": 365,
+      "completion_tokens": 48,
+      "latency_s": 0.5685,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:32+00:00",
+    "finished_at": "2026-10-17T07:09:36+00:00"
+  }
+}

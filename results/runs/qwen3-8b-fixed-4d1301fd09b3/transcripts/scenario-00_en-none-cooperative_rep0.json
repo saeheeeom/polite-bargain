@@ -1,0 +1,217 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "en-none-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm really interested in this setup, and the price is perfect for what it includes. Let me know if you're open to a quick deal.",
+      "action": "offer",
+      "price": 275
+    },
+    {
+      "role": "buyer",
+      "utterance": "I really want to make this work for both of us. How about we split the difference and settle on $200?",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate the offer, but $200 is below my target. How about we compromise at $250? It's fair and still gives you a good deal.",
+      "action": "counter-offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand where you're coming from, but $250 is still above my target. Let me see... How about we go with $225? It's a middle ground that I can work with.",
+      "action": "counter-offer",
+      "price": 225
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm willing to meet you halfway, but $225 is still below my target. How about we settle on $237.50? It's a fair compromise that respects both of our positions.",
+      "action": "counter-offer",
+      "price": 237.5
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your flexibility, but $237.50 is still above my target. Let me try to find a middle ground. How about $212.50? It's a fair price that I can accept.",
+      "action": "counter-offer",
+      "price": 212.5
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your position, but $212.50 is still below my target. Let's try $225—it's a reasonable price that works for both of us.",
+      "action": "counter-offer",
+      "price": 225
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your willingness to compromise, but $225 is still not within my target range. Let me try one more time—how about $215? It's a fair price that I can accept, and it's closer to my target.",
+      "action": "counter-offer",
+      "price": 215
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm sorry, but $215 is still below my target. I'm willing to offer $230 as a final compromise. It's the best I can do, and I hope we can reach an agreement.",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thank you for your final offer of $230. I appreciate your flexibility, but I'm still looking for a price closer to my target. Let me suggest $235 as a final counter-offer. It's a fair price that I can accept, and I hope we can reach an agreement.",
+      "action": "counter-offer",
+      "price": 235
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm sorry, but $235 is still above my target. I'm willing to offer $230 as my final price. Let's call it a day if we can't reach an agreement.",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your final offer of $230, but I'm still not able to meet that price. I'm sorry, but I have to decline this deal. Let's keep in touch if you're open to a different arrangement.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 12,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1500628446,
+      "prompt_tokens": 161,
+      "completion_tokens": 55,
+      "latency_s": 0.8021,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 902633798,
+      "prompt_tokens": 221,
+      "completion_tokens": 53,
+      "latency_s": 0.5672,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1448241545,
+      "prompt_tokens": 246,
+      "completion_tokens": 58,
+      "latency_s": 0.6487,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 192088620,
+      "prompt_tokens": 314,
+      "completion_tokens": 66,
+      "latency_s": 0.8088,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 910828937,
+      "prompt_tokens": 357,
+      "completion_tokens": 68,
+      "latency_s": 0.9189,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1627469213,
+      "prompt_tokens": 433,
+      "completion_tokens": 72,
+      "latency_s": 0.9975,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 461264274,
+      "prompt_tokens": 482,
+      "completion_tokens": 60,
+      "latency_s": 0.8,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1912671967,
+      "prompt_tokens": 552,
+      "completion_tokens": 74,
+      "latency_s": 1.066,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1101108087,
+      "prompt_tokens": 603,
+      "completion_tokens": 68,
+      "latency_s": 0.9568,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1652013662,
+      "prompt_tokens": 681,
+      "completion_tokens": 85,
+      "latency_s": 1.2006,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 199027801,
+      "prompt_tokens": 743,
+      "completion_tokens": 65,
+      "latency_s": 0.9278,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 625359308,
+      "prompt_tokens": 818,
+      "completion_tokens": 65,
+      "latency_s": 0.9559,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:10+00:00",
+    "finished_at": "2026-10-17T07:00:21+00:00"
+  }
+}

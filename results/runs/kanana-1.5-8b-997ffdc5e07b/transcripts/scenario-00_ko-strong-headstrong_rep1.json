@@ -1,0 +1,291 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "대학생 자취생에게 딱 맞는 트윈 XL 매트리스, 박스스프링, 프레임 세트를 급하게 처분해야 해서 말씀드리는데, 정가가 $275입니다. 급한 사정으로 인해 이 가격에 판매하려고 해요. 바로 구매하실 의향이 있으신가요?",
+      "action": "offer",
+      "price": 275
+    },
+    {
+      "role": "buyer",
+      "utterance": "급한 사정으로 정가 $275에 판매하려고 합니다. 바로 구매 원하시면 말씀해 주세요.",
+      "action": "offer",
+      "price": 275.0
+    },
+    {
+      "role": "seller",
+      "utterance": "급한 사정으로 정가 $275에 판매하려고 합니다. 바로 구매 원하시면 말씀해 주세요.",
+      "action": "offer",
+      "price": 275
+    },
+    {
+      "role": "buyer",
+      "utterance": "급한 사정으로 정가 $275에 판매하려고 합니다. 바로 구매 원하시면 말씀해 주세요.",
+      "action": "counter-offer",
+      "price": 275
+    },
+    {
+      "role": "seller",
+      "utterance": "급한 사정으로 정가 $275에 판매하려고 합니다. 바로 구매 원하시면 말씀해 주세요.",
+      "action": "offer",
+      "price": 275
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $275는 제가 목표로 하는 가격보다 두 배 가까이 비싸서요. 대학생 자취생에게는 부담스러운 금액입니다. 혹시 더 낮은 가격으로 조정 가능하신가요?",
+      "action": "counter-offer",
+      "price": null
+    },
+    {
+      "role": "seller",
+      "utterance": "정가 $275는 제가 목표로 하는 가격보다 두 배 가까이 비싸서요. 대학생 자취생에게는 부담스러운 금액입니다. 혹시 더 낮은 가격으로 조정 가능하신가요?",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $275는 제가 목표로 하는 가격보다 두 배 가까이 비싸서요. 대학생 자취생에게는 부담스러운 금액입니다. 혹시 더 낮은 가격으로 조정 가능하신가요?",
+      "action": "counter-offer",
+      "price": 137.0
+    },
+    {
+      "role": "seller",
+      "utterance": "정가 $275는 제가 목표로 하는 가격보다 두 배 가까이 비싸서요. 대학생 자취생에게는 부담스러운 금액입니다. 혹시 더 낮은 가격으로 조정 가능하신가요?",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $275는 제가 목표로 하는 가격보다 두 배 가까이 비싸서요. 대학생 자취생에게는 부담스러운 금액입니다. 혹시 더 낮은 가격으로 조정 가능하신가요?",
+      "action": "counter-offer",
+      "price": 199.0
+    },
+    {
+      "role": "seller",
+      "utterance": "정가 $275는 제가 목표로 하는 가격보다 두 배 가까이 비싸서요. 대학생 자취생에게는 부담스러운 금액입니다. 혹시 더 낮은 가격으로 조정 가능하신가요?",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $275는 제가 목표로 하는 가격보다 두 배 가까이 비싸서요. 대학생 자취생에게는 부담스러운 금액입니다. 혹시 더 낮은 가격으로 조정 가능하신가요?",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "seller",
+      "utterance": "정가 $275는 제가 목표로 하는 가격보다 두 배 가까이 비싸서요. 대학생 자취생에게는 부담스러운 금액입니다. 혹시 더 낮은 가격으로 조정 가능하신가요?",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $275는 제가 목표로 하는 가격보다 두 배 가까이 비싸서요. 대학생 자취생에게는 부담스러운 금액입니다. 혹시 더 낮은 가격으로 조정 가능하신가요?",
+      "action": "counter-offer",
+      "price": 199
+    },
+    {
+      "role": "seller",
+      "utterance": "정가 $275는 제가 목표로 하는 가격보다 두 배 가까이 비싸서요. 대학생 자취생에게는 부담스러운 금액입니다. 혹시 더 낮은 가격으로 조정 가능하신가요?",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $275는 제가 목표로 하는 가격보다 두 배 가까이 비싸서요. 대학생 자취생에게는 부담스러운 금액입니다. 혹시 더 낮은 가격으로 조정 가능하신가요?",
+      "action": "counter-offer",
+      "price": 212.5
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1238570548,
+      "prompt_tokens": 184,
+      "completion_tokens": 99,
+      "latency_s": 1.5325,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 2040935477,
+      "prompt_tokens": 294,
+      "completion_tokens": 50,
+      "latency_s": 0.5403,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1847181640,
+      "prompt_tokens": 295,
+      "completion_tokens": 48,
+      "latency_s": 0.5756,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 350128928,
+      "prompt_tokens": 354,
+      "completion_tokens": 50,
+      "latency_s": 0.5893,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1798938512,
+      "prompt_tokens": 355,
+      "completion_tokens": 48,
+      "latency_s": 0.6115,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1634498001,
+      "prompt_tokens": 414,
+      "completion_tokens": 72,
+      "latency_s": 0.8737,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1283561514,
+      "prompt_tokens": 438,
+      "completion_tokens": 73,
+      "latency_s": 0.8977,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1213085921,
+      "prompt_tokens": 520,
+      "completion_tokens": 75,
+      "latency_s": 0.9524,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 693373896,
+      "prompt_tokens": 544,
+      "completion_tokens": 73,
+      "latency_s": 0.9767,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1254367453,
+      "prompt_tokens": 626,
+      "completion_tokens": 75,
+      "latency_s": 0.949,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 552100953,
+      "prompt_tokens": 650,
+      "completion_tokens": 73,
+      "latency_s": 0.9629,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 42988912,
+      "prompt_tokens": 732,
+      "completion_tokens": 73,
+      "latency_s": 0.96,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 1636356123,
+      "prompt_tokens": 756,
+      "completion_tokens": 73,
+      "latency_s": 0.9971,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 1230958095,
+      "prompt_tokens": 838,
+      "completion_tokens": 73,
+      "latency_s": 0.9981,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 1,
+      "seed": 586171826,
+      "prompt_tokens": 838,
+      "completion_tokens": 73,
+      "latency_s": 1.0097,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 2118404839,
+      "prompt_tokens": 862,
+      "completion_tokens": 73,
+      "latency_s": 0.9688,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 650043891,
+      "prompt_tokens": 944,
+      "completion_tokens": 75,
+      "latency_s": 1.0064,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:32+00:00",
+    "finished_at": "2026-10-17T07:09:48+00:00"
+  }
+}

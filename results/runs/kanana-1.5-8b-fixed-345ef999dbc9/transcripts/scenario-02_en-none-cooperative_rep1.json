@@ -1,0 +1,63 @@
+{
+  "scenario_id": "scenario-02",
+  "condition_id": "en-none-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "error": "protocol violation: opening_not_offer",
+      "raw": "{\n  \"utterance\": \"I appreciate you keeping the bike in such great condition. Considering its like-new status and all the top-tier components, I'm happy to hold at your listed price of $2600.0. Would you be open to including any accessories or services with the sale, or is everything listed?\", \n  \"action\": \"accept\",\n  \"price\": 2600\n}"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1089645529,
+      "prompt_tokens": 193,
+      "completion_tokens": 83,
+      "latency_s": 0.9563,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 742133644,
+      "prompt_tokens": 193,
+      "completion_tokens": 82,
+      "latency_s": 0.7743,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 329045655,
+      "prompt_tokens": 193,
+      "completion_tokens": 83,
+      "latency_s": 0.8424,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:04+00:00",
+    "finished_at": "2026-10-17T07:10:07+00:00"
+  }
+}

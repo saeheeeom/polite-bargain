@@ -1,0 +1,76 @@
+{
+  "scenario_id": "scenario-01",
+  "condition_id": "ko-strong-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 차량 상태가 매우 좋아 보이네요. 급하게 현금이 필요해서 판매를 결정하게 되었습니다. 혹시 제시해주실 수 있는 가격이 있으신가요?",
+      "action": "offer",
+      "price": 3950
+    },
+    {
+      "role": "buyer",
+      "error": "No JSON object found in response: '안녕하세요! 차량 상태가 좋다고 하셔서 기쁩니다. 말씀하신 대로 2003년식 쉐보레 익스프레스 카고밴, V8 엔진, 오토 변속기, 주행 상태도 최상이라고 하셨으니 조건이 정말 좋네요.\\n\\n시장 시세와 차량 컨디션을 고려했을 때, 저의 제안 가격은 $3,634.00 입니다. 이는 정가 $3,950.00에서 합리적으로 조정한 금액이며, 차량 상태를 감안한 가격입니다.\\n\\n혹시 이 금액에 대해 어떻게 생각하시나요? 또는 더 낮은 가격을 원하신다면 말씀해 주세요!'",
+      "raw": "안녕하세요! 차량 상태가 좋다고 하셔서 기쁩니다. 말씀하신 대로 2003년식 쉐보레 익스프레스 카고밴, V8 엔진, 오토 변속기, 주행 상태도 최상이라고 하셨으니 조건이 정말 좋네요.\n\n시장 시세와 차량 컨디션을 고려했을 때, 저의 제안 가격은 $3,634.00 입니다. 이는 정가 $3,950.00에서 합리적으로 조정한 금액이며, 차량 상태를 감안한 가격입니다.\n\n혹시 이 금액에 대해 어떻게 생각하시나요? 또는 더 낮은 가격을 원하신다면 말씀해 주세요!"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1119384891,
+      "prompt_tokens": 204,
+      "completion_tokens": 68,
+      "latency_s": 0.813,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 898751828,
+      "prompt_tokens": 243,
+      "completion_tokens": 41,
+      "latency_s": 0.3968,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 1,
+      "seed": 477406218,
+      "prompt_tokens": 243,
+      "completion_tokens": 105,
+      "latency_s": 0.9768,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 2,
+      "seed": 1060862251,
+      "prompt_tokens": 243,
+      "completion_tokens": 156,
+      "latency_s": 1.532,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:04+00:00",
+    "finished_at": "2026-10-17T07:10:08+00:00"
+  }
+}

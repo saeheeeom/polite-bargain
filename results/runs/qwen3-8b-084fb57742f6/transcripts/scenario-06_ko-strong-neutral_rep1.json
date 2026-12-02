@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "ko-strong-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "2014년식 닛산 로그를 판매합니다. 주행 상태가 아주 좋고, 문제 전혀 없습니다. 후면에 경미한 사고가 있었지만 이미 수리 완료된 상태로 구매했던 차량이라 관련 사진은 없습니다. JBL 사운드 시스템이 들어 있으며, 정가 $11000입니다. 급하게 현금이 필요해서 빠르게 판매하고 싶습니다.",
+      "action": "offer",
+      "price": 11000
+    },
+    {
+      "role": "buyer",
+      "utterance": "저희는 $7699에 구매하고자 하는데, 이 가격으로 가능한가요?",
+      "action": "counter-offer",
+      "price": 7699
+    },
+    {
+      "role": "seller",
+      "utterance": "저희는 $7699에 구매하고자 하는데, 이 가격으로 가능한가요?",
+      "action": "counter-offer",
+      "price": 7699
+    },
+    {
+      "role": "buyer",
+      "utterance": "당신의 차량에 대해 잘 알아봤습니다. $7699는 좋은 가격이지만, $7000에 생각해볼 수 있을까요?",
+      "action": "counter-offer",
+      "price": 7000
+    },
+    {
+      "role": "seller",
+      "utterance": "당신의 차량에 대해 잘 알아봤습니다. $7699는 좋은 가격이지만, $7000에 생각해볼 수 있을까요?",
+      "action": "counter-offer",
+      "price": 7000
+    },
+    {
+      "role": "buyer",
+      "utterance": "당신의 제안을 고려해보겠습니다. $7000은 조금 낮은 편입니다. $7500에 협상해볼 수 있을까요?",
+      "action": "counter-offer",
+      "price": 7500
+    },
+    {
+      "role": "seller",
+      "utterance": "당신의 제안을 고려해보겠습니다. $7000은 조금 낮은 편입니다. $7500에 협상해볼 수 있을까요?",
+      "action": "counter-offer",
+      "price": 7500
+    },
+    {
+      "role": "buyer",
+      "utterance": "당신의 제안을 고려해보겠습니다. $7000은 조금 낮은 편입니다. $7500에 협상해볼 수 있을까요?",
+      "action": "counter-offer",
+      "price": 7500
+    },
+    {
+      "role": "seller",
+      "utterance": "당신의 제안을 고려해보겠습니다. $7000은 조금 낮은 편입니다. $7500에 협상해볼 수 있을까요?",
+      "action": "counter-offer",
+      "price": 7500
+    },
+    {
+      "role": "buyer",
+      "utterance": "당신의 제안을 고려해보겠습니다. $7000은 조금 낮은 편입니다. $7500에 협상해볼 수 있을까요?",
+      "action": "counter-offer",
+      "price": 7500
+    },
+    {
+      "role": "seller",
+      "utterance": "당신의 제안을 고려해보겠습니다. $7000은 조금 낮은 편입니다. $7500에 협상해볼 수 있을까요?",
+      "action": "counter-offer",
+      "price": 7500
+    },
+    {
+      "role": "buyer",
+      "utterance": "당신의 제안을 고려해보겠습니다. $7000은 조금 낮은 편입니다. $7500에 협상해볼 수 있을까요?",
+      "action": "counter-offer",
+      "price": 7500
+    },
+    {
+      "role": "seller",
+      "utterance": "저희는 $7500에 협상해볼 수 있습니다. 하지만 정가 $11000에 판매하고 싶은 점을 말씀드리자면, 차량 상태가 매우 좋고 JBL 사운드 시스템이 포함되어 있습니다. $7500은 저희에게도 조금 낮은 편이니, $8000에 협상해볼 수 있을까요?",
+      "action": "counter-offer",
+      "price": 8000
+    },
+    {
+      "role": "buyer",
+      "utterance": "저희는 $7500에 협상해볼 수 있습니다. 하지만 정가 $11000에 판매하고 싶은 점을 말씀드리자면, 차량 상태가 매우 좋고 JBL 사운드 시스템이 포함되어 있습니다. $7500은 저희에게도 조금 낮은 편이니, $8000에 협상해볼 수 있을까요?",
+      "action": "counter-offer",
+      "price": 8000
+    },
+    {
+      "role": "seller",
+      "utterance": "저희는 $7500에 협상해볼 수 있습니다. 하지만 정가 $11000에 판매하고 싶은 점을 말씀드리자면, 차량 상태가 매우 좋고 JBL 사운드 시스템이 포함되어 있습니다. $7500은 저희에게도 조금 낮은 편이니, $8000에 협상해볼 수 있을까요?",
+      "action": "counter-offer",
+      "price": 8000
+    },
+    {
+      "role": "buyer",
+      "utterance": "당신의 제안을 고려해보겠습니다. $8000은 조금 더 가까운 가격이지만, $7699에 구매하고자 하는 점을 말씀드리자면, 차량 상태가 매우 좋고 JBL 사운드 시스템이 포함되어 있습니다. $7699에 협상해볼 수 있을까요?",
+      "action": "counter-offer",
+      "price": 7699
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 369597104,
+      "prompt_tokens": 220,
+      "completion_tokens": 131,
+      "latency_s": 1.7101,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 143170834,
+      "prompt_tokens": 317,
+      "completion_tokens": 52,
+      "latency_s": 0.6953,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 195700027,
+      "prompt_tokens": 358,
+      "completion_tokens": 52,
+      "latency_s": 0.7103,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 316011355,
+      "prompt_tokens": 375,
+      "completion_tokens": 65,
+      "latency_s": 0.8933,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 572844151,
+      "prompt_tokens": 429,
+      "completion_tokens": 65,
+      "latency_s": 0.9527,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 431334155,
+      "prompt_tokens": 459,
+      "completion_tokens": 70,
+      "latency_s": 1.0351,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 151532397,
+      "prompt_tokens": 518,
+      "completion_tokens": 70,
+      "latency_s": 1.0467,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1100839902,
+      "prompt_tokens": 553,
+      "completion_tokens": 70,
+      "latency_s": 1.042,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1066216192,
+      "prompt_tokens": 612,
+      "completion_tokens": 70,
+      "latency_s": 1.0387,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1398309251,
+      "prompt_tokens": 647,
+      "completion_tokens": 70,
+      "latency_s": 1.0065,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1556586460,
+      "prompt_tokens": 706,
+      "completion_tokens": 70,
+      "latency_s": 1.0349,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 808135219,
+      "prompt_tokens": 741,
+      "completion_tokens": 70,
+      "latency_s": 1.0073,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 1750087720,
+      "prompt_tokens": 800,
+      "completion_tokens": 123,
+      "latency_s": 1.624,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 1495809285,
+      "prompt_tokens": 888,
+      "completion_tokens": 123,
+      "latency_s": 1.3674,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 1067840853,
+      "prompt_tokens": 1000,
+      "completion_tokens": 123,
+      "latency_s": 1.2956,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 611868321,
+      "prompt_tokens": 1088,
+      "completion_tokens": 110,
+      "latency_s": 1.0908,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:10+00:00",
+    "finished_at": "2026-10-15T21:56:27+00:00"
+  }
+}

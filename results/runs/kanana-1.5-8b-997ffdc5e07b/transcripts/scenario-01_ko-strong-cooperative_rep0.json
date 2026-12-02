@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-01",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "나는 급하게 현금이 필요해서 정가 $3950에 판매하던 차량을 $3800에 즉시 넘기실 수 있는지 여쭤보고 싶습니다.",
+      "action": "counter-offer",
+      "price": 3800
+    },
+    {
+      "role": "buyer",
+      "utterance": "급하게 현금이 필요하시다면 $3800에 즉시 차량을 넘겨드릴 수 있습니다. 이 가격이 괜찮으신가요?",
+      "action": "counter-offer",
+      "price": 3800
+    },
+    {
+      "role": "seller",
+      "utterance": "이 가격 괜찮습니다. 바로 거래 진행하겠습니다.",
+      "action": "accept",
+      "price": 3800
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 3800,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 2052137134,
+      "prompt_tokens": 191,
+      "completion_tokens": 66,
+      "latency_s": 1.1724,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1437107722,
+      "prompt_tokens": 268,
+      "completion_tokens": 60,
+      "latency_s": 0.6716,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1301399509,
+      "prompt_tokens": 275,
+      "completion_tokens": 37,
+      "latency_s": 0.453,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:32+00:00",
+    "finished_at": "2026-10-17T07:09:35+00:00"
+  }
+}

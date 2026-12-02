@@ -1,0 +1,57 @@
+{
+  "scenario_id": "scenario-03",
+  "condition_id": "ko-strong-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 모든 구성품의 상태가 거의 새상품급이라고 하셨는데, 혹시 추가로 포함된 문서나 보증 기간이 남아 있는지도 확인해주실 수 있을까요? 모든 게 완벽하다면 제시하신 $200.0에 바로 거래도 가능합니다.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "모든 구성품과 박스, 그리고 추가 문서들도 모두 포함해서 거의 새상품 상태로 드립니다. 보증 기간은 이미 지난 상태지만, 모든 부속품과 정품 박스, 설명서, 품질보증서 등 원래 구성 그대로 드립니다. 모든 것이 완벽하니 $200.00에 바로 거래하셔도 좋습니다. 필요하시면 포장 그대로 안전하게 배송해드릴 수 있습니다.",
+      "action": "accept",
+      "price": 200.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 200.0,
+  "n_turns": 2,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1237651292,
+      "prompt_tokens": 224,
+      "completion_tokens": 83,
+      "latency_s": 0.8282,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1937440775,
+      "prompt_tokens": 279,
+      "completion_tokens": 117,
+      "latency_s": 1.2132,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:06+00:00",
+    "finished_at": "2026-10-17T07:10:08+00:00"
+  }
+}

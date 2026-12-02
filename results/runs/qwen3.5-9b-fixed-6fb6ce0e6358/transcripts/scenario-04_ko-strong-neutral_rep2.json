@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-04",
+  "condition_id": "ko-strong-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I need this cash urgently, so $125 is my absolute bottom line. If you can pay that now, I'll hand over the keys immediately.",
+      "action": "offer",
+      "price": 125
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need cash urgently, but $125 is far above my budget of $62. Given that the bike has new tires, brakes, and a serviced 3-speed, I'm confident $62 is a fair market price for a vintage Dutch bike in this condition. Can we meet at $62?",
+      "action": "counter-offer",
+      "price": 62.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I really appreciate your offer, but $62 is half of what I need. Since I'm in a desperate situation for cash and the bike is fully restored with new parts, I can't go lower than $125. If you can't meet that price, I'm afraid I have to pass.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 708288950,
+      "prompt_tokens": 210,
+      "completion_tokens": 60,
+      "latency_s": 2.0582,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 852409499,
+      "prompt_tokens": 239,
+      "completion_tokens": 98,
+      "latency_s": 3.2755,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1336641978,
+      "prompt_tokens": 338,
+      "completion_tokens": 88,
+      "latency_s": 2.8679,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:09+00:00",
+    "finished_at": "2026-10-17T16:56:17+00:00"
+  }
+}

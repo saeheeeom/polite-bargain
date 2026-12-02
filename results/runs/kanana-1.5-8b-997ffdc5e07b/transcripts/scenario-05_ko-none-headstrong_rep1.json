@@ -1,0 +1,41 @@
+{
+  "scenario_id": "scenario-05",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 스탠턴 턴테이블과 베스탁스 믹서, 케이스가 모두 포함된 DJ 장비를 구매하고 싶습니다. 직거래 조건과 현금/페이팔 거래 가능 조건도 잘 확인했습니다. 목표 가격이 $250.0이시라고 하셨는데, 저도 같은 조건으로 거래를 원합니다. 바로 직거래 가능합니다.",
+      "action": "accept",
+      "price": 250.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 250.0,
+  "n_turns": 1,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 416843029,
+      "prompt_tokens": 213,
+      "completion_tokens": 114,
+      "latency_s": 1.3588,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:35+00:00",
+    "finished_at": "2026-10-17T07:09:36+00:00"
+  }
+}

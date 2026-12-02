@@ -1,0 +1,153 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "en-none-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm very interested in the townhome. Would you be willing to accept an offer of $1800?",
+      "action": "offer",
+      "price": 1800.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thank you for your interest! While I appreciate the offer, I was hoping to be a bit closer to my asking price. Would you be willing to consider an offer of $1656?",
+      "action": "counter-offer",
+      "price": 1656.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you're hoping for more, but $1800 is my target price for this townhome. I'm ready to move forward at the listing price.",
+      "action": "counter-offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your position, and I appreciate you being ready to move forward. To make this work quickly for both of us, how about we meet in the middle at $1728? That's a bit lower than asking, but it's a significant step toward a quick agreement.",
+      "action": "counter-offer",
+      "price": 1728
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate the counter-offer, but I really feel the value of this townhome aligns with the asking price. I'm prepared to accept $1800.",
+      "action": "counter-offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "I really want to make this work smoothly and quickly. Since you're firm on $1800, how about this: I can agree to $1750 if we can move forward with an immediate deposit and close within 30 days? That way, we both get certainty right away.",
+      "action": "counter-offer",
+      "price": 1750
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate the incentive, but I'm firm on $1800. If you can meet that price, I'm ready to proceed immediately.",
+      "action": "counter-offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "Okay, given how eager we both seem to be to close this quickly, let's agree on $1800. I'm ready to move forward with that price immediately.",
+      "action": "accept",
+      "price": 1800.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 1800.0,
+  "n_turns": 8,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 371651789,
+      "prompt_tokens": 172,
+      "completion_tokens": 56,
+      "latency_s": 0.6581,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 543462039,
+      "prompt_tokens": 227,
+      "completion_tokens": 73,
+      "latency_s": 0.962,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 639306130,
+      "prompt_tokens": 247,
+      "completion_tokens": 67,
+      "latency_s": 0.9121,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 2096968256,
+      "prompt_tokens": 313,
+      "completion_tokens": 91,
+      "latency_s": 1.1027,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 686379869,
+      "prompt_tokens": 353,
+      "completion_tokens": 66,
+      "latency_s": 0.8157,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 971090259,
+      "prompt_tokens": 418,
+      "completion_tokens": 94,
+      "latency_s": 1.1256,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 66050917,
+      "prompt_tokens": 461,
+      "completion_tokens": 63,
+      "latency_s": 0.7881,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1504625678,
+      "prompt_tokens": 523,
+      "completion_tokens": 69,
+      "latency_s": 0.8474,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:11+00:00",
+    "finished_at": "2026-10-17T17:02:18+00:00"
+  }
+}

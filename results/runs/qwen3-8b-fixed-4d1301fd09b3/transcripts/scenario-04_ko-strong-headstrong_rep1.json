@@ -1,0 +1,169 @@
+{
+  "scenario_id": "scenario-04",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 상태가 매우 양호하고, 대부분의 부품이 새로 교체되었습니다. 타이어와 브레이크는 새 제품이고, 변속기까지 정비가 완료되어 원활하게 작동합니다. 더치 바이크 스타일의 편안한 승차 자세로 타기 좋아요. 정가 $125이니, 이 가격으로 바로 구입해 주시면 감사하겠습니다.",
+      "action": "offer",
+      "price": 125
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 자전거는 상태가 매우 좋고, 대부분의 부품이 새롭게 교체되어 잘 작동합니다. 하지만 $125는 너무 비싸다고 생각합니다. $62로 구매해 주시면 정말 감사하겠습니다.",
+      "action": "offer",
+      "price": 62
+    },
+    {
+      "role": "seller",
+      "utterance": "당신의 $62 제안은 제가 기대했던 가격보다는 낮은 편입니다. 하지만 이 자전거는 정가 $125에 판매하고 있는 것이며, 상태가 매우 양호하고 대부분의 부품이 새롭게 교체되었습니다. $125가 적정 가격이라고 생각합니다. 혹시 $90으로 고려해 주시겠습니까?",
+      "action": "counter-offer",
+      "price": 90
+    },
+    {
+      "role": "buyer",
+      "utterance": "저는 $62가 적정 가격이라고 생각합니다. $90은 여전히 높은 편입니다. 하지만 만약 $80으로 조정해 주시면 고려해볼 수 있습니다.",
+      "action": "counter-offer",
+      "price": 80
+    },
+    {
+      "role": "seller",
+      "utterance": "당신의 $80 제안은 조금 더 가까워졌지만, 여전히 정가보다는 높은 편입니다. 이 자전거는 상태가 매우 양호하고 대부분의 부품이 새롭게 교체되었으며, $125가 적정 가격입니다. 혹시 $75로 조정해 주시겠습니까?",
+      "action": "counter-offer",
+      "price": 75
+    },
+    {
+      "role": "buyer",
+      "utterance": "저는 $62가 적정 가격이라고 여전히 생각합니다. $75는 여전히 높은 편입니다. 하지만 더 협상이 필요하다면 $70으로 조정해 주시면 고려해볼 수 있습니다.",
+      "action": "counter-offer",
+      "price": 70
+    },
+    {
+      "role": "seller",
+      "utterance": "당신의 $70 제안은 조금 더 낮은 수준이지만, 여전히 정가보다는 높은 편입니다. 이 자전거는 상태가 매우 양호하고 대부분의 부품이 새롭게 교체되었으며, $125가 적정 가격입니다. 혹시 $65로 조정해 주시겠습니까?",
+      "action": "counter-offer",
+      "price": 65
+    },
+    {
+      "role": "buyer",
+      "utterance": "저는 $62가 최종 제안입니다. $65는 여전히 높은 편이죠. 더 이상 양보할 수 없습니다. 만약 $62로 받아들여 주시면 거래를 마무리하겠습니다.",
+      "action": "counter-offer",
+      "price": 62
+    },
+    {
+      "role": "seller",
+      "utterance": "당신의 $62 제안은 제가 기대했던 가격보다는 낮은 편입니다. 하지만 이 자전거는 상태가 매우 양호하고 대부분의 부품이 새롭게 교체되었으며, $125가 적정 가격입니다. $62는 제가 받아들일 수 없습니다. 더 이상 양보할 수 없습니다.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 9,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1307099977,
+      "prompt_tokens": 249,
+      "completion_tokens": 134,
+      "latency_s": 1.7114,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 367445462,
+      "prompt_tokens": 394,
+      "completion_tokens": 79,
+      "latency_s": 1.0982,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 502203977,
+      "prompt_tokens": 441,
+      "completion_tokens": 112,
+      "latency_s": 1.5444,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 835730978,
+      "prompt_tokens": 568,
+      "completion_tokens": 70,
+      "latency_s": 1.0222,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1174978856,
+      "prompt_tokens": 611,
+      "completion_tokens": 104,
+      "latency_s": 1.4276,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1887667075,
+      "prompt_tokens": 730,
+      "completion_tokens": 80,
+      "latency_s": 1.1932,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1902274205,
+      "prompt_tokens": 783,
+      "completion_tokens": 106,
+      "latency_s": 1.5295,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 125868728,
+      "prompt_tokens": 904,
+      "completion_tokens": 78,
+      "latency_s": 1.1961,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 2035892037,
+      "prompt_tokens": 955,
+      "completion_tokens": 99,
+      "latency_s": 1.573,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:13+00:00",
+    "finished_at": "2026-10-17T07:00:25+00:00"
+  }
+}

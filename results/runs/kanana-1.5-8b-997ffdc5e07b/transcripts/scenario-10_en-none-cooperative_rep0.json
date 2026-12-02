@@ -1,0 +1,92 @@
+{
+  "scenario_id": "scenario-10",
+  "condition_id": "en-none-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "This vintage china hutch is a great fit for my space. I'm interested in making an offer.",
+      "action": "offer",
+      "price": 329.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "Great! I’m happy to hear it’s a good fit. Would you like to make an offer, or would you like me to counter-offer the price?",
+      "action": "counter-offer",
+      "price": 275
+    },
+    {
+      "role": "seller",
+      "error": "No JSON object found in response: 'I can offer $329.0, which matches the listing price.'",
+      "raw": "I can offer $329.0, which matches the listing price."
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1856370092,
+      "prompt_tokens": 156,
+      "completion_tokens": 46,
+      "latency_s": 0.6479,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 258704677,
+      "prompt_tokens": 207,
+      "completion_tokens": 58,
+      "latency_s": 0.8284,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 2111583685,
+      "prompt_tokens": 220,
+      "completion_tokens": 15,
+      "latency_s": 0.255,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 1,
+      "seed": 465969577,
+      "prompt_tokens": 220,
+      "completion_tokens": 15,
+      "latency_s": 0.2134,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 2,
+      "seed": 1479983198,
+      "prompt_tokens": 220,
+      "completion_tokens": 15,
+      "latency_s": 0.2066,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:43+00:00",
+    "finished_at": "2026-10-17T07:09:45+00:00"
+  }
+}

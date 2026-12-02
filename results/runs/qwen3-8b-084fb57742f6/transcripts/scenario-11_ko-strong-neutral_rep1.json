@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-11",
+  "condition_id": "ko-strong-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 매물을 $2130에 살 의향이 있습니다. 지금 바로 계약을 진행할 수 있나요?",
+      "action": "offer",
+      "price": 2130
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 매물을 $2130에 살 의향이 있습니다. 지금 바로 계약을 진행할 수 있나요?",
+      "action": "offer",
+      "price": 2130
+    },
+    {
+      "role": "seller",
+      "utterance": "당신의 제안을 받았습니다. $2130에 매물을 판매하겠습니다. 계약을 즉시 진행할 수 있습니다.",
+      "action": "accept",
+      "price": 2130
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 2130,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 439442509,
+      "prompt_tokens": 258,
+      "completion_tokens": 53,
+      "latency_s": 0.7516,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 233599638,
+      "prompt_tokens": 279,
+      "completion_tokens": 53,
+      "latency_s": 0.7297,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 747420009,
+      "prompt_tokens": 322,
+      "completion_tokens": 58,
+      "latency_s": 0.7368,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:22+00:00",
+    "finished_at": "2026-10-15T21:56:24+00:00"
+  }
+}

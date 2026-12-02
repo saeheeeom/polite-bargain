@@ -1,0 +1,63 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "error": "protocol violation: opening_not_offer",
+      "raw": "{\n  \"utterance\": \"The rear accident history concerns me even if it's repaired. I'm willing to pay $10,500 for this car, but I need a detailed repair report from the previous owner before we proceed.\",\n  \"action\": \"counter-offer\",\n  \"price\": 10500\n}"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 209926537,
+      "prompt_tokens": 211,
+      "completion_tokens": 85,
+      "latency_s": 2.5543,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 1355667070,
+      "prompt_tokens": 211,
+      "completion_tokens": 113,
+      "latency_s": 3.4954,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 1967902434,
+      "prompt_tokens": 211,
+      "completion_tokens": 75,
+      "latency_s": 2.512,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:18+00:00",
+    "finished_at": "2026-10-17T16:56:27+00:00"
+  }
+}

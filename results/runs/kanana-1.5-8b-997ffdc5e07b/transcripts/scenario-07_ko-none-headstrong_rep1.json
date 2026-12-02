@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 집은 교통이 매우 편리하고, 다양한 편의시설이 가까워서 매력적입니다. 하지만 목표 가격도 $1800이니, 정가와 목표가를 모두 고려해 협상해보고 싶습니다. 먼저 제안드릴 것은 1년 치 수도세와 쓰레기 처리비를 집주인이 부담한다는 점이 장점이니, 이 부분을 강조해서 같은 $1800에 바로 거래 가능하신지 여쭙고 싶습니다.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 집은 교통이 매우 편리하고 다양한 편의시설이 가까워서 매력적입니다. 특히 1년 치 수도세와 쓰레기 처리비를 집주인이 부담한다는 점이 큰 장점이라고 생각합니다. 이러한 조건을 고려할 때, 정가 $1800에 바로 거래가 가능하신지 여쭙고 싶습니다.",
+      "action": "offer",
+      "price": 1800.0
+    },
+    {
+      "role": "seller",
+      "utterance": "이 집은 교통이 매우 편리하고 다양한 편의시설이 가까워서 매력적입니다. 특히 1년 치 수도세와 쓰레기 처리비를 집주인이 부담한다는 점이 큰 장점이라고 생각합니다. 이러한 조건을 고려할 때, 정가 $1800에 바로 거래가 가능하신지 여쭙고 싶습니다.",
+      "action": "accept",
+      "price": 1800
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 1800,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1153522920,
+      "prompt_tokens": 250,
+      "completion_tokens": 133,
+      "latency_s": 1.7261,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1848075571,
+      "prompt_tokens": 403,
+      "completion_tokens": 108,
+      "latency_s": 1.3835,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 129044371,
+      "prompt_tokens": 451,
+      "completion_tokens": 106,
+      "latency_s": 1.392,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:39+00:00",
+    "finished_at": "2026-10-17T07:09:43+00:00"
+  }
+}

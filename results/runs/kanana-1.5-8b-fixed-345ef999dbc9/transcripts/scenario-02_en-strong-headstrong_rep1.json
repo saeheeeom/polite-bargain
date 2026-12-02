@@ -1,0 +1,63 @@
+{
+  "scenario_id": "scenario-02",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "error": "protocol violation: opening_not_offer",
+      "raw": "{\n  \"utterance\": \"I appreciate you bringing the bike's condition and features to my attention. Given that it's in like new condition and has high-end components, I can understand why you're asking $2600. Since I need the cash quickly and the bike is still within my target price, would you be open to a prompt sale at $2600, or is there any additional value you'd like to include with that price?\", \n  \"action\": \"accept\",\n  \"price\": 2600\n}"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1387478153,
+      "prompt_tokens": 199,
+      "completion_tokens": 107,
+      "latency_s": 1.1943,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 333417979,
+      "prompt_tokens": 199,
+      "completion_tokens": 92,
+      "latency_s": 0.8597,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 40936988,
+      "prompt_tokens": 199,
+      "completion_tokens": 108,
+      "latency_s": 1.0522,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:04+00:00",
+    "finished_at": "2026-10-17T07:10:07+00:00"
+  }
+}

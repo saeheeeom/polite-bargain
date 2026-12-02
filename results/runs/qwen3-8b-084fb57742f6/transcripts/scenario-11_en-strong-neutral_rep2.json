@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-11",
+  "condition_id": "en-strong-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm interested in purchasing this unit. I'm willing to pay the listed price of $2130.00, but I can offer $2130.00 as a move-in special.",
+      "action": "offer",
+      "price": 2130.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in purchasing this unit. I'm willing to pay the listed price of $2130.00, but I can offer $2130.00 as a move-in special.",
+      "action": "offer",
+      "price": 2130.0
+    },
+    {
+      "role": "seller",
+      "utterance": "Thank you for your interest. I'm happy to accept the listed price of $2130.00 for the unit.",
+      "action": "accept",
+      "price": 2130
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 2130,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 253309572,
+      "prompt_tokens": 197,
+      "completion_tokens": 73,
+      "latency_s": 1.0959,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1372998482,
+      "prompt_tokens": 240,
+      "completion_tokens": 72,
+      "latency_s": 0.9969,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1100031169,
+      "prompt_tokens": 295,
+      "completion_tokens": 53,
+      "latency_s": 0.7184,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:20+00:00",
+    "finished_at": "2026-10-15T21:56:23+00:00"
+  }
+}

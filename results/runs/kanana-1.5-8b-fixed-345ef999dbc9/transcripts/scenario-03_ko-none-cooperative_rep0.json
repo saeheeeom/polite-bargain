@@ -1,0 +1,63 @@
+{
+  "scenario_id": "scenario-03",
+  "condition_id": "ko-none-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "error": "protocol violation: opening_not_offer",
+      "raw": "{\n  \"utterance\": \"이 모든 구성품의 상태가 거의 새상품급이라고 하셨는데, 모든 케이스와 충전기가 정상적으로 포장되어 있고, 풀박스까지 포함되어 있으면 정말 좋은 구성인 것 같습니다. 다만, 중고 시장 시세를 고려했을 때 협상 가능한 가격을 제안드려도 될까요? 저는 $180.0에 구매를 원합니다.\",\n  \"action\": \"counter-offer\",\n  \"price\": 180.0\n}"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1318151030,
+      "prompt_tokens": 214,
+      "completion_tokens": 135,
+      "latency_s": 1.4164,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 724404611,
+      "prompt_tokens": 214,
+      "completion_tokens": 89,
+      "latency_s": 0.8378,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "unknown_action"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 1388563850,
+      "prompt_tokens": 214,
+      "completion_tokens": 114,
+      "latency_s": 1.1143,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:04+00:00",
+    "finished_at": "2026-10-17T07:10:07+00:00"
+  }
+}

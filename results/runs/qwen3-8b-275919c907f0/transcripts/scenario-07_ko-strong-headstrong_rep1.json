@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 집은 방 2개, 욕실 1.5개 타운하우스로 전용 차고와 뒷마당이 있어요. 스토브, 냉장고, 식기세척기, 음식물 처리기 모두 갖춰져 있고, 건물 내 세탁 시설도 이용 가능합니다. 학교와 쇼핑몰이 가까우며 고속도로 진출입이 편리하고 환승센터도 가까워 교통이 편리합니다. 수도세와 쓰레기 처리비는 집주인이 부담하므로 추가 비용이 없어요. 현재 가격은 $1800입니다. 급하게 현금이 필요해서 바로 결정해 주시면 감사하겠습니다.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 집은 정말 좋은 조건이지만, 제가 제안한 가격인 $1656에만 고려할 수 있습니다. 더 높은 가격은 받아들일 수 없습니다.",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "제가 제안한 $1656은 제가 감당할 수 있는 최저 가격입니다. 더 높은 가격은 받아들일 수 없습니다. 다른 조건은 좋은데, 가격이 맞지 않아서 어려운 점이 있어요.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 583589416,
+      "prompt_tokens": 286,
+      "completion_tokens": 204,
+      "latency_s": 2.7931,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1905382966,
+      "prompt_tokens": 502,
+      "completion_tokens": 72,
+      "latency_s": 1.0864,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1242208404,
+      "prompt_tokens": 518,
+      "completion_tokens": 83,
+      "latency_s": 1.2387,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "275919c907f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T06:59:41+00:00",
+    "finished_at": "2026-10-17T06:59:46+00:00"
+  }
+}

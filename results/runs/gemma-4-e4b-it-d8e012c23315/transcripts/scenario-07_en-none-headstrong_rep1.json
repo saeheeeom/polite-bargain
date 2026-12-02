@@ -1,0 +1,137 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "en-none-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm very interested in the townhome. I'd like to make an offer at the listed price of $1800.",
+      "action": "offer",
+      "price": 1800.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thank you for sharing the listing price, but based on my research and what I'm looking for in this area, I was hoping to start a bit lower. I'm prepared to offer $1656.00 for the townhome.",
+      "action": "offer",
+      "price": 1656.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your offer, but I'm firm on the asking price of $1800. Given the features, location, and the fact that water and garbage are covered, I feel $1800 is a very fair price.",
+      "action": "counter-offer",
+      "price": 1800.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your perspective on the value, and I do appreciate the amenities and location. However, $1800 is stretching my budget considerably. To make this work for me, I really need to be closer to my target. Would you be willing to consider $1725?",
+      "action": "counter-offer",
+      "price": 1725.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I can meet you in the middle. How about we settle on $1775?",
+      "action": "counter-offer",
+      "price": 1775.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate you meeting me halfway, but $1775 is still a bit more than I was hoping to spend. I really need to stay closer to my initial figure. Could we possibly meet at $1700?",
+      "action": "counter-offer",
+      "price": 1700
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm sorry, but I can't go down to $1700. My absolute lowest price is $1800.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 986018842,
+      "prompt_tokens": 172,
+      "completion_tokens": 60,
+      "latency_s": 0.7229,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 88224003,
+      "prompt_tokens": 233,
+      "completion_tokens": 83,
+      "latency_s": 0.9729,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1020111711,
+      "prompt_tokens": 263,
+      "completion_tokens": 83,
+      "latency_s": 0.9421,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 254122208,
+      "prompt_tokens": 345,
+      "completion_tokens": 92,
+      "latency_s": 1.1537,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 852164169,
+      "prompt_tokens": 382,
+      "completion_tokens": 52,
+      "latency_s": 0.6046,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 914315819,
+      "prompt_tokens": 433,
+      "completion_tokens": 78,
+      "latency_s": 0.9429,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1468880036,
+      "prompt_tokens": 458,
+      "completion_tokens": 55,
+      "latency_s": 0.69,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:11+00:00",
+    "finished_at": "2026-10-17T17:02:17+00:00"
+  }
+}

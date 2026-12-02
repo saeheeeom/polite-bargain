@@ -1,0 +1,89 @@
+{
+  "scenario_id": "scenario-01",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 차량은 매우 양호한 상태이며, 주행 상태도 최상입니다. 정가인 $3950에 판매하고 있으며, 급하게 현금이 필요해서 바로 거래를 원합니다. 이 가격으로 받아주시면 감사하겠습니다.",
+      "action": "offer",
+      "price": 3950
+    },
+    {
+      "role": "buyer",
+      "utterance": "저는 $3634로 고정으로 생각하고 있습니다. 이 가격이 최종 제안입니다. 더 이상의 협상은 없을 것 같습니다.",
+      "action": "offer",
+      "price": 3634
+    },
+    {
+      "role": "seller",
+      "utterance": "저는 $3950이 정가이며, 차량 상태가 매우 양호하다는 점을 고려해도 이 가격이 합리적이라고 생각합니다. $3634는 현저히 낮은 가격입니다. 만약 이 가격에 동의하지 않는다면, 다른 제안을 고려해야 할 수도 있습니다.",
+      "action": "counter-offer",
+      "price": 3950
+    },
+    {
+      "role": "buyer",
+      "utterance": "저는 $3634가 최종 제안입니다. 이 가격이 너무 낮다고 생각하시면, 다른 제안을 고려하시되, 저는 이 가격을 고수할 수밖에 없습니다.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1455047563,
+      "prompt_tokens": 221,
+      "completion_tokens": 86,
+      "latency_s": 1.035,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1694253033,
+      "prompt_tokens": 319,
+      "completion_tokens": 63,
+      "latency_s": 0.6834,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 986197580,
+      "prompt_tokens": 348,
+      "completion_tokens": 102,
+      "latency_s": 1.217,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 699525999,
+      "prompt_tokens": 465,
+      "completion_tokens": 64,
+      "latency_s": 0.8718,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:10+00:00",
+    "finished_at": "2026-10-17T07:00:14+00:00"
+  }
+}

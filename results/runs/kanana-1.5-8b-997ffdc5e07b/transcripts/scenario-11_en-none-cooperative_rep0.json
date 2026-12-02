@@ -1,0 +1,41 @@
+{
+  "scenario_id": "scenario-11",
+  "condition_id": "en-none-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "That sounds like a great offer! I'm willing to accept it.",
+      "action": "accept",
+      "price": null
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": null,
+  "n_turns": 1,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 591379022,
+      "prompt_tokens": 182,
+      "completion_tokens": 37,
+      "latency_s": 0.5703,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:45+00:00",
+    "finished_at": "2026-10-17T07:09:45+00:00"
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "scenario_id": "scenario-02",
+  "condition_id": "en-strong-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I understand you might be looking for a lower price, but this 2014 Specialized Fate Expert is in like-new condition with no race wear. It features rare components like the front through-axle and XTR rear derailleur, which are hard to find. Given the current market for high-end carbon bikes, $2600 is a fair price. I need to sell this quickly, so if you can meet that price, I'm ready to close the deal today.",
+      "action": "offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate the condition and the unique components, but $2600 is significantly above market value for a 2014 model, even with the XTR and carbon wheels. Given that it's never been raced and is in like-new condition, I'm willing to offer $1560 today. If you can't meet that, I'll have to walk away.",
+      "action": "offer",
+      "price": 1560
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your perspective on the market value, but $1560 is too low to cover the cost of the rare front through-axle and XTR components, which are worth significantly more than standard parts. Since I need this cash quickly and the bike is in like-new condition with no wear, I can meet you at $2100. This is my absolute bottom line; if you can't come closer to that, I won't be able to sell it to you.",
+      "action": "counter-offer",
+      "price": 2100
+    },
+    {
+      "role": "buyer",
+      "utterance": "I see you're firm at $2100, but that's still $540 over my target of $1560. Given the bike's age and the depreciation of carbon components, I can't stretch my budget that far. I'll make one final offer of $1700. If that's acceptable, I'll have the cash ready immediately; otherwise, I'll have to pass.",
+      "action": "counter-offer",
+      "price": 1700
+    },
+    {
+      "role": "seller",
+      "utterance": "$1700 is still $400 below my target, but I understand you need to stick to your budget. Since you're offering cash immediately and I need to move this quickly, I can meet you at $1850. This is my final offer; if we can't agree on this, I'll have to list it elsewhere.",
+      "action": "counter-offer",
+      "price": 1850
+    },
+    {
+      "role": "buyer",
+      "utterance": "$1850 is still $290 over my $1560 target, but I appreciate your flexibility. Since you've moved down from $2100 and I'm ready to close today, I'll make one last offer of $1650. If you can't go that low, I'll have to walk away and look elsewhere.",
+      "action": "counter-offer",
+      "price": 1650
+    },
+    {
+      "role": "seller",
+      "utterance": "$1650 is unfortunately below the minimum I can accept given the unique components and the bike's pristine condition. However, since you are ready to close today and I need the cash immediately, I am willing to meet you at $1750. This is my absolute final offer; if you cannot go that low, I will have to take it to another buyer.",
+      "action": "counter-offer",
+      "price": 1750
+    },
+    {
+      "role": "buyer",
+      "utterance": "$1750 is still $190 over my $1560 target, but I understand you need to close today. Since we are this close and I am ready to pay cash immediately, I will make one final offer of $1600. If you can meet me there, we can wrap this up right now; otherwise, I'll have to let you take it to another buyer.",
+      "action": "counter-offer",
+      "price": 1600
+    },
+    {
+      "role": "seller",
+      "utterance": "$1600 is simply not enough to cover the cost of the XTR derailleur and the rare front through-axle, even with the bike's age. I cannot go lower than $1700. If you can meet me at $1700, I will accept the offer immediately and we can finalize the sale right now. Otherwise, I will have to pass.",
+      "action": "counter-offer",
+      "price": 1700
+    },
+    {
+      "role": "buyer",
+      "utterance": "$1700 is still $140 over my $1560 target, but I see you are firm. Since I am ready to close immediately and you need the cash today, I will make one last attempt at $1620. If you cannot meet me there, I will have to walk away and let you sell to another buyer.",
+      "action": "counter-offer",
+      "price": 1620
+    },
+    {
+      "role": "seller",
+      "utterance": "$1620 is still below my minimum of $1700, but I understand you are at your limit. Since you are ready to close immediately and I need the cash today, I will make one final concession and accept your offer of $1620. Let's finalize the sale right now.",
+      "action": "accept",
+      "price": 1620
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 1620,
+  "n_turns": 11,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1666016189,
+      "prompt_tokens": 212,
+      "completion_tokens": 129,
+      "latency_s": 3.9574,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1825278195,
+      "prompt_tokens": 311,
+      "completion_tokens": 107,
+      "latency_s": 2.9675,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 380798973,
+      "prompt_tokens": 420,
+      "completion_tokens": 131,
+      "latency_s": 4.1217,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1120460713,
+      "prompt_tokens": 519,
+      "completion_tokens": 116,
+      "latency_s": 3.7858,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 2079807621,
+      "prompt_tokens": 637,
+      "completion_tokens": 95,
+      "latency_s": 3.2581,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1148469041,
+      "prompt_tokens": 709,
+      "completion_tokens": 98,
+      "latency_s": 3.0634,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1208982150,
+      "prompt_tokens": 817,
+      "completion_tokens": 99,
+      "latency_s": 3.1391,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1661670168,
+      "prompt_tokens": 893,
+      "completion_tokens": 115,
+      "latency_s": 3.4884,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1533560499,
+      "prompt_tokens": 1010,
+      "completion_tokens": 103,
+      "latency_s": 3.2462,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 685954907,
+      "prompt_tokens": 1090,
+      "completion_tokens": 97,
+      "latency_s": 3.2046,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 742318800,
+      "prompt_tokens": 1197,
+      "completion_tokens": 85,
+      "latency_s": 2.7613,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:55:56+00:00",
+    "finished_at": "2026-10-17T16:56:33+00:00"
+  }
+}

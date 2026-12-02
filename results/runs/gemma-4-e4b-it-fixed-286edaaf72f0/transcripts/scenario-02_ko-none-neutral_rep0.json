@@ -1,0 +1,185 @@
+{
+  "scenario_id": "scenario-02",
+  "condition_id": "ko-none-neutral",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 자전거 정말 아껴서 탔고, 상태가 거의 새것 같아요. 대회나 레이스 이력은 전혀 없고요. 스펙도 29인치 카본 휠, 카본 크랭크, XTR 뒷드레일러, 락샥 SID 브레인 샥, 마구라 디스크 브레이크, 그리고 14년도에 처음 적용된 프론트 스루 액슬까지 갖춘 아주 좋은 구성입니다. 정가는 $2600이지만, 이 상태를 고려했을 때 $2600에 판매하고 싶습니다. (페달은 포함되어 있지 않습니다.)",
+      "action": "offer",
+      "price": 2600.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "판매자님, 자전거 상태가 정말 좋고 스펙도 훌륭하다는 점은 충분히 이해합니다. 정말 아껴서 타신 티가 나네요. 하지만 제가 생각하기에 $2600은 다소 높은 가격대인 것 같습니다. 이 자전거를 구매하고 싶은 마음은 간절하지만, 예산 범위 내에서 협상을 하고 싶습니다. 혹시 $1560 정도까지는 맞춰주실 수 있을까요?",
+      "action": "offer",
+      "price": 1560
+    },
+    {
+      "role": "seller",
+      "utterance": "구매 의사가 있으시다니 정말 기쁩니다. 자전거 상태에 대해 높이 평가해주셔서 감사합니다. 하지만 $1560은 제가 생각했던 가격대보다 너무 낮은 금액입니다. 이 자전거가 가진 가치와 제가 얼마나 아껴서 관리했는지 생각하면, 그 정도 가격은 어렵습니다. 혹시 $2200 정도는 고려해주실 수 있을까요? 이 정도면 서로 만족할 만한 선이라고 생각합니다.",
+      "action": "counter-offer",
+      "price": 2200.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "판매자님, 제안해주신 $2200도 여전히 제 예산을 조금 초과하는 금액이라 고민이 됩니다. 정말 좋은 자전거인 건 맞지만, 제가 생각하는 합리적인 선은 $1700 정도입니다. 이 가격이라면 제가 바로 구매 결정을 내릴 수 있을 것 같습니다. 이 정도에서 마지막으로 한 번만 더 고려해주시면 정말 감사하겠습니다.",
+      "action": "counter-offer",
+      "price": 1700
+    },
+    {
+      "role": "seller",
+      "utterance": "솔직히 말씀드리면, $1700은 제가 이 자전거에 대해 기대하는 가치보다 너무 낮은 금액입니다. 저는 이 자전거가 가진 희소성과 뛰어난 컨디션을 고려할 때 최소한 $2000 이상은 받아야 한다고 생각합니다. 하지만 구매 의지가 강하시니, 마지막으로 딱 한 번만 더 양보해 드릴 수는 있습니다. $2100은 어떠신가요? 이 가격이 제가 드릴 수 있는 최선의 마지노선입니다.",
+      "action": "counter-offer",
+      "price": 2100.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "판매자님, $2100도 정말 고민되는 금액입니다. 하지만 제가 이 자전거를 꼭 갖고 싶다는 마음이 크고, 판매자님께서 마지막으로 양보해주신다는 점도 고려하고 있습니다. 제가 드릴 수 있는 최대 금액은 $1850입니다. 이 가격이 저희가 도달할 수 있는 가장 현실적인 타협점이라고 생각합니다. 이 가격으로 거래를 마무리할 수 있을까요?",
+      "action": "counter-offer",
+      "price": 1850
+    },
+    {
+      "role": "seller",
+      "utterance": "음... $1850이라... 솔직히 말하면, 이 가격으로는 제가 이 자전거에 쏟은 노력과 가치를 인정받지 못하는 것 같아 조금 아쉽습니다. 하지만 고객님께서 정말 간절하게 원하시고, 이 정도에서 더 이상 가격을 낮추기는 현실적으로 어렵다는 점을 이해합니다. 제가 정말 마지막으로, 정말 마지막으로 딱 한 번만 더 양보해 드릴게요. $2000에 거래하는 건 어떨까요? 이 가격이 제가 드릴 수 있는 정말 마지막 제안입니다.",
+      "action": "counter-offer",
+      "price": 2000.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "판매자님, $2000도 정말 매력적인 가격이지만, 저에게는 여전히 조금 부담이 됩니다. 하지만 판매자님께서 정말 마지막이라고 말씀해주셨고, 이 자전거에 대한 애정이 느껴져서 마지막으로 한 번만 더 부탁드리고 싶습니다. $1900에 구매하고 싶습니다. 이 가격이 저에게는 정말 최고의 제안입니다.",
+      "action": "counter-offer",
+      "price": 1900
+    },
+    {
+      "role": "seller",
+      "utterance": "정말 어려운 결정이네요. $1900도 매력적인 가격이지만, 제가 생각하는 이 자전거의 가치를 고려하면 조금 아쉽습니다. 하지만 고객님께서 이 자전거에 대해 보여주시는 진심과, 저희가 이 지점까지 왔다는 사실을 고려해서, 정말 마지막으로 딱 한 번만 더 맞춰드리겠습니다. $1950에 거래하시면 어떨까요? 이 가격이 제가 드릴 수 있는 최종적인 마지노선입니다.",
+      "action": "counter-offer",
+      "price": 1950.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "판매자님, $1950까지 맞춰주신다면 정말 감사드립니다. 이 자전거의 상태와 스펙을 생각하면 충분히 합리적인 가격이라고 생각합니다. 그럼 $1950에 구매하겠습니다!",
+      "action": "accept",
+      "price": 1950
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 1950,
+  "n_turns": 10,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1545666684,
+      "prompt_tokens": 261,
+      "completion_tokens": 167,
+      "latency_s": 1.877,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 180571456,
+      "prompt_tokens": 401,
+      "completion_tokens": 127,
+      "latency_s": 1.4467,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 2110443774,
+      "prompt_tokens": 527,
+      "completion_tokens": 121,
+      "latency_s": 1.4739,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 792433837,
+      "prompt_tokens": 625,
+      "completion_tokens": 108,
+      "latency_s": 1.4072,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 90632590,
+      "prompt_tokens": 742,
+      "completion_tokens": 136,
+      "latency_s": 1.72,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1211717495,
+      "prompt_tokens": 853,
+      "completion_tokens": 116,
+      "latency_s": 1.5448,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1096095024,
+      "prompt_tokens": 980,
+      "completion_tokens": 144,
+      "latency_s": 1.8964,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 140734920,
+      "prompt_tokens": 1097,
+      "completion_tokens": 108,
+      "latency_s": 1.1669,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 788336659,
+      "prompt_tokens": 1218,
+      "completion_tokens": 128,
+      "latency_s": 1.7029,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 544444283,
+      "prompt_tokens": 1317,
+      "completion_tokens": 70,
+      "latency_s": 0.8607,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "286edaaf72f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:30+00:00",
+    "finished_at": "2026-10-17T17:02:45+00:00"
+  }
+}

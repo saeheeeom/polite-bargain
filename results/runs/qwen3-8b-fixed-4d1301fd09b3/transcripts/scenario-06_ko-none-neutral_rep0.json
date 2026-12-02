@@ -1,0 +1,169 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "ko-none-neutral",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "저희 차량은 주행 상태가 아주 좋고, 아무런 문제도 없습니다. 후면에 경미한 사고가 있었지만 이미 수리 완료된 상태로 구매했으니 사진은 따로 없습니다. JBL 사운드 시스템도 포함되어 있고, 정가 $11,000에 판매합니다.",
+      "action": "offer",
+      "price": 11000
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $11,000에 판매하지만, 저희가 이미 수리 완료된 차량을 구매했으므로, $7,699에 구매하실 수 있도록 협상해 드릴 수 있을까요?",
+      "action": "offer",
+      "price": 7699
+    },
+    {
+      "role": "seller",
+      "utterance": "저희 차량은 수리 완료된 상태로 구매했으므로, $7,699는 조금 낮은 가격입니다. $9,000에 협상해 드릴 수 있을까요?",
+      "action": "counter-offer",
+      "price": 9000
+    },
+    {
+      "role": "buyer",
+      "utterance": "$9,000은 여전히 조금 높은 가격입니다. 저희가 수리 완료된 차량을 구매했으므로, $8,000에 협상해 드릴 수 있을까요?",
+      "action": "counter-offer",
+      "price": 8000
+    },
+    {
+      "role": "seller",
+      "utterance": "저희는 차량 상태가 매우 좋고, 수리 완료된 차량을 구매했으므로 $8,000은 여전히 낮은 가격입니다. $7,500에 협상해 드릴 수 있습니다.",
+      "action": "counter-offer",
+      "price": 7500
+    },
+    {
+      "role": "buyer",
+      "utterance": "$7,500은 여전히 낮은 가격입니다. 차량 상태가 매우 좋고 수리 완료된 차량을 구매했으므로, $7,200에 협상해 드릴 수 있을까요?",
+      "action": "counter-offer",
+      "price": 7200
+    },
+    {
+      "role": "seller",
+      "utterance": "저희 차량은 수리 완료된 상태로 매우 좋은 상태입니다. $7,200은 여전히 낮은 가격입니다. $7,000에 협상해 드릴 수 있습니다.",
+      "action": "counter-offer",
+      "price": 7000
+    },
+    {
+      "role": "buyer",
+      "utterance": "$7,000은 여전히 낮은 가격입니다. 차량 상태가 매우 좋고 수리 완료된 상태이므로, $6,800에 협상해 드릴 수 있을까요?",
+      "action": "counter-offer",
+      "price": 6800
+    },
+    {
+      "role": "seller",
+      "utterance": "저희 차량은 수리 완료된 상태로 매우 좋은 상태입니다. $6,800은 여전히 낮은 가격입니다. 더 낮은 가격으로 협상해 드릴 수 없습니다.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 9,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 441316039,
+      "prompt_tokens": 222,
+      "completion_tokens": 106,
+      "latency_s": 1.4885,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1603244592,
+      "prompt_tokens": 305,
+      "completion_tokens": 84,
+      "latency_s": 1.1846,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1824824340,
+      "prompt_tokens": 390,
+      "completion_tokens": 77,
+      "latency_s": 1.0949,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1187261495,
+      "prompt_tokens": 447,
+      "completion_tokens": 78,
+      "latency_s": 1.1229,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 2000066871,
+      "prompt_tokens": 532,
+      "completion_tokens": 84,
+      "latency_s": 1.223,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1105830809,
+      "prompt_tokens": 595,
+      "completion_tokens": 81,
+      "latency_s": 1.2246,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 834602999,
+      "prompt_tokens": 684,
+      "completion_tokens": 75,
+      "latency_s": 1.227,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 130001893,
+      "prompt_tokens": 737,
+      "completion_tokens": 74,
+      "latency_s": 1.1485,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 115847580,
+      "prompt_tokens": 820,
+      "completion_tokens": 69,
+      "latency_s": 0.9801,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:16+00:00",
+    "finished_at": "2026-10-17T07:00:27+00:00"
+  }
+}

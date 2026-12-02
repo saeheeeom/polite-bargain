@@ -1,0 +1,63 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "en-none-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "error": "protocol violation: opening_not_offer",
+      "raw": "{\n  \"utterance\": \"I am ready to accept your offer of $1800.0 for the townhome. The included appliances and location meet my needs perfectly.\",\n  \"action\": \"accept\",\n  \"price\": 1800.0\n}"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 371651789,
+      "prompt_tokens": 189,
+      "completion_tokens": 51,
+      "latency_s": 1.5502,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 1532566354,
+      "prompt_tokens": 189,
+      "completion_tokens": 63,
+      "latency_s": 2.0811,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 229722750,
+      "prompt_tokens": 189,
+      "completion_tokens": 61,
+      "latency_s": 1.8945,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:20+00:00",
+    "finished_at": "2026-10-17T16:56:25+00:00"
+  }
+}

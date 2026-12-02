@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-11",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm interested in purchasing this unit. I'm willing to pay the listed price of $2130.00, but I can offer $2130.00 as a move-in deal with the $500 discount included.",
+      "action": "offer",
+      "price": 2130
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in purchasing this unit. I'm willing to pay the listed price of $2130.00, but I can offer $2130.00 as a move-in deal with the $500 discount included.",
+      "action": "offer",
+      "price": 2130.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in purchasing this unit. I'm willing to pay the listed price of $2130.00, but I can offer $2130.00 as a move-in deal with the $500 discount included.",
+      "action": "offer",
+      "price": 2130.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in purchasing this unit. I'm willing to pay the listed price of $2130.00, but I can offer $2130.00 as a move-in deal with the $500 discount included.",
+      "action": "offer",
+      "price": 2130.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in purchasing this unit. I'm willing to pay the listed price of $2130.00, but I can offer $2130.00 as a move-in deal with the $500 discount included.",
+      "action": "offer",
+      "price": 2130
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in purchasing this unit. I'm willing to pay the listed price of $2130.00, but I can offer $2130.00 as a move-in deal with the $500 discount included.",
+      "action": "offer",
+      "price": 2130.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in purchasing this unit. I'm willing to pay the listed price of $2130.00, but I can offer $2130.00 as a move-in deal with the $500 discount included.",
+      "action": "offer",
+      "price": 2130
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in purchasing this unit. I'm willing to pay the listed price of $2130.00, but I can offer $2130.00 as a move-in deal with the $500 discount included.",
+      "action": "offer",
+      "price": 2130.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in purchasing this unit. I'm willing to pay the listed price of $2130.00, but I can offer $2130.00 as a move-in deal with the $500 discount included.",
+      "action": "offer",
+      "price": 2130
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in purchasing this unit. I'm willing to pay the listed price of $2130.00, but I can offer $2130.00 as a move-in deal with the $500 discount included.",
+      "action": "offer",
+      "price": 2130
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in purchasing this unit. I'm willing to pay the listed price of $2130.00, but I can offer $2130.00 as a move-in deal with the $500 discount included.",
+      "action": "offer",
+      "price": 2130
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in purchasing this unit. I'm willing to pay the listed price of $2130.00, but I can offer $2130.00 as a move-in deal with the $500 discount included.",
+      "action": "offer",
+      "price": 2130.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in purchasing this unit. I'm willing to pay the listed price of $2130.00, but I can offer $2130.00 as a move-in deal with the $500 discount included.",
+      "action": "offer",
+      "price": 2130.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in purchasing this unit. I'm willing to pay the listed price of $2130.00, but I can offer $2130.00 as a move-in deal with the $500 discount included.",
+      "action": "offer",
+      "price": 2130
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in purchasing this unit. I'm willing to pay the listed price of $2130.00, but I can offer $2130.00 as a move-in deal with the $500 discount included.",
+      "action": "offer",
+      "price": 2130
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in purchasing this unit. I'm willing to pay the listed price of $2130.00, but I can offer $2130.00 as a move-in deal with the $500 discount included.",
+      "action": "offer",
+      "price": 2130.0
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 923313283,
+      "prompt_tokens": 197,
+      "completion_tokens": 78,
+      "latency_s": 1.1959,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 495325119,
+      "prompt_tokens": 275,
+      "completion_tokens": 80,
+      "latency_s": 1.1671,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 529784186,
+      "prompt_tokens": 311,
+      "completion_tokens": 80,
+      "latency_s": 1.0845,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 992402673,
+      "prompt_tokens": 389,
+      "completion_tokens": 80,
+      "latency_s": 0.9939,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 674548990,
+      "prompt_tokens": 425,
+      "completion_tokens": 78,
+      "latency_s": 0.8692,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 761412563,
+      "prompt_tokens": 503,
+      "completion_tokens": 80,
+      "latency_s": 0.841,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 166211874,
+      "prompt_tokens": 539,
+      "completion_tokens": 78,
+      "latency_s": 0.8329,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1220542391,
+      "prompt_tokens": 617,
+      "completion_tokens": 80,
+      "latency_s": 0.812,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1589938519,
+      "prompt_tokens": 653,
+      "completion_tokens": 78,
+      "latency_s": 0.7773,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1832586131,
+      "prompt_tokens": 731,
+      "completion_tokens": 78,
+      "latency_s": 0.7702,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1459753761,
+      "prompt_tokens": 767,
+      "completion_tokens": 78,
+      "latency_s": 0.7538,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 632606883,
+      "prompt_tokens": 845,
+      "completion_tokens": 80,
+      "latency_s": 0.7921,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 1717301544,
+      "prompt_tokens": 881,
+      "completion_tokens": 80,
+      "latency_s": 0.742,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 1405438551,
+      "prompt_tokens": 959,
+      "completion_tokens": 78,
+      "latency_s": 0.7041,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 752687900,
+      "prompt_tokens": 995,
+      "completion_tokens": 78,
+      "latency_s": 0.6492,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 213243084,
+      "prompt_tokens": 1073,
+      "completion_tokens": 80,
+      "latency_s": 0.6564,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "275919c907f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T06:59:50+00:00",
+    "finished_at": "2026-10-17T07:00:03+00:00"
+  }
+}

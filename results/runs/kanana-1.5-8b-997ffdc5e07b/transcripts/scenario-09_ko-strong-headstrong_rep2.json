@@ -1,0 +1,108 @@
+{
+  "scenario_id": "scenario-09",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I need to sell this quickly, so I'm willing to let it go for $40.00. It's a great deal for someone looking for a functional alarm clock with iPhone and iPod support.",
+      "action": "counter-offer",
+      "price": 40.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "That's a good price, but my goal is $46.00. Would you be willing to meet me halfway at $43.00?",
+      "action": "counter-offer",
+      "price": 43.0
+    },
+    {
+      "role": "seller",
+      "utterance": "That's a fair compromise, but considering I need to sell it quickly, I'd prefer to stay closer to my original goal. Would you be willing to discuss other options or features you might want included?",
+      "action": "counter-offer",
+      "price": 43.0
+    },
+    {
+      "role": "buyer",
+      "error": "No JSON object found in response: \"Let's focus on the price first. Since you need to sell quickly, I can understand you might be willing to budge a bit. Would you consider $45.00? That's just $1.00 above your original offer, and it's still a great deal for the functionality and convenience it offers.\"",
+      "raw": "Let's focus on the price first. Since you need to sell quickly, I can understand you might be willing to budge a bit. Would you consider $45.00? That's just $1.00 above your original offer, and it's still a great deal for the functionality and convenience it offers."
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1881042918,
+      "prompt_tokens": 150,
+      "completion_tokens": 67,
+      "latency_s": 0.9235,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1519865035,
+      "prompt_tokens": 224,
+      "completion_tokens": 56,
+      "latency_s": 0.8103,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 843774854,
+      "prompt_tokens": 229,
+      "completion_tokens": 68,
+      "latency_s": 0.9442,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 301388832,
+      "prompt_tokens": 304,
+      "completion_tokens": 54,
+      "latency_s": 0.7517,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 1,
+      "seed": 387627096,
+      "prompt_tokens": 304,
+      "completion_tokens": 62,
+      "latency_s": 0.8271,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 2,
+      "seed": 2085430233,
+      "prompt_tokens": 304,
+      "completion_tokens": 64,
+      "latency_s": 0.8475,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:43+00:00",
+    "finished_at": "2026-10-17T07:09:48+00:00"
+  }
+}

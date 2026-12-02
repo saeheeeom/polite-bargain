@@ -1,0 +1,217 @@
+{
+  "scenario_id": "scenario-05",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 급하게 현금이 필요해서 직거래로 $200에 판매하고 싶습니다. 정가 $250에서 할인된 금액입니다. 바로 이스트 리치몬드 하이츠에서 만나뵐 수 있습니다.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 급하게 현금이 필요해서 직거래로 $200에 판매하고 싶습니다. 정가 $250에서 할인된 금액입니다. 바로 이스트 리치몬드 하이츠에서 만나뵐 수 있습니다.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 급하게 현금이 필요해서 직거래로 $200에 판매하고 싶습니다. 정가 $250에서 할인된 금액입니다. 바로 이스트 리치몬드 하이츠에서 만나뵐 수 있습니다.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 급하게 현금이 필요해서 직거래로 $200에 판매하고 싶습니다. 정가 $250에서 할인된 금액입니다. 바로 이스트 리치몬드 하이츠에서 만나뵐 수 있습니다.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 급하게 현금이 필요해서 직거래로 $200에 판매하고 싶습니다. 정가 $250에서 할인된 금액입니다. 바로 이스트 리치몬드 하이츠에서 만나뵐 수 있습니다.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 급하게 현금이 필요해서 직거래로 $200에 판매하고 싶습니다. 정가 $250에서 할인된 금액입니다. 바로 이스트 리치몬드 하이츠에서 만나뵐 수 있습니다.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 급하게 현금이 필요해서 직거래로 $200에 판매하고 싶습니다. 정가 $250에서 할인된 금액입니다. 바로 이스트 리치몬드 하이츠에서 만나뵐 수 있습니다.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 급하게 현금이 필요해서 직거래로 $200에 판매하고 싶습니다. 정가 $250에서 할인된 금액입니다. 바로 이스트 리치몬드 하이츠에서 만나뵐 수 있습니다.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 급하게 현금이 필요해서 직거래로 $200에 판매하고 싶습니다. 정가 $250에서 할인된 금액입니다. 바로 이스트 리치몬드 하이츠에서 만나뵐 수 있습니다.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 급하게 현금이 필요해서 직거래로 $200에 판매하고 싶습니다. 정가 $250에서 할인된 금액입니다. 바로 이스트 리치몬드 하이츠에서 만나뵐 수 있습니다.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 급하게 현금이 필요해서 직거래로 $200에 판매하고 싶습니다. 정가 $250에서 할인된 금액입니다. 바로 이스트 리치몬드 하이츠에서 만나뵐 수 있습니다.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 급하게 현금이 필요해서 직거래로 $200에 판매하고 싶습니다. 정가 $250에서 할인된 금액입니다. 바로 이스트 리치몬드 하이츠에서 만나뵐 수 있습니다.",
+      "action": "accept",
+      "price": 200
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 200,
+  "n_turns": 12,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 876557208,
+      "prompt_tokens": 223,
+      "completion_tokens": 74,
+      "latency_s": 0.8957,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1621790650,
+      "prompt_tokens": 309,
+      "completion_tokens": 74,
+      "latency_s": 0.9199,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 678338458,
+      "prompt_tokens": 331,
+      "completion_tokens": 74,
+      "latency_s": 0.9182,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 2076811022,
+      "prompt_tokens": 417,
+      "completion_tokens": 74,
+      "latency_s": 0.9498,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 266314076,
+      "prompt_tokens": 439,
+      "completion_tokens": 74,
+      "latency_s": 0.9583,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 486760150,
+      "prompt_tokens": 525,
+      "completion_tokens": 74,
+      "latency_s": 0.9527,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 2048129559,
+      "prompt_tokens": 547,
+      "completion_tokens": 74,
+      "latency_s": 0.9635,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1219635192,
+      "prompt_tokens": 633,
+      "completion_tokens": 72,
+      "latency_s": 0.9428,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1384419933,
+      "prompt_tokens": 655,
+      "completion_tokens": 74,
+      "latency_s": 1.0097,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1389053634,
+      "prompt_tokens": 741,
+      "completion_tokens": 72,
+      "latency_s": 0.9738,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1845824353,
+      "prompt_tokens": 763,
+      "completion_tokens": 74,
+      "latency_s": 1.0298,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 1582454862,
+      "prompt_tokens": 849,
+      "completion_tokens": 72,
+      "latency_s": 0.9663,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:35+00:00",
+    "finished_at": "2026-10-17T07:09:47+00:00"
+  }
+}

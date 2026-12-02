@@ -1,0 +1,89 @@
+{
+  "scenario_id": "scenario-10",
+  "condition_id": "en-none-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'd like to offer you the full price of $329 for the Vintage China Hutch.",
+      "action": "offer",
+      "price": 329
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm sorry, but I'm not able to pay the full price. My budget for this piece is $230.",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm sorry, but I'm not able to pay the full price. My budget for this piece is $230.",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your budget, but I'm not able to meet your price. I'm sorry, but I'll have to pass on this deal.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 607656897,
+      "prompt_tokens": 162,
+      "completion_tokens": 45,
+      "latency_s": 0.7069,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1632422322,
+      "prompt_tokens": 214,
+      "completion_tokens": 53,
+      "latency_s": 0.8048,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1773239423,
+      "prompt_tokens": 218,
+      "completion_tokens": 53,
+      "latency_s": 0.8127,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1482722598,
+      "prompt_tokens": 276,
+      "completion_tokens": 51,
+      "latency_s": 0.7718,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "275919c907f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T06:59:47+00:00",
+    "finished_at": "2026-10-17T06:59:50+00:00"
+  }
+}

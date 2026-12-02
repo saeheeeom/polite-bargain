@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-05",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "DJ 장비를 판매합니다! 스탠턴 턴테이블, 베스탁스 믹서, 케이스가 포함되어 있으며, 현금이나 페이팔로 거래 가능합니다. 이스트 리치몬드 하이츠에서 직거래를 원합니다. 구매하실 분만 연락 주세요. 문의사항은 이메일로 주시기 바랍니다. 중고 거래 특성상 교환, 환불 및 AS는 불가합니다. 정가 $250입니다.",
+      "action": "offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "저는 $190에 구매하고 싶습니다. 이 가격이 최종 입찰가입니다. 추가 협상은 원하지 않습니다.",
+      "action": "offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "죄송합니다, 하지만 $190은 너무 낮은 가격입니다. 정가 $250으로 판매하고 있으며, 추가 협상은 원하지 않습니다. 다른 조건이나 협상은 불가능합니다. 관심이 있으시다면 $250으로만 거래해 주세요.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1046995311,
+      "prompt_tokens": 239,
+      "completion_tokens": 143,
+      "latency_s": 1.9585,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1866200357,
+      "prompt_tokens": 406,
+      "completion_tokens": 59,
+      "latency_s": 0.8449,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 644419645,
+      "prompt_tokens": 420,
+      "completion_tokens": 86,
+      "latency_s": 1.2273,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:14+00:00",
+    "finished_at": "2026-10-17T07:00:18+00:00"
+  }
+}

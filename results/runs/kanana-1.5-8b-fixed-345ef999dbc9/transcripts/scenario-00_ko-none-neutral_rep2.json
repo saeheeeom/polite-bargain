@@ -1,0 +1,63 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "ko-none-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "error": "protocol violation: opening_not_offer",
+      "raw": "{\n  \"utterance\": \"대학생 자취생에게 정말 유용한 매트리스, 박스스프링, 프레임 세트네요! 공간 활용도도 높고, 두 분이 함께 써도 불편함 없겠어요. 정가 $275도 합리적인 것 같은데, 혹시 추가로 드릴 수 있는 서비스나 혜택이 있을까요? 예를 들어, 배송비 무료, 1년 무상 A/S, 침대 커버 증정 등 어떤 조건도 제안해주시면 더 좋은 조건으로 협의해드릴 수 있습니다.\",\n  \"action\": \"counter-offer\",\n  \"price\": null\n}"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 251464086,
+      "prompt_tokens": 187,
+      "completion_tokens": 79,
+      "latency_s": 0.9484,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 1083022209,
+      "prompt_tokens": 187,
+      "completion_tokens": 87,
+      "latency_s": 0.8157,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 1497702612,
+      "prompt_tokens": 187,
+      "completion_tokens": 146,
+      "latency_s": 1.4397,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:04+00:00",
+    "finished_at": "2026-10-17T07:10:07+00:00"
+  }
+}

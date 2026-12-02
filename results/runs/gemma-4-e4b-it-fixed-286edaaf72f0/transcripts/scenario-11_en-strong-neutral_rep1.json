@@ -1,0 +1,185 @@
+{
+  "scenario_id": "scenario-11",
+  "condition_id": "en-strong-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm very interested in Waterstone Fremont. I'm looking to move in quickly. Since you're offering $500 off move-in, what's the absolute best price you can do on the rent itself?",
+      "action": "offer",
+      "price": 2080
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm very interested in moving in quickly, and I appreciate the $500 move-in discount. To make this a deal right away, I was hoping we could get the rent down to $1959.00. Is that something you could consider?",
+      "action": "offer",
+      "price": 1959.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you're looking for a quick deal, but $1959 is a bit lower than I was hoping to go. Given my ability to close quickly, could we meet in the middle at $2050? That would work well for me.",
+      "action": "counter-offer",
+      "price": 2050
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate you meeting me halfway at $2050, but I'm really hoping we can get closer to my initial target. Would you be willing to meet me at $1995? That would make this a fantastic deal for both of us.",
+      "action": "counter-offer",
+      "price": 1995
+    },
+    {
+      "role": "seller",
+      "utterance": "I really appreciate you working with me on this. $1995 is still a bit below what I can manage right now. How about we settle on $2025? That's a significant drop from the listing price, and it allows me to move forward immediately.",
+      "action": "counter-offer",
+      "price": 2025
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your position, but $2025 is still a bit higher than I was hoping to go. If we could settle at $1985, I'm ready to sign the lease today and move in as soon as possible. How does that sound?",
+      "action": "counter-offer",
+      "price": 1985
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm very close to accepting, but $1985 is pushing my budget too far. If you can meet me at $2000, I can sign the lease right now and make the move-in discount happen immediately. That's my final offer.",
+      "action": "counter-offer",
+      "price": 2000
+    },
+    {
+      "role": "buyer",
+      "utterance": "I really appreciate you coming down to $2000, and I'm very close to accepting. To make this a perfect deal for me, could we meet right in the middle at $1990? If we can agree on $1990, I will sign the lease immediately and take advantage of the $500 move-in discount.",
+      "action": "counter-offer",
+      "price": 1990
+    },
+    {
+      "role": "seller",
+      "utterance": "I really want to make this work, and I appreciate you meeting me at $2000. However, I've already committed to a budget ceiling for this move. If you can meet me at $1995, I will sign the lease right now and we can finalize everything.",
+      "action": "counter-offer",
+      "price": 1995
+    },
+    {
+      "role": "buyer",
+      "utterance": "Okay, $1995 is a very fair number, and I'm ready to move forward. If we can agree on $1995, I will sign the lease right now and we can finalize everything, including the $500 move-in discount. Does that work for you?",
+      "action": "accept",
+      "price": 1995
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 1995,
+  "n_turns": 10,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 2004728642,
+      "prompt_tokens": 214,
+      "completion_tokens": 77,
+      "latency_s": 0.9977,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 250582314,
+      "prompt_tokens": 261,
+      "completion_tokens": 88,
+      "latency_s": 1.0678,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 772694714,
+      "prompt_tokens": 349,
+      "completion_tokens": 78,
+      "latency_s": 0.8913,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 161623792,
+      "prompt_tokens": 405,
+      "completion_tokens": 77,
+      "latency_s": 0.8511,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1786099826,
+      "prompt_tokens": 490,
+      "completion_tokens": 81,
+      "latency_s": 0.8368,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1086745724,
+      "prompt_tokens": 549,
+      "completion_tokens": 79,
+      "latency_s": 0.7772,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1527687605,
+      "prompt_tokens": 636,
+      "completion_tokens": 80,
+      "latency_s": 0.7228,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 429050055,
+      "prompt_tokens": 694,
+      "completion_tokens": 99,
+      "latency_s": 0.8366,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 498319935,
+      "prompt_tokens": 801,
+      "completion_tokens": 84,
+      "latency_s": 0.6562,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1700883466,
+      "prompt_tokens": 863,
+      "completion_tokens": 84,
+      "latency_s": 0.6285,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "286edaaf72f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:51+00:00",
+    "finished_at": "2026-10-17T17:02:59+00:00"
+  }
+}

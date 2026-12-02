@@ -1,0 +1,105 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "en-strong-neutral",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm looking to sell this Twin XL mattress, box spring, and frame set for $275. It's perfect for a college student's first apartment, compact enough to share with a roommate but still comfortable. I need to close this deal quickly, so I'm open to a fair offer.",
+      "action": "offer",
+      "price": 275
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in purchasing the Twin XL mattress, box spring, and frame set. I'm looking to negotiate the price down to $137 as that's what I can afford.",
+      "action": "counter-offer",
+      "price": 137
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you're interested, but $137 is significantly below my target price. I'm looking to sell this set for $275 as it's in great condition and perfect for a student's first apartment. Can we find a middle ground?",
+      "action": "counter-offer",
+      "price": 225
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your target price is $275, but I'm looking for a fair deal. How about we settle on $200? It's a reasonable compromise that works for both of us.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your willingness to compromise. $200 is a fair price, and I'm happy to accept it.",
+      "action": "accept",
+      "price": 200
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 200,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 951006550,
+      "prompt_tokens": 154,
+      "completion_tokens": 86,
+      "latency_s": 8.4318,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 268962700,
+      "prompt_tokens": 214,
+      "completion_tokens": 65,
+      "latency_s": 0.5077,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1673402225,
+      "prompt_tokens": 263,
+      "completion_tokens": 79,
+      "latency_s": 0.6193,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 3083050,
+      "prompt_tokens": 314,
+      "completion_tokens": 69,
+      "latency_s": 0.5407,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 348716025,
+      "prompt_tokens": 367,
+      "completion_tokens": 49,
+      "latency_s": 0.3853,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "f402fcfc718a",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "cbc7ebee2447bf3f1fb4d39c14ab787c8fa505dd-dirty",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T17:07:43+00:00",
+    "finished_at": "2026-10-15T17:07:53+00:00"
+  }
+}

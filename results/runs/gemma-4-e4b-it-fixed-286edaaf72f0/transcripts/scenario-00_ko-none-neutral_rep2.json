@@ -1,0 +1,137 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "ko-none-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 세트가 자취 시작하는 대학생분께 딱 맞을 거예요. 트윈 XL 사이즈라 룸메이트랑 써도 넉넉하고, 누구나 편안하게 잘 수 있어요. 정가는 $275인데, 이 모든 걸 한 번에 가져가시면 $275에 드릴 수 있습니다!",
+      "action": "offer",
+      "price": 275.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "감사합니다. 세트 구성은 정말 마음에 드는데요. 혹시 학생 신분이라서 그런지, 조금 더 좋은 가격으로 맞춰주실 수 있을까요? 제가 생각하는 적정 가격은 $137 정도입니다.",
+      "action": "offer",
+      "price": 137.0
+    },
+    {
+      "role": "seller",
+      "utterance": "음... $137은 저희가 드릴 수 있는 최저가보다 조금 낮은 것 같습니다. 이 세트의 품질을 생각하면, $275가 합리적인 가격이라고 생각하는데요. 혹시 중간 지점에서 $225 정도는 어떠세요? 이 가격이면 정말 좋은 딜이라고 생각합니다.",
+      "action": "counter-offer",
+      "price": 225.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "음... $225도 여전히 부담이 되네요. 저희도 예산이 정해져 있어서요. $137이 저희의 최대치인데, 이 가격에 맞춰주시면 정말 감사하겠습니다. 아니면, $175 정도까지는 고려해 주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 175.0
+    },
+    {
+      "role": "seller",
+      "utterance": "솔직히 말씀드리면, $175는 저희 마진을 너무 많이 줄이는 금액이라 어렵습니다. 하지만 고객님께서 정말 마음에 들어 하시는 것 같으니, 마지막으로 딱 한 번만 양보해 드릴게요. $200에 최종적으로 맞춰드리겠습니다. 이 가격이 이 세트의 최고 할인 가격입니다.",
+      "action": "counter-offer",
+      "price": 200.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "음... $200도 아직은 조금 높습니다. 정말 마지막으로 부탁드리는데, $150에 해주시면 안 될까요? 이 가격이면 저희가 정말 만족하고 바로 구매할 수 있을 것 같아요.",
+      "action": "counter-offer",
+      "price": 150.0
+    },
+    {
+      "role": "seller",
+      "utterance": "죄송하지만, $150은 저희가 도저히 받아들이기 힘든 가격대입니다. 이 세트의 가치를 고려했을 때, $200이 제가 드릴 수 있는 가장 좋은 조건입니다. 이 가격으로 결정해 주시면 바로 준비해 드릴게요. 이 이상은 어렵습니다.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 251464086,
+      "prompt_tokens": 185,
+      "completion_tokens": 99,
+      "latency_s": 1.194,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1359620237,
+      "prompt_tokens": 259,
+      "completion_tokens": 80,
+      "latency_s": 0.948,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1441338373,
+      "prompt_tokens": 335,
+      "completion_tokens": 94,
+      "latency_s": 1.0581,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 789378204,
+      "prompt_tokens": 410,
+      "completion_tokens": 88,
+      "latency_s": 1.0345,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1919060503,
+      "prompt_tokens": 502,
+      "completion_tokens": 98,
+      "latency_s": 1.2562,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 128400925,
+      "prompt_tokens": 581,
+      "completion_tokens": 71,
+      "latency_s": 0.9408,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 839264636,
+      "prompt_tokens": 656,
+      "completion_tokens": 83,
+      "latency_s": 1.1261,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "286edaaf72f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:30+00:00",
+    "finished_at": "2026-10-17T17:02:37+00:00"
+  }
+}

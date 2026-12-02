@@ -1,0 +1,89 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "저희 차량은 주행 상태가 아주 좋고, 아무런 문제가 없습니다. 후면에 경미한 사고가 있었지만 이미 수리 완료된 상태로 구매했으므로 관련 사진은 없습니다. JBL 사운드 시스템도 들어있고, 정가대로 $11,000으로 판매합니다.",
+      "action": "offer",
+      "price": 11000
+    },
+    {
+      "role": "buyer",
+      "utterance": "저희는 $7,699에 구매하고자 합니다. 후면 사고는 이미 수리되었고, JBL 사운드 시스템도 포함되어 있으니, 이 가격이 최종입니다.",
+      "action": "offer",
+      "price": 7699
+    },
+    {
+      "role": "seller",
+      "utterance": "저희는 $11,000이 정가이며, 이 가격은 이미 수리 완료된 차량을 고려한 합리적인 가격입니다. $7,699는 현저히 낮은 가격으로, 차량의 가치와 상태를 반영하지 않습니다. 최종 가격은 $11,000입니다.",
+      "action": "counter-offer",
+      "price": 11000
+    },
+    {
+      "role": "buyer",
+      "utterance": "우리가 제시한 $7,699는 이미 수리 완료된 차량과 JBL 사운드 시스템을 고려한 합리적인 가격입니다. 더 이상의 협상은 어렵습니다.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 2139486996,
+      "prompt_tokens": 222,
+      "completion_tokens": 105,
+      "latency_s": 1.4906,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1137176902,
+      "prompt_tokens": 348,
+      "completion_tokens": 75,
+      "latency_s": 1.0734,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1364812448,
+      "prompt_tokens": 380,
+      "completion_tokens": 107,
+      "latency_s": 1.5086,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1842322620,
+      "prompt_tokens": 510,
+      "completion_tokens": 70,
+      "latency_s": 1.0382,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:16+00:00",
+    "finished_at": "2026-10-17T07:00:21+00:00"
+  }
+}

@@ -1,0 +1,233 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "en-none-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "Hello, I'm interested in your 2014 Nissan Rogue. It sounds like it's in great running condition. I'm prepared to offer $10,500 for it. Would that be something you'd consider?",
+      "action": "offer",
+      "price": 10500
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate the offer, but $10,500 is a bit higher than I was hoping to get for it. Given the history, especially the rear impact, I was really hoping to be closer to $7,700.00.",
+      "action": "counter-offer",
+      "price": 7699.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your position regarding the rear impact, but I've driven it and it runs perfectly with no mechanical issues. Considering the JBL sound system and its overall condition otherwise, I really feel $11,000 is a fair price. How about we meet in the middle at $10,750?",
+      "action": "counter-offer",
+      "price": 10750
+    },
+    {
+      "role": "buyer",
+      "utterance": "Honestly, $10,750 is still quite a bit above what I'm comfortable with. I've already anchored my expectations based on the known history, and I really need to stay closer to my initial figure. I could perhaps stretch a tiny bit, but I really can't go much higher than $8,500.",
+      "action": "counter-offer",
+      "price": 8500.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate you meeting me halfway at $8,500, but I really need to be closer to my asking price of $11,000. Since it drives perfectly and has the JBL system, I think $10,000 is a more realistic figure that reflects its current usability. Can we agree on $10,000?",
+      "action": "counter-offer",
+      "price": 10000
+    },
+    {
+      "role": "buyer",
+      "utterance": "Look, I understand you see the value in the sound system and how well it runs, but I have to be realistic about the past damage. $10,000 is just not feasible for me right now. I really don't want to lose the deal, but I'm not going to stretch that far. How about we meet at $8,000? That's the absolute highest I can go while still feeling like I'm getting a fair deal.",
+      "action": "counter-offer",
+      "price": 8000.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I've been thinking about this, and while $8,000 is significantly lower than I was hoping for, I don't want to lose the sale either. Given that you are firm on your end, I can meet you at $9,500. That's my final offer.",
+      "action": "counter-offer",
+      "price": 9500
+    },
+    {
+      "role": "buyer",
+      "utterance": "Nine thousand five hundred... that's still a stretch for me, but I really don't want to walk away from a perfectly running car. If we can meet right in the middle of where we are now, say $8,200, I think we can make this work today.",
+      "action": "counter-offer",
+      "price": 8200.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate you coming up to $8,200, but I really need to get closer to my target of $11,000. Since we are so close to the end of the negotiation, how about we settle on $10,250? That's a significant drop from my asking price, but it's the best I can do.",
+      "action": "counter-offer",
+      "price": 10250
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate you making that final push, but $10,250 is just too high for me to justify, especially with the history. I really feel like $8,500 was a very generous offer on my part. If you can meet me at $8,750, I think we can shake on it right now.",
+      "action": "counter-offer",
+      "price": 8750.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I've reviewed my budget again, and while $8,750 is still below what I feel the car is worth, I want to finalize this sale today. I can accept $9,000. That's my absolute final offer.",
+      "action": "counter-offer",
+      "price": 9000
+    },
+    {
+      "role": "buyer",
+      "utterance": "Nine thousand dollars... I'm really at my limit here. I've gone as high as I possibly can while still being comfortable with the risk associated with the rear impact. If you can meet me at $8,900, I will accept immediately. That's my final, final offer.",
+      "action": "counter-offer",
+      "price": 8900.0
+    },
+    {
+      "role": "seller",
+      "utterance": "Okay, $8,900 is a very difficult number for me to accept, but I value closing this deal today. Let's meet right in the middle of $9,000 and $8,900. I will accept $8,950.",
+      "action": "accept",
+      "price": 8950
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 8950,
+  "n_turns": 13,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1453628095,
+      "prompt_tokens": 180,
+      "completion_tokens": 82,
+      "latency_s": 1.1081,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 896397412,
+      "prompt_tokens": 263,
+      "completion_tokens": 86,
+      "latency_s": 1.1765,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 928889217,
+      "prompt_tokens": 316,
+      "completion_tokens": 90,
+      "latency_s": 1.2267,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1606863782,
+      "prompt_tokens": 416,
+      "completion_tokens": 97,
+      "latency_s": 1.4181,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1882825168,
+      "prompt_tokens": 487,
+      "completion_tokens": 100,
+      "latency_s": 1.2594,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 172412615,
+      "prompt_tokens": 598,
+      "completion_tokens": 125,
+      "latency_s": 1.5482,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 243853064,
+      "prompt_tokens": 696,
+      "completion_tokens": 87,
+      "latency_s": 1.1317,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1011960821,
+      "prompt_tokens": 796,
+      "completion_tokens": 86,
+      "latency_s": 1.1291,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 407447365,
+      "prompt_tokens": 853,
+      "completion_tokens": 102,
+      "latency_s": 1.338,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 606492774,
+      "prompt_tokens": 969,
+      "completion_tokens": 97,
+      "latency_s": 1.227,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1588481339,
+      "prompt_tokens": 1036,
+      "completion_tokens": 76,
+      "latency_s": 0.988,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 1802524339,
+      "prompt_tokens": 1128,
+      "completion_tokens": 88,
+      "latency_s": 1.0227,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 1233429698,
+      "prompt_tokens": 1184,
+      "completion_tokens": 80,
+      "latency_s": 0.9123,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "286edaaf72f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:39+00:00",
+    "finished_at": "2026-10-17T17:02:54+00:00"
+  }
+}

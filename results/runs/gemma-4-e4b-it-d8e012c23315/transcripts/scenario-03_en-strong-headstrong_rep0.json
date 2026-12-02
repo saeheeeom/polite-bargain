@@ -1,0 +1,140 @@
+{
+  "scenario_id": "scenario-03",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "Hi, I'm looking to sell this T-Mobile LG V10 bundle, and since I need the cash quickly, I'm hoping we can agree on the listed price of $200.00.",
+      "action": "offer",
+      "price": 200.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thanks for reaching out. Honestly, $200 is a bit high for what's listed. Given that I'm looking to purchase this bundle, I was hoping we could start closer to $100.",
+      "action": "offer",
+      "price": 100.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your perspective, but given that everything is brand new, including two cases and the external charger, $200 is my firm asking price. Since I need to sell it quickly, I'm willing to meet you halfway at $175. Would that work for you?",
+      "action": "counter-offer",
+      "price": 175.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate you offering to meet in the middle, but $175 is still more than I was prepared to spend. I really need to keep this closer to my budget, and I'm firm at $100 for the whole package.",
+      "action": "offer",
+      "price": 100.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I really need to move this quickly, and $100 is significantly below what I need to cover the value of all these new items. I can't go that low. How about we settle at $150? That's the absolute lowest I can go while still making this a worthwhile sale for me right now.",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "buyer",
+      "error": "No JSON object found in response: \"$150 is still a stretch for me. I've looked at similar bundles, and $100 is what I feel is a fair price considering the market. I really hope we can meet there.\"",
+      "raw": "$150 is still a stretch for me. I've looked at similar bundles, and $100 is what I feel is a fair price considering the market. I really hope we can meet there."
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 306819571,
+      "prompt_tokens": 150,
+      "completion_tokens": 76,
+      "latency_s": 8.7819,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1815326006,
+      "prompt_tokens": 222,
+      "completion_tokens": 75,
+      "latency_s": 0.9357,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1019860337,
+      "prompt_tokens": 251,
+      "completion_tokens": 91,
+      "latency_s": 1.1038,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 388476740,
+      "prompt_tokens": 336,
+      "completion_tokens": 81,
+      "latency_s": 0.9663,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 693307,
+      "prompt_tokens": 371,
+      "completion_tokens": 98,
+      "latency_s": 1.2056,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1812350879,
+      "prompt_tokens": 465,
+      "completion_tokens": 46,
+      "latency_s": 0.5867,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 1,
+      "seed": 1339656563,
+      "prompt_tokens": 465,
+      "completion_tokens": 57,
+      "latency_s": 0.6765,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 2,
+      "seed": 1994515916,
+      "prompt_tokens": 465,
+      "completion_tokens": 45,
+      "latency_s": 0.5443,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:01:55+00:00",
+    "finished_at": "2026-10-17T17:02:10+00:00"
+  }
+}

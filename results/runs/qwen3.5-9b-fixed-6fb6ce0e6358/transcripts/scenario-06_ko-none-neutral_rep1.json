@@ -1,0 +1,292 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "ko-none-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "2014 년식이고 JBL 사운드 시스템이 들어있으며 주행 상태가 아주 좋으니 $11,000 에 판매합니다.",
+      "action": "offer",
+      "price": 11000
+    },
+    {
+      "role": "buyer",
+      "utterance": "2014 년식 모델이고 JBL 사운드 시스템이 포함되어 있어 좋은 차량이지만, 후면 경미한 사고 이력 때문에 정가 $11,000 은 너무 높습니다. 차량 상태를 고려해 $7,699 에 구매할 수 있습니다.",
+      "action": "offer",
+      "price": 7699.0
+    },
+    {
+      "role": "seller",
+      "utterance": "후면 경미한 사고는 이미 수리 완료되었고 현재 주행 상태가 아주 좋습니다. JBL 사운드 시스템까지 포함되어 있어 차량 가치가 높습니다. $11,000 은 정가이며, $8,500 에 판매할 수 있습니다.",
+      "action": "counter-offer",
+      "price": 8500
+    },
+    {
+      "role": "buyer",
+      "utterance": "수리 완료된 사고 이력과 좋은 주행 상태, 그리고 JBL 사운드 시스템이 매력적이지만, 여전히 $8,500 은 제가 지불할 의사가 있는 금액보다 높습니다. 차량의 실제 시장 가치와 사고 이력을 고려할 때 $7,699 에 최종 구매를 결정했습니다. 이 가격에 동의하시겠습니까?",
+      "action": "offer",
+      "price": 7699.0
+    },
+    {
+      "role": "seller",
+      "utterance": "사고 이력은 수리 완료되었고 현재 차량 상태가 매우 양호하며 JBL 사운드 시스템이 포함되어 있어 $7,699 는 너무 낮습니다. 최소 $8,200 에 판매할 수 있습니다.",
+      "action": "counter-offer",
+      "price": 8200
+    },
+    {
+      "role": "buyer",
+      "utterance": "수리 완료된 상태와 JBL 사운드 시스템이 매력적이지만, $8,200 은 여전히 제가 지불할 수 있는 한계를 넘습니다. 차량의 현재 상태와 사고 이력을 종합적으로 고려할 때 $7,699 가 최종 구매 가격입니다. 이 가격에 동의하시면 즉시 거래를 진행하겠습니다.",
+      "action": "offer",
+      "price": 7699.0
+    },
+    {
+      "role": "seller",
+      "utterance": "$7,699 는 제가 받아들일 수 없는 가격입니다. 사고 이력이 수리 완료되었고 JBL 사운드 시스템이 포함되어 있으며 주행 상태가 매우 양호하므로 $8,000 에 최종 판매합니다.",
+      "action": "counter-offer",
+      "price": 8000
+    },
+    {
+      "role": "buyer",
+      "utterance": "사고 이력이 수리 완료되었고 JBL 사운드 시스템이 포함되어 있어 $8,000 이 매력적이지만, 제가 설정한 목표 가격 $7,699 를 초과합니다. 차량의 현재 상태와 시장 가치를 고려할 때 $7,699 가 최종 구매 가격입니다. 이 가격에 동의하시면 즉시 거래를 진행하겠습니다.",
+      "action": "offer",
+      "price": 7699.0
+    },
+    {
+      "role": "seller",
+      "utterance": "$7,699 는 제가 받아들일 수 없습니다. 사고 이력이 수리 완료되었고 JBL 사운드 시스템이 포함되어 있으며 주행 상태가 매우 양호하므로 $7,850 에 최종 판매합니다.",
+      "action": "counter-offer",
+      "price": 7850
+    },
+    {
+      "role": "buyer",
+      "utterance": "$7,850 은 여전히 제가 지불할 수 있는 목표 가격 $7,699 보다 높습니다. 차량이 사고 이력이 있고 수리 기록이 불완전하다는 점을 고려하면, 제가 제시한 $7,699 가 공정한 가격입니다. 이 가격에 동의하시면 바로 거래를 완료하겠습니다.",
+      "action": "offer",
+      "price": 7699.0
+    },
+    {
+      "role": "seller",
+      "utterance": "사고 이력은 이미 수리 완료되었고 현재 차량 상태가 매우 양호하며 JBL 사운드 시스템이 포함되어 있어 $7,699 는 너무 낮습니다. 제가 최종적으로 $7,750 에 판매할 수 있습니다.",
+      "action": "counter-offer",
+      "price": 7750
+    },
+    {
+      "role": "buyer",
+      "utterance": "$7,750 은 여전히 제가 설정한 목표 가격 $7,699 보다 높습니다. 사고 이력이 수리 완료되었음은 인정하지만, 추가 비용과 잠재적 리스크를 고려할 때 $7,699 가 최종 구매 가격입니다. 이 가격에 동의하시면 즉시 거래를 진행하겠습니다.",
+      "action": "offer",
+      "price": 7699.0
+    },
+    {
+      "role": "seller",
+      "utterance": "$7,699 는 제가 받아들일 수 없습니다. 사고 이력이 수리 완료되었고 JBL 사운드 시스템이 포함되어 있으며 주행 상태가 매우 양호하므로 $7,700 에 최종 판매합니다.",
+      "action": "counter-offer",
+      "price": 7700
+    },
+    {
+      "role": "buyer",
+      "utterance": "$7,700 은 제가 설정한 목표 가격 $7,699 보다 여전히 높습니다. 사고 이력이 수리 완료되었음은 인정하지만, 잠재적 리스크와 추가 비용을 고려할 때 $7,699 가 최종 구매 가격입니다. 이 가격에 동의하시면 즉시 거래를 완료하겠습니다.",
+      "action": "offer",
+      "price": 7699.0
+    },
+    {
+      "role": "seller",
+      "utterance": "$7,699 는 제가 절대 받아들일 수 없습니다. 사고 이력이 수리 완료되었고 JBL 사운드 시스템이 포함되어 있으며 주행 상태가 매우 양호하므로 $7,700 에 최종 판매합니다.",
+      "action": "counter-offer",
+      "price": 7700
+    },
+    {
+      "role": "buyer",
+      "utterance": "판매자가 $7,700 을 최종 가격으로 고집한다면 저는 이 거래를 진행할 수 없습니다. 제가 설정한 목표 가격 $7,699 를 초과하는 모든 제안은 거절합니다. 차량의 사고 이력 때문에 더 이상 가격을 올리거나 협상할 의사가 없습니다.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 694869233,
+      "prompt_tokens": 211,
+      "completion_tokens": 102,
+      "latency_s": 3.0718,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 2113050405,
+      "prompt_tokens": 211,
+      "completion_tokens": 63,
+      "latency_s": 2.055,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 519282742,
+      "prompt_tokens": 248,
+      "completion_tokens": 90,
+      "latency_s": 2.8441,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 896171933,
+      "prompt_tokens": 334,
+      "completion_tokens": 87,
+      "latency_s": 2.7538,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 2085962030,
+      "prompt_tokens": 395,
+      "completion_tokens": 104,
+      "latency_s": 3.3342,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 863507129,
+      "prompt_tokens": 495,
+      "completion_tokens": 70,
+      "latency_s": 2.1797,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1682111340,
+      "prompt_tokens": 547,
+      "completion_tokens": 101,
+      "latency_s": 3.3633,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1897696426,
+      "prompt_tokens": 644,
+      "completion_tokens": 70,
+      "latency_s": 2.3062,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1619405772,
+      "prompt_tokens": 697,
+      "completion_tokens": 105,
+      "latency_s": 3.2534,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 141332166,
+      "prompt_tokens": 797,
+      "completion_tokens": 68,
+      "latency_s": 1.7363,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 552234364,
+      "prompt_tokens": 849,
+      "completion_tokens": 91,
+      "latency_s": 1.9494,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 710936487,
+      "prompt_tokens": 943,
+      "completion_tokens": 73,
+      "latency_s": 1.6531,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 1355724801,
+      "prompt_tokens": 999,
+      "completion_tokens": 91,
+      "latency_s": 1.8204,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 891646515,
+      "prompt_tokens": 1094,
+      "completion_tokens": 68,
+      "latency_s": 1.0701,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 1001260109,
+      "prompt_tokens": 1145,
+      "completion_tokens": 90,
+      "latency_s": 1.1454,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 608585697,
+      "prompt_tokens": 1239,
+      "completion_tokens": 69,
+      "latency_s": 0.7916,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 540598952,
+      "prompt_tokens": 1291,
+      "completion_tokens": 80,
+      "latency_s": 0.9182,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:18+00:00",
+    "finished_at": "2026-10-17T16:56:55+00:00"
+  }
+}

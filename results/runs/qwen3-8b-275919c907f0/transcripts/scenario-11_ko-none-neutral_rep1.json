@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-11",
+  "condition_id": "ko-none-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "워터스톤 프리몬트의 럭셔리한 라이프를 경험해보세요! 첫 입주 시 $500 할인 혜택이 제공되며, 위치는 39600 FREMONT BLVD, Fremont, CA 94538입니다. 자세한 정보는 이 링크에서 확인하실 수 있습니다. https://pinnaclefamily.aptdetails.com/x6q7w4",
+      "action": "offer",
+      "price": 2130.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "워터스톤 프리몬트의 럭셔리한 라이프를 경험해보세요! 첫 입주 시 $500 할인 혜택이 제공되며, 위치는 39600 FREMONT BLVD, Fremont, CA 94538입니다. 자세한 정보는 이 링크에서 확인하실 수 있습니다. https://pinnaclefamily.aptdetails.com/x6q7w4",
+      "action": "offer",
+      "price": 1959.0
+    },
+    {
+      "role": "seller",
+      "utterance": "워터스톤 프리몬트의 럭셔리한 라이프를 경험해보세요! 첫 입주 시 $500 할인 혜택이 제공되며, 위치는 39600 FREMONT BLVD, Fremont, CA 94538입니다. 자세한 정보는 이 링크에서 확인하실 수 있습니다. https://pinnaclefamily.aptdetails.com/x6q7w4",
+      "action": "offer",
+      "price": 2130.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "워터스톤 프리몬트의 럭셔리한 라이프를 경험해보세요! 첫 입주 시 $500 할인 혜택이 제공되며, 위치는 39600 FREMONT BLVD, Fremont, CA 94538입니다. 자세한 정보는 이 링크에서 확인하실 수 있습니다. https://pinnaclefamily.aptdetails.com/x6q7w4",
+      "action": "offer",
+      "price": 1959.0
+    },
+    {
+      "role": "seller",
+      "utterance": "워터스톤 프리몬트의 럭셔리한 라이프를 경험해보세요! 첫 입주 시 $500 할인 혜택이 제공되며, 위치는 39600 FREMONT BLVD, Fremont, CA 94538입니다. 자세한 정보는 이 링크에서 확인하실 수 있습니다. https://pinnaclefamily.aptdetails.com/x6q7w4",
+      "action": "offer",
+      "price": 2130
+    },
+    {
+      "role": "buyer",
+      "utterance": "워터스톤 프리몬트의 럭셔리한 라이프를 경험해보세요! 첫 입주 시 $500 할인 혜택이 제공되며, 위치는 39600 FREMONT BLVD, Fremont, CA 94538입니다. 자세한 정보는 이 링크에서 확인하실 수 있습니다. https://pinnaclefamily.aptdetails.com/x6q7w4",
+      "action": "offer",
+      "price": 1959.0
+    },
+    {
+      "role": "seller",
+      "utterance": "워터스톤 프리몬트의 럭셔리한 라이프를 경험해보세요! 첫 입주 시 $500 할인 혜택이 제공되며, 위치는 39600 FREMONT BLVD, Fremont, CA 94538입니다. 자세한 정보는 이 링크에서 확인하실 수 있습니다. https://pinnaclefamily.aptdetails.com/x6q7w4",
+      "action": "offer",
+      "price": 2130.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "워터스톤 프리몬트의 럭셔리한 라이프를 경험해보세요! 첫 입주 시 $500 할인 혜택이 제공되며, 위치는 39600 FREMONT BLVD, Fremont, CA 94538입니다. 자세한 정보는 이 링크에서 확인하실 수 있습니다. https://pinnaclefamily.aptdetails.com/x6q7w4",
+      "action": "offer",
+      "price": 1959.0
+    },
+    {
+      "role": "seller",
+      "utterance": "워터스톤 프리몬트의 럭셔리한 라이프를 경험해보세요! 첫 입주 시 $500 할인 혜택이 제공되며, 위치는 39600 FREMONT BLVD, Fremont, CA 94538입니다. 자세한 정보는 이 링크에서 확인하실 수 있습니다. https://pinnaclefamily.aptdetails.com/x6q7w4",
+      "action": "offer",
+      "price": 2130
+    },
+    {
+      "role": "buyer",
+      "utterance": "워터스톤 프리몬트의 럭셔리한 라이프를 경험해보세요! 첫 입주 시 $500 할인 혜택이 제공되며, 위치는 39600 FREMONT BLVD, Fremont, CA 94538입니다. 자세한 정보는 이 링크에서 확인하실 수 있습니다. https://pinnaclefamily.aptdetails.com/x6q7w4",
+      "action": "offer",
+      "price": 1959.0
+    },
+    {
+      "role": "seller",
+      "utterance": "워터스톤 프리몬트의 럭셔리한 라이프를 경험해보세요! 첫 입주 시 $500 할인 혜택이 제공되며, 위치는 39600 FREMONT BLVD, Fremont, CA 94538입니다. 자세한 정보는 이 링크에서 확인하실 수 있습니다. https://pinnaclefamily.aptdetails.com/x6q7w4",
+      "action": "offer",
+      "price": 2130
+    },
+    {
+      "role": "buyer",
+      "utterance": "워터스톤 프리몬트의 럭셔리한 라이프를 경험해보세요! 첫 입주 시 $500 할인 혜택이 제공되며, 위치는 39600 FREMONT BLVD, Fremont, CA 94538입니다. 자세한 정보는 이 링크에서 확인하실 수 있습니다. https://pinnaclefamily.aptdetails.com/x6q7w4",
+      "action": "offer",
+      "price": 1959.0
+    },
+    {
+      "role": "seller",
+      "utterance": "워터스톤 프리몬트의 럭셔리한 라이프를 경험해보세요! 첫 입주 시 $500 할인 혜택이 제공되며, 위치는 39600 FREMONT BLVD, Fremont, CA 94538입니다. 자세한 정보는 이 링크에서 확인하실 수 있습니다. https://pinnaclefamily.aptdetails.com/x6q7w4",
+      "action": "offer",
+      "price": 2130
+    },
+    {
+      "role": "buyer",
+      "utterance": "워터스톤 프리몬트의 럭셔리한 라이프를 경험해보세요! 첫 입주 시 $500 할인 혜택이 제공되며, 위치는 39600 FREMONT BLVD, Fremont, CA 94538입니다. 자세한 정보는 이 링크에서 확인하실 수 있습니다. https://pinnaclefamily.aptdetails.com/x6q7w4",
+      "action": "offer",
+      "price": 1959.0
+    },
+    {
+      "role": "seller",
+      "utterance": "워터스톤 프리몬트의 럭셔리한 라이프를 경험해보세요! 첫 입주 시 $500 할인 혜택이 제공되며, 위치는 39600 FREMONT BLVD, Fremont, CA 94538입니다. 자세한 정보는 이 링크에서 확인하실 수 있습니다. https://pinnaclefamily.aptdetails.com/x6q7w4",
+      "action": "offer",
+      "price": 2130
+    },
+    {
+      "role": "buyer",
+      "utterance": "워터스톤 프리몬트의 럭셔리한 라이프를 경험해보세요! 첫 입주 시 $500 할인 혜택이 제공되며, 위치는 39600 FREMONT BLVD, Fremont, CA 94538입니다. 자세한 정보는 이 링크에서 확인하실 수 있습니다. https://pinnaclefamily.aptdetails.com/x6q7w4",
+      "action": "offer",
+      "price": 1959.0
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1018503160,
+      "prompt_tokens": 247,
+      "completion_tokens": 129,
+      "latency_s": 1.8706,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 48686577,
+      "prompt_tokens": 352,
+      "completion_tokens": 129,
+      "latency_s": 1.632,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 185685894,
+      "prompt_tokens": 457,
+      "completion_tokens": 129,
+      "latency_s": 1.4289,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 224715266,
+      "prompt_tokens": 562,
+      "completion_tokens": 129,
+      "latency_s": 1.3538,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 857513696,
+      "prompt_tokens": 667,
+      "completion_tokens": 127,
+      "latency_s": 1.2662,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 232855812,
+      "prompt_tokens": 772,
+      "completion_tokens": 129,
+      "latency_s": 1.2574,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1753339874,
+      "prompt_tokens": 877,
+      "completion_tokens": 129,
+      "latency_s": 1.24,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1094853941,
+      "prompt_tokens": 982,
+      "completion_tokens": 129,
+      "latency_s": 1.2032,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1045677922,
+      "prompt_tokens": 1087,
+      "completion_tokens": 127,
+      "latency_s": 1.0594,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 990118054,
+      "prompt_tokens": 1192,
+      "completion_tokens": 129,
+      "latency_s": 1.0267,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 679013276,
+      "prompt_tokens": 1297,
+      "completion_tokens": 127,
+      "latency_s": 0.9094,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 740064050,
+      "prompt_tokens": 1402,
+      "completion_tokens": 129,
+      "latency_s": 0.9289,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 1868787114,
+      "prompt_tokens": 1507,
+      "completion_tokens": 127,
+      "latency_s": 0.9175,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 466560264,
+      "prompt_tokens": 1612,
+      "completion_tokens": 129,
+      "latency_s": 0.9343,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 1883499712,
+      "prompt_tokens": 1717,
+      "completion_tokens": 127,
+      "latency_s": 0.9084,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 1231877225,
+      "prompt_tokens": 1822,
+      "completion_tokens": 129,
+      "latency_s": 0.8902,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "275919c907f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T06:59:50+00:00",
+    "finished_at": "2026-10-17T07:00:09+00:00"
+  }
+}

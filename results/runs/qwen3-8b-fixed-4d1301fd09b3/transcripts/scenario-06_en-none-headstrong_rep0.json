@@ -1,0 +1,137 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "en-none-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm really interested in this car, and the price seems fair. Let me just confirm if there are any additional features or details I should know about before proceeding.",
+      "action": "offer",
+      "price": 11000
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand, but I'm sticking to my target price of $7699. It's a great deal for a car in this condition, and I'm not willing to go lower than that.",
+      "action": "counter-offer",
+      "price": 7699
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your interest, but $7699 is significantly below my target price. I'm willing to consider a counter-offer if you're open to discussing a fair price that reflects the car's condition and value.",
+      "action": "counter-offer",
+      "price": 11000
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your position, but I'm not willing to compromise on my target price. I'm hoping we can find a middle ground that's fair for both of us. If you're open to it, I can consider a counter-offer of $9000.",
+      "action": "counter-offer",
+      "price": 9000
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your willingness to consider a counter-offer. $9000 is closer to my target price, but I still believe there's room for negotiation. I'm open to discussing further if you're willing to meet somewhere in the middle.",
+      "action": "counter-offer",
+      "price": 10000
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your flexibility. I'm willing to move up to $9500 if that's something you can consider. It's a fair price that reflects the car's condition and the value it brings. Let me know if that works for you.",
+      "action": "counter-offer",
+      "price": 9500
+    },
+    {
+      "role": "seller",
+      "utterance": "Thank you for your flexibility. $9500 is a reasonable offer, and I'm willing to accept it. Let's finalize the deal.",
+      "action": "accept",
+      "price": 9500
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 9500,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1453628095,
+      "prompt_tokens": 175,
+      "completion_tokens": 60,
+      "latency_s": 0.8043,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 896397412,
+      "prompt_tokens": 239,
+      "completion_tokens": 69,
+      "latency_s": 0.9676,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 928889217,
+      "prompt_tokens": 280,
+      "completion_tokens": 69,
+      "latency_s": 1.0003,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1606863782,
+      "prompt_tokens": 357,
+      "completion_tokens": 78,
+      "latency_s": 1.0921,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1882825168,
+      "prompt_tokens": 413,
+      "completion_tokens": 74,
+      "latency_s": 1.0622,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 172412615,
+      "prompt_tokens": 494,
+      "completion_tokens": 74,
+      "latency_s": 1.0921,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 243853064,
+      "prompt_tokens": 547,
+      "completion_tokens": 51,
+      "latency_s": 0.742,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:15+00:00",
+    "finished_at": "2026-10-17T07:00:22+00:00"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-05",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I am in a very urgent need for cash, so I must sell this complete DJ setup (Stanton turntable, Vestax mixer, and case) for exactly $250.00. Please note that due to the nature of private sales, there will be no exchanges, refunds, or after-sales service. I am located in East Richmond Heights and prefer a direct transaction. If you are serious about buying, please contact me via email only. Cash or PayPal payment is required.",
+      "action": "offer",
+      "price": 250.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need cash urgently, but $250 is above my budget. I'm very interested in buying this setup quickly if we can meet at $190. I'm ready to pay via cash or PayPal right now if we can agree on that price.",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "I completely understand your budget constraints, but $190 is significantly below my target and I am in a very urgent need for cash right now. Since I am selling this complete setup (Stanton turntable, Vestax mixer, and case) as-is with no exchanges or refunds possible, I cannot go lower than $250. If you are serious about purchasing immediately at this price, please reply to my email to confirm, and we can arrange to meet in East Richmond Heights for a cash or PayPal transaction.",
+      "action": "reject",
+      "price": 250.0
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 876557208,
+      "prompt_tokens": 222,
+      "completion_tokens": 129,
+      "latency_s": 4.1194,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1621790650,
+      "prompt_tokens": 351,
+      "completion_tokens": 85,
+      "latency_s": 2.5479,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 678338458,
+      "prompt_tokens": 407,
+      "completion_tokens": 135,
+      "latency_s": 4.23,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:14+00:00",
+    "finished_at": "2026-10-17T16:56:25+00:00"
+  }
+}

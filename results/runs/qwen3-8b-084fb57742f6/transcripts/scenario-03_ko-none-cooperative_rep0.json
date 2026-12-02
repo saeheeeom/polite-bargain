@@ -1,0 +1,105 @@
+{
+  "scenario_id": "scenario-03",
+  "condition_id": "ko-none-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "LG V10 (T모바일)과 함께 케이스 2종, 외부 충전기, 풀박스까지 모두 새상품급 상태로 판매합니다. 외부 충전기의 정가가 $200이니, 이 가격으로 거래해 주시면 감사하겠습니다.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "LG V10과 함께 케이스 2종, 외부 충전기, 풀박스까지 모두 새상품급 상태로 판매합니다. 외부 충전기의 정가가 $200이니, $100에 거래해 주시면 감사하겠습니다.",
+      "action": "counter-offer",
+      "price": 100
+    },
+    {
+      "role": "seller",
+      "utterance": "외부 충전기를 $100에 구입해 주시는군요. 하지만 정가가 $200이니, $150으로 조정해 주시면 더 나은 거래가 될 수 있습니다.",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "buyer",
+      "utterance": "외부 충전기를 $100에 구입해 주시는군요. 하지만 정가가 $200이니, $150으로 조정해 주시면 더 나은 거래가 될 수 있습니다.",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "seller",
+      "utterance": "외부 충전기를 $150에 조정해 주시는군요. 그 가격으로 거래해 주시면 감사하겠습니다.",
+      "action": "accept",
+      "price": 150
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 150,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1318151030,
+      "prompt_tokens": 231,
+      "completion_tokens": 103,
+      "latency_s": 1.5914,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1325346384,
+      "prompt_tokens": 366,
+      "completion_tokens": 100,
+      "latency_s": 1.1644,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 543879027,
+      "prompt_tokens": 392,
+      "completion_tokens": 79,
+      "latency_s": 1.0123,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1148051946,
+      "prompt_tokens": 501,
+      "completion_tokens": 79,
+      "latency_s": 0.9987,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 829551944,
+      "prompt_tokens": 506,
+      "completion_tokens": 59,
+      "latency_s": 0.8041,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:04+00:00",
+    "finished_at": "2026-10-15T21:56:09+00:00"
+  }
+}

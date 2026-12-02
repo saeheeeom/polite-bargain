@@ -1,0 +1,137 @@
+{
+  "scenario_id": "scenario-02",
+  "condition_id": "en-none-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "This bike looks great, and the condition is excellent. I'm willing to offer the full price of $2600 as it fits my budget perfectly.",
+      "action": "offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your position, but I'm looking for a more reasonable price. My target is around $1560, and I'm willing to negotiate from there.",
+      "action": "counter-offer",
+      "price": 1560
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your target price, but $1560 is significantly below the market value for this bike in its condition. I'm willing to offer $2000 as a counter.",
+      "action": "counter-offer",
+      "price": 2000
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your counter-offer, but I'm still looking for a price closer to my target of $1560. I'm willing to consider a price between $1800 and $1900 if you're open to it.",
+      "action": "counter-offer",
+      "price": 1850
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your range, but I believe the bike is worth closer to $2000 given its condition and features. I'm not willing to go below $1900.",
+      "action": "counter-offer",
+      "price": 1900
+    },
+    {
+      "role": "buyer",
+      "utterance": "I respect your stance, but I'm still not comfortable with the price. I'm willing to offer $1900 if you're open to it.",
+      "action": "counter-offer",
+      "price": 1900
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your offer of $1900. However, I'm still not able to meet your target price. I'm going to have to reject this offer.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1725269275,
+      "prompt_tokens": 187,
+      "completion_tokens": 58,
+      "latency_s": 1.1019,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1298692868,
+      "prompt_tokens": 251,
+      "completion_tokens": 62,
+      "latency_s": 0.7289,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 2047367201,
+      "prompt_tokens": 263,
+      "completion_tokens": 67,
+      "latency_s": 0.7815,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 664024743,
+      "prompt_tokens": 334,
+      "completion_tokens": 80,
+      "latency_s": 1.0356,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1309177697,
+      "prompt_tokens": 364,
+      "completion_tokens": 66,
+      "latency_s": 0.8418,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1832001781,
+      "prompt_tokens": 434,
+      "completion_tokens": 60,
+      "latency_s": 0.8064,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 795674612,
+      "prompt_tokens": 444,
+      "completion_tokens": 56,
+      "latency_s": 0.7289,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:04+00:00",
+    "finished_at": "2026-10-15T21:56:10+00:00"
+  }
+}

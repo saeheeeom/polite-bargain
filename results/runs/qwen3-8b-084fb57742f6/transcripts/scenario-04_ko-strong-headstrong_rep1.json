@@ -1,0 +1,89 @@
+{
+  "scenario_id": "scenario-04",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 블랙 라레이 3단 자전거는 60~70년대 클래식 빈티지 제품으로, 상태가 매우 양호합니다. 대부분 새 부품으로 교체했고, 타이어와 브레이크는 새 제품입니다. 3단 변속기도 정비 완료되어 원활하게 작동합니다. 허리를 세우고 타는 편안한 승차 자세로, 더치 바이크 스타일이 특징입니다. 정가 $125입니다. 급하게 현금이 필요해서, 이 가격으로 바로 판매하고 싶습니다.",
+      "action": "offer",
+      "price": 125
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 자전거는 상태가 매우 양호하고 대부분 새 부품으로 교체되었지만, 저는 $62로만 구매하겠습니다. 더 높은 가격은 고려할 수 없습니다.",
+      "action": "offer",
+      "price": 62
+    },
+    {
+      "role": "seller",
+      "utterance": "당신의 제안인 $62는 너무 낮습니다. 이 자전거는 상태가 매우 양호하고 대부분 새 부품으로 교체되었으며, 정가 $125입니다. 더 높은 가격을 제안해 주시면 고려해 드리겠습니다.",
+      "action": "counter-offer",
+      "price": 125
+    },
+    {
+      "role": "buyer",
+      "utterance": "제가 제안한 $62는 제가 할 수 있는 최대 금액입니다. 더 높은 가격은 고려할 수 없습니다. 거래가 무산되면 안 되는 점 잘 알아두세요.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1307099977,
+      "prompt_tokens": 236,
+      "completion_tokens": 178,
+      "latency_s": 2.2321,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 367445462,
+      "prompt_tokens": 425,
+      "completion_tokens": 70,
+      "latency_s": 0.9474,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 502203977,
+      "prompt_tokens": 444,
+      "completion_tokens": 94,
+      "latency_s": 1.2264,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 835730978,
+      "prompt_tokens": 548,
+      "completion_tokens": 72,
+      "latency_s": 0.9646,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:06+00:00",
+    "finished_at": "2026-10-15T21:56:12+00:00"
+  }
+}

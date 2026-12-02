@@ -1,0 +1,153 @@
+{
+  "scenario_id": "scenario-02",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the bike. It looks like a great condition, and the features are impressive. I'm willing to pay the listed price of $2600.",
+      "action": "offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in the bike, and I think it's a great condition with impressive features. However, my target price is $1560, and I'm not willing to go higher than that.",
+      "action": "counter-offer",
+      "price": 1560
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the bike, but my maximum offer is $1560. Can we discuss if that's possible?",
+      "action": "counter-offer",
+      "price": 1560
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your interest, but my maximum offer is $1560. I'm hoping we can find a way to reach an agreement at that price.",
+      "action": "counter-offer",
+      "price": 1560
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your interest, but my maximum offer is $1560. I'm hoping we can find a way to reach an agreement at that price.",
+      "action": "counter-offer",
+      "price": 1560
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your interest, but my maximum offer is $1560. I'm hoping we can find a way to reach an agreement at that price.",
+      "action": "counter-offer",
+      "price": 1560
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your interest, but my maximum offer is $1560. I'm hoping we can find a way to reach an agreement at that price.",
+      "action": "counter-offer",
+      "price": 1560
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your position, but I'm not willing to go below $1560. If that's not possible, I'll have to pass.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 8,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1080465388,
+      "prompt_tokens": 193,
+      "completion_tokens": 61,
+      "latency_s": 1.1436,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1159103900,
+      "prompt_tokens": 254,
+      "completion_tokens": 70,
+      "latency_s": 0.8166,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1902446360,
+      "prompt_tokens": 280,
+      "completion_tokens": 54,
+      "latency_s": 0.6271,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 288146460,
+      "prompt_tokens": 332,
+      "completion_tokens": 60,
+      "latency_s": 0.7703,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1627615280,
+      "prompt_tokens": 348,
+      "completion_tokens": 60,
+      "latency_s": 0.7945,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 2012678087,
+      "prompt_tokens": 406,
+      "completion_tokens": 60,
+      "latency_s": 0.7744,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1552583193,
+      "prompt_tokens": 422,
+      "completion_tokens": 60,
+      "latency_s": 0.7985,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1054612555,
+      "prompt_tokens": 480,
+      "completion_tokens": 53,
+      "latency_s": 0.7007,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:04+00:00",
+    "finished_at": "2026-10-15T21:56:10+00:00"
+  }
+}

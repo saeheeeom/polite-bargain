@@ -1,0 +1,41 @@
+{
+  "scenario_id": "scenario-08",
+  "condition_id": "en-strong-neutral",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm interested in purchasing the iPhone 7 Plus. The price is exactly what I'm looking for, so I'll accept the offer.",
+      "action": "accept",
+      "price": 780
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 780,
+  "n_turns": 1,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 73607465,
+      "prompt_tokens": 162,
+      "completion_tokens": 53,
+      "latency_s": 0.747,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:14+00:00",
+    "finished_at": "2026-10-15T21:56:14+00:00"
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "en-none-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "This 2014 Nissan Rogue is in perfect condition with zero mechanical issues and features a premium JBL sound system. Since it was purchased already fixed, it's ready to go. My asking price is $11,000. I'm firm on this amount given the car's excellent state.",
+      "action": "offer",
+      "price": 11000
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate the car's condition and the JBL system, but $11,000 is significantly above market value for a 2014 model. Given the rear hit history and the fact that it was bought already fixed, I can offer $7,699 right now. If that's too low, I'm willing to go up to $8,200, but I need to close quickly today.",
+      "action": "counter-offer",
+      "price": 7699
+    },
+    {
+      "role": "seller",
+      "utterance": "$7,699 is too low given the car drives perfectly with zero mechanical issues and has a premium JBL sound system. I can meet you halfway at $8,500, but I cannot go any lower than that.",
+      "action": "counter-offer",
+      "price": 8500
+    },
+    {
+      "role": "buyer",
+      "utterance": "$8,500 is still a bit high for a 2014 Rogue with rear damage history, but I really want to make this happen today. Let's meet at $8,100. If you can agree to that, I'll sign the deal immediately.",
+      "action": "counter-offer",
+      "price": 8100
+    },
+    {
+      "role": "seller",
+      "utterance": "$8,100 is still below my target of $11,000, but since you're ready to close today, I'll accept $8,200. That's my final offer.",
+      "action": "counter-offer",
+      "price": 8200
+    },
+    {
+      "role": "buyer",
+      "utterance": "$8,200 is a fair compromise given the rear damage and market rates, and I'm ready to close right now. I'll accept that price.",
+      "action": "accept",
+      "price": 8200
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 8200,
+  "n_turns": 6,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 604879534,
+      "prompt_tokens": 181,
+      "completion_tokens": 93,
+      "latency_s": 2.9939,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1081994546,
+      "prompt_tokens": 273,
+      "completion_tokens": 120,
+      "latency_s": 3.6754,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 421451282,
+      "prompt_tokens": 364,
+      "completion_tokens": 79,
+      "latency_s": 2.4552,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1258656783,
+      "prompt_tokens": 443,
+      "completion_tokens": 89,
+      "latency_s": 2.8006,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1517232472,
+      "prompt_tokens": 503,
+      "completion_tokens": 67,
+      "latency_s": 2.2984,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1916988872,
+      "prompt_tokens": 578,
+      "completion_tokens": 61,
+      "latency_s": 1.9145,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:16+00:00",
+    "finished_at": "2026-10-17T16:56:32+00:00"
+  }
+}

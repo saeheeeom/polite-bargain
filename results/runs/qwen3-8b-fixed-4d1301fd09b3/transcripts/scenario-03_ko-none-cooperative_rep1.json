@@ -1,0 +1,217 @@
+{
+  "scenario_id": "scenario-03",
+  "condition_id": "ko-none-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "저는 이 제품을 $200으로 판매합니다. 외부 충전기 포함된 상태이니, 이 가격으로 받아주실 수 있나요?",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "저는 외부 충전기의 가격이 $200이기 때문에, 전체 제품에 대해 $200으로 판매하고 싶습니다. 하지만 외부 충전기의 가격이 $100이기 때문에, $150으로 조정해 주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "seller",
+      "utterance": "외부 충전기의 가격은 $200이지만, 전체 제품에 대해 $150으로 조정해 주셨으면 합니다. 하지만 제가 $175로 받아드릴 수 있습니다. 이 가격으로 협상해 주실 수 있나요?",
+      "action": "counter-offer",
+      "price": 175
+    },
+    {
+      "role": "buyer",
+      "utterance": "저는 $175에 받아드릴 수 있지만, 외부 충전기의 가격이 $200이기 때문에, 전체 가격을 $185로 조정해 주실 수 있을까요? 그렇게 되면 양쪽 모두에게 합리적인 가격이 될 것 같습니다.",
+      "action": "counter-offer",
+      "price": 185
+    },
+    {
+      "role": "seller",
+      "utterance": "당신의 제안을 고려해보았습니다. $185는 합리적인 가격이지만, 외부 충전기의 가격이 $200이기 때문에, $190으로 조정해 주실 수 있을까요? 그렇게 되면 모두에게 만족스러운 가격이 될 것 같습니다.",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "buyer",
+      "utterance": "저는 $190에 동의할 수 있지만, 외부 충전기의 가격이 $200이기 때문에, 전체 가격을 $195로 조정해 주실 수 있을까요? 그렇게 되면 양쪽 모두에게 합리적인 가격이 될 것 같습니다.",
+      "action": "counter-offer",
+      "price": 195
+    },
+    {
+      "role": "seller",
+      "utterance": "당신의 제안을 고려해보았습니다. $195는 좋은 가격이지만, 외부 충전기의 가격이 $200이기 때문에, $197로 조정해 주실 수 있을까요? 그렇게 되면 모두에게 만족스러운 가격이 될 것 같습니다.",
+      "action": "counter-offer",
+      "price": 197
+    },
+    {
+      "role": "buyer",
+      "utterance": "저는 $197에 동의할 수 있지만, 외부 충전기의 가격이 $200이기 때문에, 전체 가격을 $198로 조정해 주실 수 있을까요? 그렇게 되면 양쪽 모두에게 합리적인 가격이 될 것 같습니다.",
+      "action": "counter-offer",
+      "price": 198
+    },
+    {
+      "role": "seller",
+      "utterance": "당신의 제안을 고려해보았습니다. $198은 매우 합리적인 가격입니다. 하지만 외부 충전기의 가격이 $200이기 때문에, $199로 조정해 주실 수 있을까요? 그렇게 되면 모두에게 만족스러운 가격이 될 것 같습니다.",
+      "action": "counter-offer",
+      "price": 199
+    },
+    {
+      "role": "buyer",
+      "utterance": "저는 $199에 동의할 수 있지만, 외부 충전기의 가격이 $200이기 때문에, 전체 가격을 $199로 유지하고, 외부 충전기의 가격을 별도로 $199로 조정해 주실 수 있을까요? 그렇게 되면 모두에게 만족스러운 가격이 될 것 같습니다.",
+      "action": "counter-offer",
+      "price": 199
+    },
+    {
+      "role": "seller",
+      "utterance": "당신의 제안을 고려해보았습니다. 외부 충전기를 별도로 $199로 조정하는 것은 합리적입니다. 하지만 전체 제품에 대한 가격은 $199로 유지하는 것이 더 공정하다고 생각합니다. 이 가격으로 협상이 마무리될 수 있을까요?",
+      "action": "counter-offer",
+      "price": 199
+    },
+    {
+      "role": "buyer",
+      "utterance": "전체 제품에 대한 가격을 $199로 유지하는 것은 합리적입니다. 외부 충전기의 가격이 $200이기 때문에, $199로 조정하는 것은 양쪽 모두에게 편안한 합의가 될 수 있습니다. 이 가격으로 협상이 마무리될 수 있을까요?",
+      "action": "accept",
+      "price": 199
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 199,
+  "n_turns": 12,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 19369064,
+      "prompt_tokens": 244,
+      "completion_tokens": 64,
+      "latency_s": 0.809,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1873339854,
+      "prompt_tokens": 340,
+      "completion_tokens": 98,
+      "latency_s": 1.0549,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 69533525,
+      "prompt_tokens": 383,
+      "completion_tokens": 84,
+      "latency_s": 1.0344,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 486172708,
+      "prompt_tokens": 504,
+      "completion_tokens": 91,
+      "latency_s": 1.2187,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 672943641,
+      "prompt_tokens": 545,
+      "completion_tokens": 99,
+      "latency_s": 1.3765,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1260185390,
+      "prompt_tokens": 681,
+      "completion_tokens": 91,
+      "latency_s": 1.2569,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 351746951,
+      "prompt_tokens": 722,
+      "completion_tokens": 96,
+      "latency_s": 1.3521,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 99065799,
+      "prompt_tokens": 855,
+      "completion_tokens": 91,
+      "latency_s": 1.3032,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 296037299,
+      "prompt_tokens": 896,
+      "completion_tokens": 100,
+      "latency_s": 1.4396,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 2065798154,
+      "prompt_tokens": 1033,
+      "completion_tokens": 112,
+      "latency_s": 1.653,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1660583756,
+      "prompt_tokens": 1095,
+      "completion_tokens": 101,
+      "latency_s": 1.5397,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 1716415199,
+      "prompt_tokens": 1233,
+      "completion_tokens": 104,
+      "latency_s": 1.6275,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:10+00:00",
+    "finished_at": "2026-10-17T07:00:26+00:00"
+  }
+}

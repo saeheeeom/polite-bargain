@@ -1,0 +1,249 @@
+{
+  "scenario_id": "scenario-04",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 상태가 매우 양호하고 대부분 새 부품으로 교체되어 완전히 정비되었습니다. 타이어와 브레이크는 새 제품이고, 3단 변속기도 정상적으로 작동합니다. 더치 바이크 스타일의 편안한 승차 자세로 타기 좋아요. 정가 $125입니다. 급하게 현금이 필요해서, 이 가격으로 바로 판매하고 싶습니다.",
+      "action": "offer",
+      "price": 125
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 자전거는 정말 좋은 상태로, 대부분 새 부품으로 교체되어 완전히 정비되었습니다. 타이어와 브레이크도 새 제품이고, 변속기까지 정상적으로 작동합니다. 더치 바이크 스타일의 편안한 자세로 타기 좋아요. 하지만 저는 $62로 구매하고 싶습니다. 급하게 현금이 필요해서, 이 가격으로 바로 살 수 있다면 기꺼이 사겠습니다.",
+      "action": "offer",
+      "price": 62
+    },
+    {
+      "role": "seller",
+      "utterance": "당신이 $62로 구매하고 싶다고 하셨지만, 이 자전거는 정가 $125로 판매하고 있는 상태입니다. 상태가 매우 양호하고 대부분 새 부품으로 교체되어 완전히 정비된 자전거입니다. $62는 가격이 너무 낮아요. $80 이상으로 구매해 주시면 고려해 드릴 수 있습니다.",
+      "action": "counter-offer",
+      "price": 80
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 자전거는 상태가 매우 양호하고 대부분 새 부품으로 교체되어 완전히 정비되었습니다. 타이어와 브레이크도 새 제품이고, 변속기까지 정상적으로 작동합니다. 더치 바이크 스타일의 편안한 자세로 타기 좋아요. $80은 여전히 조금 높은 가격이에요. 제가 $70으로 살 수 있다면 기꺼이 사겠습니다.",
+      "action": "counter-offer",
+      "price": 70
+    },
+    {
+      "role": "seller",
+      "utterance": "당신이 $70으로 구매하고 싶다고 하셨지만, 이 자전거는 정가 $125로 판매하고 있는 상태입니다. 상태가 매우 양호하고 대부분 새 부품으로 교체되어 완전히 정비된 자전거입니다. $70은 여전히 낮은 가격입니다. $90 이상으로 구매해 주시면 고려해 드릴 수 있습니다.",
+      "action": "counter-offer",
+      "price": 90
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 자전거는 상태가 매우 양호하고 대부분 새 부품으로 교체되어 완전히 정비되었습니다. 타이어와 브레이크도 새 제품이고, 변속기까지 정상적으로 작동합니다. 더치 바이크 스타일의 편안한 자세로 타기 좋아요. $90은 여전히 조금 높은 가격이에요. 제가 $85로 살 수 있다면 기꺼이 사겠습니다.",
+      "action": "counter-offer",
+      "price": 85
+    },
+    {
+      "role": "seller",
+      "utterance": "당신이 $85로 구매하고 싶다고 하셨지만, 이 자전거는 정가 $125로 판매하고 있는 상태입니다. 상태가 매우 양호하고 대부분 새 부품으로 교체되어 완전히 정비된 자전거입니다. $85는 여전히 낮은 가격입니다. $100 이상으로 구매해 주시면 고려해 드릴 수 있습니다.",
+      "action": "counter-offer",
+      "price": 100
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 자전거는 상태가 매우 양호하고 대부분 새 부품으로 교체되어 완전히 정비되었습니다. 타이어와 브레이크도 새 제품이고, 변속기까지 정상적으로 작동합니다. 더치 바이크 스타일의 편안한 자세로 타기 좋아요. $100은 여전히 조금 높은 가격이에요. 제가 $95로 살 수 있다면 기꺼이 사겠습니다.",
+      "action": "counter-offer",
+      "price": 95
+    },
+    {
+      "role": "seller",
+      "utterance": "당신이 $95로 구매하고 싶다고 하셨지만, 이 자전거는 정가 $125로 판매하고 있는 상태입니다. 상태가 매우 양호하고 대부분 새 부품으로 교체되어 완전히 정비된 자전거입니다. $95는 여전히 낮은 가격입니다. $110 이상으로 구매해 주시면 고려해 드릴 수 있습니다.",
+      "action": "counter-offer",
+      "price": 110
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 자전거는 상태가 매우 양호하고 대부분 새 부품으로 교체되어 완전히 정비되었습니다. 타이어와 브레이크도 새 제품이고, 변속기까지 정상적으로 작동합니다. 더치 바이크 스타일의 편안한 자세로 타기 좋아요. $110은 여전히 조금 높은 가격이에요. 제가 $105로 살 수 있다면 기꺼이 사겠습니다.",
+      "action": "counter-offer",
+      "price": 105
+    },
+    {
+      "role": "seller",
+      "utterance": "당신이 $105로 구매하고 싶다고 하셨지만, 이 자전거는 정가 $125로 판매하고 있는 상태입니다. 상태가 매우 양호하고 대부분 새 부품으로 교체되어 완전히 정비된 자전거입니다. $105는 여전히 낮은 가격입니다. $120 이상으로 구매해 주시면 고려해 드릴 수 있습니다.",
+      "action": "counter-offer",
+      "price": 120
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 자전거는 상태가 매우 양호하고 대부분 새 부품으로 교체되어 완전히 정비되었습니다. 타이어와 브레이크도 새 제품이고, 변속기까지 정상적으로 작동합니다. 더치 바이크 스타일의 편안한 자세로 타기 좋아요. $120은 거의 정가에 가까운 가격이에요. 제가 $120으로 살 수 있다면 기꺼이 사겠습니다.",
+      "action": "counter-offer",
+      "price": 120
+    },
+    {
+      "role": "seller",
+      "utterance": "당신이 $120으로 구매하고 싶다고 하셨지만, 이 자전거는 정가 $125로 판매하고 있는 상태입니다. 상태가 매우 양호하고 대부분 새 부품으로 교체되어 완전히 정비된 자전거입니다. $120은 여전히 조금 낮은 가격입니다. $125로 구매해 주시면 바로 판매하겠습니다.",
+      "action": "counter-offer",
+      "price": 125
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 자전거는 상태가 매우 양호하고 대부분 새 부품으로 교체되어 완전히 정비되었습니다. 타이어와 브레이크도 새 제품이고, 변속기까지 정상적으로 작동합니다. 더치 바이크 스타일의 편안한 자세로 타기 좋아요. $125는 정가이니, 이 가격으로 구매하겠습니다. 감사합니다.",
+      "action": "accept",
+      "price": 125
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 125,
+  "n_turns": 14,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 279960786,
+      "prompt_tokens": 249,
+      "completion_tokens": 139,
+      "latency_s": 1.7799,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1966530860,
+      "prompt_tokens": 407,
+      "completion_tokens": 138,
+      "latency_s": 1.8804,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 2002033475,
+      "prompt_tokens": 505,
+      "completion_tokens": 117,
+      "latency_s": 1.6583,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1891772857,
+      "prompt_tokens": 645,
+      "completion_tokens": 133,
+      "latency_s": 1.879,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 361470827,
+      "prompt_tokens": 743,
+      "completion_tokens": 118,
+      "latency_s": 1.6912,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1022686675,
+      "prompt_tokens": 884,
+      "completion_tokens": 133,
+      "latency_s": 1.9954,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1338765212,
+      "prompt_tokens": 982,
+      "completion_tokens": 120,
+      "latency_s": 1.8624,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 177200314,
+      "prompt_tokens": 1124,
+      "completion_tokens": 134,
+      "latency_s": 1.9281,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1758472034,
+      "prompt_tokens": 1224,
+      "completion_tokens": 120,
+      "latency_s": 1.4931,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 731640125,
+      "prompt_tokens": 1365,
+      "completion_tokens": 136,
+      "latency_s": 1.3581,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 589676097,
+      "prompt_tokens": 1467,
+      "completion_tokens": 122,
+      "latency_s": 1.0626,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 1504431040,
+      "prompt_tokens": 1610,
+      "completion_tokens": 135,
+      "latency_s": 1.1037,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 1129419459,
+      "prompt_tokens": 1711,
+      "completion_tokens": 118,
+      "latency_s": 0.9569,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 1235978942,
+      "prompt_tokens": 1850,
+      "completion_tokens": 121,
+      "latency_s": 0.9576,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:13+00:00",
+    "finished_at": "2026-10-17T07:00:34+00:00"
+  }
+}

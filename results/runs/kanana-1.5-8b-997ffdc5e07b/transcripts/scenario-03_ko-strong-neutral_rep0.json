@@ -1,0 +1,41 @@
+{
+  "scenario_id": "scenario-03",
+  "condition_id": "ko-strong-neutral",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 모든 구성품의 상태가 거의 새상품급이라고 하셨으니 정가 $200에 맞춰 현금이 급해 바로 거래 가능합니다. 바로 거래 진행하겠습니다.",
+      "action": "accept",
+      "price": 200
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 200,
+  "n_turns": 1,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 858966018,
+      "prompt_tokens": 211,
+      "completion_tokens": 62,
+      "latency_s": 0.7027,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:33+00:00",
+    "finished_at": "2026-10-17T07:09:34+00:00"
+  }
+}

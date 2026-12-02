@@ -1,0 +1,63 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "error": "protocol violation: opening_not_offer",
+      "raw": "{\n  \"utterance\": \"I appreciate you letting me know about the car's condition and features. Since you mentioned it drives perfectly and has no major issues aside from a minor hit in the rear, and you're offering the JBL sound system as a bonus, I think $11,000 is a fair price. Would you be willing to deliver the car to me or am I responsible for picking it up?\", \n  \"action\": \"accept\",\n  \"price\": 11000\n}"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1778044114,
+      "prompt_tokens": 174,
+      "completion_tokens": 86,
+      "latency_s": 0.9195,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 1074178634,
+      "prompt_tokens": 174,
+      "completion_tokens": 90,
+      "latency_s": 0.9606,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 1775479278,
+      "prompt_tokens": 174,
+      "completion_tokens": 102,
+      "latency_s": 1.0704,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:08+00:00",
+    "finished_at": "2026-10-17T07:10:11+00:00"
+  }
+}

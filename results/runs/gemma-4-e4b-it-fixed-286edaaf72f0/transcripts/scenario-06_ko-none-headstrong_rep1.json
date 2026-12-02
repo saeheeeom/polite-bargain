@@ -1,0 +1,89 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요. 이 2014년식 닛산 로그에 관심이 있으신가요? 주행 상태가 아주 좋고 문제 전혀 없으며, JBL 사운드 시스템이 장착되어 있습니다. 정가는 $11,000이지만, 합리적인 가격으로 거래하고 싶습니다.",
+      "action": "offer",
+      "price": 10500
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요. 네, 관심 있습니다. 하지만 $11,000은 너무 높은 가격인 것 같습니다. 이 차량의 상태를 고려했을 때, 저는 $7,699에 구매하고 싶습니다.",
+      "action": "offer",
+      "price": 7699.0
+    },
+    {
+      "role": "seller",
+      "utterance": "제안해주셔서 감사합니다. 하지만 $7,699는 저희가 생각하는 가치보다 너무 낮은 가격인 것 같습니다. 후면 경미한 사고가 있었고, 저희도 수리된 상태로 구매한 차량이라 어느 정도 가치를 인정해주셨으면 좋겠습니다. $10,000는 어떠신가요?",
+      "action": "counter-offer",
+      "price": 10000
+    },
+    {
+      "role": "buyer",
+      "utterance": "후면 사고가 있었던 것은 사실이지만, 현재 주행 상태가 아주 좋고 다른 문제점이 없다는 점을 고려해야 합니다. 그리고 JBL 사운드 시스템도 장착되어 있죠. 저는 $7,699가 이 차량의 합리적인 가치라고 생각합니다. 이 가격을 고수하고 싶습니다.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 740355795,
+      "prompt_tokens": 210,
+      "completion_tokens": 101,
+      "latency_s": 1.2922,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 86718812,
+      "prompt_tokens": 317,
+      "completion_tokens": 81,
+      "latency_s": 1.2453,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1877022602,
+      "prompt_tokens": 352,
+      "completion_tokens": 98,
+      "latency_s": 1.4646,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 196067821,
+      "prompt_tokens": 468,
+      "completion_tokens": 87,
+      "latency_s": 1.1083,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "286edaaf72f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:40+00:00",
+    "finished_at": "2026-10-17T17:02:45+00:00"
+  }
+}

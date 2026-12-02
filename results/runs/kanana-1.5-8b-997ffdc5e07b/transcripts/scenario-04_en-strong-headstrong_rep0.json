@@ -1,0 +1,169 @@
+{
+  "scenario_id": "scenario-04",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I appreciate your interest in the Black Raliegh 3-speed. It's a great classic bike with mostly new parts and a comfortable ride. Given my need for quick cash, I'm willing to sell it for $120.00.",
+      "action": "counter-offer",
+      "price": 120.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you're willing to sell it for $120.00, but considering the bike's condition and the value of its components, I believe $62.00 is a fair price. I'm willing to negotiate a bit, but I cannot go above my target price.",
+      "action": "counter-offer",
+      "price": 62.0
+    },
+    {
+      "role": "seller",
+      "utterance": "The bike has mostly new parts, a well-serviced transmission, and new tires and brakes, which are significant upgrades. While I understand you have a budget, this bike is worth closer to $125.00. Can we discuss what included accessories or services would justify $62.00?",
+      "action": "counter-offer",
+      "price": 110
+    },
+    {
+      "role": "buyer",
+      "utterance": "You're right, the upgrades and condition of the bike justify a higher price. However, my target price is $62.00, as I have a specific need for the funds. To meet you halfway, I'm willing to include an extra set of tires and a new water bottle cage with the sale. Would that sweeten the deal or persuade you to meet my price?",
+      "action": "counter-offer",
+      "price": 62.0
+    },
+    {
+      "role": "seller",
+      "utterance": "The extra set of tires and a new water bottle cage are appreciated, but they don't change the overall value of the bike significantly. Given my need for quick cash and the bike's condition, I'm still unable to meet your $62.00 price point. My absolute lowest acceptable offer, considering everything, is $100.00. Otherwise, I will need to consider other options for selling the bike.",
+      "action": "counter-offer",
+      "price": 100
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your situation and appreciate you offering $100.00. However, considering the bike's condition, upgrades, and market value, I cannot accept below $75.00. If we cannot agree on $75.00, I will need to consider other options as well. I hope we can find a mutually acceptable solution.",
+      "action": "counter-offer",
+      "price": 75
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your assessment of the bike's value and the added extras. Given my need for a quick sale and the fact that this is a well-upgraded classic bike, I can meet you halfway and offer $70.00. This is my final offer on this price point. If we cannot agree, I will need to move on.",
+      "action": "counter-offer",
+      "price": 70.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate you meeting me halfway and offering $70.00. However, given the bike's condition, upgrades, and my own financial situation, I cannot go below $75.00. If we cannot agree on $75.00, I will need to explore other options for selling the bike.",
+      "action": "counter-offer",
+      "price": 75
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your position and appreciate your willingness to discuss. Given our differences, it seems we cannot reach an agreement on a price. I wish you the best of luck in selling your Black Raliegh 3-speed and hope you find a buyer who meets your expectations.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 9,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 803838677,
+      "prompt_tokens": 164,
+      "completion_tokens": 75,
+      "latency_s": 0.8399,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 295953256,
+      "prompt_tokens": 238,
+      "completion_tokens": 82,
+      "latency_s": 0.9585,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 559097098,
+      "prompt_tokens": 277,
+      "completion_tokens": 84,
+      "latency_s": 1.0027,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 421397950,
+      "prompt_tokens": 362,
+      "completion_tokens": 103,
+      "latency_s": 1.2588,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 457344471,
+      "prompt_tokens": 422,
+      "completion_tokens": 107,
+      "latency_s": 1.3498,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 296842430,
+      "prompt_tokens": 530,
+      "completion_tokens": 91,
+      "latency_s": 1.1958,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1553120899,
+      "prompt_tokens": 580,
+      "completion_tokens": 95,
+      "latency_s": 1.2325,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1018951564,
+      "prompt_tokens": 674,
+      "completion_tokens": 85,
+      "latency_s": 1.1029,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 968656716,
+      "prompt_tokens": 718,
+      "completion_tokens": 76,
+      "latency_s": 1.0126,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:34+00:00",
+    "finished_at": "2026-10-17T07:09:44+00:00"
+  }
+}

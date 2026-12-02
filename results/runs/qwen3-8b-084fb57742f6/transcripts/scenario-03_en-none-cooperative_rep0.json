@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-03",
+  "condition_id": "en-none-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the LG V10 with the cases and accessories. The listing price is $200, which matches my target price. Let me know if you're open to a deal.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in the LG V10 with the cases and accessories. The listing price is $200, which matches my target price. Let me know if you're open to a deal.",
+      "action": "offer",
+      "price": 100
+    },
+    {
+      "role": "seller",
+      "utterance": "Thank you for your interest. Since the listing price matches my target price, I'm willing to accept the offer as is.",
+      "action": "accept",
+      "price": 200
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 200,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1180520005,
+      "prompt_tokens": 139,
+      "completion_tokens": 66,
+      "latency_s": 1.1812,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 924905981,
+      "prompt_tokens": 210,
+      "completion_tokens": 66,
+      "latency_s": 0.7745,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 272839195,
+      "prompt_tokens": 231,
+      "completion_tokens": 50,
+      "latency_s": 0.591,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:04+00:00",
+    "finished_at": "2026-10-15T21:56:06+00:00"
+  }
+}

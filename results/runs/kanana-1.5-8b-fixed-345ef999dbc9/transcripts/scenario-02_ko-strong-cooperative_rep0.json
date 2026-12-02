@@ -1,0 +1,63 @@
+{
+  "scenario_id": "scenario-02",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "error": "protocol violation: opening_not_offer",
+      "raw": "{\n  \"utterance\": \"이 자전거는 거의 새것이나 다름없고, 스펙도 매우 좋아서 정가가 $2600입니다. 급하게 현금이 필요해서 판매하시는 거라니 이해는 되지만, 사용감이 거의 없다는 점을 고려해서 시세를 생각해보면 $2400까지는 맞출 수 있을 것 같습니다. 어떻게 생각하시나요?\",\n  \"action\": \"counter-offer\",\n  \"price\": 2400\n}"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 508084114,
+      "prompt_tokens": 274,
+      "completion_tokens": 108,
+      "latency_s": 1.1768,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 1929105442,
+      "prompt_tokens": 274,
+      "completion_tokens": 122,
+      "latency_s": 1.1375,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 1085815866,
+      "prompt_tokens": 274,
+      "completion_tokens": 107,
+      "latency_s": 1.0467,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:04+00:00",
+    "finished_at": "2026-10-17T07:10:07+00:00"
+  }
+}

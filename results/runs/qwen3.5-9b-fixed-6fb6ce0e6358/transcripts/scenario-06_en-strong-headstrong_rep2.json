@@ -1,0 +1,105 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm looking to sell this 2014 Nissan Rogue quickly as I need the cash fast. It drives perfectly with zero issues and has a JBL sound system. Since I bought it already fixed, I don't have photos, but I can provide a recent inspection report. My target price is $11,000. Is that within your budget?",
+      "action": "offer",
+      "price": 11000
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate you bringing this to me, but $11,000 is way out of my range for a 2014 model. I'm looking at a fair market value closer to $7,699. That's my firm number, and I can't go above it. If you can meet me there, we can wrap this up today.",
+      "action": "counter-offer",
+      "price": 7699.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your position, but $7,699 is significantly below my target and I need the cash quickly. Given that the car drives perfectly with zero issues and includes a premium JBL sound system, I can't accept that offer. My best and final counter-offer is $10,500. If we can agree on that, I can have the transfer done immediately.",
+      "action": "counter-offer",
+      "price": 10500
+    },
+    {
+      "role": "buyer",
+      "utterance": "I hear you, and I really want to make this work for you since you need the cash fast. However, $10,500 is still far above what I can justify for a 2014 model, especially without photos to prove the rear condition. I'm going to have to hold my ground at $7,699. If you can't meet me there, I'm afraid I won't be able to move forward, but I'm willing to meet you at $7,850 just to close the deal today.",
+      "action": "counter-offer",
+      "price": 7850.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your flexibility and willingness to meet halfway. $7,850 is still below my target, but given your urgency to close today and the fact that the car drives perfectly with zero mechanical issues, I'm willing to accept $7,850 to get this done quickly. Let's finalize the paperwork now.",
+      "action": "accept",
+      "price": 7850
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 7850,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1778044114,
+      "prompt_tokens": 187,
+      "completion_tokens": 105,
+      "latency_s": 3.141,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 240189746,
+      "prompt_tokens": 287,
+      "completion_tokens": 109,
+      "latency_s": 3.4571,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1611316363,
+      "prompt_tokens": 369,
+      "completion_tokens": 112,
+      "latency_s": 3.6258,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1354151003,
+      "prompt_tokens": 477,
+      "completion_tokens": 147,
+      "latency_s": 4.645,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1620939855,
+      "prompt_tokens": 596,
+      "completion_tokens": 87,
+      "latency_s": 2.873,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:18+00:00",
+    "finished_at": "2026-10-17T16:56:36+00:00"
+  }
+}

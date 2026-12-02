@@ -1,0 +1,143 @@
+{
+  "scenario_id": "scenario-03",
+  "condition_id": "en-none-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the LG V10 and all the accessories. The price seems fair, but I'd like to make sure I'm getting everything listed. Can you confirm the condition of the cases and the charger?",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your concern. The cases and charger are all in new condition, as listed. However, I'm still looking to negotiate the price down to my target of $100.",
+      "action": "counter-offer",
+      "price": 100
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your confirmation, but I'm sorry to say that $100 is significantly below my target. I'm willing to offer $150 if you're open to it. It's a fair price for the condition and included items.",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thank you for your offer of $150. I understand your position, but I'm still not comfortable with that price. I'm willing to consider $175 if you're open to it, but I'm not sure if that's acceptable to you.",
+      "action": "counter-offer",
+      "price": 175
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm glad you're willing to consider $175. I think that's a reasonable compromise. Let me check with my team to confirm if we can accept this price. I'll get back to you shortly.",
+      "action": "counter-offer",
+      "price": 175
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thank you for considering $175. I'm happy to accept that price if you're able to confirm it. Please let me know as soon as possible so we can finalize the deal.",
+      "action": "accept",
+      "price": 175
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 175,
+  "n_turns": 6,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 529325903,
+      "prompt_tokens": 152,
+      "completion_tokens": 62,
+      "latency_s": 0.8005,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 1210321712,
+      "prompt_tokens": 152,
+      "completion_tokens": 37,
+      "latency_s": 0.3948,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 1926731422,
+      "prompt_tokens": 152,
+      "completion_tokens": 69,
+      "latency_s": 0.7784,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 909026333,
+      "prompt_tokens": 228,
+      "completion_tokens": 65,
+      "latency_s": 0.7819,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 427772442,
+      "prompt_tokens": 263,
+      "completion_tokens": 72,
+      "latency_s": 0.9724,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1470362467,
+      "prompt_tokens": 347,
+      "completion_tokens": 76,
+      "latency_s": 1.0445,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1249566750,
+      "prompt_tokens": 398,
+      "completion_tokens": 66,
+      "latency_s": 0.93,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 35627595,
+      "prompt_tokens": 476,
+      "completion_tokens": 59,
+      "latency_s": 0.8455,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:10+00:00",
+    "finished_at": "2026-10-17T07:00:17+00:00"
+  }
+}

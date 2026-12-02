@@ -1,0 +1,57 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "ko-strong-neutral",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "주행 상태도 좋고 문제도 없으며, 이미 수리된 경미한 사고가 있는 2014년식 닛산 로그를 $11000에 판매합니다. JBL 사운드 시스템도 포함되어 있습니다. 급하게 현금이 필요해 빠른 거래를 원합니다.",
+      "action": "offer",
+      "price": 11000
+    },
+    {
+      "role": "buyer",
+      "utterance": "빠른 거래를 원하신다면, $7699에 즉시 구매 의향이 있습니다. 경미한 사고와 관련된 추가 정보가 없더라도 안심하고 탈 수 있다는 점이 매력적입니다. JBL 사운드 시스템 포함 여부도 마음에 듭니다.",
+      "action": "accept",
+      "price": 7699
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 7699,
+  "n_turns": 2,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1959746975,
+      "prompt_tokens": 206,
+      "completion_tokens": 88,
+      "latency_s": 1.1041,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1730174477,
+      "prompt_tokens": 265,
+      "completion_tokens": 86,
+      "latency_s": 1.0814,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:37+00:00",
+    "finished_at": "2026-10-17T07:09:40+00:00"
+  }
+}

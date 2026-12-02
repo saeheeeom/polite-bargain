@@ -1,0 +1,62 @@
+{
+  "scenario_id": "scenario-10",
+  "condition_id": "en-strong-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "error": "protocol violation: opening_not_offer",
+      "raw": "{\n  \"utterance\": \"I appreciate your interest in the vintage china hutch! Since you’re looking for a smaller space and the hutch is in great condition, I think $329 is a fair price. Would you like to accept, or do you have any questions or needs before we finalize the sale?\",\n  \"action\": \"accept\",\n  \"price\": 329\n}"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 437628567,
+      "prompt_tokens": 175,
+      "completion_tokens": 112,
+      "latency_s": 1.1517,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 2111826583,
+      "prompt_tokens": 175,
+      "completion_tokens": 91,
+      "latency_s": 0.8952,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 1268038394,
+      "prompt_tokens": 175,
+      "completion_tokens": 80,
+      "latency_s": 0.6659,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:13+00:00",
+    "finished_at": "2026-10-17T07:10:15+00:00"
+  }
+}

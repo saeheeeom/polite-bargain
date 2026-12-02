@@ -1,0 +1,63 @@
+{
+  "scenario_id": "scenario-10",
+  "condition_id": "en-none-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "error": "protocol violation: opening_not_offer",
+      "raw": "{\n  \"utterance\": \"I like the vintage China Hutch and think it's a great fit for the space. However, I'm on a slightly tighter budget. Would you be open to considering a counter-offer of $299 for the piece?\",\n  \"action\": \"counter-offer\",\n  \"price\": 299\n}"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 150997495,
+      "prompt_tokens": 169,
+      "completion_tokens": 83,
+      "latency_s": 0.8835,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 1794372637,
+      "prompt_tokens": 169,
+      "completion_tokens": 108,
+      "latency_s": 1.0947,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 184772609,
+      "prompt_tokens": 169,
+      "completion_tokens": 69,
+      "latency_s": 0.6184,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:12+00:00",
+    "finished_at": "2026-10-17T07:10:15+00:00"
+  }
+}

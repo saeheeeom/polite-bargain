@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-02",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 정말 잘 쓰셨다 보니 거의 새 것처럼 잘 보존되어 있어요. 스펙도 정말 좋고, 레이스나 대회 경험이 없어서 상태가 매우 좋아요. 정가대로 $2600으로 판매합니다.",
+      "action": "offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 자전거의 상태가 정말 좋은 것 같아요. 하지만 저는 $1560에만 고려할 수 있어요. 이 가격에서 거래가 가능하다면 받아들일 수 있습니다.",
+      "action": "offer",
+      "price": 1560
+    },
+    {
+      "role": "seller",
+      "utterance": "당신의 제안인 $1560은 제가 기대했던 가격보다 훨씬 낮아요. 저는 정가 $2600으로 판매하고 싶어요.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1029963101,
+      "prompt_tokens": 284,
+      "completion_tokens": 92,
+      "latency_s": 1.4629,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1660402246,
+      "prompt_tokens": 388,
+      "completion_tokens": 72,
+      "latency_s": 0.8164,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1009321271,
+      "prompt_tokens": 406,
+      "completion_tokens": 66,
+      "latency_s": 0.8339,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:04+00:00",
+    "finished_at": "2026-10-15T21:56:07+00:00"
+  }
+}

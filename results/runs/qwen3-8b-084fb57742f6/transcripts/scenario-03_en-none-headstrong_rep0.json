@@ -1,0 +1,137 @@
+{
+  "scenario_id": "scenario-03",
+  "condition_id": "en-none-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the LG V10 with the cases and accessories. The price seems fair, but I'd like to make an offer of $180.",
+      "action": "counter-offer",
+      "price": 180
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in the LG V10 with the cases and accessories. The price seems fair, but I'd like to make an offer of $180.",
+      "action": "offer",
+      "price": 180
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the LG V10 with the cases and accessories. The price seems fair, but I'd like to make an offer of $180.",
+      "action": "counter-offer",
+      "price": 180
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your interest, but $180 is still above my target price. Let me think about it.",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your interest, but $180 is still above my target price. Let me think about it.",
+      "action": "counter-offer",
+      "price": 180
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your interest, but $180 is still above my target price. Let me think about it.",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your interest, but $180 is still above my target price. Let me think about it.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 604285102,
+      "prompt_tokens": 139,
+      "completion_tokens": 61,
+      "latency_s": 1.137,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1142853184,
+      "prompt_tokens": 205,
+      "completion_tokens": 59,
+      "latency_s": 0.6933,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 508887529,
+      "prompt_tokens": 217,
+      "completion_tokens": 61,
+      "latency_s": 0.697,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 794263196,
+      "prompt_tokens": 283,
+      "completion_tokens": 50,
+      "latency_s": 0.6537,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1965703179,
+      "prompt_tokens": 284,
+      "completion_tokens": 50,
+      "latency_s": 0.6644,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1716225751,
+      "prompt_tokens": 339,
+      "completion_tokens": 50,
+      "latency_s": 0.6352,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1310955952,
+      "prompt_tokens": 340,
+      "completion_tokens": 45,
+      "latency_s": 0.6122,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:04+00:00",
+    "finished_at": "2026-10-15T21:56:09+00:00"
+  }
+}

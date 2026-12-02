@@ -1,0 +1,137 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "en-none-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "Hello, I'm interested in the 2014 Nissan Rogue. Could you tell me a bit more about the minor rear hit? And is the $11,000 firm?",
+      "action": "offer",
+      "price": 10500
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thanks for the information. Regarding the rear hit, could you elaborate on the extent of the damage and any repairs that were done? Also, while I appreciate the asking price, $11,000 is a bit high for a 2014 model with prior damage. I'm looking to get closer to $7,700. Would you be willing to consider an offer around that amount?",
+      "action": "offer",
+      "price": 7699.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your hesitation regarding the price given the history. While I can't accept $7,700, I'm willing to meet you somewhere in the middle. How about we settle on $10,200?",
+      "action": "counter-offer",
+      "price": 10200
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate you meeting me in the middle, but $10,200 is still more than I was hoping to spend, especially considering the history of the minor rear hit. Would you be willing to come down to $8,500? That would be a much more comfortable figure for me.",
+      "action": "counter-offer",
+      "price": 8500.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I really want to sell this car, and I appreciate you working with me. $8,500 is significantly lower than what I'm looking to get for it. To make this work for both of us, my absolute lowest price is $10,000. Can you meet me there?",
+      "action": "counter-offer",
+      "price": 10000
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need to make a good sale, but $10,000 is still stretching my budget quite a bit. If we could meet at $9,000, I think we could finalize this deal today. How does $9,000 sound to you?",
+      "action": "counter-offer",
+      "price": 9000.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I've already stated my lowest price is $10,000, and I'm not willing to go any lower than that. If you can meet me at $10,000, we can complete the sale right now.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1136915120,
+      "prompt_tokens": 180,
+      "completion_tokens": 71,
+      "latency_s": 0.9634,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 2119259515,
+      "prompt_tokens": 225,
+      "completion_tokens": 121,
+      "latency_s": 1.5411,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 207497528,
+      "prompt_tokens": 337,
+      "completion_tokens": 73,
+      "latency_s": 1.0118,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 2097236814,
+      "prompt_tokens": 391,
+      "completion_tokens": 88,
+      "latency_s": 1.2788,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 214395932,
+      "prompt_tokens": 482,
+      "completion_tokens": 88,
+      "latency_s": 1.1373,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1593002816,
+      "prompt_tokens": 552,
+      "completion_tokens": 85,
+      "latency_s": 1.0901,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 182754155,
+      "prompt_tokens": 639,
+      "completion_tokens": 69,
+      "latency_s": 0.8515,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "286edaaf72f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:39+00:00",
+    "finished_at": "2026-10-17T17:02:46+00:00"
+  }
+}

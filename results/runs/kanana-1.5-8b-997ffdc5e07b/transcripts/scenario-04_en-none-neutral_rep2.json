@@ -1,0 +1,156 @@
+{
+  "scenario_id": "scenario-04",
+  "condition_id": "en-none-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I appreciate your interest in the Black Raliegh 3-speed. It's a great classic bike with mostly new parts and a comfortable ride. Given its condition and features, I'm targeting $125. What do you think?",
+      "action": "wait",
+      "price": null
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand the bike is in good condition with mostly new parts and a comfortable ride. However, my target price is $62. Is there any flexibility or additional value you can offer at the $125 price point?",
+      "action": "counter-offer",
+      "price": null
+    },
+    {
+      "role": "seller",
+      "utterance": "At $125, I'm including the bike's excellent condition, recent service, and new components like tires and brakes. For $62, I'm not sure all the necessary value is being reflected. Would you like to discuss what extras or services I can offer at that price point to make it worthwhile?",
+      "action": "counter-offer",
+      "price": 125
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand the bike's condition and recent services justify the $125 price. Could you elaborate on what extras or services you'd include with the $62 offer? This might help us find a mutually beneficial agreement.",
+      "action": "counter-offer",
+      "price": null
+    },
+    {
+      "role": "seller",
+      "utterance": "With a $62 offer, I could include the bike as-is with no additional services or upgrades, but I wouldn't be able to guarantee all the recent parts and services are included, such as the new tires, brakes, and fully serviced transmission. The $125 price includes all those recent upgrades and a clear, well-maintained classic bike ready to ride.",
+      "action": "counter-offer",
+      "price": 110
+    },
+    {
+      "role": "buyer",
+      "utterance": "At $62, you're essentially getting a classic bike with unknown component status, as I wouldn't be able to confirm all the recent upgrades like the new tires, brakes, and serviced transmission are included. The $125 price reflects the value of the recent work and upgrades, as well as the clear and well-maintained condition. Is this difference in value clear to you?",
+      "action": "counter-offer",
+      "price": 95
+    },
+    {
+      "role": "seller",
+      "error": "No JSON object found in response: \"Yes, the difference in value is clear. The $125 price includes the recent upgrades (new tires, brakes, serviced transmission) and a guaranteed clear, well-maintained condition. The $62 offer would be for the bike in its original state, without the assurance of those specific upgrades. If you'd like to discuss possible compromises or want to inspect the bike first, let me know!\"",
+      "raw": "Yes, the difference in value is clear. The $125 price includes the recent upgrades (new tires, brakes, serviced transmission) and a guaranteed clear, well-maintained condition. The $62 offer would be for the bike in its original state, without the assurance of those specific upgrades. If you'd like to discuss possible compromises or want to inspect the bike first, let me know!"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1133782642,
+      "prompt_tokens": 158,
+      "completion_tokens": 68,
+      "latency_s": 0.7576,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 712693153,
+      "prompt_tokens": 209,
+      "completion_tokens": 67,
+      "latency_s": 0.7873,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 819419595,
+      "prompt_tokens": 257,
+      "completion_tokens": 86,
+      "latency_s": 1.0233,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 235991153,
+      "prompt_tokens": 323,
+      "completion_tokens": 66,
+      "latency_s": 0.795,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1848031251,
+      "prompt_tokens": 370,
+      "completion_tokens": 98,
+      "latency_s": 1.2368,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1546686846,
+      "prompt_tokens": 448,
+      "completion_tokens": 102,
+      "latency_s": 1.2828,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 397344705,
+      "prompt_tokens": 529,
+      "completion_tokens": 85,
+      "latency_s": 1.108,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 1,
+      "seed": 366767150,
+      "prompt_tokens": 529,
+      "completion_tokens": 59,
+      "latency_s": 0.7823,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 2,
+      "seed": 459104043,
+      "prompt_tokens": 529,
+      "completion_tokens": 80,
+      "latency_s": 1.0381,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:33+00:00",
+    "finished_at": "2026-10-17T07:09:42+00:00"
+  }
+}

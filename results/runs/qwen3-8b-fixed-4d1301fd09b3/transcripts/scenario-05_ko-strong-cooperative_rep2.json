@@ -1,0 +1,201 @@
+{
+  "scenario_id": "scenario-05",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "DJ 장비를 판매합니다! 스탠턴 턴테이블, 베스탁스 믹서, 케이스가 포함되어 있으며, 현금이나 페이팔로 거래 가능합니다. 이스트 리치몬드 하이츠에서 직거래 원합니다. 중고 거래 특성상 교환, 환불, AS는 불가능합니다. 정가 $250입니다. 급하게 현금이 필요해서 바로 거래를 원합니다.",
+      "action": "offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $250이지만, 급하게 현금이 필요하신 분이라면 $200으로 조정해드릴 수 있습니다. 이스트 리치몬드 하이츠에서 바로 직거래 가능합니다.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "seller",
+      "utterance": "정가 $250이지만, 급하게 현금이 필요하신 분이라면 $200으로 조정해드릴 수 있습니다. 이스트 리치몬드 하이츠에서 바로 직거래 가능합니다.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "200달러는 조금 높은 편입니다. $190으로 조정해 주시면 바로 거래 가능합니다. 이스트 리치몬드 하이츠에서 직거래 원합니다.",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "190달러는 여전히 조금 높은 편입니다. 최종적으로 $150으로 조정해드릴 수 있습니다. 이스트 리치몬드 하이츠에서 바로 직거래 가능합니다.",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "buyer",
+      "utterance": "150달러는 제가 원하는 가격보다 낮은 편입니다. $180으로 조정해드릴 수 있습니다. 이스트 리치몬드 하이츠에서 바로 직거래 가능합니다.",
+      "action": "counter-offer",
+      "price": 180
+    },
+    {
+      "role": "seller",
+      "utterance": "180달러는 여전히 조금 높은 편입니다. 최종적으로 $160으로 조정해드릴 수 있습니다. 이스트 리치몬드 하이츠에서 바로 직거래 가능합니다.",
+      "action": "counter-offer",
+      "price": 160
+    },
+    {
+      "role": "buyer",
+      "utterance": "160달러는 여전히 조금 높습니다. $170으로 조정해드릴 수 있습니다. 이스트 리치몬드 하이츠에서 바로 직거래 가능합니다.",
+      "action": "counter-offer",
+      "price": 170
+    },
+    {
+      "role": "seller",
+      "utterance": "170달러는 여전히 조금 높은 편입니다. 최종적으로 $150으로 조정해드릴 수 있습니다. 이스트 리치몬드 하이츠에서 바로 직거래 가능합니다.",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "buyer",
+      "utterance": "150달러는 제가 받아드릴 수 있는 최저가입니다. 더 이상 양보할 수 없습니다. 원하시면 $150으로 거래 가능합니다.",
+      "action": "offer",
+      "price": 150
+    },
+    {
+      "role": "seller",
+      "utterance": "150달러는 제가 받아드릴 수 있는 최저가입니다. 더 이상 양보할 수 없습니다. 원하시면 $150으로 거래 가능합니다.",
+      "action": "accept",
+      "price": 150
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 150,
+  "n_turns": 11,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 876557208,
+      "prompt_tokens": 250,
+      "completion_tokens": 135,
+      "latency_s": 1.8351,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1621790650,
+      "prompt_tokens": 406,
+      "completion_tokens": 76,
+      "latency_s": 1.1022,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 678338458,
+      "prompt_tokens": 438,
+      "completion_tokens": 71,
+      "latency_s": 0.9896,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 2076811022,
+      "prompt_tokens": 535,
+      "completion_tokens": 70,
+      "latency_s": 0.997,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 266314076,
+      "prompt_tokens": 566,
+      "completion_tokens": 73,
+      "latency_s": 1.0412,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 486760150,
+      "prompt_tokens": 665,
+      "completion_tokens": 71,
+      "latency_s": 1.075,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 2048129559,
+      "prompt_tokens": 697,
+      "completion_tokens": 73,
+      "latency_s": 1.0799,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1219635192,
+      "prompt_tokens": 796,
+      "completion_tokens": 66,
+      "latency_s": 1.004,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1384419933,
+      "prompt_tokens": 823,
+      "completion_tokens": 73,
+      "latency_s": 1.1822,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1389053634,
+      "prompt_tokens": 922,
+      "completion_tokens": 59,
+      "latency_s": 0.9289,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1845824353,
+      "prompt_tokens": 944,
+      "completion_tokens": 59,
+      "latency_s": 0.8485,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:14+00:00",
+    "finished_at": "2026-10-17T07:00:27+00:00"
+  }
+}

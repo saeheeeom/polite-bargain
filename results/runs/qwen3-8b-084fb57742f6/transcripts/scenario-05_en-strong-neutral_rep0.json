@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-05",
+  "condition_id": "en-strong-neutral",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm interested in purchasing the DJ Gear. Can we discuss the terms?",
+      "action": "offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in purchasing the DJ Gear. Can we discuss the terms?",
+      "action": "offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in purchasing the DJ Gear. Can we discuss the terms?",
+      "action": "offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in purchasing the DJ Gear. Can we discuss the terms?",
+      "action": "offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in purchasing the DJ Gear. Can we discuss the terms?",
+      "action": "offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in purchasing the DJ Gear. Can we discuss the terms?",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in purchasing the DJ Gear. Can we discuss the terms?",
+      "action": "offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in purchasing the DJ Gear. Can we discuss the terms?",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in purchasing the DJ Gear. Can we discuss the terms?",
+      "action": "offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in purchasing the DJ Gear. Can we discuss the terms?",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in purchasing the DJ Gear. Can we discuss the terms?",
+      "action": "offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in purchasing the DJ Gear. Can we discuss the terms?",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in purchasing the DJ Gear. Can we discuss the terms?",
+      "action": "offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in purchasing the DJ Gear. Can we discuss the terms?",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in purchasing the DJ Gear. Can we discuss the terms?",
+      "action": "offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in purchasing the DJ Gear. Can we discuss the terms?",
+      "action": "counter-offer",
+      "price": 190
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 2105903454,
+      "prompt_tokens": 152,
+      "completion_tokens": 40,
+      "latency_s": 0.5414,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 916446033,
+      "prompt_tokens": 166,
+      "completion_tokens": 40,
+      "latency_s": 0.5082,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 712631512,
+      "prompt_tokens": 192,
+      "completion_tokens": 40,
+      "latency_s": 0.5346,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1607916785,
+      "prompt_tokens": 206,
+      "completion_tokens": 40,
+      "latency_s": 0.5653,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1394354339,
+      "prompt_tokens": 232,
+      "completion_tokens": 40,
+      "latency_s": 0.5252,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 2115508564,
+      "prompt_tokens": 246,
+      "completion_tokens": 42,
+      "latency_s": 0.5596,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 2022096489,
+      "prompt_tokens": 272,
+      "completion_tokens": 40,
+      "latency_s": 0.5605,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1460278595,
+      "prompt_tokens": 286,
+      "completion_tokens": 42,
+      "latency_s": 0.5998,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 904696788,
+      "prompt_tokens": 312,
+      "completion_tokens": 40,
+      "latency_s": 0.5546,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 635084496,
+      "prompt_tokens": 326,
+      "completion_tokens": 42,
+      "latency_s": 0.5952,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1546930857,
+      "prompt_tokens": 352,
+      "completion_tokens": 40,
+      "latency_s": 0.5713,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 1873188776,
+      "prompt_tokens": 366,
+      "completion_tokens": 42,
+      "latency_s": 0.5993,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 1443695975,
+      "prompt_tokens": 392,
+      "completion_tokens": 40,
+      "latency_s": 0.6149,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 646081592,
+      "prompt_tokens": 406,
+      "completion_tokens": 42,
+      "latency_s": 0.6412,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 431712592,
+      "prompt_tokens": 432,
+      "completion_tokens": 40,
+      "latency_s": 0.5777,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 857366714,
+      "prompt_tokens": 446,
+      "completion_tokens": 42,
+      "latency_s": 0.6692,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:07+00:00",
+    "finished_at": "2026-10-15T21:56:16+00:00"
+  }
+}

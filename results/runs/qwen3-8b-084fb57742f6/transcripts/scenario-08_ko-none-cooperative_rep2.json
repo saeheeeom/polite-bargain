@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-08",
+  "condition_id": "ko-none-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 아이폰 7 플러스 128GB는 미개봉 상태로 제트블랙 색상이에요. 자급제라서 국내 알뜰폰이나 해외 통신사 유심도 바로 사용 가능합니다. 정가 $780이에요.",
+      "action": "offer",
+      "price": 780
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 제품의 정가가 $780이지만, 저는 $717에 살 수 있을까요?",
+      "action": "counter-offer",
+      "price": 717
+    },
+    {
+      "role": "seller",
+      "utterance": "당신이 $717에 살 수 있다는 건 알고 있어요. 하지만 정가가 $780이기 때문에, $780에 판매할게요.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 600707125,
+      "prompt_tokens": 209,
+      "completion_tokens": 89,
+      "latency_s": 1.2623,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1095188830,
+      "prompt_tokens": 330,
+      "completion_tokens": 51,
+      "latency_s": 0.7768,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 996831323,
+      "prompt_tokens": 307,
+      "completion_tokens": 61,
+      "latency_s": 0.9083,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:14+00:00",
+    "finished_at": "2026-10-15T21:56:17+00:00"
+  }
+}

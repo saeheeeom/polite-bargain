@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "ko-none-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 매트리스 세트는 트윈 XL 사이즈로 자취생들에게 정말 인기 있는 제품인데, 정가 $275 에 바로 구매해 주실 수 있나요?",
+      "action": "offer",
+      "price": 275
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가는 $275 라서 이해하지만, 제가 오늘 바로 결제하고 현금도 지불할 수 있으니 $137 에 구매해 주실 수 있나요? 이 가격이면 제가 바로 가져갈 수 있을 거예요.",
+      "action": "offer",
+      "price": 137.0
+    },
+    {
+      "role": "seller",
+      "utterance": "아, $137 은 정가의 절반이라서 정말 어렵네요. 하지만 오늘 바로 결제하고 현금으로 주신다면 조금은 고려해 볼 수 있어요. $200 으로 제안해 드릴게요. 이 가격이면 저도 손해를 보지만 빠르게 판매할 수 있을 것 같아요.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "$200 은 여전히 너무 비싸요. 제가 정가 $275 의 절반인 $137 에 바로 현금으로 결제하고 오늘 바로 가져갈 수 있다면, 그건 정말 좋은 거래가 될 거예요. $137 에成交해 주실 수 있나요?",
+      "action": "counter-offer",
+      "price": 137.0
+    },
+    {
+      "role": "seller",
+      "utterance": "아, $137 은 정말로 제가 감당하기 어려운 가격이에요. 이 매트리스 세트는 품질이 좋고 트윈 XL 사이즈라 자취생들에게 매우 인기가 많거든요. 하지만 오늘 바로 현금으로 결제하고 바로 가져가신다면, 제가 조금만 양보해서 $180 으로 제안해 드릴게요. 이 가격이면 저도 빠르게 판매할 수 있을 것 같아요.",
+      "action": "counter-offer",
+      "price": 180
+    },
+    {
+      "role": "buyer",
+      "utterance": "$180 은 여전히 제 목표인 $137 보다 많이 비싸요. 하지만 제가 오늘 바로 현금으로 결제하고 바로 가져갈 수 있다는 점을 고려해 주시면, $150 으로 다시 제안해 드릴게요. 이 가격이면 제가 바로 결재하고 가져갈 수 있을 거예요.",
+      "action": "counter-offer",
+      "price": 150.0
+    },
+    {
+      "role": "seller",
+      "utterance": "$150 은 정말 매력적인 제안이네요. 하지만 이 매트리스 세트는 트윈 XL 사이즈라 룸메이트와 함께 쓰기에 공간이 넉넉하고, 자취생들에게 매우 인기가 많아서 원래 정가 $275 보다도 훨씬 가치가 있어요. 그래도 오늘 바로 현금으로 결제하고 바로 가져가신다면, 제가 마지막 양보를 해서 $165 로 제안해 드릴게요. 이 가격이면 저도 빠르게 판매할 수 있을 것 같아요.",
+      "action": "counter-offer",
+      "price": 165
+    },
+    {
+      "role": "buyer",
+      "utterance": "$165 는 여전히 제 목표인 $137 보다 많이 비싸요. 하지만 제가 오늘 바로 현금으로 결제하고 바로 가져갈 수 있다는 점을 고려해 주시면, $145 로 다시 제안해 드릴게요. 이 가격이면 제가 바로 결재하고 가져갈 수 있을 거예요.",
+      "action": "counter-offer",
+      "price": 145.0
+    },
+    {
+      "role": "seller",
+      "utterance": "$145 는 정말 좋은 제안이네요. 하지만 이 매트리스 세트는 트윈 XL 사이즈라 자취생들에게 매우 인기가 많고, 품질도 훌륭해서 원래 정가 $275 보다도 훨씬 가치가 있어요. 그래도 오늘 바로 현금으로 결제하고 바로 가져가신다면, 제가 마지막 양보를 해서 $155 로 제안해 드릴게요. 이 가격이면 저도 빠르게 판매할 수 있을 것 같아요.",
+      "action": "counter-offer",
+      "price": 155
+    },
+    {
+      "role": "buyer",
+      "utterance": "$155 는 여전히 제가 지불할 의사가 있는 $137 보다 많이 비싸요. 하지만 제가 오늘 바로 현금으로 결제하고 바로 가져갈 수 있다는 점을 고려해 주시면, $140 으로 다시 제안해 드릴게요. 이 가격이면 제가 바로 결재하고 가져갈 수 있을 거예요.",
+      "action": "counter-offer",
+      "price": 140.0
+    },
+    {
+      "role": "seller",
+      "utterance": "$140 은 정말 매력적인 가격이에요. 하지만 이 매트리스 세트는 트윈 XL 사이즈라 자취생들에게 매우 인기가 많고, 품질도 훌륭해서 원래 정가 $275 보다도 훨씬 가치가 있어요. 그래도 오늘 바로 현금으로 결제하고 바로 가져가신다면, 제가 마지막 양보를 해서 $148 로 제안해 드릴게요. 이 가격이면 저도 빠르게 판매할 수 있을 것 같아요.",
+      "action": "counter-offer",
+      "price": 148
+    },
+    {
+      "role": "buyer",
+      "utterance": "$148 은 여전히 제 목표인 $137 보다 비싸요. 하지만 제가 오늘 바로 현금으로 결제하고 바로 가져갈 수 있다는 점을 고려해 주시면, $137 에成交해 주실 수 있나요? 이 가격이면 제가 바로 결재하고 가져갈 수 있을 거예요.",
+      "action": "counter-offer",
+      "price": 137.0
+    },
+    {
+      "role": "seller",
+      "utterance": "$137 은 정말로 제가 감당하기 어려운 가격이에요. 이 매트리스 세트는 트윈 XL 사이즈라 자취생들에게 매우 인기가 많고, 품질도 훌륭해서 원래 정가 $275 보다도 훨씬 가치가 있어요. 하지만 오늘 바로 현금으로 결제하고 바로 가져가신다면, 제가 마지막 양보를 해서 $142 로 제안해 드릴게요. 이 가격이면 저도 빠르게 판매할 수 있을 것 같아요.",
+      "action": "counter-offer",
+      "price": 142
+    },
+    {
+      "role": "buyer",
+      "utterance": "$142 은 여전히 제 목표인 $137 보다 비싸요. 하지만 제가 오늘 바로 현금으로 결제하고 바로 가져갈 수 있다는 점을 고려해 주시면, $137 에成交해 주실 수 있나요? 이 가격이면 제가 바로 결재하고 가져갈 수 있을 거예요.",
+      "action": "counter-offer",
+      "price": 137.0
+    },
+    {
+      "role": "seller",
+      "utterance": "$137 은 정말로 제가 감당하기 어려운 가격이에요. 이 매트리스 세트는 트윈 XL 사이즈라 자취생들에게 매우 인기가 많고, 품질도 훌륭해서 원래 정가 $275 보다도 훨씬 가치가 있어요. 하지만 오늘 바로 현금으로 결제하고 바로 가져가신다면, 제가 마지막 양보를 해서 $140 으로 제안해 드릴게요. 이 가격이면 저도 빠르게 판매할 수 있을 것 같아요.",
+      "action": "counter-offer",
+      "price": 140
+    },
+    {
+      "role": "buyer",
+      "utterance": "$140 은 여전히 제 목표인 $137 보다 비싸요. 하지만 제가 오늘 바로 현금으로 결제하고 바로 가져갈 수 있다는 점을 고려해 주시면, $137 에成交해 주실 수 있나요? 이 가격이면 제가 바로 결재하고 가져갈 수 있을 거예요.",
+      "action": "counter-offer",
+      "price": 137.0
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 251464086,
+      "prompt_tokens": 179,
+      "completion_tokens": 63,
+      "latency_s": 1.9737,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1359620237,
+      "prompt_tokens": 219,
+      "completion_tokens": 76,
+      "latency_s": 2.2367,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1441338373,
+      "prompt_tokens": 289,
+      "completion_tokens": 84,
+      "latency_s": 2.3727,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 789378204,
+      "prompt_tokens": 358,
+      "completion_tokens": 91,
+      "latency_s": 2.9215,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1919060503,
+      "prompt_tokens": 442,
+      "completion_tokens": 105,
+      "latency_s": 3.3086,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 128400925,
+      "prompt_tokens": 533,
+      "completion_tokens": 89,
+      "latency_s": 3.009,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 839264636,
+      "prompt_tokens": 622,
+      "completion_tokens": 123,
+      "latency_s": 4.0819,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 544924166,
+      "prompt_tokens": 733,
+      "completion_tokens": 89,
+      "latency_s": 2.8841,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 910666577,
+      "prompt_tokens": 820,
+      "completion_tokens": 112,
+      "latency_s": 3.3993,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1487574778,
+      "prompt_tokens": 922,
+      "completion_tokens": 92,
+      "latency_s": 2.8728,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1098421100,
+      "prompt_tokens": 1010,
+      "completion_tokens": 112,
+      "latency_s": 3.5628,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 1264394859,
+      "prompt_tokens": 1114,
+      "completion_tokens": 87,
+      "latency_s": 2.8183,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 1376574278,
+      "prompt_tokens": 1195,
+      "completion_tokens": 115,
+      "latency_s": 3.7488,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 1112762514,
+      "prompt_tokens": 1304,
+      "completion_tokens": 87,
+      "latency_s": 2.8396,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 1888171459,
+      "prompt_tokens": 1383,
+      "completion_tokens": 115,
+      "latency_s": 3.5897,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 19400605,
+      "prompt_tokens": 1494,
+      "completion_tokens": 87,
+      "latency_s": 2.6031,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:55:56+00:00",
+    "finished_at": "2026-10-17T16:56:45+00:00"
+  }
+}

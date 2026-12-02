@@ -1,0 +1,121 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "ko-strong-neutral",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요. 이 로그에 관심 가져주셔서 감사합니다. 차량 상태는 정말 좋고, 주행에 전혀 문제가 없습니다. JBL 사운드 시스템도 포함되어 있고요. 원래 가격은 $11,000이지만, 제가 지금 급하게 현금이 필요해서요. 이 가격에 맞춰서 거래해 주시면 정말 감사하겠습니다.",
+      "action": "offer",
+      "price": 11000
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요. 차량 상태가 좋다는 점은 잘 알겠습니다. 하지만 후면 경미한 사고 이력이 있다는 점과, 제가 이 차량을 구매하기 위해 지불해야 할 금액에 대해 좀 더 현실적인 논의가 필요할 것 같습니다. JBL 사운드 시스템은 매력적이지만, 사고 이력과 현재 제시하신 가격($11,000) 사이에는 큰 격차가 있습니다. 혹시 $8,500 정도는 가능하실까요?",
+      "action": "counter-offer",
+      "price": 8500
+    },
+    {
+      "role": "seller",
+      "utterance": "8,500달러요? 솔직히 말씀드리면 그 가격은 제가 생각했던 것보다 훨씬 낮은 금액입니다. 사고 수리는 이미 완료된 상태이고, 차량 자체의 가치와 JBL 시스템의 가치를 고려하면 그 정도는 어렵습니다. 제가 급하게 현금이 필요한 상황이긴 하지만, 최소한 $10,000까지는 고려해 주실 수 없을까요? 이 정도면 서로 만족할 만한 합리적인 선이라고 생각합니다.",
+      "action": "counter-offer",
+      "price": 10000
+    },
+    {
+      "role": "buyer",
+      "utterance": "10,000달러도 여전히 제 목표 가격($7,699)에는 많이 못 미치네요. 물론 차량의 가치를 인정하지만, 저는 이 차량을 최대한 합리적인 가격에 구매하고 싶습니다. 사고 수리 내역에 대한 자세한 정보나 사진이 없다는 점도 저에게는 불확실성으로 작용합니다. 제가 제시했던 $8,500에서 조금 더 양보해서, 최종적으로 $8,000에 구매하는 것은 어떨까요? 이 가격이면 저도 만족하고, 판매자님도 어느 정도 급한 자금 마련에 도움이 될 거라고 생각합니다.",
+      "action": "counter-offer",
+      "price": 8000
+    },
+    {
+      "role": "seller",
+      "utterance": "음... $8,000이라... 솔직히 말씀드리면 제가 원하는 가격보다는 여전히 많이 낮은 금액입니다. 하지만 제가 정말 급하게 현금이 필요한 상황이고, 이 거래를 빨리 마무리하고 싶습니다. $11,000이 목표였지만, 현실적으로 타협점을 찾아야겠죠. 마지막으로, $9,500까지는 맞춰주실 수 있을까요? 이 가격이면 제가 정말 만족하고 바로 거래를 진행할 수 있을 것 같습니다.",
+      "action": "counter-offer",
+      "price": 9500
+    },
+    {
+      "role": "buyer",
+      "utterance": "9,500달러도 여전히 제 목표 가격($7,699)과 상당한 차이가 있습니다. 저는 이 차량을 최대한 합리적인 가격에 구매하고 싶습니다. 판매자님께서 급하시다는 점은 이해하지만, 저는 이 차량의 상태와 사고 이력을 고려했을 때, $8,000이 제가 드릴 수 있는 최대치라고 생각합니다. 이 가격으로 결정해 주시면 바로 계약금 지불하고 절차를 진행하겠습니다.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 6,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1959746975,
+      "prompt_tokens": 219,
+      "completion_tokens": 100,
+      "latency_s": 1.3281,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1730174477,
+      "prompt_tokens": 284,
+      "completion_tokens": 131,
+      "latency_s": 1.4985,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 86444466,
+      "prompt_tokens": 420,
+      "completion_tokens": 126,
+      "latency_s": 1.4595,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 157103088,
+      "prompt_tokens": 518,
+      "completion_tokens": 161,
+      "latency_s": 1.9682,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1735829129,
+      "prompt_tokens": 693,
+      "completion_tokens": 126,
+      "latency_s": 1.6021,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1212627062,
+      "prompt_tokens": 791,
+      "completion_tokens": 120,
+      "latency_s": 1.5722,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "286edaaf72f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:40+00:00",
+    "finished_at": "2026-10-17T17:02:49+00:00"
+  }
+}

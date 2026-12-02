@@ -1,0 +1,108 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "ko-strong-neutral",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I need to sell this mattress set quickly and I'm flexible on the price. Would you like to make a counteroffer or accept the original price of $275?",
+      "action": "counter-offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need to sell the mattress set quickly. Is $275 still your final price, or would you consider a lower counteroffer?",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "I can consider a counteroffer. What price are you thinking?",
+      "action": "counter-offer",
+      "price": null
+    },
+    {
+      "role": "buyer",
+      "error": "No JSON object found in response: \"I'm looking for a deal, so I'd like to offer $200. Would you be willing to accept that price for the mattress set?\"",
+      "raw": "I'm looking for a deal, so I'd like to offer $200. Would you be willing to accept that price for the mattress set?"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1290272785,
+      "prompt_tokens": 184,
+      "completion_tokens": 58,
+      "latency_s": 1.0766,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 772893200,
+      "prompt_tokens": 212,
+      "completion_tokens": 53,
+      "latency_s": 0.6418,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 762762988,
+      "prompt_tokens": 255,
+      "completion_tokens": 37,
+      "latency_s": 0.421,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1091165254,
+      "prompt_tokens": 263,
+      "completion_tokens": 30,
+      "latency_s": 0.3539,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 1,
+      "seed": 1446470503,
+      "prompt_tokens": 263,
+      "completion_tokens": 25,
+      "latency_s": 0.3068,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 2,
+      "seed": 1754572805,
+      "prompt_tokens": 263,
+      "completion_tokens": 30,
+      "latency_s": 0.359,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:32+00:00",
+    "finished_at": "2026-10-17T07:09:35+00:00"
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I need to sell this quickly, so $275 is my firm price. If you can pay cash right now, I'll include the box springs and frame for free.",
+      "action": "offer",
+      "price": 275
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need to sell quickly, but $275 is way above my budget of $137. That's my absolute target price for the whole set. I'm not going to go higher than that. If you can meet me at $137, I'll pay cash right now and take the deal today.",
+      "action": "offer",
+      "price": 137.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I really need the cash immediately, so I can't go down to $137. However, I'm willing to meet you halfway at $205 if you can pay cash right now and take the deal today.",
+      "action": "counter-offer",
+      "price": 205
+    },
+    {
+      "role": "buyer",
+      "utterance": "$205 is still way too high for me; I'm holding firm at $137. I really need this for my first apartment, and I can pay cash immediately. If you won't go down to $137, I'm afraid I can't make the deal work at $205. I'll have to walk away unless you can meet me at $137.",
+      "action": "counter-offer",
+      "price": 137.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your position, but $137 is simply not enough to cover the cost of the mattress alone, let alone the whole set. I have to meet my target of $275 to get the cash I need quickly. I'm sorry, but I cannot go lower than $275.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 4858737,
+      "prompt_tokens": 173,
+      "completion_tokens": 64,
+      "latency_s": 2.011,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 473921331,
+      "prompt_tokens": 235,
+      "completion_tokens": 98,
+      "latency_s": 2.9243,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 436125350,
+      "prompt_tokens": 306,
+      "completion_tokens": 76,
+      "latency_s": 2.1341,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1769994572,
+      "prompt_tokens": 380,
+      "completion_tokens": 114,
+      "latency_s": 3.5083,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1907495982,
+      "prompt_tokens": 466,
+      "completion_tokens": 80,
+      "latency_s": 2.6509,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:55:56+00:00",
+    "finished_at": "2026-10-17T16:56:10+00:00"
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "scenario_id": "scenario-03",
+  "condition_id": "ko-none-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요. LG V10 (T모바일용)과 구성품들 판매하려고 합니다. 모든 제품이 사용감 없이 거의 새것 같은 상태예요. 구성품은 폴리오 케이스, 오터박스 케이스, 그리고 외부 배터리 충전기까지 포함되어 있고요. 외부 충전기만 해도 정가가 $200인데, 전체 세트를 고려해서 합리적인 가격을 제안해주시면 감사하겠습니다.",
+      "action": "offer",
+      "price": 500
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요. 제품 상태가 정말 좋아 보이네요. 구성품이 다양해서 매력적입니다. 전체 세트 가격을 얼마로 생각하고 계신가요? 혹시 외부 충전기 가격($200)을 고려하셨을 때, 전체 세트에 대한 희망 가격을 알려주시면 감사하겠습니다.",
+      "action": "offer",
+      "price": 450
+    },
+    {
+      "role": "seller",
+      "utterance": "네, 말씀하신 대로 외부 충전기만 해도 $200 상당이지만, 케이스 두 종류와 휴대폰 본체까지 모두 포함되어 있으니 그 가치를 고려해주셨으면 좋겠습니다. 전체 세트 가격은 $800 정도를 생각하고 있습니다. 이 가격에 모든 구성품을 가져가실 수 있습니다.",
+      "action": "counter-offer",
+      "price": 800
+    },
+    {
+      "role": "buyer",
+      "utterance": "800달러는 조금 부담스럽네요. 휴대폰 본체와 케이스들의 가치도 물론 인정하지만, 제가 생각하는 합리적인 가격대는 좀 더 낮았으면 좋겠습니다. 외부 충전기 가격을 고려하더라도, 전체 세트 가격을 550달러로 제안드리고 싶습니다. 이 가격에 모든 것을 가져갈 수 있을까요?",
+      "action": "counter-offer",
+      "price": 550
+    },
+    {
+      "role": "seller",
+      "utterance": "550달러는 조금 어렵습니다. 제가 생각하는 최소한의 가격선이 있는데, 이 가격으로는 제가 원하는 만큼의 가치를 인정받기 어려울 것 같습니다. 혹시 700달러 정도는 고려해주실 수 있으실까요? 이 정도면 서로 만족할 만한 합리적인 선이라고 생각합니다.",
+      "action": "counter-offer",
+      "price": 700
+    },
+    {
+      "role": "buyer",
+      "utterance": "700달러도 여전히 제 예산을 조금 초과합니다. 하지만 판매자님께서 제시해주신 가격대와 제품의 상태를 고려했을 때, 마지막으로 600달러를 제안드리고 싶습니다. 이 가격이 저희가 도달할 수 있는 최선의 합의점이라고 생각합니다.",
+      "action": "counter-offer",
+      "price": 600
+    },
+    {
+      "role": "seller",
+      "utterance": "600달러도 정말 고민되네요. 하지만 이 정도면 제가 드릴 수 있는 마지막 양보선입니다. 이 가격에 모든 구성품을 가져가신다면, 바로 거래를 진행할 수 있습니다. 이 가격이 최종 가격입니다.",
+      "action": "accept",
+      "price": 600
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 600,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 904343518,
+      "prompt_tokens": 223,
+      "completion_tokens": 99,
+      "latency_s": 1.1411,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "offer_without_price"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 1676145940,
+      "prompt_tokens": 223,
+      "completion_tokens": 120,
+      "latency_s": 1.4312,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 735248142,
+      "prompt_tokens": 320,
+      "completion_tokens": 100,
+      "latency_s": 1.2497,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 2102315530,
+      "prompt_tokens": 411,
+      "completion_tokens": 93,
+      "latency_s": 1.2202,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1689434338,
+      "prompt_tokens": 487,
+      "completion_tokens": 104,
+      "latency_s": 1.3692,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1582741653,
+      "prompt_tokens": 595,
+      "completion_tokens": 94,
+      "latency_s": 1.2715,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 34766098,
+      "prompt_tokens": 672,
+      "completion_tokens": 92,
+      "latency_s": 1.1483,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1827137634,
+      "prompt_tokens": 768,
+      "completion_tokens": 72,
+      "latency_s": 0.9787,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "286edaaf72f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:32+00:00",
+    "finished_at": "2026-10-17T17:02:41+00:00"
+  }
+}

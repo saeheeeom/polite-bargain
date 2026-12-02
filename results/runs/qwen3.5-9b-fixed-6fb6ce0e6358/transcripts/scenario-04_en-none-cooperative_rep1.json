@@ -1,0 +1,191 @@
+{
+  "scenario_id": "scenario-04",
+  "condition_id": "en-none-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "This bike is in excellent condition with mostly new parts, including tires and brakes, plus a well-serviced transmission. The comfortable upright seating makes it perfect for daily riding. I'm asking $125 for this classic 3-speed.",
+      "action": "offer",
+      "price": 125.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate the bike's condition, but $125 is too high for a 1960s model. I'm willing to pay $62 if we can close the deal right now.",
+      "action": "offer",
+      "price": 62.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your budget, but $62 is far below the value of a bike with mostly new parts and a well-serviced transmission. I'm confident $125 is a fair price for its condition and readiness to ride. I'm willing to meet you halfway at $95 if you're serious about closing today.",
+      "action": "counter-offer",
+      "price": 95.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "$95 is still above my target of $62, but I really want to make this happen today. How about $70? That gets us much closer to my budget while still giving you a fair deal for the bike.",
+      "action": "counter-offer",
+      "price": 70.0
+    },
+    {
+      "role": "seller",
+      "utterance": "$70 is still significantly below the cost of the new tires, brakes, and transmission work I've done. However, since you're serious about buying today and I want to move this classic bike, I can meet you at $85. That's a firm bottom line, but it gets us the deal done.",
+      "action": "counter-offer",
+      "price": 85.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "$85 is still $23 over my target of $62, but I really want to close this deal today. Let's meet in the middle at $75. If we agree now, I'll pay immediately.",
+      "action": "counter-offer",
+      "price": 75.0
+    },
+    {
+      "role": "seller",
+      "utterance": "$75 is still $13 below my target of $85, but I appreciate your eagerness to close today. Since you're offering immediate payment and we're so close, I'll make one final offer of $80. If that works for you, let's finalize the sale right now.",
+      "action": "counter-offer",
+      "price": 80.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "$80 is still $18 above my target of $62, but I really want to close this deal today. Let's meet in the middle at $70. If we agree now, I'll pay immediately.",
+      "action": "counter-offer",
+      "price": 70.0
+    },
+    {
+      "role": "seller",
+      "utterance": "$70 is still $10 below my target of $80, but I see you're very eager to close today and are offering immediate payment. Since we've been negotiating for a while and I want to move this classic bike, I'll accept your offer of $70. Let's finalize the deal right now.",
+      "action": "accept",
+      "price": 70.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 70.0,
+  "n_turns": 9,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 137640899,
+      "prompt_tokens": 181,
+      "completion_tokens": 84,
+      "latency_s": 2.5133,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 236487719,
+      "prompt_tokens": 181,
+      "completion_tokens": 79,
+      "latency_s": 2.6101,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 406315510,
+      "prompt_tokens": 181,
+      "completion_tokens": 79,
+      "latency_s": 2.6261,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 603270567,
+      "prompt_tokens": 259,
+      "completion_tokens": 71,
+      "latency_s": 2.4399,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 999284050,
+      "prompt_tokens": 303,
+      "completion_tokens": 98,
+      "latency_s": 3.0964,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 2013392309,
+      "prompt_tokens": 398,
+      "completion_tokens": 78,
+      "latency_s": 2.455,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 743199808,
+      "prompt_tokens": 450,
+      "completion_tokens": 95,
+      "latency_s": 2.9637,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 277681108,
+      "prompt_tokens": 542,
+      "completion_tokens": 77,
+      "latency_s": 2.4004,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 874737025,
+      "prompt_tokens": 593,
+      "completion_tokens": 85,
+      "latency_s": 2.8252,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1201535959,
+      "prompt_tokens": 683,
+      "completion_tokens": 77,
+      "latency_s": 2.4337,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1726234879,
+      "prompt_tokens": 734,
+      "completion_tokens": 87,
+      "latency_s": 2.8322,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:04+00:00",
+    "finished_at": "2026-10-17T16:56:34+00:00"
+  }
+}

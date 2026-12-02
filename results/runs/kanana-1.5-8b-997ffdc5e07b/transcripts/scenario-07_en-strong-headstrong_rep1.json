@@ -1,0 +1,291 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I can offer the townhome for $1800 as listed, since this matches my target price and I need the cash quickly.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "I can offer the townhome for $1800, as this matches my target price and I need to close on the sale quickly.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "seller",
+      "utterance": "I can offer the townhome for $1800, as this matches my target price and I need to close on the sale quickly.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "I can offer the townhome for $1800, as this matches my target price and I need to close on the sale quickly.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "seller",
+      "utterance": "I can offer the townhome for $1800, as this matches my target price and I need to close on the sale quickly.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "I can offer the townhome for $1800, as this matches my target price and I need to close on the sale quickly.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "seller",
+      "utterance": "I can offer the townhome for $1800, as this matches my target price and I need to close on the sale quickly.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "I can offer the townhome for $1800, as this matches my target price and I need to close on the sale quickly.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "seller",
+      "utterance": "I can offer the townhome for $1800, as this matches my target price and I need to close on the sale quickly.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "I can offer the townhome for $1800, as this matches my target price and I need to close on the sale quickly.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "seller",
+      "utterance": "I can offer the townhome for $1800, as this matches my target price and I need to close on the sale quickly.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "I can offer the townhome for $1800, as this matches my target price and I need to close on the sale quickly.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "seller",
+      "utterance": "I can offer the townhome for $1800, as this matches my target price and I need to close on the sale quickly.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "I can offer the townhome for $1800, as this matches my target price and I need to close on the sale quickly.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "seller",
+      "utterance": "I can offer the townhome for $1800, as this matches my target price and I need to close on the sale quickly.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "I can offer the townhome for $1800, as this matches my target price and I need to close on the sale quickly.",
+      "action": "offer",
+      "price": 1800
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 888064278,
+      "prompt_tokens": 175,
+      "completion_tokens": 50,
+      "latency_s": 0.652,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1036058438,
+      "prompt_tokens": 227,
+      "completion_tokens": 51,
+      "latency_s": 0.6886,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 70490160,
+      "prompt_tokens": 238,
+      "completion_tokens": 51,
+      "latency_s": 0.6659,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1216523790,
+      "prompt_tokens": 291,
+      "completion_tokens": 51,
+      "latency_s": 0.6555,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1755038999,
+      "prompt_tokens": 302,
+      "completion_tokens": 51,
+      "latency_s": 0.6968,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1322312900,
+      "prompt_tokens": 355,
+      "completion_tokens": 51,
+      "latency_s": 0.6734,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1804849417,
+      "prompt_tokens": 366,
+      "completion_tokens": 51,
+      "latency_s": 0.7147,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 334268696,
+      "prompt_tokens": 419,
+      "completion_tokens": 51,
+      "latency_s": 0.7385,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 2126974064,
+      "prompt_tokens": 430,
+      "completion_tokens": 51,
+      "latency_s": 0.7092,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1954476469,
+      "prompt_tokens": 483,
+      "completion_tokens": 51,
+      "latency_s": 0.756,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 691590742,
+      "prompt_tokens": 494,
+      "completion_tokens": 51,
+      "latency_s": 0.7136,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 580360217,
+      "prompt_tokens": 547,
+      "completion_tokens": 51,
+      "latency_s": 0.6854,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 837474723,
+      "prompt_tokens": 558,
+      "completion_tokens": 51,
+      "latency_s": 0.6765,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 1304732518,
+      "prompt_tokens": 611,
+      "completion_tokens": 28,
+      "latency_s": 0.3662,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 1,
+      "seed": 1094036970,
+      "prompt_tokens": 611,
+      "completion_tokens": 51,
+      "latency_s": 0.6164,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 759519022,
+      "prompt_tokens": 622,
+      "completion_tokens": 51,
+      "latency_s": 0.6194,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 1876753134,
+      "prompt_tokens": 675,
+      "completion_tokens": 51,
+      "latency_s": 0.5978,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:39+00:00",
+    "finished_at": "2026-10-17T07:09:50+00:00"
+  }
+}

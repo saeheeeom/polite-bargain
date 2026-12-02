@@ -1,0 +1,137 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I need to sell this quickly, so I'm willing to offer it for $275. That's my target price, and I can't go lower.",
+      "action": "offer",
+      "price": 275
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need to sell quickly, but $275 is way above my target price. I'm willing to offer $137, but I'm not sure if that's acceptable to you.",
+      "action": "counter-offer",
+      "price": 137
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm sorry, but $137 is significantly below my target price. I need to sell this quickly, but I can't go lower than $275. Is there any way we can find a middle ground?",
+      "action": "counter-offer",
+      "price": 275
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand that $275 is your target price, but I'm still hoping we can find a middle ground. How about we try $200? It's a bit higher than my target, but I'd prefer to reach an agreement rather than walk away.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your willingness to compromise. $200 is still below my target price of $275, but I'm open to discussing it further. Let me think about it.",
+      "action": "counter-offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you're considering it, but $200 is still quite a bit below my target. I'm willing to move closer, but I can't go below $230. Is that something you could consider?",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm sorry, but $230 is still below my target price of $275. I need to sell this quickly, but I can't go lower than my target. Is there anything else we can discuss?",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 4858737,
+      "prompt_tokens": 167,
+      "completion_tokens": 58,
+      "latency_s": 0.5203,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 473921331,
+      "prompt_tokens": 226,
+      "completion_tokens": 69,
+      "latency_s": 0.5191,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 436125350,
+      "prompt_tokens": 252,
+      "completion_tokens": 73,
+      "latency_s": 0.5501,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1769994572,
+      "prompt_tokens": 324,
+      "completion_tokens": 82,
+      "latency_s": 0.6194,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1907495982,
+      "prompt_tokens": 363,
+      "completion_tokens": 65,
+      "latency_s": 0.4966,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1295340187,
+      "prompt_tokens": 427,
+      "completion_tokens": 73,
+      "latency_s": 0.569,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1444781428,
+      "prompt_tokens": 457,
+      "completion_tokens": 68,
+      "latency_s": 0.5054,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "a8df68e89056",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a586b566fff7f3a08db58712a7ac543490cf5e2e",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T18:47:09+00:00",
+    "finished_at": "2026-10-15T18:47:13+00:00"
+  }
+}

@@ -1,0 +1,233 @@
+{
+  "scenario_id": "scenario-01",
+  "condition_id": "en-strong-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "Hi, I'm interested in the 2003 Chevy Express. Is the $3950 price firm, or is there any flexibility?",
+      "action": "offer",
+      "price": 3950
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thanks for letting me know. I'm very interested in the van. Would you be willing to accept $3600 for it? I'm hoping we can make a quick deal.",
+      "action": "offer",
+      "price": 3600
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate the offer, but I'm really hoping to get $3950 for it since it runs great and is ready to go. Since I need to sell it quickly, would you be able to meet me closer to the asking price?",
+      "action": "counter-offer",
+      "price": 3850
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you want to get close to the asking price, and I appreciate that it runs great. To make this happen quickly for both of us, how about we meet in the middle at $3750? That's a bit more than my initial offer, but it's a fair compromise.",
+      "action": "counter-offer",
+      "price": 3750
+    },
+    {
+      "role": "seller",
+      "utterance": "I really need to hit my target price of $3950 since I need the cash quickly. If you can meet me at $3950, we can close the deal right now.",
+      "action": "counter-offer",
+      "price": 3950
+    },
+    {
+      "role": "buyer",
+      "utterance": "I really appreciate you being willing to work with me, but $3950 is stretching my budget right now. Since we both want to close this quickly, how about we settle on $3700? That's a significant jump from my last offer, and I think that's a fair price for a quick sale.",
+      "action": "counter-offer",
+      "price": 3700
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your budget, but $3950 is what I need to move this quickly. If you can come up to $3950, I can finalize the sale immediately.",
+      "action": "counter-offer",
+      "price": 3950
+    },
+    {
+      "role": "buyer",
+      "utterance": "I really want to buy this van, and I'm ready to move forward. To make this work for both of us right now, how about we agree on $3725? That's my final best offer to get this done today.",
+      "action": "counter-offer",
+      "price": 3725
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate you making a final offer, but I really need $3950 to make this work for me right now. If you can meet that price, I'll accept immediately.",
+      "action": "counter-offer",
+      "price": 3950
+    },
+    {
+      "role": "buyer",
+      "utterance": "Okay, given how much I want this van and how quickly I want to close, I'll meet you at $3850. That's my absolute final offer.",
+      "action": "counter-offer",
+      "price": 3850
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate you coming up to $3850, but I really need $3950 to make this work for me right now. If you can meet that price, I'll accept immediately.",
+      "action": "counter-offer",
+      "price": 3950
+    },
+    {
+      "role": "buyer",
+      "utterance": "You know what, I really want this van and I want to make this easy for both of us. Let's do $3800. That's my final, final offer to close the deal right now.",
+      "action": "counter-offer",
+      "price": 3800
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm sorry, but I really need $3950. If you can meet that price, I'll accept right now.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 13,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 206838793,
+      "prompt_tokens": 151,
+      "completion_tokens": 61,
+      "latency_s": 8.5144,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1421637595,
+      "prompt_tokens": 207,
+      "completion_tokens": 69,
+      "latency_s": 0.6915,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 368073063,
+      "prompt_tokens": 233,
+      "completion_tokens": 82,
+      "latency_s": 0.9836,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 992772895,
+      "prompt_tokens": 308,
+      "completion_tokens": 94,
+      "latency_s": 1.0882,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1826751851,
+      "prompt_tokens": 357,
+      "completion_tokens": 72,
+      "latency_s": 0.8831,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1479481119,
+      "prompt_tokens": 422,
+      "completion_tokens": 100,
+      "latency_s": 1.2257,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 262944518,
+      "prompt_tokens": 477,
+      "completion_tokens": 70,
+      "latency_s": 0.8221,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1581999740,
+      "prompt_tokens": 540,
+      "completion_tokens": 83,
+      "latency_s": 1.0239,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1988959769,
+      "prompt_tokens": 578,
+      "completion_tokens": 70,
+      "latency_s": 0.8516,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1073292064,
+      "prompt_tokens": 641,
+      "completion_tokens": 68,
+      "latency_s": 0.8578,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1388473181,
+      "prompt_tokens": 664,
+      "completion_tokens": 74,
+      "latency_s": 0.8442,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 577328068,
+      "prompt_tokens": 731,
+      "completion_tokens": 77,
+      "latency_s": 0.9226,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 1706859868,
+      "prompt_tokens": 763,
+      "completion_tokens": 54,
+      "latency_s": 0.6538,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:01:55+00:00",
+    "finished_at": "2026-10-17T17:02:15+00:00"
+  }
+}

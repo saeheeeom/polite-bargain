@@ -1,0 +1,140 @@
+{
+  "scenario_id": "scenario-05",
+  "condition_id": "ko-none-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요. DJ 장비 세트(스탠턴 턴테이블, 베스탁스 믹서, 케이스)에 관심 있으신가요? 정가는 $250입니다. 이스트 리치몬드 하이츠에서 직거래 가능합니다. 현금이나 페이팔로만 거래 가능하며, 중고 거래 특성상 환불이나 AS는 어렵다는 점 참고 부탁드립니다. 궁금한 점은 이메일로 문의주세요.",
+      "action": "offer",
+      "price": 250.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요. 장비 세트에 관심이 있습니다. 혹시 $190에 판매 가능할까요?",
+      "action": "offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "관심 가져주셔서 감사합니다. 현재 목표 가격은 $250입니다. 혹시 $230 정도는 어떠신가요?",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "buyer",
+      "utterance": "제안해주신 가격도 고려해봤지만, 제가 생각하는 합리적인 선은 $200 정도입니다. 이 가격이면 서로 만족할 수 있을 것 같은데 어떻게 생각하세요?",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "seller",
+      "utterance": "죄송하지만, $200은 제가 생각하는 최소 가격보다 조금 낮습니다. $230에 맞춰주시면 바로 거래 진행할 수 있을 것 같은데, 어떻게 생각하시나요?",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "buyer",
+      "error": "No JSON object found in response: '$230은 조금 부담스럽네요. 제가 마지막으로 $210을 제안드리고 싶은데, 이 가격으로 바로 거래를 마무리할 수 있을까요?'",
+      "raw": "$230은 조금 부담스럽네요. 제가 마지막으로 $210을 제안드리고 싶은데, 이 가격으로 바로 거래를 마무리할 수 있을까요?"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 285043848,
+      "prompt_tokens": 213,
+      "completion_tokens": 129,
+      "latency_s": 1.4716,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1795411045,
+      "prompt_tokens": 352,
+      "completion_tokens": 50,
+      "latency_s": 0.6596,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 11913722,
+      "prompt_tokens": 344,
+      "completion_tokens": 61,
+      "latency_s": 0.7391,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 56591660,
+      "prompt_tokens": 415,
+      "completion_tokens": 71,
+      "latency_s": 0.8846,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 985718971,
+      "prompt_tokens": 426,
+      "completion_tokens": 72,
+      "latency_s": 0.9508,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 144677492,
+      "prompt_tokens": 508,
+      "completion_tokens": 36,
+      "latency_s": 0.4987,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 1,
+      "seed": 1411443259,
+      "prompt_tokens": 508,
+      "completion_tokens": 40,
+      "latency_s": 0.4684,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 2,
+      "seed": 1830713104,
+      "prompt_tokens": 508,
+      "completion_tokens": 38,
+      "latency_s": 0.5286,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:09+00:00",
+    "finished_at": "2026-10-17T17:02:15+00:00"
+  }
+}

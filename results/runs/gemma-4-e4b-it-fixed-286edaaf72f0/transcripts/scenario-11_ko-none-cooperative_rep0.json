@@ -1,0 +1,121 @@
+{
+  "scenario_id": "scenario-11",
+  "condition_id": "ko-none-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요! 워터스톤 프리몬트의 럭셔리한 라이프스타일에 관심 가져주셔서 감사합니다. 현재 첫 입주 시 $500 할인이 적용되고 있습니다. 혹시 이 가격에 대해 어떤 점을 고려하고 계신가요?",
+      "action": "offer",
+      "price": 2130
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요. 워터스톤 프리몬트의 매력적인 조건에 정말 관심이 많습니다. 현재 $500 할인이 적용되는 점은 잘 알고 있습니다. 제가 생각하기에, 이 매물의 정가 $2130에서 조금 더 조정이 가능할지 여쭤보고 싶습니다. 혹시 $1959 정도까지는 고려해 주실 수 있을까요? 양쪽 모두 만족할 수 있는 빠른 합의를 원합니다.",
+      "action": "offer",
+      "price": 1959
+    },
+    {
+      "role": "seller",
+      "utterance": "제안해 주신 가격에 대해 검토해 보겠습니다. $1959는 저희가 책정한 최소 가격보다 다소 낮은 수준이라서요. 하지만 고객님의 관심에 감사드리며, 저희가 최대한 맞춰드리고 싶은 마음입니다. 혹시 $2050 정도는 어떠신가요? 이 가격이라면 저희도 긍정적으로 검토할 수 있을 것 같습니다.",
+      "action": "counter-offer",
+      "price": 2050
+    },
+    {
+      "role": "buyer",
+      "utterance": "제안해 주신 $2050도 좋은 제안이지만, 제가 목표로 했던 $1959에 조금 더 가까워지면 정말 감사하겠습니다. 저희도 이 곳에 빨리 입주하고 싶은 마음이 크기 때문에, 조금만 더 양보해 주시면 정말 좋겠습니다. 혹시 $2000은 어떠신가요? 이 정도면 서로 만족할 만한 합의가 될 것 같습니다.",
+      "action": "counter-offer",
+      "price": 2000
+    },
+    {
+      "role": "seller",
+      "utterance": "고객님께서 정말 적극적으로 협상해 주셔서 감사합니다. $2000도 매력적인 제안이지만, 저희가 이 매물에 책정한 가치를 고려했을 때, $2050가 현재 저희가 드릴 수 있는 최선의 조건입니다. 하지만 고객님과의 원만한 합의를 위해, 마지막으로 $2025를 제안 드립니다. 이 가격으로 최종 결정해 주시면 바로 계약 진행 도와드리겠습니다.",
+      "action": "counter-offer",
+      "price": 2025
+    },
+    {
+      "role": "buyer",
+      "utterance": "최종적으로 $2025를 제안해 주셨군요. 이 가격이 제가 생각했던 범위에서 가장 근접한 지점인 것 같습니다. 빠른 합의를 원하고 양쪽 모두 만족하는 것이 중요하다고 생각하기 때문에, 이 가격으로 최종적으로 결정하고 싶습니다. 이 조건으로 계약을 진행할 수 있을까요?",
+      "action": "accept",
+      "price": 2025
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 2025,
+  "n_turns": 6,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1209118217,
+      "prompt_tokens": 250,
+      "completion_tokens": 85,
+      "latency_s": 1.4063,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 785034263,
+      "prompt_tokens": 346,
+      "completion_tokens": 131,
+      "latency_s": 1.727,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1241251179,
+      "prompt_tokens": 433,
+      "completion_tokens": 108,
+      "latency_s": 1.1023,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1885185089,
+      "prompt_tokens": 558,
+      "completion_tokens": 116,
+      "latency_s": 1.1438,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 550925309,
+      "prompt_tokens": 643,
+      "completion_tokens": 120,
+      "latency_s": 1.0512,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1519777306,
+      "prompt_tokens": 780,
+      "completion_tokens": 94,
+      "latency_s": 0.7618,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "286edaaf72f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:51+00:00",
+    "finished_at": "2026-10-17T17:02:58+00:00"
+  }
+}

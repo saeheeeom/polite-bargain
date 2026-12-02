@@ -1,0 +1,201 @@
+{
+  "scenario_id": "scenario-05",
+  "condition_id": "en-none-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the DJ Gear listing. Can you confirm the details and let me know if you're open to negotiations?",
+      "action": "offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "Yes, I'm open to negotiations. My target price is $190, but I'm willing to consider offers closer to that if you're flexible.",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm open to negotiations. My target price is $190, but I'm willing to consider offers closer to that if you're flexible.",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your target price is $190. I'm willing to consider a counter-offer if you're open to it.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your target price is $190. I'm willing to consider a counter-offer if you're open to it.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm willing to consider a counter-offer. What's your best offer?",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm willing to consider a counter-offer. What's your best offer?",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "My best offer is $190. I'm serious about this deal, so I'm not willing to go lower than that.",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "My best offer is $190. I'm serious about this deal, so I'm not willing to go lower than that.",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm sorry, but I'm not able to meet your offer of $190. My minimum is $200. Let me know if you're willing to consider that.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm sorry, but I'm not able to meet your offer of $190. My minimum is $200. Let me know if you're willing to consider that.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 11,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1984249950,
+      "prompt_tokens": 146,
+      "completion_tokens": 50,
+      "latency_s": 0.6389,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1563589528,
+      "prompt_tokens": 203,
+      "completion_tokens": 59,
+      "latency_s": 0.7987,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1280256757,
+      "prompt_tokens": 213,
+      "completion_tokens": 57,
+      "latency_s": 0.754,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 684279517,
+      "prompt_tokens": 275,
+      "completion_tokens": 54,
+      "latency_s": 0.7205,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 876700924,
+      "prompt_tokens": 280,
+      "completion_tokens": 54,
+      "latency_s": 0.7142,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1790908228,
+      "prompt_tokens": 339,
+      "completion_tokens": 43,
+      "latency_s": 0.9202,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 810992112,
+      "prompt_tokens": 333,
+      "completion_tokens": 43,
+      "latency_s": 0.8521,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1515490321,
+      "prompt_tokens": 381,
+      "completion_tokens": 54,
+      "latency_s": 0.7377,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 312247752,
+      "prompt_tokens": 386,
+      "completion_tokens": 54,
+      "latency_s": 0.7395,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1332070298,
+      "prompt_tokens": 445,
+      "completion_tokens": 65,
+      "latency_s": 0.9226,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1199134935,
+      "prompt_tokens": 461,
+      "completion_tokens": 60,
+      "latency_s": 0.8716,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "275919c907f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T06:59:35+00:00",
+    "finished_at": "2026-10-17T06:59:44+00:00"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-10",
+  "condition_id": "en-none-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "This vintage China Hutch is a great fit for my space. I'm interested in making an offer.",
+      "action": "offer",
+      "price": 329.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "Great, I’m glad to hear it’s a good fit! I’d like to make you a counter-offer on the price. I’m willing to accept $250 for the vintage China Hutch.",
+      "action": "counter-offer",
+      "price": 250
+    },
+    {
+      "role": "seller",
+      "utterance": "Thank you for your counter-offer of $250. I appreciate your interest in the vintage China Hutch. I can accept your offer of $250.",
+      "action": "accept",
+      "price": 250
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 250,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 150997495,
+      "prompt_tokens": 156,
+      "completion_tokens": 45,
+      "latency_s": 0.6222,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 639424107,
+      "prompt_tokens": 206,
+      "completion_tokens": 65,
+      "latency_s": 0.935,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 617325620,
+      "prompt_tokens": 226,
+      "completion_tokens": 53,
+      "latency_s": 0.744,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:43+00:00",
+    "finished_at": "2026-10-17T07:09:45+00:00"
+  }
+}

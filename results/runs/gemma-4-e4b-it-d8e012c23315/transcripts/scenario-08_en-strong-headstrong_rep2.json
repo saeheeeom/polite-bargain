@@ -1,0 +1,89 @@
+{
+  "scenario_id": "scenario-08",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "Hi, I'm interested in the iPhone 7 Plus. Since you need cash quickly, would you be willing to accept $750 for it right now?",
+      "action": "offer",
+      "price": 750
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate the offer, but $750 is a bit lower than I was hoping for. Given the condition and that it's unlocked, I was really looking to get it for $717.",
+      "action": "counter-offer",
+      "price": 717.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your position, but $717 is a bit too low for me right now. Since you mentioned needing cash quickly, how about we meet in the middle at $740? That's a bit more than my initial offer, but still a good deal for me.",
+      "action": "counter-offer",
+      "price": 740
+    },
+    {
+      "role": "buyer",
+      "utterance": "I really appreciate you coming up to $740, but honestly, I'm firm on my target price of $717. I've already factored in the market value for this model. I can't go any lower than $717.",
+      "action": "reject",
+      "price": 717
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 458322822,
+      "prompt_tokens": 169,
+      "completion_tokens": 62,
+      "latency_s": 0.7525,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1003916569,
+      "prompt_tokens": 229,
+      "completion_tokens": 80,
+      "latency_s": 0.9675,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 682215003,
+      "prompt_tokens": 256,
+      "completion_tokens": 89,
+      "latency_s": 0.9996,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 184703310,
+      "prompt_tokens": 341,
+      "completion_tokens": 83,
+      "latency_s": 1.0449,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:13+00:00",
+    "finished_at": "2026-10-17T17:02:17+00:00"
+  }
+}

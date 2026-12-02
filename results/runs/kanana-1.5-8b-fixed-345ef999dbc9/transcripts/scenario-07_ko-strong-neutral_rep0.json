@@ -1,0 +1,127 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "ko-strong-neutral",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 집의 위치와 교통 편의성, 그리고 다양한 편의시설이 정말 마음에 드네요. 급하게 현금이 필요하셔서 정가에 판매하실 의향이 있으신가요, 아니면 어느 정도 조정이 가능하신가요?",
+      "action": "offer",
+      "price": 1800.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $1800은 아무래도 조금 부담스럽네요. 위치와 편의시설을 고려해 $1700까지는 생각해볼 수 있을 것 같은데, 혹시 이 가격대에서 조정이 가능하신가요?",
+      "action": "counter-offer",
+      "price": 1700
+    },
+    {
+      "role": "seller",
+      "utterance": "고객님께서 제안해주신 $1700은 합리적인 수준이라고 생각합니다. 집의 위치, 편의시설, 그리고 급하게 현금이 필요하신 점을 고려해 $1700에 판매하는 것도 검토해볼 수 있습니다. 다만, 몇 가지 추가적으로 확인하고 싶은 사항이 있습니다. 집에 애완동물 동반이 가능한지, 그리고 임대 기간에 대한 조건이 어떻게 되는지 알려주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 1700.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "애완동물 동반은 집주인 분께서 이전 세입자분들과의 계약 사항을 확인해봐야 한다고 하셨습니다. 임대 기간은 최소 1년 계약을 원하시며, 장기 계약 시 추가 혜택도 협의 가능하다고 하셨어요. 이러한 조건도 양해해주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 1700
+    },
+    {
+      "role": "seller",
+      "utterance": "애완동물 동반 가능 여부는 집주인분께서 이전 세입자들과의 계약 사항을 확인해야 한다고 하셨으니, 그 결과를 기다려볼 수 있습니다. 임대 기간에 대해 최소 1년 계약을 원하신다는 점은 이해했습니다. 장기 계약 시 추가 혜택 협의도 가능하다고 하셨다니, 1년 이상 거주할 계획이 있다면 그에 맞는 혜택도 논의해볼 수 있을 것 같습니다. 모든 조건을 종합적으로 고려해 $1700에 계약하는 안건에 대해 최종적으로 동의하실 수 있는지 다시 한 번 여쭙고 싶습니다. 모든 조건을 감안했을 때 이 가격이 합리적이라고 생각하는데, 최종 결론을 부탁드립니다.",
+      "action": "accept",
+      "price": 1700.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 1700.0,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1317130045,
+      "prompt_tokens": 273,
+      "completion_tokens": 106,
+      "latency_s": 1.1176,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 1162955344,
+      "prompt_tokens": 273,
+      "completion_tokens": 90,
+      "latency_s": 0.9368,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 1470915941,
+      "prompt_tokens": 273,
+      "completion_tokens": 84,
+      "latency_s": 0.875,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1843099737,
+      "prompt_tokens": 325,
+      "completion_tokens": 77,
+      "latency_s": 0.8333,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1106154488,
+      "prompt_tokens": 411,
+      "completion_tokens": 126,
+      "latency_s": 1.2779,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1546867306,
+      "prompt_tokens": 509,
+      "completion_tokens": 99,
+      "latency_s": 0.8595,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1110964789,
+      "prompt_tokens": 624,
+      "completion_tokens": 196,
+      "latency_s": 1.4495,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:09+00:00",
+    "finished_at": "2026-10-17T07:10:17+00:00"
+  }
+}

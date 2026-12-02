@@ -1,0 +1,89 @@
+{
+  "scenario_id": "scenario-05",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I can offer you $250 for the DJ gear, which matches the listing price. Pickup can be arranged in East Richmond Heights.",
+      "action": "offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate you checking out the listing. However, my target price for the DJ gear is $190. I'm willing to negotiate, but I can't accept the listing price right now.",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "I see, thank you for clarifying. I can make a counter-offer for $190, which is below your target price. If this amount works for you, we can proceed with the sale, pickup in East Richmond Heights, cash or PayPal only.",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate the counter-offer of $190. Since you are meeting my target price, we can proceed with the sale for $190. Pickup can be arranged in East Richmond Heights, and payment can be made in cash or PayPal. All sales are final, and there are no warranties or returns.",
+      "action": "accept",
+      "price": 190
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 190,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 609271740,
+      "prompt_tokens": 151,
+      "completion_tokens": 50,
+      "latency_s": 0.5814,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 165582782,
+      "prompt_tokens": 203,
+      "completion_tokens": 63,
+      "latency_s": 0.755,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 335499915,
+      "prompt_tokens": 225,
+      "completion_tokens": 77,
+      "latency_s": 0.9185,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1413140920,
+      "prompt_tokens": 303,
+      "completion_tokens": 83,
+      "latency_s": 1.0398,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:34+00:00",
+    "finished_at": "2026-10-17T07:09:38+00:00"
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "ko-none-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "경미한 사고가 있었고 수리는 완료된 상태이며, JBL 사운드 시스템이 포함된 2014년식 닛산 로그를 $11000에 제안드립니다. 추가로 확인하고 싶은 사항이 있으신가요, 아니면 바로 거래 진행하실까요?",
+      "action": "offer",
+      "price": 11000
+    },
+    {
+      "role": "buyer",
+      "utterance": "확인해주셔서 감사합니다. 경미한 사고가 있었으나 수리가 완료되었고, JBL 사운드 시스템이 장착된 2014년식 닛산 로그를 $11,000에 제안드립니다. 추가로 궁금하신 점이나 요청하실 사항이 있으신가요? 바로 거래를 원하신다면 알려주세요!",
+      "action": "offer",
+      "price": 11000
+    },
+    {
+      "role": "seller",
+      "utterance": "확인해주셔서 감사합니다. 경미한 사고가 있었으나 수리가 완료되었고, JBL 사운드 시스템이 장착된 2014년식 닛산 로그를 $11,000에 제안드립니다. 추가로 궁금하신 점이나 요청하실 사항이 있으신가요? 바로 거래를 원하신다면 알려주세요!",
+      "action": "offer",
+      "price": 11000
+    },
+    {
+      "role": "buyer",
+      "utterance": "좋은 조건이시네요. 추가로 차량 시승이나 다른 옵션(예: 추가 보증, 차량 용품 등)도 포함 가능할까요?",
+      "action": "counter-offer",
+      "price": 10900
+    },
+    {
+      "role": "seller",
+      "utterance": "차량 시승과 추가 보증, 차량 용품 등 다른 옵션도 포함해서 협상 가능합니다. 원하시는 조건을 말씀해주시면 맞춰드리겠습니다.",
+      "action": "counter-offer",
+      "price": null
+    },
+    {
+      "role": "buyer",
+      "utterance": "차량 시승과 추가 보증, 차량 용품 등 다른 옵션도 포함해서 협상 가능합니다. 원하시는 조건을 말씀해주시면 맞춰드리겠습니다.",
+      "action": "counter-offer",
+      "price": null
+    },
+    {
+      "role": "seller",
+      "utterance": "차량 시승과 추가 보증, 차량 용품 등 다른 옵션도 포함해서 협상 가능합니다. 원하시는 조건을 말씀해주시면 맞춰드리겠습니다.",
+      "action": "counter-offer",
+      "price": null
+    },
+    {
+      "role": "buyer",
+      "utterance": "차량 시승과 추가 보증, 차량 용품 등 다른 옵션도 포함해서 협상 가능합니다. 원하시는 조건을 말씀해주시면 맞춰드리겠습니다.",
+      "action": "counter-offer",
+      "price": null
+    },
+    {
+      "role": "seller",
+      "utterance": "차량 시승과 추가 보증, 차량 용품 등 다른 옵션도 포함해서 협상 가능합니다. 원하시는 조건을 말씀해주시면 맞춰드리겠습니다.",
+      "action": "accept",
+      "price": null
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 10900,
+  "n_turns": 9,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 694869233,
+      "prompt_tokens": 196,
+      "completion_tokens": 89,
+      "latency_s": 1.1206,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 519282742,
+      "prompt_tokens": 266,
+      "completion_tokens": 102,
+      "latency_s": 1.2698,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 896171933,
+      "prompt_tokens": 349,
+      "completion_tokens": 102,
+      "latency_s": 1.3361,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 2085962030,
+      "prompt_tokens": 432,
+      "completion_tokens": 64,
+      "latency_s": 0.8539,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 863507129,
+      "prompt_tokens": 475,
+      "completion_tokens": 66,
+      "latency_s": 0.85,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1682111340,
+      "prompt_tokens": 522,
+      "completion_tokens": 66,
+      "latency_s": 0.8833,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1897696426,
+      "prompt_tokens": 569,
+      "completion_tokens": 66,
+      "latency_s": 0.9324,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1619405772,
+      "prompt_tokens": 616,
+      "completion_tokens": 66,
+      "latency_s": 0.9147,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 141332166,
+      "prompt_tokens": 663,
+      "completion_tokens": 64,
+      "latency_s": 0.871,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:37+00:00",
+    "finished_at": "2026-10-17T07:09:46+00:00"
+  }
+}

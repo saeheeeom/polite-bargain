@@ -1,0 +1,105 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I can offer the mattress, box springs, and frame for $250, since you need the cash quickly and I understand it's important to sell it soon.",
+      "action": "counter-offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need to sell quickly, but I'm still aiming for $137.00 as my target price. Would you be willing to meet me halfway at $175.00? This way, I get a better price and you can still sell it relatively soon.",
+      "action": "counter-offer",
+      "price": 175
+    },
+    {
+      "role": "seller",
+      "utterance": "You're still aiming for $137, but the listing and my target are at $275. Meeting halfway at $175 is better for you, not me. How about we stick to $175 for you, but I'll throw in a set of sheets and a pillow to sweeten the deal?",
+      "action": "counter-offer",
+      "price": 175
+    },
+    {
+      "role": "buyer",
+      "utterance": "That's a good sweetener, but based on the condition, age, and market value, I still can't go below $175.00. The sheets and pillow are generous of you, but it doesn't change the fact that $137.00 is my absolute lowest offer for the mattress, box springs, and frame. If you're willing to accept $175.00, we can finalize the deal. If not, I'll have to ask if you're willing to meet me halfway at $175.00, as I don't think we can get much lower than that for all three items in good condition.",
+      "action": "counter-offer",
+      "price": 175
+    },
+    {
+      "role": "seller",
+      "utterance": "You're offering $175.00, which is closer to my listed price of $275.00, but still significant savings. Considering your absolute lowest is $137.00 and you're willing to throw in extras, I will meet you halfway at $175.00. Let's finalize the deal at $175.00 for the mattress, box springs, and frame, plus the set of sheets and pillow.",
+      "action": "accept",
+      "price": 175.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 175.0,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1693705290,
+      "prompt_tokens": 153,
+      "completion_tokens": 57,
+      "latency_s": 1.0677,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1910290849,
+      "prompt_tokens": 211,
+      "completion_tokens": 79,
+      "latency_s": 0.8649,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1701245405,
+      "prompt_tokens": 249,
+      "completion_tokens": 85,
+      "latency_s": 0.9756,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1292694632,
+      "prompt_tokens": 335,
+      "completion_tokens": 150,
+      "latency_s": 1.8121,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 2084726364,
+      "prompt_tokens": 444,
+      "completion_tokens": 108,
+      "latency_s": 1.3437,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:32+00:00",
+    "finished_at": "2026-10-17T07:09:38+00:00"
+  }
+}

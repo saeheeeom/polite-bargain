@@ -1,0 +1,111 @@
+{
+  "scenario_id": "scenario-08",
+  "condition_id": "ko-strong-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 아이폰 7 플러스는 미개봉 상태로 완전히 새 상태에요. 제트블랙 색상이 정말 예뻐요. 정가 $780이니 그 가격으로 바로 거래 가능합니다.",
+      "action": "offer",
+      "price": 780
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $780이지만, 지금은 $717으로 거래 가능합니다. 이 가격이 최종 입찰가입니다.",
+      "action": "counter-offer",
+      "price": 717
+    },
+    {
+      "role": "seller",
+      "utterance": "저는 $717은 조금 낮은 가격이에요. 최종적으로 $730으로 협상해볼 수 있을까요?",
+      "action": "counter-offer",
+      "price": 730
+    },
+    {
+      "role": "buyer",
+      "utterance": "당신의 $730 제안은 합리적이에요. 하지만 $717은 제가 최종적으로 받아드릴 수 있는 가격입니다. 더 고려해보시죠.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1153492296,
+      "prompt_tokens": 233,
+      "completion_tokens": 94,
+      "latency_s": 1.367,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 425181258,
+      "prompt_tokens": 233,
+      "completion_tokens": 93,
+      "latency_s": 1.4064,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 1721031096,
+      "prompt_tokens": 233,
+      "completion_tokens": 80,
+      "latency_s": 1.2929,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 466452466,
+      "prompt_tokens": 282,
+      "completion_tokens": 59,
+      "latency_s": 0.9286,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1491366442,
+      "prompt_tokens": 349,
+      "completion_tokens": 56,
+      "latency_s": 0.7857,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1996323160,
+      "prompt_tokens": 379,
+      "completion_tokens": 61,
+      "latency_s": 0.9204,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:21+00:00",
+    "finished_at": "2026-10-17T07:00:27+00:00"
+  }
+}

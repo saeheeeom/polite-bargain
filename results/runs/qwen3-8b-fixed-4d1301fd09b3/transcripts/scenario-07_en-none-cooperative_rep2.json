@@ -1,0 +1,105 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "en-none-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'd like to make an offer at the listed price of $1800.00 for the townhome. It seems like a great deal with all the included appliances and the convenient location.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your interest in the property, but I'm looking to make a slightly lower offer to make this work for both parties. How about $1656.00?",
+      "action": "counter-offer",
+      "price": 1656.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your offer of $1656.00, but I'm afraid I can't accept that price. I believe the property is worth the listed price of $1800.00, given its condition, location, and included amenities. Would you be open to a counter-offer of $1750.00?",
+      "action": "counter-offer",
+      "price": 1750
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your position, but I'm still looking for a price that works for both of us. I'm willing to consider $1700.00 if that's something you can be flexible with.",
+      "action": "counter-offer",
+      "price": 1700.0
+    },
+    {
+      "role": "seller",
+      "utterance": "Thank you for your flexibility. I'm willing to consider $1700.00 as a counter-offer. It's a reasonable compromise that reflects the value of the property and the amenities included. Let's move forward with this price.",
+      "action": "accept",
+      "price": 1700
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 1700,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1255731879,
+      "prompt_tokens": 183,
+      "completion_tokens": 67,
+      "latency_s": 0.9638,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 16564167,
+      "prompt_tokens": 254,
+      "completion_tokens": 67,
+      "latency_s": 0.9675,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 50834288,
+      "prompt_tokens": 291,
+      "completion_tokens": 96,
+      "latency_s": 1.3575,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1897141919,
+      "prompt_tokens": 398,
+      "completion_tokens": 68,
+      "latency_s": 0.9872,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 741271875,
+      "prompt_tokens": 439,
+      "completion_tokens": 71,
+      "latency_s": 1.041,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:17+00:00",
+    "finished_at": "2026-10-17T07:00:22+00:00"
+  }
+}

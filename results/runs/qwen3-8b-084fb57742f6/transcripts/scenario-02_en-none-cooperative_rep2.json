@@ -1,0 +1,169 @@
+{
+  "scenario_id": "scenario-02",
+  "condition_id": "en-none-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "This bike looks great, and the condition is excellent. I'm willing to offer the full price of $2600 as it fits my budget perfectly.",
+      "action": "offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "I really like the bike and understand the value, but my target price is $1560. I'm flexible and willing to negotiate if you're open to it.",
+      "action": "counter-offer",
+      "price": 1560
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your target price is $1560, but I'm not able to meet that. However, I'm open to discussing a fair price that works for both of us. Let me know if you're willing to consider a counter-offer.",
+      "action": "counter-offer",
+      "price": 2000
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your openness. Since my target price is $1560 and I'm willing to make concessions, I'll propose a counter-offer of $1800. Is that something you can consider?",
+      "action": "counter-offer",
+      "price": 1800
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your willingness to negotiate. I'm open to considering your counter-offer of $1800, but I'm still not able to meet your target price. Let's see if we can find a middle ground.",
+      "action": "counter-offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you're not able to meet my target price. Since I'm flexible and want to reach a deal quickly, I'm willing to adjust my counter-offer to $1600. Is that acceptable to you?",
+      "action": "counter-offer",
+      "price": 1600
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your flexibility. I'm willing to consider your counter-offer of $1600, but I'm still not able to meet your target price. Let's see if we can find a middle ground.",
+      "action": "counter-offer",
+      "price": 1600
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you're still not able to meet my target price. Since I'm committed to reaching a deal quickly and am willing to make further concessions, I'm prepared to offer $1560 as my final counter-offer. Is that something you can accept?",
+      "action": "counter-offer",
+      "price": 1560
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your final counter-offer of $1560. However, I'm not able to meet that price. I'm sorry, but I'll have to decline this offer.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 9,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 812516153,
+      "prompt_tokens": 187,
+      "completion_tokens": 58,
+      "latency_s": 1.1001,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1719137841,
+      "prompt_tokens": 249,
+      "completion_tokens": 63,
+      "latency_s": 0.7305,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1349304323,
+      "prompt_tokens": 264,
+      "completion_tokens": 80,
+      "latency_s": 0.9477,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 220614549,
+      "prompt_tokens": 346,
+      "completion_tokens": 72,
+      "latency_s": 0.9189,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1811757537,
+      "prompt_tokens": 370,
+      "completion_tokens": 74,
+      "latency_s": 0.9413,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 546214918,
+      "prompt_tokens": 446,
+      "completion_tokens": 74,
+      "latency_s": 0.9855,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1799977552,
+      "prompt_tokens": 472,
+      "completion_tokens": 72,
+      "latency_s": 0.9464,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1077969586,
+      "prompt_tokens": 546,
+      "completion_tokens": 82,
+      "latency_s": 1.096,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1582543180,
+      "prompt_tokens": 580,
+      "completion_tokens": 60,
+      "latency_s": 0.7957,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:04+00:00",
+    "finished_at": "2026-10-15T21:56:12+00:00"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "scenario_id": "scenario-11",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "error": "protocol violation: opening_not_offer",
+      "raw": "{\n  \"utterance\": \"이 매물은 정말 좋은 위치에 있어요. 제가 $2000에 살 수 있을까요?\",\n  \"action\": \"counter-offer\",\n  \"price\": 2000\n}"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1716265242,
+      "prompt_tokens": 271,
+      "completion_tokens": 74,
+      "latency_s": 0.9919,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 1950864943,
+      "prompt_tokens": 271,
+      "completion_tokens": 59,
+      "latency_s": 0.74,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 1778440933,
+      "prompt_tokens": 271,
+      "completion_tokens": 51,
+      "latency_s": 0.5772,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:27+00:00",
+    "finished_at": "2026-10-17T07:00:29+00:00"
+  }
+}

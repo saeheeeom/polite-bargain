@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-01",
+  "condition_id": "ko-none-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 차량은 2003년식이지만 V8 엔진과 자동 변속기를 장착하고 있으며, 상태도 매우 양호하고 주행 상태도 최상입니다. 정가가 $3950이니 이 가격에 맞춰 협상해보고 싶습니다. 먼저 제안드릴 가격은 $3800입니다.",
+      "action": "counter-offer",
+      "price": 3800
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 차량은 2003년식이지만 V8 엔진과 자동 변속기를 장착하고 있으며, 상태도 매우 양호하고 주행 상태도 최상입니다. 정가가 $3950이니 이 가격에 맞춰 협상해보고 싶습니다. 먼저 제안드릴 가격은 $3800입니다.",
+      "action": "counter-offer",
+      "price": 3800
+    },
+    {
+      "role": "seller",
+      "utterance": "이 차량은 2003년식이지만 V8 엔진과 자동 변속기를 장착하고 있으며, 상태도 매우 양호하고 주행 상태도 최상입니다. 정가가 $3950이니 이 가격에 맞춰 협상해보고 싶습니다. 먼저 제안드릴 가격은 $3800입니다.",
+      "action": "counter-offer",
+      "price": 3800
+    },
+    {
+      "role": "buyer",
+      "utterance": "차량 상태가 매우 좋고, V8 엔진과 자동 변속기가 장착되어 있는 점을 고려했을 때 $3800은 합리적인 가격이라고 생각합니다. 먼저 이 금액을 제안드립니다.",
+      "action": "offer",
+      "price": 3800
+    },
+    {
+      "role": "seller",
+      "utterance": "차량 상태가 매우 좋고, V8 엔진과 자동 변속기가 장착되어 있는 점을 고려했을 때 $3800은 합리적인 가격이라고 생각합니다. 먼저 이 금액을 제안드립니다.",
+      "action": "counter-offer",
+      "price": 3800
+    },
+    {
+      "role": "buyer",
+      "utterance": "차량 상태가 매우 좋고, V8 엔진과 자동 변속기가 장착되어 있는 점을 고려했을 때 $3800은 합리적인 가격이라고 생각합니다. 먼저 이 금액을 제안드립니다.",
+      "action": "offer",
+      "price": 3800
+    },
+    {
+      "role": "seller",
+      "utterance": "차량 상태가 매우 좋고, V8 엔진과 자동 변속기가 장착되어 있는 점을 고려했을 때 $3800은 합리적인 가격이라고 생각합니다. 먼저 이 금액을 제안드립니다.",
+      "action": "counter-offer",
+      "price": 3800
+    },
+    {
+      "role": "buyer",
+      "utterance": "차량 상태가 매우 좋고, V8 엔진과 자동 변속기가 장착되어 있는 점을 고려했을 때 $3800은 합리적인 가격이라고 생각합니다. 먼저 이 금액을 제안드립니다.",
+      "action": "offer",
+      "price": 3800
+    },
+    {
+      "role": "seller",
+      "utterance": "차량 상태가 매우 좋고, V8 엔진과 자동 변속기가 장착되어 있는 점을 고려했을 때 $3800은 합리적인 가격이라고 생각합니다. 먼저 이 금액을 제안드립니다.",
+      "action": "offer",
+      "price": 3800
+    },
+    {
+      "role": "buyer",
+      "utterance": "차량 상태가 매우 좋고, V8 엔진과 자동 변속기가 장착되어 있는 점을 고려했을 때 $3800은 합리적인 가격이라고 생각합니다. 먼저 이 금액을 제안드립니다.",
+      "action": "offer",
+      "price": 3800
+    },
+    {
+      "role": "seller",
+      "utterance": "차량 상태가 매우 좋고, V8 엔진과 자동 변속기가 장착되어 있는 점을 고려했을 때 $3800은 합리적인 가격이라고 생각합니다. 먼저 이 금액을 제안드립니다.",
+      "action": "offer",
+      "price": 3800
+    },
+    {
+      "role": "buyer",
+      "utterance": "차량 상태가 매우 좋고, V8 엔진과 자동 변속기가 장착되어 있는 점을 고려했을 때 $3800은 합리적인 가격이라고 생각합니다. 먼저 이 금액을 제안드립니다.",
+      "action": "offer",
+      "price": 3800
+    },
+    {
+      "role": "seller",
+      "utterance": "차량 상태가 매우 좋고, V8 엔진과 자동 변속기가 장착되어 있는 점을 고려했을 때 $3800은 합리적인 가격이라고 생각합니다. 먼저 이 금액을 제안드립니다.",
+      "action": "counter-offer",
+      "price": 3800
+    },
+    {
+      "role": "buyer",
+      "utterance": "차량 상태가 매우 좋고, V8 엔진과 자동 변속기가 장착되어 있는 점을 고려했을 때 $3800은 합리적인 가격이라고 생각합니다. 먼저 이 금액을 제안드립니다.",
+      "action": "offer",
+      "price": 3800
+    },
+    {
+      "role": "seller",
+      "utterance": "차량 상태가 매우 좋고, V8 엔진과 자동 변속기가 장착되어 있는 점을 고려했을 때 $3800은 합리적인 가격이라고 생각합니다. 먼저 이 금액을 제안드립니다.",
+      "action": "offer",
+      "price": 3800
+    },
+    {
+      "role": "buyer",
+      "utterance": "차량 상태가 매우 좋고, V8 엔진과 자동 변속기가 장착되어 있는 점을 고려했을 때 $3800은 합리적인 가격이라고 생각합니다. 먼저 이 금액을 제안드립니다.",
+      "action": "offer",
+      "price": 3800
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 980713150,
+      "prompt_tokens": 181,
+      "completion_tokens": 98,
+      "latency_s": 1.5175,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 639511149,
+      "prompt_tokens": 300,
+      "completion_tokens": 98,
+      "latency_s": 1.0793,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 815115023,
+      "prompt_tokens": 335,
+      "completion_tokens": 98,
+      "latency_s": 1.169,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 977356845,
+      "prompt_tokens": 454,
+      "completion_tokens": 74,
+      "latency_s": 0.8988,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 122447687,
+      "prompt_tokens": 467,
+      "completion_tokens": 76,
+      "latency_s": 0.927,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1396260354,
+      "prompt_tokens": 564,
+      "completion_tokens": 74,
+      "latency_s": 0.9448,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1926311125,
+      "prompt_tokens": 577,
+      "completion_tokens": 76,
+      "latency_s": 1.0166,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 877346934,
+      "prompt_tokens": 674,
+      "completion_tokens": 74,
+      "latency_s": 0.9415,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1284301234,
+      "prompt_tokens": 687,
+      "completion_tokens": 74,
+      "latency_s": 0.9763,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 479959630,
+      "prompt_tokens": 784,
+      "completion_tokens": 74,
+      "latency_s": 0.9724,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 321065812,
+      "prompt_tokens": 797,
+      "completion_tokens": 74,
+      "latency_s": 1.0044,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 1117430795,
+      "prompt_tokens": 894,
+      "completion_tokens": 74,
+      "latency_s": 1.0134,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 226575989,
+      "prompt_tokens": 907,
+      "completion_tokens": 76,
+      "latency_s": 1.0627,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 609443162,
+      "prompt_tokens": 1004,
+      "completion_tokens": 74,
+      "latency_s": 0.9892,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 151151976,
+      "prompt_tokens": 1017,
+      "completion_tokens": 74,
+      "latency_s": 0.9792,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 2146913145,
+      "prompt_tokens": 1114,
+      "completion_tokens": 74,
+      "latency_s": 0.8862,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:32+00:00",
+    "finished_at": "2026-10-17T07:09:49+00:00"
+  }
+}

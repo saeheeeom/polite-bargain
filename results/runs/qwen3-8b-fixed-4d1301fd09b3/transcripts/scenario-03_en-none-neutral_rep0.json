@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-03",
+  "condition_id": "en-none-neutral",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the LG V10 and all the accessories. The price seems fair, but I'd like to make sure I'm getting everything listed. Can you confirm the condition of the cases and the charger?",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm willing to pay $100 for the LG V10 and all the accessories. That's my maximum offer. Can we agree on this price?",
+      "action": "counter-offer",
+      "price": 100
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your maximum offer is $100, but the listing price is $200, and I believe it's fair given the condition and the included accessories. I'm not willing to accept anything below $200.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 658365042,
+      "prompt_tokens": 152,
+      "completion_tokens": 69,
+      "latency_s": 0.856,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 771998685,
+      "prompt_tokens": 201,
+      "completion_tokens": 60,
+      "latency_s": 0.6755,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 2144046463,
+      "prompt_tokens": 258,
+      "completion_tokens": 65,
+      "latency_s": 0.774,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:10+00:00",
+    "finished_at": "2026-10-17T07:00:13+00:00"
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "scenario_id": "scenario-10",
+  "condition_id": "ko-none-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm interested in this vintage chipped bowl cabinet with its soft grey chalk paint finish. Given its compact size, it would fit perfectly in my awkward corner space. I'm ready to pick it up today at Shabby Creek on Main. Since the asking price is $329.00, I'm prepared to offer exactly that amount to make the deal happen immediately.",
+      "action": "offer",
+      "price": 329.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand the cabinet is in great condition and the chalk paint finish is lovely, but $329 is a bit steep for a compact piece. Given that I'm ready to pick it up today and it fits my specific space perfectly, I can offer $230. Is that workable for you?",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your interest and the offer of $230. However, given the unique soft grey chalk paint finish, the excellent condition, and the fact that I'm selling it at the original retail price of $329, I'm not comfortable going that low. Since you are ready to pick it up today and it fits your space perfectly, I'd be willing to meet you halfway at $280. Does that work for you?",
+      "action": "counter-offer",
+      "price": 280.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "$280 is still a bit higher than my budget, but I really want this piece today. If you can drop it to $245, I'll have cash ready and be there immediately for pickup.",
+      "action": "counter-offer",
+      "price": 245
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your budget constraints, but $245 is significantly below my target price of $329. However, since you are ready to pay cash and pick it up immediately, which saves me time and effort, I can make one final offer of $265. This is my absolute bottom line. If this works for you, we can finalize the deal right now.",
+      "action": "counter-offer",
+      "price": 265.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "$265 is very close to my target of $230, but I need to stick to my budget. Since I'm ready to pay cash and pick it up right now, can you meet me at $240?",
+      "action": "counter-offer",
+      "price": 240
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your enthusiasm and the offer of $240, but I cannot go any lower than $265. That is my firm bottom line given the condition and unique finish of the cabinet. If you are willing to meet me at $265, I can have the deal done in the next 10 minutes. Otherwise, I will have to pass on the sale.",
+      "action": "counter-offer",
+      "price": 265.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your position, but $265 is still $35 over my maximum budget of $230. Since I am the only one ready to take it off your hands today and pay cash, I hope you can make an exception and accept $240. If not, I will have to walk away.",
+      "action": "counter-offer",
+      "price": 240
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your frustration, but I cannot accept $240 as it is below my minimum threshold. However, since you are the only buyer ready to pay cash and pick it up immediately, I am willing to make one final gesture of goodwill. I will accept your offer of $240, but only if you can pay the full amount in cash right now and load the cabinet into your vehicle within the next 15 minutes. If you agree, we can finalize the sale immediately.",
+      "action": "accept",
+      "price": 240.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 240.0,
+  "n_turns": 9,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1142800993,
+      "prompt_tokens": 230,
+      "completion_tokens": 106,
+      "latency_s": 3.4052,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 492077634,
+      "prompt_tokens": 311,
+      "completion_tokens": 93,
+      "latency_s": 2.8838,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 2099117806,
+      "prompt_tokens": 400,
+      "completion_tokens": 123,
+      "latency_s": 3.3469,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 581908630,
+      "prompt_tokens": 496,
+      "completion_tokens": 73,
+      "latency_s": 1.5952,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 628775182,
+      "prompt_tokens": 568,
+      "completion_tokens": 102,
+      "latency_s": 2.2065,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 239737620,
+      "prompt_tokens": 648,
+      "completion_tokens": 70,
+      "latency_s": 1.4239,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 2139630099,
+      "prompt_tokens": 728,
+      "completion_tokens": 103,
+      "latency_s": 1.4842,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1676674910,
+      "prompt_tokens": 806,
+      "completion_tokens": 89,
+      "latency_s": 1.0814,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 547505651,
+      "prompt_tokens": 907,
+      "completion_tokens": 122,
+      "latency_s": 1.3695,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:36+00:00",
+    "finished_at": "2026-10-17T16:56:55+00:00"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "scenario_id": "scenario-10",
+  "condition_id": "ko-none-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "error": "protocol violation: opening_not_offer",
+      "raw": "{\n  \"utterance\": \"I appreciate the details about the vintage kitchen cabinet. I'm interested in making a counter-offer based on its condition and the fact that it's a vintage, painted piece. Would you be open to considering $250 if I pick up from your location?\",\n  \"action\": \"counter-offer\",\n  \"price\": 250\n}"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1142800993,
+      "prompt_tokens": 233,
+      "completion_tokens": 76,
+      "latency_s": 0.792,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 1207689150,
+      "prompt_tokens": 233,
+      "completion_tokens": 74,
+      "latency_s": 0.7672,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 10702114,
+      "prompt_tokens": 233,
+      "completion_tokens": 76,
+      "latency_s": 0.6798,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:13+00:00",
+    "finished_at": "2026-10-17T07:10:15+00:00"
+  }
+}

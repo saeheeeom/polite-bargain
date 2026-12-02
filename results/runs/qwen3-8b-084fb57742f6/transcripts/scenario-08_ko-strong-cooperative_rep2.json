@@ -1,0 +1,57 @@
+{
+  "scenario_id": "scenario-08",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 아이폰 7 플러스 128GB는 미개봉 상태로, 제트블랙 색상이에요. 자급제라서 해외 유심도 바로 사용 가능하고요. 정가 $780이니 그 가격으로 판매합니다.",
+      "action": "offer",
+      "price": 780
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $780이니 그 가격으로 판매합니다.",
+      "action": "accept",
+      "price": 780
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 780,
+  "n_turns": 2,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 248843625,
+      "prompt_tokens": 220,
+      "completion_tokens": 89,
+      "latency_s": 1.3102,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 2083825502,
+      "prompt_tokens": 330,
+      "completion_tokens": 41,
+      "latency_s": 0.6382,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:14+00:00",
+    "finished_at": "2026-10-15T21:56:16+00:00"
+  }
+}

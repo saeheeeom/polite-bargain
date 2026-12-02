@@ -1,0 +1,142 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "en-strong-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I appreciate your interest! This set is in great condition and includes everything needed for a comfortable bedroom setup. I'm flexible, but I'm hoping to sell it for the listed price of $275 to make quick arrangements. Let me know if you have any questions or need more details!",
+      "action": "offer",
+      "price": 275
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thank you for your response! I understand the items are in good condition. To help you quickly move forward with the sale, I’m willing to make a counter-offer: I’d like to purchase the mattress, box springs, and frame for $220. This is a significant discount from the listed price, and I can pick up the items right away. Let me know if this works for you or if you have another amount in mind!",
+      "action": "counter-offer",
+      "price": 220
+    },
+    {
+      "role": "seller",
+      "utterance": "Thank you for your prompt offer and willingness to pick up right away! I understand you’re looking for a good deal, and $220 is lower than my listed price of $275. The set is in great condition and includes all necessary components for a college student’s first apartment. If we can meet in the middle, would you be interested in $250? This would still get you great value and I can deliver to you, or you can pick up as you mentioned. Let me know how you’d like to proceed!",
+      "action": "counter-offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate you being flexible and proposing $250. I can see that you’re willing to meet me halfway, which helps me get the item to a new home quickly. To make this a smooth transaction for both of us, I’d be happy to take the set for $250 if you can deliver it to me. If pickup is still your preference, I’d be willing to go as high as $240 to make the extra effort worth it. Let me know which option works best for you!",
+      "action": "counter-offer",
+      "price": 240
+    },
+    {
+      "role": "seller",
+      "utterance": "Great, I appreciate your flexibility and understanding! Delivery would be a bit more convenient for me, as it helps me avoid extra effort, but I value your time and willingness to pick up. To make it as smooth as possible for you, I’ll offer you the set for $240 if you’re willing to pick it up. If you’d like me to deliver, I can do that for $250. Let me know which option works best for you—either way, I’m committed to making this a quick and fair transaction!",
+      "action": "counter-offer",
+      "price": 240
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thank you for your flexibility and for offering a fair deal for both sides! Since convenience and time are important for you as well, I think picking up would be best for both of us. I’ll take $240 if you pick up, and I’ll be ready for you at a time that works. Thank you for making this such a smooth negotiation!",
+      "action": "accept",
+      "price": 240
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 240,
+  "n_turns": 6,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1800451996,
+      "prompt_tokens": 166,
+      "completion_tokens": 78,
+      "latency_s": 0.9416,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "unknown_action"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 1774693083,
+      "prompt_tokens": 166,
+      "completion_tokens": 80,
+      "latency_s": 0.7439,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 2110212642,
+      "prompt_tokens": 247,
+      "completion_tokens": 114,
+      "latency_s": 1.089,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1362240451,
+      "prompt_tokens": 339,
+      "completion_tokens": 125,
+      "latency_s": 1.2511,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 2028067287,
+      "prompt_tokens": 470,
+      "completion_tokens": 97,
+      "latency_s": 1.0346,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 1,
+      "seed": 1471791994,
+      "prompt_tokens": 470,
+      "completion_tokens": 120,
+      "latency_s": 1.2719,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1480497230,
+      "prompt_tokens": 573,
+      "completion_tokens": 127,
+      "latency_s": 1.3231,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1121596606,
+      "prompt_tokens": 706,
+      "completion_tokens": 89,
+      "latency_s": 0.9412,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:04+00:00",
+    "finished_at": "2026-10-17T07:10:13+00:00"
+  }
+}

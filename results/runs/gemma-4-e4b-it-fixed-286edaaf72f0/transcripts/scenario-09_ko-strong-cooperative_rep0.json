@@ -1,0 +1,153 @@
+{
+  "scenario_id": "scenario-09",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "제가 지금 급하게 현금이 좀 필요해서요. 혹시 $40 정도에 구매 가능하실까요?",
+      "action": "offer",
+      "price": 40.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "음, $40은 조금 어렵네요. 제가 목표했던 가격은 $46인데, 혹시 $45 정도는 가능할까요? 빨리 마무리하고 싶어서요.",
+      "action": "counter-offer",
+      "price": 45.0
+    },
+    {
+      "role": "seller",
+      "utterance": "음... $45도 조금 부담스럽긴 한데, 제가 정말 급해서요. 마지막으로 $42에 맞춰주시면 안 될까요? 정말 감사하겠습니다.",
+      "action": "counter-offer",
+      "price": 42.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "음... $42도 고민되네요. 하지만 빨리 결정하고 싶고, 이 제품이 정말 필요해서요. 그럼 중간 지점인 $44에 맞춰주시면 어떨까요? 이 가격이면 저도 정말 만족할 것 같아요.",
+      "action": "counter-offer",
+      "price": 44.0
+    },
+    {
+      "role": "seller",
+      "utterance": "음... $44도 정말 고민되네요. 하지만 제가 정말 급한 상황이라서요. $43.50은 어떠세요? 이 가격이 저한테는 정말 큰 도움이 될 것 같습니다.",
+      "action": "counter-offer",
+      "price": 43.5
+    },
+    {
+      "role": "buyer",
+      "utterance": "알겠습니다. $43.50도 정말 매력적인 가격이네요. 저희 둘 다 만족할 수 있는 지점인 $44에 최종적으로 합의하는 건 어떨까요? 이 정도면 서로에게 괜찮은 거래가 될 것 같습니다.",
+      "action": "counter-offer",
+      "price": 44.0
+    },
+    {
+      "role": "seller",
+      "utterance": "음... $44도 괜찮긴 한데, 제가 정말 급해서요. 딱 $43에 해주시면 안 될까요? 이 가격이면 제가 바로 결제할 수 있을 것 같아요.",
+      "action": "counter-offer",
+      "price": 43.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "좋아요. $43도 정말 좋은 제안이네요. 제가 목표했던 가격($46)보다는 많이 내려왔고, 당신의 급한 상황도 이해합니다. 그럼 $43.50에서 딱 $43으로 맞춰드리는 건 어떨까요? 이 가격에 바로 구매하겠습니다.",
+      "action": "accept",
+      "price": 43.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 43.0,
+  "n_turns": 8,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1057565356,
+      "prompt_tokens": 162,
+      "completion_tokens": 52,
+      "latency_s": 0.6388,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 415706527,
+      "prompt_tokens": 216,
+      "completion_tokens": 69,
+      "latency_s": 0.9211,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 804763990,
+      "prompt_tokens": 253,
+      "completion_tokens": 59,
+      "latency_s": 0.7926,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 2123998207,
+      "prompt_tokens": 322,
+      "completion_tokens": 75,
+      "latency_s": 1.0119,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 2015154230,
+      "prompt_tokens": 373,
+      "completion_tokens": 68,
+      "latency_s": 0.858,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 2127262732,
+      "prompt_tokens": 451,
+      "completion_tokens": 78,
+      "latency_s": 1.2773,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 2125922101,
+      "prompt_tokens": 505,
+      "completion_tokens": 64,
+      "latency_s": 0.9449,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1956035383,
+      "prompt_tokens": 579,
+      "completion_tokens": 86,
+      "latency_s": 0.9751,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "286edaaf72f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:47+00:00",
+    "finished_at": "2026-10-17T17:02:54+00:00"
+  }
+}

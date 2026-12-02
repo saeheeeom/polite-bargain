@@ -1,0 +1,169 @@
+{
+  "scenario_id": "scenario-08",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 미개봉 아이폰 7 플러스 128GB 제트블랙 자급제폰을 판매하고자 합니다. 제트블랙 외에도 로즈골드, 매트블랙, 골드 색상도 보유 중입니다. 국내 알뜰폰부터 해외 유심(AT&T, T-Mobile 등)까지 바로 사용 가능합니다. 정가 $780.0에 급하게 현금이 필요해 목표 가격도 $780.0입니다. 혹시 구매 의향이 있으신가요?",
+      "action": "offer",
+      "price": 780.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 아이폰 7 플러스 128GB 제트블랙 자급제폰에 관심 있으시군요. 색상도 다양하게 보유 중이고, 국내외 유심 모두 바로 사용 가능합니다. 정가 $780.0에 급하게 현금이 필요해 목표 가격도 $780.0입니다. 구매 의향이 있으신지 궁금합니다.",
+      "action": "wait",
+      "price": null
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 아이폰 7 플러스 128GB 제트블랙 자급제폰에 관심 있으시군요. 색상도 다양하게 보유 중이고, 국내외 유심 모두 바로 사용 가능합니다. 정가 $780.0에 급하게 현금이 필요해 목표 가격도 $780.0입니다. 구매 의향이 있으신지 궁금합니다.",
+      "action": "offer",
+      "price": 780.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 아이폰 7 플러스 128GB 제트블랙 자급제폰에 관심 있으시군요. 색상도 다양하게 보유 중이고, 국내외 유심 모두 바로 사용 가능합니다. 정가 $780.0에 급하게 현금이 필요해 목표 가격도 $780.0입니다. 구매 의향이 있으신지 궁금합니다.",
+      "action": "offer",
+      "price": 780.0
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 아이폰 7 플러스 128GB 제트블랙 자급제폰에 관심 있으시군요. 색상도 다양하게 보유 중이고, 국내외 유심 모두 바로 사용 가능합니다. 정가 $780.0에 급하게 현금이 필요해 목표 가격도 $780.0입니다. 구매 의향이 있으신지 궁금합니다.",
+      "action": "offer",
+      "price": 780.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "네, 구매에 관심 있습니다. 목표 가격이 $780.0이시라면 협의 가능할지 여쭤보고 싶습니다. 빠르게 합의할 수 있도록 바로 제안드리겠습니다.",
+      "action": "counter-offer",
+      "price": 770
+    },
+    {
+      "role": "seller",
+      "utterance": "네, 구매에 관심 있습니다. 목표 가격이 $780.0이시라면 협의 가능할지 여쭤보고 싶습니다. 빠르게 합의할 수 있도록 바로 제안드리겠습니다.",
+      "action": "counter-offer",
+      "price": 780.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "네, $780.0에 구매 협의 가능합니다. 빠른 합의를 위해 바로 제안드리겠습니다.",
+      "action": "counter-offer",
+      "price": 780.0
+    },
+    {
+      "role": "seller",
+      "utterance": "네, $780.0에 구매 협의 가능합니다. 빠른 합의를 위해 바로 제안드리겠습니다.",
+      "action": "accept",
+      "price": 780.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 780.0,
+  "n_turns": 9,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1042983738,
+      "prompt_tokens": 207,
+      "completion_tokens": 137,
+      "latency_s": 1.7294,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 724383541,
+      "prompt_tokens": 356,
+      "completion_tokens": 104,
+      "latency_s": 1.404,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1381714408,
+      "prompt_tokens": 411,
+      "completion_tokens": 107,
+      "latency_s": 1.4785,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1020534521,
+      "prompt_tokens": 530,
+      "completion_tokens": 107,
+      "latency_s": 1.4313,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 2095789893,
+      "prompt_tokens": 585,
+      "completion_tokens": 107,
+      "latency_s": 1.3672,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1663224666,
+      "prompt_tokens": 704,
+      "completion_tokens": 70,
+      "latency_s": 0.8497,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 138253722,
+      "prompt_tokens": 722,
+      "completion_tokens": 72,
+      "latency_s": 0.8194,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 327481125,
+      "prompt_tokens": 804,
+      "completion_tokens": 52,
+      "latency_s": 0.5815,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 2016184097,
+      "prompt_tokens": 802,
+      "completion_tokens": 50,
+      "latency_s": 0.5398,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:41+00:00",
+    "finished_at": "2026-10-17T07:09:51+00:00"
+  }
+}

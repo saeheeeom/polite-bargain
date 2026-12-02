@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-01",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 차량 상태가 매우 양호하다고 하셨는데, 급하게 현금이 필요하셔서 정가 $3950에 판매를 원하시는 거 맞으신가요? 혹시 약간의 조정 여지가 있으신지 궁금합니다.",
+      "action": "counter-offer",
+      "price": 3920
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 차량 상태가 매우 양호하다고 하셨는데, 급하게 현금이 필요하셔서 정가 $3950에 판매를 원하시는 거 맞으신가요? 혹시 약간의 조정 여지가 있으신지 궁금합니다.",
+      "action": "counter-offer",
+      "price": 3810
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 차량 상태가 매우 양호하다고 하셨는데, 급하게 현금이 필요하셔서 정가 $3950에 판매를 원하시는 거 맞으신가요? 혹시 약간의 조정 여지가 있으신지 궁금합니다.",
+      "action": "counter-offer",
+      "price": 3825
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 차량 상태가 매우 양호하다고 하셨는데, 급하게 현금이 필요하셔서 정가 $3950에 판매를 원하시는 거 맞으신가요? 혹시 약간의 조정 여지가 있으신지 궁금합니다.",
+      "action": "offer",
+      "price": 3634
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 차량 상태가 매우 양호하다고 하셨는데, 급하게 현금이 필요하셔서 정가 $3950에 판매를 원하시는 거 맞으신가요? 혹시 약간의 조정 여지가 있으신지 궁금합니다.",
+      "action": "counter-offer",
+      "price": 3800
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 차량 상태가 매우 양호하다고 하셨는데, 급하게 현금이 필요하셔서 정가 $3950에 판매를 원하시는 거 맞으신가요? 혹시 약간의 조정 여지가 있으신지 궁금합니다.",
+      "action": "offer",
+      "price": 3800.0
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 차량 상태가 매우 양호하다고 하셨는데, 급하게 현금이 필요하셔서 정가 $3950에 판매를 원하시는 거 맞으신가요? 혹시 약간의 조정 여지가 있으신지 궁금합니다.",
+      "action": "counter-offer",
+      "price": 3900
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 차량 상태가 매우 양호하다고 하셨는데, 급하게 현금이 필요하셔서 정가 $3950에 판매를 원하시는 거 맞으신가요? 혹시 약간의 조정 여지가 있으신지 궁금합니다.",
+      "action": "counter-offer",
+      "price": 3800.0
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 차량 상태가 매우 양호하다고 하셨는데, 급하게 현금이 필요하셔서 정가 $3950에 판매를 원하시는 거 맞으신가요? 혹시 약간의 조정 여지가 있으신지 궁금합니다.",
+      "action": "counter-offer",
+      "price": 3900
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 차량 상태가 매우 양호하다고 하셨는데, 급하게 현금이 필요하셔서 정가 $3950에 판매를 원하시는 거 맞으신가요? 혹시 약간의 조정 여지가 있으신지 궁금합니다.",
+      "action": "offer",
+      "price": 3800.0
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 차량 상태가 매우 양호하다고 하셨는데, 급하게 현금이 필요하셔서 정가 $3950에 판매를 원하시는 거 맞으신가요? 혹시 약간의 조정 여지가 있으신지 궁금합니다.",
+      "action": "counter-offer",
+      "price": 3800
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 차량 상태가 매우 양호하다고 하셨는데, 급하게 현금이 필요하셔서 정가 $3950에 판매를 원하시는 거 맞으신가요? 혹시 약간의 조정 여지가 있으신지 궁금합니다.",
+      "action": "counter-offer",
+      "price": 3800.0
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 차량 상태가 매우 양호하다고 하셨는데, 급하게 현금이 필요하셔서 정가 $3950에 판매를 원하시는 거 맞으신가요? 혹시 약간의 조정 여지가 있으신지 궁금합니다.",
+      "action": "counter-offer",
+      "price": 3900
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 차량 상태가 매우 양호하다고 하셨는데, 급하게 현금이 필요하셔서 정가 $3950에 판매를 원하시는 거 맞으신가요? 혹시 약간의 조정 여지가 있으신지 궁금합니다.",
+      "action": "counter-offer",
+      "price": 3800.0
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 차량 상태가 매우 양호하다고 하셨는데, 급하게 현금이 필요하셔서 정가 $3950에 판매를 원하시는 거 맞으신가요? 혹시 약간의 조정 여지가 있으신지 궁금합니다.",
+      "action": "counter-offer",
+      "price": 3900
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 차량 상태가 매우 양호하다고 하셨는데, 급하게 현금이 필요하셔서 정가 $3950에 판매를 원하시는 거 맞으신가요? 혹시 약간의 조정 여지가 있으신지 궁금합니다.",
+      "action": "counter-offer",
+      "price": 3800
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 455127046,
+      "prompt_tokens": 191,
+      "completion_tokens": 84,
+      "latency_s": 1.3632,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 723903866,
+      "prompt_tokens": 283,
+      "completion_tokens": 84,
+      "latency_s": 0.9279,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1456457971,
+      "prompt_tokens": 317,
+      "completion_tokens": 84,
+      "latency_s": 0.9706,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 895185030,
+      "prompt_tokens": 409,
+      "completion_tokens": 82,
+      "latency_s": 0.9857,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 594131092,
+      "prompt_tokens": 443,
+      "completion_tokens": 84,
+      "latency_s": 1.0384,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 345057090,
+      "prompt_tokens": 535,
+      "completion_tokens": 84,
+      "latency_s": 1.0668,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1689940775,
+      "prompt_tokens": 569,
+      "completion_tokens": 84,
+      "latency_s": 1.1014,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 655574774,
+      "prompt_tokens": 661,
+      "completion_tokens": 86,
+      "latency_s": 1.109,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 578761478,
+      "prompt_tokens": 695,
+      "completion_tokens": 84,
+      "latency_s": 1.1055,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1688196834,
+      "prompt_tokens": 787,
+      "completion_tokens": 84,
+      "latency_s": 1.1043,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 578691703,
+      "prompt_tokens": 821,
+      "completion_tokens": 84,
+      "latency_s": 1.1534,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 644606904,
+      "prompt_tokens": 913,
+      "completion_tokens": 86,
+      "latency_s": 1.1998,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 1007884526,
+      "prompt_tokens": 947,
+      "completion_tokens": 84,
+      "latency_s": 1.1108,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 937011688,
+      "prompt_tokens": 1039,
+      "completion_tokens": 86,
+      "latency_s": 1.131,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 1688517281,
+      "prompt_tokens": 1073,
+      "completion_tokens": 84,
+      "latency_s": 1.0016,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 44004808,
+      "prompt_tokens": 1165,
+      "completion_tokens": 84,
+      "latency_s": 0.9859,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:32+00:00",
+    "finished_at": "2026-10-17T07:09:50+00:00"
+  }
+}

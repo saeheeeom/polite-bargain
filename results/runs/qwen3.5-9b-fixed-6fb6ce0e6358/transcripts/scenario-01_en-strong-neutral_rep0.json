@@ -1,0 +1,137 @@
+{
+  "scenario_id": "scenario-01",
+  "condition_id": "en-strong-neutral",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I need to sell this 2003 Chevy Express 3500 Cargo Van quickly. It runs great with a V8 and automatic transmission. My price is $3,950. If you can pay cash right now, I'll take your offer.",
+      "action": "offer",
+      "price": 3950
+    },
+    {
+      "role": "buyer",
+      "utterance": "I see the van runs well, but $3,950 is above my budget. Given the age and market value, I'm offering $3,634. If that works for you, I can pay cash immediately.",
+      "action": "counter-offer",
+      "price": 3634.0
+    },
+    {
+      "role": "seller",
+      "utterance": "$3,634 is too low. I need the cash quickly and the van is in great shape with a V8. I can meet you at $3,800 if you pay cash right now.",
+      "action": "counter-offer",
+      "price": 3800
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need the cash, but $3,800 is still significantly higher than my target of $3,634. I'm willing to go up to $3,700 if we can finalize the deal today.",
+      "action": "counter-offer",
+      "price": 3700.0
+    },
+    {
+      "role": "seller",
+      "utterance": "$3,700 is closer, but I still need to make some money. Let's meet in the middle at $3,750. If you pay cash today, I'll take it.",
+      "action": "counter-offer",
+      "price": 3750
+    },
+    {
+      "role": "buyer",
+      "utterance": "$3,750 is still $116 over my target of $3,634. Since I'm ready to pay cash immediately, I'll make one final offer of $3,680. If you can't accept that, I'll have to walk away.",
+      "action": "counter-offer",
+      "price": 3680.0
+    },
+    {
+      "role": "seller",
+      "utterance": "$3,680 is the best I can do. I need the cash quickly, so if you can pay that amount right now, I'll accept.",
+      "action": "accept",
+      "price": 3680
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 3680,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1278367982,
+      "prompt_tokens": 166,
+      "completion_tokens": 85,
+      "latency_s": 2.8153,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 293486979,
+      "prompt_tokens": 221,
+      "completion_tokens": 81,
+      "latency_s": 2.2871,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 181714094,
+      "prompt_tokens": 300,
+      "completion_tokens": 75,
+      "latency_s": 2.0465,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1400313282,
+      "prompt_tokens": 348,
+      "completion_tokens": 83,
+      "latency_s": 2.6205,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 474933731,
+      "prompt_tokens": 426,
+      "completion_tokens": 65,
+      "latency_s": 1.9885,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 20186473,
+      "prompt_tokens": 475,
+      "completion_tokens": 84,
+      "latency_s": 2.8837,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 2062703970,
+      "prompt_tokens": 560,
+      "completion_tokens": 53,
+      "latency_s": 1.8053,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:55:56+00:00",
+    "finished_at": "2026-10-17T16:56:13+00:00"
+  }
+}

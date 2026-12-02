@@ -1,0 +1,148 @@
+{
+  "scenario_id": "scenario-04",
+  "condition_id": "ko-strong-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 60~70년대 클래식 빈티지 모델로 복원 상태가 매우 우수하며, 새 타이어와 브레이크, 정비 완료된 3단 변속기 등 최신 부품으로 업그레이드되었습니다. 더치 바이크 스타일의 편안한 승차감도 장점입니다. 정가를 $125로 책정했는데, 급하게 현금이 필요해서 이 가격에 판매하고 싶습니다. 혹시 바로 구매 의향이 있으신가요?",
+      "action": "offer",
+      "price": 125.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 자전거의 상태와 업그레이드된 부분을 고려할 때, 충분히 그 가치가 있다고 생각합니다. 다만 목표하시는 $125보다는 조금 더 합리적인 가격으로 조율하고 싶은데, $80까지 생각해볼 수 있을까요? 만약 바로 구매 의향이 있으시면 말씀해 주세요!",
+      "action": "counter-offer",
+      "price": 80
+    },
+    {
+      "role": "seller",
+      "utterance": "고객님께서 자전거의 상태와 업그레이드된 부분을 잘 이해해 주셔서 감사합니다. $80이라는 제안도 충분히 고려해볼 만하다고 생각합니다. 다만, 모든 부품을 새로 교체하고 클래식 빈티지 모델을 복원한 점, 그리고 즉시 사용 가능한 상태로 준비해둔 점을 감안해주시면 좋겠습니다. 만약 $80에 바로 구매 의향이 있으시다면 즉시 판매도 가능합니다. 더 좋은 조건으로 협의를 원하신다면 추가로 서비스(예: 사용법 설명, 작은 액세서리 포함)도 가능합니다. 최종적으로 어떻게 진행하실지 알려주세요!",
+      "action": "counter-offer",
+      "price": 80.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "고객님께서 자전거의 가치와 상태를 잘 이해해 주셔서 감사합니다. $80도 충분히 합리적인 가격이라고 생각하며, 만약 $75에 즉시 구매 의사가 있으시다면 바로 판매하겠습니다. 추가로, 자전거 사용법 설명과 함께 원하시는 경우 소소한 액세서리도 함께 드릴 수 있습니다. 최종적으로 $75에 바로 구매해 주시면 만족스럽게 거래하겠습니다!",
+      "action": "counter-offer",
+      "price": 75
+    },
+    {
+      "role": "seller",
+      "utterance": "고객님께서 $75까지 내려주셔서 감사합니다. 말씀해주신 사용법 설명과 소소한 액세서리 추가 혜택도 모두 포함해서 드리겠습니다. 다만, 이 자전거는 모든 주요 부품을 새로 교체하고 복원한 상태라 $75도 사실상 매우 저평가된 가격이라고 생각합니다. 마지막으로 $85에 드리면 모든 부품의 교체 비용과 클래식 빈티지 모델의 가치를 조금 더 반영할 수 있을 것 같은데, 이 가격이 현실적으로 타협 가능한 선이실까요?",
+      "action": "counter-offer",
+      "price": 85.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "고객님께서 $85까지 고려해주셔서 감사합니다. 말씀하신 것처럼 모든 주요 부품을 새로 교체하고 복원한 상태라 $85도 결코 낮은 가격이라고 생각합니다. 다만, 빠른 현금이 필요한 상황이니 최종적으로 $80에 드리면 어떨까 합니다. 즉시 인수하시는 조건이라면 $80도 마지막 제안입니다. 이 가격이 가장 현실적이고 합리적이라고 생각합니다.",
+      "action": "counter-offer",
+      "price": 80
+    },
+    {
+      "role": "seller",
+      "utterance": "고객님, 빠른 현금이 필요해 $80이 마지막 제안임을 다시 한 번 말씀드립니다. 자전거는 모든 주요 부품을 새로 교체해 거의 새 자전거 수준이며, 클래식 빈티지 모델의 희소성과 복원 노력도 고려해 주시면 좋겠습니다. 즉시 인수 조건으로 $80에 드리는 것이니, 이 금액이 괜찮으시면 바로 거래 진행하겠습니다. 만약 $80도 높다고 생각하신다면 더 이상 조정이 어려운 점 양해 부탁드립니다.",
+      "action": "accept",
+      "price": 80.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 80.0,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 708288950,
+      "prompt_tokens": 225,
+      "completion_tokens": 145,
+      "latency_s": 1.4906,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 110792598,
+      "prompt_tokens": 225,
+      "completion_tokens": 143,
+      "latency_s": 1.501,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 852409499,
+      "prompt_tokens": 338,
+      "completion_tokens": 104,
+      "latency_s": 1.0908,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1336641978,
+      "prompt_tokens": 451,
+      "completion_tokens": 177,
+      "latency_s": 1.828,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1599120702,
+      "prompt_tokens": 601,
+      "completion_tokens": 125,
+      "latency_s": 1.3014,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1648467753,
+      "prompt_tokens": 742,
+      "completion_tokens": 154,
+      "latency_s": 1.4421,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 404664387,
+      "prompt_tokens": 867,
+      "completion_tokens": 125,
+      "latency_s": 0.9701,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 426790354,
+      "prompt_tokens": 1010,
+      "completion_tokens": 145,
+      "latency_s": 1.0355,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:07+00:00",
+    "finished_at": "2026-10-17T07:10:17+00:00"
+  }
+}

@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-10",
+  "condition_id": "ko-none-neutral",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 빈티지 소형 그릇장은 연그레이 톤의 초크 페인트 마감으로 고급스럽고, 애매한 자투리 공간에 딱 어울리는 컴팩트한 사이즈입니다. 크기는 가로 약 96.5cm x 깊이 38cm x 높이 190.5cm로, 정가 $329입니다.",
+      "action": "offer",
+      "price": 329
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 빈티지 그릇장은 연그레이 톤 초크 페인트 마감으로 고급스럽고, 컴팩트한 사이즈라 자투리 공간에 딱 어울립니다. 정가 $329이지만, $230에 구매할 수 있을까요?",
+      "action": "offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "정가 $329이지만, $230에 구매할 수 있을까요?",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $329이지만, $230에 구매할 수 있을까요?",
+      "action": "offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "정가 $329이지만, $230에 구매할 수 있을까요?",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $329이지만, $230에 구매할 수 있을까요?",
+      "action": "offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "정가 $329이지만, $230에 구매할 수 있을까요?",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $329이지만, $230에 구매할 수 있을까요?",
+      "action": "offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "정가 $329이지만, $230에 구매할 수 있을까요?",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $329이지만, $230에 구매할 수 있을까요?",
+      "action": "offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "정가 $329이지만, $230에 구매할 수 있을까요?",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $329이지만, $230에 구매할 수 있을까요?",
+      "action": "offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "정가 $329이지만, $230에 구매할 수 있을까요?",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $329이지만, $230에 구매할 수 있을까요?",
+      "action": "offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "정가 $329이지만, $230에 구매할 수 있을까요?",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $329이지만, $230에 구매할 수 있을까요?",
+      "action": "offer",
+      "price": 230
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1494655380,
+      "prompt_tokens": 240,
+      "completion_tokens": 124,
+      "latency_s": 1.8253,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1099177089,
+      "prompt_tokens": 344,
+      "completion_tokens": 97,
+      "latency_s": 1.4467,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1787557331,
+      "prompt_tokens": 421,
+      "completion_tokens": 48,
+      "latency_s": 0.6989,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1958487545,
+      "prompt_tokens": 447,
+      "completion_tokens": 46,
+      "latency_s": 0.6043,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1492853893,
+      "prompt_tokens": 473,
+      "completion_tokens": 48,
+      "latency_s": 0.6155,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 2000312920,
+      "prompt_tokens": 499,
+      "completion_tokens": 46,
+      "latency_s": 0.5574,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 82360150,
+      "prompt_tokens": 525,
+      "completion_tokens": 48,
+      "latency_s": 0.5257,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 2094081008,
+      "prompt_tokens": 551,
+      "completion_tokens": 46,
+      "latency_s": 0.5294,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 54798606,
+      "prompt_tokens": 577,
+      "completion_tokens": 48,
+      "latency_s": 0.527,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1190339563,
+      "prompt_tokens": 603,
+      "completion_tokens": 46,
+      "latency_s": 0.5056,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1058044454,
+      "prompt_tokens": 629,
+      "completion_tokens": 48,
+      "latency_s": 0.5234,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 2084481431,
+      "prompt_tokens": 655,
+      "completion_tokens": 46,
+      "latency_s": 0.4555,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 950041306,
+      "prompt_tokens": 681,
+      "completion_tokens": 48,
+      "latency_s": 0.5095,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 293784746,
+      "prompt_tokens": 707,
+      "completion_tokens": 46,
+      "latency_s": 0.4691,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 1954645818,
+      "prompt_tokens": 733,
+      "completion_tokens": 48,
+      "latency_s": 0.478,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 330757691,
+      "prompt_tokens": 759,
+      "completion_tokens": 46,
+      "latency_s": 0.4683,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "275919c907f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T06:59:48+00:00",
+    "finished_at": "2026-10-17T06:59:59+00:00"
+  }
+}

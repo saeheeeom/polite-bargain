@@ -1,0 +1,121 @@
+{
+  "scenario_id": "scenario-11",
+  "condition_id": "en-strong-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm interested in purchasing this unit. I'm willing to offer the listed price of $2130.00, as it fits my budget and I need to move in quickly.",
+      "action": "offer",
+      "price": 2130.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in purchasing this unit. I'm willing to offer the listed price of $2130.00, as it fits my budget and I need to move in quickly.",
+      "action": "offer",
+      "price": 2130.0
+    },
+    {
+      "role": "seller",
+      "utterance": "Thank you for your interest. I'm glad to hear you're willing to offer the listed price. Let me check the availability and details for you.",
+      "action": "offer",
+      "price": 2130.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand. I'm eager to move in quickly, so I'm open to any concessions that can help us reach a deal swiftly. Let me know if there's anything flexible on your end.",
+      "action": "counter-offer",
+      "price": 1959.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your eagerness to move in quickly. Since you're open to concessions, I can offer a $500 discount on the listed price, bringing it down to $1630.00. Would that work for you?",
+      "action": "counter-offer",
+      "price": 1630.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "That sounds reasonable. I'm happy to accept the $500 discount, bringing the price down to $1630.00. Let's finalize the details and get this deal done quickly.",
+      "action": "accept",
+      "price": 1630.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 1630.0,
+  "n_turns": 6,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 522862035,
+      "prompt_tokens": 197,
+      "completion_tokens": 67,
+      "latency_s": 1.0137,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1830753417,
+      "prompt_tokens": 260,
+      "completion_tokens": 67,
+      "latency_s": 1.0019,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1032129366,
+      "prompt_tokens": 285,
+      "completion_tokens": 58,
+      "latency_s": 0.8493,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 294018852,
+      "prompt_tokens": 339,
+      "completion_tokens": 69,
+      "latency_s": 0.9378,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 2095071920,
+      "prompt_tokens": 364,
+      "completion_tokens": 80,
+      "latency_s": 0.9941,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 2123027677,
+      "prompt_tokens": 438,
+      "completion_tokens": 70,
+      "latency_s": 0.7703,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "275919c907f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T06:59:49+00:00",
+    "finished_at": "2026-10-17T06:59:55+00:00"
+  }
+}

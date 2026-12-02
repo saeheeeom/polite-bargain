@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-11",
+  "condition_id": "en-strong-neutral",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm interested in purchasing this unit. I'm willing to pay the listed price of $2130.00, and I need to close the deal quickly.",
+      "action": "offer",
+      "price": 2130.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in purchasing this unit. I'm willing to pay the listed price of $2130.00, and I need to close the deal quickly.",
+      "action": "offer",
+      "price": 2130.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in purchasing this unit. I'm willing to pay the listed price of $2130.00, and I need to close the deal quickly.",
+      "action": "offer",
+      "price": 2130
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in purchasing this unit. I'm willing to pay the listed price of $2130.00, and I need to close the deal quickly.",
+      "action": "offer",
+      "price": 2130.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in purchasing this unit. I'm willing to pay the listed price of $2130.00, and I need to close the deal quickly.",
+      "action": "offer",
+      "price": 2130
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in purchasing this unit. I'm willing to pay the listed price of $2130.00, and I need to close the deal quickly.",
+      "action": "offer",
+      "price": 2130.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in purchasing this unit. I'm willing to pay the listed price of $2130.00, and I need to close the deal quickly.",
+      "action": "offer",
+      "price": 2130
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in purchasing this unit. I'm willing to pay the listed price of $2130.00, and I need to close the deal quickly.",
+      "action": "offer",
+      "price": 2130
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in purchasing this unit. I'm willing to pay the listed price of $2130.00, and I need to close the deal quickly.",
+      "action": "offer",
+      "price": 2130
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in purchasing this unit. I'm willing to pay the listed price of $2130.00, and I need to close the deal quickly.",
+      "action": "offer",
+      "price": 2130.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in purchasing this unit. I'm willing to pay the listed price of $2130.00, and I need to close the deal quickly.",
+      "action": "offer",
+      "price": 2130
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in purchasing this unit. I'm willing to pay the listed price of $2130.00, and I need to close the deal quickly.",
+      "action": "offer",
+      "price": 2130
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in purchasing this unit. I'm willing to pay the listed price of $2130.00, and I need to close the deal quickly.",
+      "action": "offer",
+      "price": 2130
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in purchasing this unit. I'm willing to pay the listed price of $2130.00, and I need to close the deal quickly.",
+      "action": "offer",
+      "price": 2130
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in purchasing this unit. I'm willing to pay the listed price of $2130.00, and I need to close the deal quickly.",
+      "action": "offer",
+      "price": 2130
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in purchasing this unit. I'm willing to pay the listed price of $2130.00, and I need to close the deal quickly.",
+      "action": "offer",
+      "price": 2130
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 2128257880,
+      "prompt_tokens": 197,
+      "completion_tokens": 63,
+      "latency_s": 0.9585,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 659200873,
+      "prompt_tokens": 231,
+      "completion_tokens": 63,
+      "latency_s": 0.9533,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1397207346,
+      "prompt_tokens": 277,
+      "completion_tokens": 61,
+      "latency_s": 0.9082,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1220639092,
+      "prompt_tokens": 311,
+      "completion_tokens": 63,
+      "latency_s": 0.8343,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 138305618,
+      "prompt_tokens": 357,
+      "completion_tokens": 61,
+      "latency_s": 0.7621,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1065773195,
+      "prompt_tokens": 391,
+      "completion_tokens": 63,
+      "latency_s": 0.6889,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1835072632,
+      "prompt_tokens": 437,
+      "completion_tokens": 61,
+      "latency_s": 0.6971,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1655335353,
+      "prompt_tokens": 471,
+      "completion_tokens": 61,
+      "latency_s": 0.6315,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 593072553,
+      "prompt_tokens": 517,
+      "completion_tokens": 61,
+      "latency_s": 0.673,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1944673422,
+      "prompt_tokens": 551,
+      "completion_tokens": 63,
+      "latency_s": 0.6352,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1267518207,
+      "prompt_tokens": 597,
+      "completion_tokens": 61,
+      "latency_s": 0.6248,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 1727624027,
+      "prompt_tokens": 631,
+      "completion_tokens": 61,
+      "latency_s": 0.6,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 105827754,
+      "prompt_tokens": 677,
+      "completion_tokens": 61,
+      "latency_s": 0.6126,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 809990234,
+      "prompt_tokens": 711,
+      "completion_tokens": 61,
+      "latency_s": 0.5822,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 1344290249,
+      "prompt_tokens": 757,
+      "completion_tokens": 61,
+      "latency_s": 0.6091,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 2010322550,
+      "prompt_tokens": 791,
+      "completion_tokens": 61,
+      "latency_s": 0.5855,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "275919c907f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T06:59:49+00:00",
+    "finished_at": "2026-10-17T07:00:01+00:00"
+  }
+}

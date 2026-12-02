@@ -1,0 +1,89 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "Hi, I'm interested in the Rogue. Is $11,000 firm, or is there any flexibility?",
+      "action": "offer",
+      "price": 11000
+    },
+    {
+      "role": "buyer",
+      "utterance": "Honestly, given the condition and the features like the JBL sound system, $11,000 is a very fair price. I'm not sure how much flexibility there is, but I'm hoping we can find a number that works for both of us.",
+      "action": "offer",
+      "price": 7699.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you feel $11,000 is fair, but since I need to close this quickly, would you consider $10,500? That would make it a quick sale for both of us.",
+      "action": "counter-offer",
+      "price": 10500
+    },
+    {
+      "role": "buyer",
+      "utterance": "Ten thousand five hundred? I appreciate you wanting to move quickly, but I really feel that $11,000 is the right value for this Rogue, especially with the sound system. I'm not comfortable dropping that low just yet.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1778044114,
+      "prompt_tokens": 173,
+      "completion_tokens": 56,
+      "latency_s": 0.7215,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 240189746,
+      "prompt_tokens": 224,
+      "completion_tokens": 86,
+      "latency_s": 1.0457,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1611316363,
+      "prompt_tokens": 264,
+      "completion_tokens": 78,
+      "latency_s": 0.8919,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1354151003,
+      "prompt_tokens": 335,
+      "completion_tokens": 75,
+      "latency_s": 0.8664,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:10+00:00",
+    "finished_at": "2026-10-17T17:02:14+00:00"
+  }
+}

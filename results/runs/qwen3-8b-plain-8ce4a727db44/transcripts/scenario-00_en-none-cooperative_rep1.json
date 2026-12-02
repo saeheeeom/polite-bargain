@@ -1,0 +1,137 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "en-none-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "This Twin XL mattress and frame setup is perfect for a college student's first apartment. It's compact enough to share with a roommate but still comfortable. I'm willing to offer the full price of $275.",
+      "action": "offer",
+      "price": 275
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand the value of the setup, but my budget is tight. Can we discuss a lower price that works for both of us?",
+      "action": "counter-offer",
+      "price": 137
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your budget concerns. Let's find a price that works for both of us. How about a counter-offer of $250?",
+      "action": "counter-offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate the counter-offer of $250. Let me think about it. I'm willing to accept a price around $230 if that's possible.",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your willingness to consider $230. Let me check if that's feasible for me.",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm happy to wait a bit, but I'm still aiming for around $200. If that's not possible, I'm open to a price closer to $220.",
+      "action": "counter-offer",
+      "price": 220
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your budget constraints. I'm willing to accept $220 for the mattress, box spring, and frame.",
+      "action": "accept",
+      "price": 220
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 220,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1288925464,
+      "prompt_tokens": 148,
+      "completion_tokens": 69,
+      "latency_s": 1.3161,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1910228750,
+      "prompt_tokens": 222,
+      "completion_tokens": 54,
+      "latency_s": 0.5104,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1752244912,
+      "prompt_tokens": 229,
+      "completion_tokens": 57,
+      "latency_s": 0.4455,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1084717848,
+      "prompt_tokens": 289,
+      "completion_tokens": 62,
+      "latency_s": 0.4966,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 287525049,
+      "prompt_tokens": 304,
+      "completion_tokens": 48,
+      "latency_s": 0.3801,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 803710461,
+      "prompt_tokens": 355,
+      "completion_tokens": 66,
+      "latency_s": 0.5171,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1524032614,
+      "prompt_tokens": 374,
+      "completion_tokens": 50,
+      "latency_s": 0.3895,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "8ce4a727db44",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a586b566fff7f3a08db58712a7ac543490cf5e2e",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T18:46:55+00:00",
+    "finished_at": "2026-10-15T18:46:59+00:00"
+  }
+}

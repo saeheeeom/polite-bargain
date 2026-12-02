@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-04",
+  "condition_id": "en-none-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "This bike is in excellent condition with mostly new parts, including tires and brakes, plus a well-serviced transmission. The comfortable upright seating makes it perfect for daily riding. I'm asking $125 for this classic 3-speed.",
+      "action": "offer",
+      "price": 125.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I really like the condition of this bike, especially the new tires and serviced transmission. However, $125 is quite a bit over my budget for a vintage 3-speed. I'm willing to pay $62 if we can close the deal right now.",
+      "action": "offer",
+      "price": 62.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your interest and the offer, but $62 is significantly below the value of a bike with mostly new parts and a well-serviced transmission. Given the condition and the classic nature of the bike, I can't accept that price. My target is $125, so I'm afraid I have to stand firm on that.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1878212125,
+      "prompt_tokens": 181,
+      "completion_tokens": 79,
+      "latency_s": 2.3503,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 687626109,
+      "prompt_tokens": 259,
+      "completion_tokens": 83,
+      "latency_s": 2.7069,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 873171684,
+      "prompt_tokens": 315,
+      "completion_tokens": 95,
+      "latency_s": 3.0937,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:04+00:00",
+    "finished_at": "2026-10-17T16:56:13+00:00"
+  }
+}

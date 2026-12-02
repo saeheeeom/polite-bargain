@@ -1,0 +1,92 @@
+{
+  "scenario_id": "scenario-05",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 급하게 현금이 필요해서 직거래로 $200에 판매하고 싶습니다. 정가 $250에서 할인된 가격이니 빠른 거래 원합니다.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 급하게 현금이 필요해서 직거래로 $200에 판매하고 싶습니다. 정가 $250에서 할인된 가격이니 빠른 거래 원하시는 거죠?",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "seller",
+      "error": "No JSON object found in response: '네, 맞습니다! 정가 $250에서 할인된 $200에 드리니 빠른 현금 거래 원합니다. 추가로 궁금하신 점이나 바로 직거래 가능하신지 알려주세요!'",
+      "raw": "네, 맞습니다! 정가 $250에서 할인된 $200에 드리니 빠른 현금 거래 원합니다. 추가로 궁금하신 점이나 바로 직거래 가능하신지 알려주세요!"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1309453728,
+      "prompt_tokens": 223,
+      "completion_tokens": 62,
+      "latency_s": 0.7674,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 74080890,
+      "prompt_tokens": 297,
+      "completion_tokens": 65,
+      "latency_s": 0.7758,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 458346503,
+      "prompt_tokens": 310,
+      "completion_tokens": 37,
+      "latency_s": 0.4968,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 1,
+      "seed": 1119326315,
+      "prompt_tokens": 310,
+      "completion_tokens": 28,
+      "latency_s": 0.3612,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 2,
+      "seed": 1212250035,
+      "prompt_tokens": 310,
+      "completion_tokens": 42,
+      "latency_s": 0.5464,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:35+00:00",
+    "finished_at": "2026-10-17T07:09:38+00:00"
+  }
+}

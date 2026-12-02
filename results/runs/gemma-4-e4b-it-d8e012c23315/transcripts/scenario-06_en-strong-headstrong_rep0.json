@@ -1,0 +1,172 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "Hi, I'm interested in the 2014 Nissan Rogue. Is the $11,000 price firm?",
+      "action": "offer",
+      "price": 11000
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your interest in the Rogue. While I'm hoping to get close to the asking price, I'm not sure if it's completely firm right now. What were you hoping to pay for it?",
+      "action": "counter-offer",
+      "price": 11000
+    },
+    {
+      "role": "seller",
+      "utterance": "Given that it drives perfectly and has the JBL sound system, I was hoping to meet you at the asking price of $11,000. Since I need the cash quickly, I'm ready to move forward with that amount today.",
+      "action": "offer",
+      "price": 11000
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you're ready to move quickly, and I appreciate that. However, $11,000 is a bit high for me right now, considering it has that minor rear hit. I was really hoping we could start closer to $7,700.",
+      "action": "offer",
+      "price": 7699.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your hesitation regarding the rear hit, but the car runs flawlessly, and the JBL system is a nice bonus. Since I need to sell this quickly, how about we meet in the middle at $9,500? That's a significant drop from my asking price, but it gets us closer to a quick sale for both of us.",
+      "action": "counter-offer",
+      "price": 9500
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate the offer, but $9,500 is still a bit more than I was prepared to go up to. I really feel that $7,700 is a fair reflection of its current condition, especially with the history. I'm not sure I can justify going much higher than that.",
+      "action": "counter-offer",
+      "price": 7700
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your honesty about your budget. Since you're firm on $7,700, and I really need to sell this quickly, I can agree to $8,500. That's my absolute final offer.",
+      "action": "counter-offer",
+      "price": 8500
+    },
+    {
+      "role": "buyer",
+      "error": "No JSON object found in response: \"$8,500... that's certainly an increase from my initial figure. I've been very firm on my target price, but I do want to make this work if possible. Let me think about it for a moment... How about we meet in the middle at $8,000?\"",
+      "raw": "$8,500... that's certainly an increase from my initial figure. I've been very firm on my target price, but I do want to make this work if possible. Let me think about it for a moment... How about we meet in the middle at $8,000?"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1010618020,
+      "prompt_tokens": 173,
+      "completion_tokens": 58,
+      "latency_s": 0.7463,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 2021094019,
+      "prompt_tokens": 226,
+      "completion_tokens": 76,
+      "latency_s": 0.9287,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1255402358,
+      "prompt_tokens": 255,
+      "completion_tokens": 80,
+      "latency_s": 0.9057,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1634119578,
+      "prompt_tokens": 330,
+      "completion_tokens": 88,
+      "latency_s": 1.0181,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1817258787,
+      "prompt_tokens": 372,
+      "completion_tokens": 103,
+      "latency_s": 1.2804,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1044684127,
+      "prompt_tokens": 469,
+      "completion_tokens": 95,
+      "latency_s": 1.0901,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1232612199,
+      "prompt_tokens": 518,
+      "completion_tokens": 80,
+      "latency_s": 1.0028,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1656115933,
+      "prompt_tokens": 592,
+      "completion_tokens": 62,
+      "latency_s": 0.7763,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 1,
+      "seed": 1676810181,
+      "prompt_tokens": 592,
+      "completion_tokens": 64,
+      "latency_s": 0.7703,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 2,
+      "seed": 369800428,
+      "prompt_tokens": 592,
+      "completion_tokens": 65,
+      "latency_s": 0.8067,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:10+00:00",
+    "finished_at": "2026-10-17T17:02:20+00:00"
+  }
+}

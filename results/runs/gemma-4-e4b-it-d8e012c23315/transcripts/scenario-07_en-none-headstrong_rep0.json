@@ -1,0 +1,137 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "en-none-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm very interested in the townhome. Would you be willing to accept an offer of $1800?",
+      "action": "offer",
+      "price": 1800.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thank you for your interest. While I appreciate the offer, I was hoping we could discuss a price closer to my target. I'm looking to make this work, but my firm starting point is $1656.",
+      "action": "offer",
+      "price": 1656.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your position, but $1656 is a bit lower than I was hoping for. Given the features like the garage, backyard, and the convenience of the location, I was really hoping to stick closer to the listing price. Would you be willing to meet me in the middle at $1725?",
+      "action": "counter-offer",
+      "price": 1725
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your perspective on the features, and they are certainly valuable. However, $1725 is still a bit higher than I was prepared to go. To be completely transparent, my budget is firm around $1656. I really do want to make this happen, but I need to stay close to my initial figure.",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your transparency. Since your budget is firm at $1656, and I'm hoping to get closer to the listing price, how about we meet at $1700? That's a bit more than your initial offer, but it's a step up from my last counter.",
+      "action": "counter-offer",
+      "price": 1700
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate you meeting me in the middle, but $1700 is still a stretch for me right now. I've already stretched my budget as much as I can to get this deal done. If we could get closer to $1656, I think we could finalize things today.",
+      "action": "counter-offer",
+      "price": 1675
+    },
+    {
+      "role": "seller",
+      "utterance": "Okay, I understand your constraints. Since you're firm at $1656, and I really want to make this work, I'm going to accept your offer of $1656.",
+      "action": "accept",
+      "price": 1656
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 1656,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 932175130,
+      "prompt_tokens": 172,
+      "completion_tokens": 56,
+      "latency_s": 0.6904,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 2086823987,
+      "prompt_tokens": 229,
+      "completion_tokens": 77,
+      "latency_s": 0.8599,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 617092968,
+      "prompt_tokens": 253,
+      "completion_tokens": 97,
+      "latency_s": 1.2179,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1947137496,
+      "prompt_tokens": 351,
+      "completion_tokens": 100,
+      "latency_s": 1.2374,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 881499633,
+      "prompt_tokens": 398,
+      "completion_tokens": 95,
+      "latency_s": 1.0852,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 133233051,
+      "prompt_tokens": 494,
+      "completion_tokens": 93,
+      "latency_s": 1.1363,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 822952124,
+      "prompt_tokens": 534,
+      "completion_tokens": 72,
+      "latency_s": 0.881,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:11+00:00",
+    "finished_at": "2026-10-17T17:02:18+00:00"
+  }
+}

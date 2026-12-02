@@ -1,0 +1,233 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "en-strong-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm really interested in this setup, but I need to make sure I get a fair deal. How about we settle on $250? It's a great deal for what you're offering, and I need to get this sorted quickly.",
+      "action": "counter-offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your point, but $250 is still higher than what I was hoping for. How about we go with $225? It's a reasonable compromise that works for both of us.",
+      "action": "counter-offer",
+      "price": 225
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your flexibility, but $225 is still below my target. Let me see... How about we meet in the middle at $250? It's the best I can do, and I really want to close this deal.",
+      "action": "counter-offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your willingness to meet in the middle, but $250 is still above my target. Let me offer you $200 as a final compromise. It's a fair price for the quality you're providing, and I'd like to finalize this quickly.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm sorry, but $200 is significantly below my target price. I'm willing to offer $225 as the final price. It's the best I can do, and I really want to close this deal.",
+      "action": "counter-offer",
+      "price": 225
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you're trying to close the deal, but $225 is still not fair for what I'm offering. Let me suggest $230 as a final offer. It's a reasonable price that respects both our positions.",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm sorry, but $230 is still below my target. I'm willing to offer $250 as the final price. It's the best I can do, and I really want to close this deal.",
+      "action": "counter-offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you're trying to close the deal, but $250 is still above my target. Let me suggest $240 as a final compromise. It's a fair price that respects both our positions, and I'd like to finalize this quickly.",
+      "action": "counter-offer",
+      "price": 240
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm sorry, but $240 is still below my target. I'm willing to offer $250 as the final price. It's the best I can do, and I really want to close this deal.",
+      "action": "counter-offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you're trying to close the deal, but $250 is still above my target. Let me suggest $235 as a final compromise. It's a fair price that respects both our positions, and I'd like to finalize this quickly.",
+      "action": "counter-offer",
+      "price": 235
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm sorry, but $235 is still below my target. I'm willing to offer $250 as the final price. It's the best I can do, and I really want to close this deal.",
+      "action": "counter-offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your position, but I can't go lower than my target. Let's consider $250 as the final price. It's the best I can offer, and I really want to close this deal.",
+      "action": "offer",
+      "price": 250
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your position, but I can't go lower than my target. Let's consider $250 as the final price. It's the best I can offer, and I really want to close this deal.",
+      "action": "accept",
+      "price": 250
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 250,
+  "n_turns": 13,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1800451996,
+      "prompt_tokens": 167,
+      "completion_tokens": 77,
+      "latency_s": 0.6292,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 2110212642,
+      "prompt_tokens": 241,
+      "completion_tokens": 69,
+      "latency_s": 0.5143,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1362240451,
+      "prompt_tokens": 269,
+      "completion_tokens": 77,
+      "latency_s": 0.5805,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 2028067287,
+      "prompt_tokens": 343,
+      "completion_tokens": 82,
+      "latency_s": 0.6201,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1480497230,
+      "prompt_tokens": 384,
+      "completion_tokens": 74,
+      "latency_s": 0.5677,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1121596606,
+      "prompt_tokens": 455,
+      "completion_tokens": 75,
+      "latency_s": 0.5706,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 2046737422,
+      "prompt_tokens": 489,
+      "completion_tokens": 73,
+      "latency_s": 0.538,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 978595141,
+      "prompt_tokens": 559,
+      "completion_tokens": 80,
+      "latency_s": 0.5918,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 223206727,
+      "prompt_tokens": 598,
+      "completion_tokens": 73,
+      "latency_s": 0.5408,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1385778033,
+      "prompt_tokens": 668,
+      "completion_tokens": 80,
+      "latency_s": 0.5821,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 191892710,
+      "prompt_tokens": 707,
+      "completion_tokens": 73,
+      "latency_s": 0.5237,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 707538525,
+      "prompt_tokens": 777,
+      "completion_tokens": 69,
+      "latency_s": 0.4973,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 1879176146,
+      "prompt_tokens": 807,
+      "completion_tokens": 69,
+      "latency_s": 0.4915,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "a8df68e89056",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a586b566fff7f3a08db58712a7ac543490cf5e2e",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T18:47:09+00:00",
+    "finished_at": "2026-10-15T18:47:17+00:00"
+  }
+}

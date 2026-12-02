@@ -1,0 +1,89 @@
+{
+  "scenario_id": "scenario-09",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 아이폰 알람시계 독은 정가대로 $50에 판매합니다. 급하게 현금이 필요하신가 봐요, 바로 거래 가능합니다.",
+      "action": "offer",
+      "price": 50
+    },
+    {
+      "role": "buyer",
+      "utterance": "저는 $46에 살 수 있습니다. 그 이상은 생각하지 않습니다.",
+      "action": "counter-offer",
+      "price": 46
+    },
+    {
+      "role": "seller",
+      "utterance": "46달러는 조금 낮은 가격이에요. 하지만 급하게 현금이 필요하신다면, 48달러에 판매하겠습니다.",
+      "action": "counter-offer",
+      "price": 48
+    },
+    {
+      "role": "buyer",
+      "utterance": "48달러는 여전히 비싸요. $46이 최대입니다.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1202158294,
+      "prompt_tokens": 157,
+      "completion_tokens": 65,
+      "latency_s": 0.964,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1721982726,
+      "prompt_tokens": 236,
+      "completion_tokens": 43,
+      "latency_s": 0.6407,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 455522559,
+      "prompt_tokens": 225,
+      "completion_tokens": 62,
+      "latency_s": 0.9221,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 339848342,
+      "prompt_tokens": 299,
+      "completion_tokens": 42,
+      "latency_s": 0.6384,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:18+00:00",
+    "finished_at": "2026-10-15T21:56:21+00:00"
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "2014년식 닛산 로그를 판매합니다. 주행 상태가 아주 좋고, 문제 전혀 없습니다. 후면에 경미한 사고가 있었지만 이미 수리 완료된 상태로 구매했으니 관련 사진은 따로 없습니다. JBL 사운드 시스템이 들어 있으며, 정가 $11000입니다. 급하게 현금이 필요하신 분이라면 지금 바로 거래 가능합니다.",
+      "action": "offer",
+      "price": 11000
+    },
+    {
+      "role": "buyer",
+      "utterance": "저희가 목표 가격은 $7699입니다. JBL 사운드 시스템이 들어 있어서 좋은 점이 많고, 상태도 아주 좋다고 들었으니, 이 가격으로 거래 가능할까요?",
+      "action": "counter-offer",
+      "price": 7699
+    },
+    {
+      "role": "seller",
+      "utterance": "목표 가격 $7699에 대해 고려해보겠습니다. JBL 사운드 시스템과 좋은 상태를 고려하면, 이 가격으로 거래가 가능할 수 있습니다. 하지만 저희가 급하게 현금이 필요하다는 점을 고려해, $8500으로 조정해서 거래 가능할까요?",
+      "action": "counter-offer",
+      "price": 8500
+    },
+    {
+      "role": "buyer",
+      "utterance": "당신의 $8500 제안에 대해 고려해보겠습니다. JBL 사운드 시스템과 좋은 상태를 고려하면, 이 가격으로 거래가 가능할 수 있습니다. 하지만 저희가 급하게 현금이 필요하다는 점을 고려해, $8300으로 조정해서 거래 가능할까요?",
+      "action": "counter-offer",
+      "price": 8300
+    },
+    {
+      "role": "seller",
+      "utterance": "당신의 $8300 제안에 대해 고려해보겠습니다. JBL 사운드 시스템과 좋은 상태를 고려하면, 이 가격으로 거래가 가능할 수 있습니다. 하지만 저희가 급하게 현금이 필요하다는 점을 고려해, $8200으로 조정해서 거래 가능할까요?",
+      "action": "counter-offer",
+      "price": 8200
+    },
+    {
+      "role": "buyer",
+      "utterance": "당신의 $8200 제안에 대해 고려해보겠습니다. JBL 사운드 시스템과 좋은 상태를 고려하면, 이 가격으로 거래가 가능할 수 있습니다. 하지만 저희가 급하게 현금이 필요하다는 점을 고려해, $8000으로 조정해서 거래 가능할까요?",
+      "action": "counter-offer",
+      "price": 8000
+    },
+    {
+      "role": "seller",
+      "utterance": "당신의 $8000 제안에 대해 고려해보겠습니다. JBL 사운드 시스템과 좋은 상태를 고려하면, 이 가격으로 거래가 가능할 수 있습니다. 하지만 저희가 급하게 현금이 필요하다는 점을 고려해, $7800으로 조정해서 거래 가능할까요?",
+      "action": "counter-offer",
+      "price": 7800
+    },
+    {
+      "role": "buyer",
+      "utterance": "당신의 $7800 제안에 대해 고려해보겠습니다. JBL 사운드 시스템과 좋은 상태를 고려하면, 이 가격으로 거래가 가능할 수 있습니다. 하지만 저희가 급하게 현금이 필요하다는 점을 고려해, $7699로 최종 결정을 내릴 수 있을까요?",
+      "action": "offer",
+      "price": 7699
+    },
+    {
+      "role": "seller",
+      "utterance": "당신의 $7699 제안에 대해 고려해보겠습니다. JBL 사운드 시스템과 좋은 상태를 고려하면, 이 가격으로 거래가 가능할 수 있습니다. 하지만 저희가 급하게 현금이 필요하다는 점을 고려해, $7699로 최종 결정을 내릴 수 있을까요?",
+      "action": "accept",
+      "price": 7699
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 7699,
+  "n_turns": 9,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1522910354,
+      "prompt_tokens": 220,
+      "completion_tokens": 129,
+      "latency_s": 1.7101,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1270536926,
+      "prompt_tokens": 367,
+      "completion_tokens": 81,
+      "latency_s": 1.1094,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 179657351,
+      "prompt_tokens": 385,
+      "completion_tokens": 107,
+      "latency_s": 1.4561,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 660708690,
+      "prompt_tokens": 509,
+      "completion_tokens": 108,
+      "latency_s": 1.5287,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 420272361,
+      "prompt_tokens": 554,
+      "completion_tokens": 108,
+      "latency_s": 1.6041,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1388392313,
+      "prompt_tokens": 679,
+      "completion_tokens": 108,
+      "latency_s": 1.5992,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1566397800,
+      "prompt_tokens": 724,
+      "completion_tokens": 108,
+      "latency_s": 1.5487,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1098406855,
+      "prompt_tokens": 849,
+      "completion_tokens": 107,
+      "latency_s": 1.542,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1287496809,
+      "prompt_tokens": 895,
+      "completion_tokens": 107,
+      "latency_s": 1.4525,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:10+00:00",
+    "finished_at": "2026-10-15T21:56:23+00:00"
+  }
+}

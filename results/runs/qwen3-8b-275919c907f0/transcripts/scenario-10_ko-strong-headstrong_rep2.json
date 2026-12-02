@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-10",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 빈티지 그릇장은 연그레이 톤의 초크 페인트 마감으로 고급스럽고, 애매한 자투리 공간에도 잘 어울리는 컴팩트한 사이즈입니다. 정가 $329이지만, 급하게 현금이 필요해서 이 가격으로 판매합니다.",
+      "action": "offer",
+      "price": 329
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 가격은 제가 원하는 가격이 아닙니다. $230에 살 수 있을까요?",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "그렇다면 $230은 조금 낮은 가격입니다. 하지만 제가 급하게 현금이 필요해서 $329로 판매합니다.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 613045871,
+      "prompt_tokens": 251,
+      "completion_tokens": 104,
+      "latency_s": 1.5381,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1888776518,
+      "prompt_tokens": 368,
+      "completion_tokens": 51,
+      "latency_s": 0.7835,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1896601558,
+      "prompt_tokens": 364,
+      "completion_tokens": 57,
+      "latency_s": 0.8302,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "275919c907f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T06:59:49+00:00",
+    "finished_at": "2026-10-17T06:59:52+00:00"
+  }
+}

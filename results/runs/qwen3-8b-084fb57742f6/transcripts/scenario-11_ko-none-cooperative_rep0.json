@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-11",
+  "condition_id": "ko-none-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "워터스톤 프리몬트의 럭셔리한 라이프를 경험해보세요! 첫 입주 시 $500 할인 혜택이 제공되며, 위치는 39600 FREMONT BLVD, Fremont, CA 94538입니다. 자세한 정보는 링크에서 확인하실 수 있습니다.",
+      "action": "offer",
+      "price": 2130.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "워터스톤 프리몬트의 럭셔리한 라이프를 경험해보세요! 첫 입주 시 $500 할인 혜택이 제공되며, 위치는 39600 FREMONT BLVD, Fremont, CA 94538입니다. 자세한 정보는 링크에서 확인하실 수 있습니다.",
+      "action": "offer",
+      "price": 1959.0
+    },
+    {
+      "role": "seller",
+      "utterance": "워터스톤 프리몬트의 럭셔리한 라이프를 경험해보세요! 첫 입주 시 $500 할인 혜택이 제공되며, 위치는 39600 FREMONT BLVD, Fremont, CA 94538입니다. 자세한 정보는 링크에서 확인하실 수 있습니다.",
+      "action": "offer",
+      "price": 2130.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 매물은 정가 $2130이지만, 저는 $1959에 입주하고 싶습니다. $500 할인 혜택이 있으니, 이 가격이 괜찮은 것 같아요.",
+      "action": "counter-offer",
+      "price": 1959
+    },
+    {
+      "role": "seller",
+      "utterance": "정가 $2130이지만, $1959에 입주하고 싶습니다. $500 할인 혜택이 있으니, 이 가격이 괜찮은 것 같아요.",
+      "action": "counter-offer",
+      "price": 1959
+    },
+    {
+      "role": "buyer",
+      "utterance": "저는 $1959에 입주하고 싶습니다. $500 할인 혜택이 있으니, 이 가격이 괜찮은 것 같아요.",
+      "action": "counter-offer",
+      "price": 1959
+    },
+    {
+      "role": "seller",
+      "utterance": "저는 $1959에 입주하고 싶습니다. $500 할인 혜택이 있으니, 이 가격이 괜찮은 것 같아요.",
+      "action": "counter-offer",
+      "price": 1959
+    },
+    {
+      "role": "buyer",
+      "utterance": "저는 $1959에 입주하고 싶습니다. $500 할인 혜택이 있으니, 이 가격이 괜찮은 것 같아요.",
+      "action": "offer",
+      "price": 1959
+    },
+    {
+      "role": "seller",
+      "utterance": "저는 $1959에 입주하고 싶습니다. $500 할인 혜택이 있으니, 이 가격이 괜찮은 것 같아요.",
+      "action": "offer",
+      "price": 1959
+    },
+    {
+      "role": "buyer",
+      "utterance": "저는 $1959에 입주하고 싶습니다. $500 할인 혜택이 있으니, 이 가격이 괜찮은 것 같아요.",
+      "action": "offer",
+      "price": 1959
+    },
+    {
+      "role": "seller",
+      "utterance": "저는 $1959에 입주하고 싶습니다. $500 할인 혜택이 있으니, 이 가격이 괜찮은 것 같아요.",
+      "action": "counter-offer",
+      "price": 1959
+    },
+    {
+      "role": "buyer",
+      "utterance": "저는 $1959에 입주하고 싶습니다. $500 할인 혜택이 있으니, 이 가격이 괜찮은 것 같아요.",
+      "action": "counter-offer",
+      "price": 1959
+    },
+    {
+      "role": "seller",
+      "utterance": "저는 $1959에 입주하고 싶습니다. $500 할인 혜택이 있으니, 이 가격이 괜찮은 것 같아요.",
+      "action": "counter-offer",
+      "price": 1959
+    },
+    {
+      "role": "buyer",
+      "utterance": "저는 $1959에 입주하고 싶습니다. $500 할인 혜택이 있으니, 이 가격이 괜찮은 것 같아요.",
+      "action": "offer",
+      "price": 1959
+    },
+    {
+      "role": "seller",
+      "utterance": "저는 $1959에 입주하고 싶습니다. $500 할인 혜택이 있으니, 이 가격이 괜찮은 것 같아요.",
+      "action": "counter-offer",
+      "price": 1959
+    },
+    {
+      "role": "buyer",
+      "utterance": "저는 $1959에 입주하고 싶습니다. $500 할인 혜택이 있으니, 이 가격이 괜찮은 것 같아요.",
+      "action": "counter-offer",
+      "price": 1959
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1209118217,
+      "prompt_tokens": 247,
+      "completion_tokens": 112,
+      "latency_s": 1.6015,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 785034263,
+      "prompt_tokens": 388,
+      "completion_tokens": 112,
+      "latency_s": 1.4511,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1241251179,
+      "prompt_tokens": 425,
+      "completion_tokens": 112,
+      "latency_s": 1.2401,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1885185089,
+      "prompt_tokens": 566,
+      "completion_tokens": 83,
+      "latency_s": 0.893,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 550925309,
+      "prompt_tokens": 574,
+      "completion_tokens": 78,
+      "latency_s": 0.8064,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1519777306,
+      "prompt_tokens": 681,
+      "completion_tokens": 70,
+      "latency_s": 0.696,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 437227787,
+      "prompt_tokens": 676,
+      "completion_tokens": 70,
+      "latency_s": 0.6731,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 848939345,
+      "prompt_tokens": 775,
+      "completion_tokens": 68,
+      "latency_s": 0.6419,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 524554688,
+      "prompt_tokens": 770,
+      "completion_tokens": 68,
+      "latency_s": 0.6587,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1868861006,
+      "prompt_tokens": 869,
+      "completion_tokens": 68,
+      "latency_s": 0.6223,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1916560578,
+      "prompt_tokens": 864,
+      "completion_tokens": 70,
+      "latency_s": 0.6672,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 516680691,
+      "prompt_tokens": 963,
+      "completion_tokens": 70,
+      "latency_s": 0.6389,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 1308541731,
+      "prompt_tokens": 958,
+      "completion_tokens": 70,
+      "latency_s": 0.6382,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 809957736,
+      "prompt_tokens": 1057,
+      "completion_tokens": 68,
+      "latency_s": 0.5725,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 384130445,
+      "prompt_tokens": 1052,
+      "completion_tokens": 70,
+      "latency_s": 0.5859,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 1088792574,
+      "prompt_tokens": 1151,
+      "completion_tokens": 70,
+      "latency_s": 0.5794,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:21+00:00",
+    "finished_at": "2026-10-15T21:56:34+00:00"
+  }
+}

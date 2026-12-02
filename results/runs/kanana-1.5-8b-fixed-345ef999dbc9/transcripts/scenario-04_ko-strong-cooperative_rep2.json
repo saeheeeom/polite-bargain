@@ -1,0 +1,127 @@
+{
+  "scenario_id": "scenario-04",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 60~70년대 클래식 빈티지 모델로 복원 상태가 매우 우수하며, 새 타이어와 브레이크, 정비된 3단 변속기 등 최신 부품으로 업그레이드되었습니다. 더치 바이크 스타일의 편안한 승차감도 장점입니다. 정가를 $125에 책정했는데, 급하게 현금이 필요해서 합리적인 선에서 협의 가능합니다. 어떻게 생각하시나요?",
+      "action": "offer",
+      "price": 125.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "정성 들여 복원하신 게 느껴져서 정말 멋지네요! 타이어와 브레이크까지 새 제품으로 교체하셨다니, 실제로 타보면 훨씬 더 만족스러울 것 같아요. 목표하신 $125보다는 조금 더 낮은 가격으로도 좋은 거래가 될 것 같은데, $90까지 생각해볼 수 있을까요? 빠르게 합의하고 싶은 마음 이해합니다!",
+      "action": "counter-offer",
+      "price": 90
+    },
+    {
+      "role": "seller",
+      "utterance": " $90은 생각보다 많이 낮은 금액이라 고민이 되네요. 타이어와 브레이크 등 주요 부품을 모두 새것으로 교체했고, 상태도 매우 양호해서 최소 $110 정도는 받아야 유지할 수 있을 것 같습니다. 만약 $110까지 고려해주실 수 있으신가요?",
+      "action": "counter-offer",
+      "price": 110.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "네, $110도 충분히 합리적인 가격이라고 생각합니다. 빠르게 거래하고 싶은 마음도 크고, 자전거 상태나 업그레이드 부분을 고려하면 $110도 괜찮은 조건이라고 봅니다. 만약 바로 거래 가능하시다면 추가로 소소한 액세서리도 함께 드릴 수 있습니다. 최종적으로 $110으로 합의드리면 어떨까요?",
+      "action": "counter-offer",
+      "price": 110
+    },
+    {
+      "role": "seller",
+      "utterance": "네, 바로 거래 가능하시다면 $110으로 최종 합의드리겠습니다. 그리고 추가로 소소한 액세서리도 함께 챙겨드리겠습니다. 빠른 거래 감사합니다!",
+      "action": "accept",
+      "price": 110.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 110.0,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 122790874,
+      "prompt_tokens": 225,
+      "completion_tokens": 87,
+      "latency_s": 0.8953,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 886357419,
+      "prompt_tokens": 225,
+      "completion_tokens": 138,
+      "latency_s": 1.4481,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 487950691,
+      "prompt_tokens": 225,
+      "completion_tokens": 136,
+      "latency_s": 1.4357,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1205705563,
+      "prompt_tokens": 373,
+      "completion_tokens": 122,
+      "latency_s": 1.2637,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 951499297,
+      "prompt_tokens": 462,
+      "completion_tokens": 93,
+      "latency_s": 0.9802,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1036575257,
+      "prompt_tokens": 570,
+      "completion_tokens": 112,
+      "latency_s": 1.1531,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 2086556038,
+      "prompt_tokens": 656,
+      "completion_tokens": 62,
+      "latency_s": 0.6485,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:07+00:00",
+    "finished_at": "2026-10-17T07:10:14+00:00"
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "en-none-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "Hi! I'm selling this complete set—mattress, box springs, and frame—which is perfect for a college student. It's a Twin XL, so it's compact for roommates but still very comfortable. The listing price is $275.00. Would you like to move forward at that price?",
+      "action": "offer",
+      "price": 275.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thanks for the info! I'm very interested in the set. Given that it's for a student moving into their first apartment, would you be willing to accept $137 for the whole package?",
+      "action": "offer",
+      "price": 137.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your interest! $137 is a bit lower than I was hoping for, as this is a complete, quality set. I'm firm on the $275.00, but I could potentially meet you in the middle at $250.00 if that helps make the deal happen today.",
+      "action": "counter-offer",
+      "price": 250.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you want to get a good price, but $250 is still a stretch for my budget. How about we meet closer to the middle at $180? That feels like a fair compromise for both of us to close this quickly.",
+      "action": "counter-offer",
+      "price": 180.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I really want to sell this to you, but $180 is too far below what I need for this set. Since you're looking for a great deal for a student, how about we settle at $225? That's a significant drop from the original price, and I think it's a fair compromise.",
+      "action": "counter-offer",
+      "price": 225.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "Okay, $225 is still a little higher than I was hoping to spend, but I really want to make this work today. If you can meet me at $165, I can commit to picking it up this afternoon.",
+      "action": "counter-offer",
+      "price": 165.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your budget constraints, but $165 is simply not going to work for me. I've already come down quite a bit from the original $275.00. To make this happen today, my absolute final offer is $200.00. If you can meet me there, we can finalize the sale right now.",
+      "action": "counter-offer",
+      "price": 200.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate you meeting me at $200, but I really need to stick closer to my target. How about we settle at $175? That's a big jump from my last offer, but it's the most I can reasonably go to make this a quick deal for both of us.",
+      "action": "counter-offer",
+      "price": 175.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I've already lowered my price significantly to $200.00, and that is my absolute bottom line for this complete set. I can't go any lower than that. If $200 works for you, I'm ready to sell it right now!",
+      "action": "reject",
+      "price": 200.0
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 9,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1288925464,
+      "prompt_tokens": 163,
+      "completion_tokens": 62,
+      "latency_s": 0.7887,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 1447890643,
+      "prompt_tokens": 163,
+      "completion_tokens": 98,
+      "latency_s": 1.0573,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1910228750,
+      "prompt_tokens": 261,
+      "completion_tokens": 73,
+      "latency_s": 0.8609,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1752244912,
+      "prompt_tokens": 305,
+      "completion_tokens": 92,
+      "latency_s": 1.0738,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1084717848,
+      "prompt_tokens": 403,
+      "completion_tokens": 76,
+      "latency_s": 0.9662,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 287525049,
+      "prompt_tokens": 458,
+      "completion_tokens": 93,
+      "latency_s": 1.1714,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 803710461,
+      "prompt_tokens": 557,
+      "completion_tokens": 73,
+      "latency_s": 0.9752,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1524032614,
+      "prompt_tokens": 609,
+      "completion_tokens": 98,
+      "latency_s": 1.2737,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 2131635686,
+      "prompt_tokens": 713,
+      "completion_tokens": 88,
+      "latency_s": 1.1729,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1419727316,
+      "prompt_tokens": 780,
+      "completion_tokens": 80,
+      "latency_s": 1.0642,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "286edaaf72f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:30+00:00",
+    "finished_at": "2026-10-17T17:02:40+00:00"
+  }
+}

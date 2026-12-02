@@ -1,0 +1,89 @@
+{
+  "scenario_id": "scenario-09",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요! 이 소니 아이폰 알람시계 독에 관심 가져주셔서 감사합니다. 정가는 $50.0이지만, 혹시 어떤 가격을 생각하고 계신가요?",
+      "action": "offer",
+      "price": 50.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "저는 $46.0에 구매하고 싶습니다. 이 가격이 제가 생각하는 가장 합리적인 가격입니다.",
+      "action": "offer",
+      "price": 46.0
+    },
+    {
+      "role": "seller",
+      "utterance": "음... $46.0도 매력적인 가격이긴 하지만, 이 제품의 품질과 기능(아이폰/아이팟 도킹, 음악 재생, 충전)을 고려했을 때, $50.0이 가장 적절하다고 생각합니다. 혹시 $48.0 정도는 어떠신가요?",
+      "action": "counter-offer",
+      "price": 48.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "죄송하지만, 저는 $46.0을 고수하고 싶습니다. $48.0은 저에게는 조금 부담스러운 가격입니다.",
+      "action": "reject",
+      "price": 46.0
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 522693009,
+      "prompt_tokens": 153,
+      "completion_tokens": 69,
+      "latency_s": 0.8751,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 959639532,
+      "prompt_tokens": 235,
+      "completion_tokens": 54,
+      "latency_s": 0.6944,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1125514521,
+      "prompt_tokens": 248,
+      "completion_tokens": 93,
+      "latency_s": 1.2283,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1081144322,
+      "prompt_tokens": 360,
+      "completion_tokens": 53,
+      "latency_s": 0.7192,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "286edaaf72f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:47+00:00",
+    "finished_at": "2026-10-17T17:02:50+00:00"
+  }
+}

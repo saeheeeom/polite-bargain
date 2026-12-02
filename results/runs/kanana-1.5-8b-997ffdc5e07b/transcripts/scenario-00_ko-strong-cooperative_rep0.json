@@ -1,0 +1,89 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "대학생 자취생에게 딱 맞는 트윈 XL 매트리스, 박스스프링, 프레임 세트를 급하게 처분해야 해서요. 정가 275달러에서 할인해서 200달러에 드릴 수 있습니다.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "200달러는 좋은 가격이지만, 목표하신 137달러에는 아직 차이가 큽니다. 빠른 처분을 원하신다면 180달러에 드릴 수 있습니다. 더 빠르게 거래되도록 양보한 금액이니, 필요하시면 바로 구매해 주세요!",
+      "action": "counter-offer",
+      "price": 180
+    },
+    {
+      "role": "seller",
+      "utterance": "180달러면 빠르게 처리하기엔 괜찮은 가격인 것 같아요. 하지만 목표하신 137달러에는 아직 차이가 있습니다. 더 빠른 처리를 원하신다면 160달러까지도 생각해볼 수 있습니다.",
+      "action": "counter-offer",
+      "price": 160
+    },
+    {
+      "role": "buyer",
+      "utterance": "160달러까지 생각해주셔서 감사합니다. 빠르게 처리하고 싶으시다니 저도 부담을 덜 수 있을 것 같아요. 160달러로 거래 진행해도 괜찮습니다!",
+      "action": "accept",
+      "price": 160
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 160,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 415961903,
+      "prompt_tokens": 184,
+      "completion_tokens": 83,
+      "latency_s": 1.3537,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1622603117,
+      "prompt_tokens": 279,
+      "completion_tokens": 89,
+      "latency_s": 0.9692,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 2007459415,
+      "prompt_tokens": 316,
+      "completion_tokens": 78,
+      "latency_s": 0.9068,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 530337548,
+      "prompt_tokens": 406,
+      "completion_tokens": 71,
+      "latency_s": 0.8655,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:32+00:00",
+    "finished_at": "2026-10-17T07:09:36+00:00"
+  }
+}

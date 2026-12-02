@@ -1,0 +1,153 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm interested in this townhome and would like to make an offer at the listed price of $1800.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in this townhome, but I'm looking to make an offer slightly below the listed price. How about $1656?",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in this townhome, but I'm looking to make an offer slightly below the listed price. How about $1656?",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your interest, but I'm not quite ready to settle at $1656. Let's see if we can find a middle ground. How about $1700?",
+      "action": "counter-offer",
+      "price": 1700
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your interest, but I'm not quite ready to settle at $1656. Let's see if we can find a middle ground. How about $1700?",
+      "action": "counter-offer",
+      "price": 1700
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your position, but I'm still not comfortable with $1700. I'm willing to consider a counter-offer, but I need to stay close to my target price of $1656. Perhaps we can discuss a small concession?",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your position, but I'm still not comfortable with $1700. I'm willing to consider a counter-offer, but I need to stay close to my target price of $1656. Perhaps we can discuss a small concession?",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm sorry, but I'm not willing to go below my target price of $1656. I think we've reached an impasse, and I'll have to pass on this opportunity.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 8,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1835808569,
+      "prompt_tokens": 176,
+      "completion_tokens": 51,
+      "latency_s": 0.6727,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 992454901,
+      "prompt_tokens": 227,
+      "completion_tokens": 58,
+      "latency_s": 0.8071,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1923472504,
+      "prompt_tokens": 241,
+      "completion_tokens": 58,
+      "latency_s": 0.8194,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1974692516,
+      "prompt_tokens": 297,
+      "completion_tokens": 67,
+      "latency_s": 0.9406,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1597831918,
+      "prompt_tokens": 320,
+      "completion_tokens": 67,
+      "latency_s": 0.9628,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1919320088,
+      "prompt_tokens": 385,
+      "completion_tokens": 81,
+      "latency_s": 1.2149,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 860629267,
+      "prompt_tokens": 422,
+      "completion_tokens": 81,
+      "latency_s": 1.2145,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1003261046,
+      "prompt_tokens": 501,
+      "completion_tokens": 63,
+      "latency_s": 0.9551,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:11+00:00",
+    "finished_at": "2026-10-15T21:56:19+00:00"
+  }
+}

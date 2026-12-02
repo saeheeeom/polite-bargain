@@ -1,0 +1,89 @@
+{
+  "scenario_id": "scenario-11",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm very interested in Waterstone Fremont. I'm ready to move forward quickly, but given my need for a fast closing, would you be able to meet me at $2050 for the monthly rent?",
+      "action": "offer",
+      "price": 2050.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your interest and I'm glad you're ready to move forward. However, $2050 is a bit higher than what I was hoping to land on. I was really hoping we could get closer to $1959.0. That's my firm target for this unit.",
+      "action": "counter-offer",
+      "price": 1959.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your target, but $1959 is a significant drop from the listing price, and I'm hoping we can find a middle ground that works for both of us, especially since I can close quickly. How about we meet at $2000? That's a solid offer that reflects my immediate readiness to sign.",
+      "action": "counter-offer",
+      "price": 2000.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I do appreciate your offer of $2000, and I do value your quick closing timeline. But honestly, $1959 is the absolute best I can do right now. I've already factored in the $500 move-in discount, and I really don't have any wiggle room below my target price. I'm afraid I can't go any higher than $1959.",
+      "action": "reject",
+      "price": 1959.0
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 923313283,
+      "prompt_tokens": 214,
+      "completion_tokens": 82,
+      "latency_s": 1.0983,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 495325119,
+      "prompt_tokens": 286,
+      "completion_tokens": 102,
+      "latency_s": 1.1394,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 529784186,
+      "prompt_tokens": 356,
+      "completion_tokens": 95,
+      "latency_s": 1.0614,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 992402673,
+      "prompt_tokens": 454,
+      "completion_tokens": 111,
+      "latency_s": 1.1592,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "286edaaf72f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:51+00:00",
+    "finished_at": "2026-10-17T17:02:56+00:00"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-04",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 60~70년대 클래식 빈티지 블랙 라레이 3단으로, 상태가 매우 양호하며 대부분 새 부품으로 교체되었습니다. 타이어와 브레이크도 새 제품이고, 3단 변속기도 정비가 완료되어 작동이 원활합니다. 더치 바이크 스타일로 허리를 세우고 타는 자세가 편안합니다. 정가와 목표 가격은 $125입니다. 급하게 현금이 필요해 판매를 원합니다.",
+      "action": "offer",
+      "price": 125
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 자전거는 상태가 매우 좋고 새 부품으로 교체된 부분도 많아 클래식 빈티지 자전거를 좋아하시는 분께 추천드립니다. 급하게 현금이 필요하셔서 목표 가격보다 낮게 판매 의사가 있으시다고 하셨는데, 빠른 거래를 원하신다니 $70에 구입하겠습니다.",
+      "action": "counter-offer",
+      "price": 70
+    },
+    {
+      "role": "seller",
+      "utterance": " $70에 구입하겠다고 하셨군요. 빠른 거래를 원하신다면 이 가격도 고려해볼 수 있습니다.",
+      "action": "accept",
+      "price": 70
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 70,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 122790874,
+      "prompt_tokens": 212,
+      "completion_tokens": 142,
+      "latency_s": 1.6296,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1205705563,
+      "prompt_tokens": 368,
+      "completion_tokens": 106,
+      "latency_s": 1.2832,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 951499297,
+      "prompt_tokens": 422,
+      "completion_tokens": 51,
+      "latency_s": 0.6333,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:34+00:00",
+    "finished_at": "2026-10-17T07:09:38+00:00"
+  }
+}

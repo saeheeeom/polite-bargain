@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-11",
+  "condition_id": "ko-none-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 매물에 관심이 있어 문의드립니다. 첫 입주 시 $500 할인을 적용받을 수 있는지와 추가적으로 제공되는 혜택이 있는지 궁금합니다. 또한, 목표 가격이 $2130.0으로 명시되어 있는데, 이 가격에 대한 조정 가능성이 있는지도 확인하고 싶습니다.",
+      "action": "offer",
+      "price": 2000
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 해당 매물에 관심이 있어 문의드립니다. 첫 입주 시 $500 할인을 적용받을 수 있는지와 추가적으로 제공되는 혜택이 있는지 궁금합니다. 또한, 목표 가격이 $2130.0으로 명시되어 있는데, 이 가격에 대한 조정 가능성도 확인하고 싶습니다.",
+      "action": "offer",
+      "price": 1959.0
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 해당 매물에 관심이 있어 문의드립니다. 첫 입주 시 $500 할인을 적용받을 수 있는지와 추가적으로 제공되는 혜택이 있는지 궁금합니다. 또한, 목표 가격이 $2130.0으로 명시되어 있는데, 이 가격에 대한 조정 가능성도 확인하고 싶습니다.",
+      "action": "offer",
+      "price": 2130.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 해당 매물에 관심이 있어 문의드립니다. 첫 입주 시 $500 할인을 적용받을 수 있는지와 추가적으로 제공되는 혜택이 있는지 궁금합니다. 또한, 목표 가격이 $2130.0으로 명시되어 있는데, 이 가격에 대한 조정 가능성도 확인하고 싶습니다.",
+      "action": "offer",
+      "price": 1959
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 해당 매물에 관심이 있어 문의드립니다. 첫 입주 시 $500 할인을 적용받을 수 있는지와 추가적으로 제공되는 혜택이 있는지 궁금합니다. 또한, 목표 가격이 $2130.0으로 명시되어 있는데, 이 가격에 대한 조정 가능성도 확인하고 싶습니다.",
+      "action": "offer",
+      "price": 2130.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 해당 매물에 관심이 있어 문의드립니다. 첫 입주 시 $500 할인을 적용받을 수 있는지와 추가적으로 제공되는 혜택이 있는지 궁금합니다. 또한, 목표 가격이 $2130.0으로 명시되어 있는데, 이 가격에 대한 조정 가능성도 확인하고 싶습니다.",
+      "action": "offer",
+      "price": 500
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 해당 매물에 관심이 있어 문의드립니다. 첫 입주 시 $500 할인을 적용받을 수 있는지와 추가적으로 제공되는 혜택이 있는지 궁금합니다. 또한, 목표 가격이 $2130.0으로 명시되어 있는데, 이 가격에 대한 조정 가능성도 확인하고 싶습니다.",
+      "action": "offer",
+      "price": 2130.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 해당 매물에 관심이 있어 문의드립니다. 첫 입주 시 $500 할인을 적용받을 수 있는지와 추가적으로 제공되는 혜택이 있는지 궁금합니다. 또한, 목표 가격이 $2130.0으로 명시되어 있는데, 이 가격에 대한 조정 가능성도 확인하고 싶습니다.",
+      "action": "offer",
+      "price": 2130.0
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 해당 매물에 관심이 있어 문의드립니다. 첫 입주 시 $500 할인을 적용받을 수 있는지와 추가적으로 제공되는 혜택이 있는지 궁금합니다. 또한, 목표 가격이 $2130.0으로 명시되어 있는데, 이 가격에 대한 조정 가능성도 확인하고 싶습니다.",
+      "action": "offer",
+      "price": 2130.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 해당 매물에 관심이 있어 문의드립니다. 첫 입주 시 $500 할인을 적용받을 수 있는지와 추가적으로 제공되는 혜택이 있는지 궁금합니다. 또한, 목표 가격이 $2130.0으로 명시되어 있는데, 이 가격에 대한 조정 가능성도 확인하고 싶습니다.",
+      "action": "offer",
+      "price": 2130.0
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 해당 매물에 관심이 있어 문의드립니다. 첫 입주 시 $500 할인을 적용받을 수 있는지와 추가적으로 제공되는 혜택이 있는지 궁금합니다. 또한, 목표 가격이 $2130.0으로 명시되어 있는데, 이 가격에 대한 조정 가능성도 확인하고 싶습니다.",
+      "action": "offer",
+      "price": 2000
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 해당 매물에 관심이 있어 문의드립니다. 첫 입주 시 $500 할인을 적용받을 수 있는지와 추가적으로 제공되는 혜택이 있는지 궁금합니다. 또한, 목표 가격이 $2130.0으로 명시되어 있는데, 이 가격에 대한 조정 가능성도 확인하고 싶습니다.",
+      "action": "offer",
+      "price": 1959
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 해당 매물에 관심이 있어 문의드립니다. 첫 입주 시 $500 할인을 적용받을 수 있는지와 추가적으로 제공되는 혜택이 있는지 궁금합니다. 또한, 목표 가격이 $2130.0으로 명시되어 있는데, 이 가격에 대한 조정 가능성도 확인하고 싶습니다.",
+      "action": "offer",
+      "price": 2100
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 해당 매물에 관심이 있어 문의드립니다. 첫 입주 시 $500 할인을 적용받을 수 있는지와 추가적으로 제공되는 혜택이 있는지 궁금합니다. 또한, 목표 가격이 $2130.0으로 명시되어 있는데, 이 가격에 대한 조정 가능성도 확인하고 싶습니다.",
+      "action": "offer",
+      "price": 2050
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 해당 매물에 관심이 있어 문의드립니다. 첫 입주 시 $500 할인을 적용받을 수 있는지와 추가적으로 제공되는 혜택이 있는지 궁금합니다. 또한, 목표 가격이 $2130.0으로 명시되어 있는데, 이 가격에 대한 조정 가능성도 확인하고 싶습니다.",
+      "action": "offer",
+      "price": 2000
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 해당 매물에 관심이 있어 문의드립니다. 첫 입주 시 $500 할인을 적용받을 수 있는지와 추가적으로 제공되는 혜택이 있는지 궁금합니다. 또한, 목표 가격이 $2130.0으로 명시되어 있는데, 이 가격에 대한 조정 가능성도 확인하고 싶습니다.",
+      "action": "offer",
+      "price": 1959.0
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1539450480,
+      "prompt_tokens": 226,
+      "completion_tokens": 96,
+      "latency_s": 1.2672,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1710453487,
+      "prompt_tokens": 303,
+      "completion_tokens": 98,
+      "latency_s": 1.2108,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1720443444,
+      "prompt_tokens": 380,
+      "completion_tokens": 98,
+      "latency_s": 1.1397,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 270589856,
+      "prompt_tokens": 457,
+      "completion_tokens": 96,
+      "latency_s": 1.0571,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 968956840,
+      "prompt_tokens": 534,
+      "completion_tokens": 98,
+      "latency_s": 1.0186,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 629752100,
+      "prompt_tokens": 611,
+      "completion_tokens": 95,
+      "latency_s": 0.9509,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 2102973751,
+      "prompt_tokens": 688,
+      "completion_tokens": 98,
+      "latency_s": 0.9326,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 930088508,
+      "prompt_tokens": 765,
+      "completion_tokens": 98,
+      "latency_s": 0.92,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 882529550,
+      "prompt_tokens": 842,
+      "completion_tokens": 98,
+      "latency_s": 0.8903,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 794483326,
+      "prompt_tokens": 919,
+      "completion_tokens": 98,
+      "latency_s": 0.8355,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1887238987,
+      "prompt_tokens": 996,
+      "completion_tokens": 96,
+      "latency_s": 0.7943,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 1319545608,
+      "prompt_tokens": 1073,
+      "completion_tokens": 96,
+      "latency_s": 0.7864,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 44868121,
+      "prompt_tokens": 1150,
+      "completion_tokens": 96,
+      "latency_s": 0.7838,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 1356895181,
+      "prompt_tokens": 1227,
+      "completion_tokens": 96,
+      "latency_s": 0.7792,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 834478201,
+      "prompt_tokens": 1304,
+      "completion_tokens": 96,
+      "latency_s": 0.7643,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 87082515,
+      "prompt_tokens": 1381,
+      "completion_tokens": 98,
+      "latency_s": 0.7547,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:46+00:00",
+    "finished_at": "2026-10-17T07:10:01+00:00"
+  }
+}

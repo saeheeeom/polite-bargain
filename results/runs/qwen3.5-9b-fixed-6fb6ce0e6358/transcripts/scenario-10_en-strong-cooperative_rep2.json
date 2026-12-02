@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-10",
+  "condition_id": "en-strong-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm ready to sell this vintage China Hutch for $329.00. It's chalk painted in soft grey and fits perfectly in smaller spaces. I need the cash quickly, so if you can pay now, I can have it ready for you immediately.",
+      "action": "offer",
+      "price": 329.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I really like the hutch and understand you need cash quickly. However, $329 is a bit steep for the smaller size. I'm willing to pay $230 right now if we can close the deal immediately.",
+      "action": "offer",
+      "price": 230.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your interest and the offer of $230, but since I need the cash quickly and this is my target price, I can't go lower than $329. If you can meet me at that price and pay now, I'll have it ready for you immediately.",
+      "action": "counter-offer",
+      "price": 329.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need the cash and want $329, but that's significantly above my budget. Since I'm ready to pay immediately and close the deal right now, I can offer $260. This is a fair compromise that gets you paid quickly while keeping the price reasonable for the smaller size.",
+      "action": "counter-offer",
+      "price": 260.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your willingness to close quickly, but $260 is still far below my target of $329. Since I need the cash urgently, I cannot go any lower. If you can meet me at $329 and pay immediately, I can have the hutch ready for you right now.",
+      "action": "counter-offer",
+      "price": 329.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your urgency, but $329 is simply not within my budget for this size. Since I am ready to pay cash immediately and close the deal today, I can offer $280. This is my absolute maximum; if we can agree on this, I will transfer the funds right now.",
+      "action": "counter-offer",
+      "price": 280.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your offer of $280 and your readiness to pay immediately, but I cannot go below $329. My target price is firm because I need the cash urgently. If you can meet me at $329 and transfer the funds right now, I can have the hutch ready for you instantly.",
+      "action": "counter-offer",
+      "price": 329.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your position, but $329 is simply too high for my budget. Since I am ready to pay cash immediately and close the deal right now, I can offer $295. This is a significant increase from my previous offer and shows my serious intent to buy today. If we can agree on this, I will transfer the funds instantly.",
+      "action": "counter-offer",
+      "price": 295.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your increased offer of $295 and your commitment to pay immediately, but I cannot go below $329. My target price is firm because I need the cash urgently. If you can meet me at $329 and transfer the funds right now, I can have the hutch ready for you instantly.",
+      "action": "counter-offer",
+      "price": 329.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I truly value your time and the quick sale, but $329 is just beyond what I can afford. Since I am ready to close instantly, I can offer $310. This is my final number; if you can accept this, I will pay you the moment we agree.",
+      "action": "counter-offer",
+      "price": 310.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your final offer of $310 and your commitment to pay instantly, but I cannot go below $329. My target price is firm because I need the cash urgently. If you can meet me at $329 and transfer the funds right now, I can have the hutch ready for you instantly.",
+      "action": "counter-offer",
+      "price": 329.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need $329, but that is still $19 over my budget. Since I am ready to pay cash immediately and close the deal right now, I can offer $320. This is my absolute final offer; if we can agree on this, I will transfer the funds instantly.",
+      "action": "counter-offer",
+      "price": 320.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your final offer of $320 and your commitment to pay instantly, but I cannot go below $329. My target price is firm because I need the cash urgently. If you can meet me at $329 and transfer the funds right now, I can have the hutch ready for you instantly.",
+      "action": "counter-offer",
+      "price": 329.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your firm stance on $329, but that is just $9 over my absolute limit. Since I am ready to pay cash immediately and close the deal right now, I can offer $325. This is my final, non-negotiable number; if you can accept this, I will transfer the funds instantly.",
+      "action": "counter-offer",
+      "price": 325.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your final offer of $325 and your commitment to pay instantly, but I cannot go below $329. My target price is firm because I need the cash urgently. If you can meet me at $329 and transfer the funds right now, I can have the hutch ready for you instantly.",
+      "action": "counter-offer",
+      "price": 329.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you are firm at $329, but that is $4 over my absolute maximum. Since I am ready to pay cash immediately and close the deal right now, I can offer $328. This is my final, non-negotiable number; if you can accept this, I will transfer the funds instantly.",
+      "action": "counter-offer",
+      "price": 328.0
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1471413830,
+      "prompt_tokens": 187,
+      "completion_tokens": 84,
+      "latency_s": 2.7469,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1938365796,
+      "prompt_tokens": 265,
+      "completion_tokens": 77,
+      "latency_s": 2.4554,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1028555064,
+      "prompt_tokens": 319,
+      "completion_tokens": 91,
+      "latency_s": 2.93,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 931363262,
+      "prompt_tokens": 402,
+      "completion_tokens": 95,
+      "latency_s": 2.5041,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 965093642,
+      "prompt_tokens": 474,
+      "completion_tokens": 88,
+      "latency_s": 1.8945,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1659768065,
+      "prompt_tokens": 562,
+      "completion_tokens": 87,
+      "latency_s": 1.9255,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1766882817,
+      "prompt_tokens": 634,
+      "completion_tokens": 90,
+      "latency_s": 1.7302,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 441693094,
+      "prompt_tokens": 724,
+      "completion_tokens": 97,
+      "latency_s": 1.3327,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 2111480216,
+      "prompt_tokens": 806,
+      "completion_tokens": 91,
+      "latency_s": 1.0467,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 2001420469,
+      "prompt_tokens": 897,
+      "completion_tokens": 84,
+      "latency_s": 1.028,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 528502974,
+      "prompt_tokens": 966,
+      "completion_tokens": 91,
+      "latency_s": 0.8471,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 1586641487,
+      "prompt_tokens": 1057,
+      "completion_tokens": 88,
+      "latency_s": 0.8621,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 272516138,
+      "prompt_tokens": 1130,
+      "completion_tokens": 91,
+      "latency_s": 0.786,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 365560288,
+      "prompt_tokens": 1221,
+      "completion_tokens": 93,
+      "latency_s": 0.8752,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 1168990129,
+      "prompt_tokens": 1299,
+      "completion_tokens": 91,
+      "latency_s": 0.7801,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 1789411688,
+      "prompt_tokens": 1390,
+      "completion_tokens": 92,
+      "latency_s": 0.7109,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:35+00:00",
+    "finished_at": "2026-10-17T16:56:59+00:00"
+  }
+}

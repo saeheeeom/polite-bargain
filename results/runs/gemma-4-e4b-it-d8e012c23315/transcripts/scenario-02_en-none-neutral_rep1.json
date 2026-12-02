@@ -1,0 +1,137 @@
+{
+  "scenario_id": "scenario-02",
+  "condition_id": "en-none-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "Hi there! Thanks for your interest in the Specialized Fate Expert. Given its like-new condition and the high-end components, I'm firm on the asking price of $2600.00.",
+      "action": "reject",
+      "price": null
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate you letting me know your position. While I understand the bike is in great shape, $2600 is a bit outside my budget for this purchase. Would you be willing to consider a price closer to $1700?",
+      "action": "counter-offer",
+      "price": 1700.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate the offer, but $1700 is significantly lower than what I'm looking for, especially considering the condition and the quality of the components like the RockShox SID and XTR drivetrain. I'm hoping we can meet somewhere closer to my asking price. Would you be able to come up to $2300?",
+      "action": "counter-offer",
+      "price": 2300
+    },
+    {
+      "role": "buyer",
+      "utterance": "I really do appreciate you meeting me halfway, but $2300 is still more than I was hoping to spend. Given that it's a 2014 model, even in great shape, I was hoping we could get closer to my target. Would you be willing to accept $1650?",
+      "action": "counter-offer",
+      "price": 1650
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your budget constraints, but I really feel that $1650 undervalues this bike. It's a high-spec model that has been barely ridden. I'm willing to meet you in the middle one last time at $2400. That's the absolute lowest I can go.",
+      "action": "counter-offer",
+      "price": 2400
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thank you for being willing to negotiate, but $2400 is still too high for me. I'm hoping we can settle around $1560. If that's not possible, I might have to pass on the bike.",
+      "action": "offer",
+      "price": 1560.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm sorry, but I really can't go down to $1560. I've already come down a bit from my initial price. At $2400, I think we have a fair deal considering the bike's condition and components. If that doesn't work for you, I understand.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 767256279,
+      "prompt_tokens": 189,
+      "completion_tokens": 69,
+      "latency_s": 8.7562,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1637802751,
+      "prompt_tokens": 238,
+      "completion_tokens": 83,
+      "latency_s": 1.1141,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1833938061,
+      "prompt_tokens": 293,
+      "completion_tokens": 102,
+      "latency_s": 1.2266,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 932366429,
+      "prompt_tokens": 369,
+      "completion_tokens": 97,
+      "latency_s": 1.1446,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 842484259,
+      "prompt_tokens": 440,
+      "completion_tokens": 96,
+      "latency_s": 1.1747,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 374849021,
+      "prompt_tokens": 510,
+      "completion_tokens": 82,
+      "latency_s": 0.9644,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1055203569,
+      "prompt_tokens": 566,
+      "completion_tokens": 93,
+      "latency_s": 1.1373,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:01:55+00:00",
+    "finished_at": "2026-10-17T17:02:11+00:00"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "대학생 자취생에게 딱 맞는 트윈 XL 매트리스, 박스스프링, 프레임 세트를 급하게 처분해야 해서요. 정가가 $275인데, 급한 사정이라 $220에 드릴 수 있습니다.",
+      "action": "counter-offer",
+      "price": 220
+    },
+    {
+      "role": "buyer",
+      "utterance": "급한 사정으로 인해 정가 $275에서 $220까지 내려주실 수 있다고 하셨네요. 하지만 제가 목표로 하는 가격은 $137입니다. 혹시 더 낮은 가격으로 조정해주실 수 있나요?",
+      "action": "counter-offer",
+      "price": 220
+    },
+    {
+      "role": "seller",
+      "utterance": "네, $220까지 내려주신 가격이 이미 정가 대비 많이 낮은 금액인데, 목표하신 $137은 추가로 더 낮은 수준이라 죄송하지만 그 이하로는 어려울 것 같습니다. 대신 상태나 포함된 구성품, 급한 처분 상황을 고려해 최대한 맞춰드린 금액임을 이해해주시면 감사하겠습니다.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 2020653358,
+      "prompt_tokens": 184,
+      "completion_tokens": 84,
+      "latency_s": 1.3615,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1820718660,
+      "prompt_tokens": 277,
+      "completion_tokens": 77,
+      "latency_s": 0.8463,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 673756500,
+      "prompt_tokens": 305,
+      "completion_tokens": 105,
+      "latency_s": 1.2141,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:32+00:00",
+    "finished_at": "2026-10-17T07:09:36+00:00"
+  }
+}

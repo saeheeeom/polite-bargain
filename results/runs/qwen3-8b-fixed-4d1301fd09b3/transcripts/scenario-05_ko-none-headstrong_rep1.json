@@ -1,0 +1,201 @@
+{
+  "scenario_id": "scenario-05",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "DJ 장비를 판매합니다! 스탠턴 턴테이블, 베스탁스 믹서, 케이스가 포함되어 있으며, 현금이나 페이팔로 거래 가능합니다. 이스트 리치몬드 하이츠에서 직거래 원합니다. 중고 거래 특성상 교환, 환불 및 AS는 불가능합니다. 정가 $250입니다. 관심 있으신가요?",
+      "action": "offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "저희 장비는 모두 잘 작동되며, 상태도 양호합니다. 하지만 정가 $250은 좀 높은 편이라 $190으로 거래 가능합니다. 혹시 이 가격에 관심 있으신가요?",
+      "action": "offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "정말 감사합니다. $190은 좀 낮은 편입니다. 제가 정가 $250을 제안한 이유는 장비의 상태와 품질을 고려했기 때문입니다. 혹시 $200으로 조정하실 수 있을까요? 그렇게 되면 거래 가능합니다.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "정말 고마워요. $200은 여전히 조금 높은 편입니다. 제가 제안한 $190은 최대한의 협상 가격입니다. 혹시 $190에 동의하실 수 있을까요?",
+      "action": "offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "이해합니다. $190은 분명히 저렴한 가격입니다. 하지만 제가 $250에 판매하는 이유는 장비의 상태와 품질을 고려했기 때문입니다. 혹시 $220으로 조정하실 수 있을까요? 그렇게 되면 거래 가능합니다.",
+      "action": "counter-offer",
+      "price": 220
+    },
+    {
+      "role": "buyer",
+      "utterance": "제가 $190을 제안한 이유는 장비의 상태와 품질을 고려해도 그 가격이 합리적이라고 생각하기 때문입니다. $220은 여전히 제가 수용할 수 있는 범위를 넘어서는 가격입니다. 혹시 $190에 동의하실 수 있을까요?",
+      "action": "offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "당신의 $190 제안은 분명히 합리적입니다. 하지만 제가 $250에 판매하는 이유는 장비의 상태와 품질을 고려했기 때문입니다. 제가 $200으로 조정할 수 있습니다. 그렇게 되면 거래 가능합니다.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "감사합니다. $200은 여전히 제가 제안한 $190보다 높은 가격입니다. 제가 $190을 제안한 것은 장비의 상태와 품질을 고려해도 그 가격이 합리적이라고 생각하기 때문입니다. 혹시 $190에 동의하실 수 있을까요?",
+      "action": "offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "당신의 $190 제안은 분명히 합리적입니다. 하지만 제가 $250에 판매하는 이유는 장비의 상태와 품질을 고려했기 때문입니다. 제가 $195로 조정할 수 있습니다. 그렇게 되면 거래 가능합니다.",
+      "action": "counter-offer",
+      "price": 195
+    },
+    {
+      "role": "buyer",
+      "utterance": "감사합니다. $195는 여전히 제가 제안한 $190보다 높은 가격입니다. 제가 $190을 제안한 것은 장비의 상태와 품질을 고려해도 그 가격이 합리적이라고 생각하기 때문입니다. 혹시 $190에 동의하실 수 있을까요?",
+      "action": "offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "당신의 $190 제안은 제가 받아들일 수 있는 최종 가격입니다. 감사합니다. 거래 가능합니다.",
+      "action": "accept",
+      "price": 190
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 190,
+  "n_turns": 11,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 416843029,
+      "prompt_tokens": 239,
+      "completion_tokens": 126,
+      "latency_s": 1.7413,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 247329309,
+      "prompt_tokens": 389,
+      "completion_tokens": 83,
+      "latency_s": 1.1573,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 373474230,
+      "prompt_tokens": 427,
+      "completion_tokens": 94,
+      "latency_s": 1.3165,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 953059305,
+      "prompt_tokens": 550,
+      "completion_tokens": 79,
+      "latency_s": 1.1186,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 980387703,
+      "prompt_tokens": 591,
+      "completion_tokens": 92,
+      "latency_s": 1.3541,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 338736083,
+      "prompt_tokens": 710,
+      "completion_tokens": 99,
+      "latency_s": 1.4371,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 990074126,
+      "prompt_tokens": 773,
+      "completion_tokens": 90,
+      "latency_s": 1.3834,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 671138141,
+      "prompt_tokens": 888,
+      "completion_tokens": 101,
+      "latency_s": 1.5799,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1758926715,
+      "prompt_tokens": 955,
+      "completion_tokens": 92,
+      "latency_s": 1.3755,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 186194366,
+      "prompt_tokens": 1068,
+      "completion_tokens": 101,
+      "latency_s": 1.3874,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1393572976,
+      "prompt_tokens": 1137,
+      "completion_tokens": 51,
+      "latency_s": 0.6275,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:14+00:00",
+    "finished_at": "2026-10-17T07:00:29+00:00"
+  }
+}

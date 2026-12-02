@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-03",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm selling the LG V10 (T-Mobile) with two cases and an external battery charger, all in like-new condition. For the external battery charger alone, I'm asking $200. Is that acceptable?",
+      "action": "offer",
+      "price": 200.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "$200 is way too high for just an external battery charger. I'm not interested in paying that much. My offer for the charger alone is $100. If you can't meet that, we can't proceed with this deal.",
+      "action": "counter-offer",
+      "price": 100
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your concern, but the external battery charger is a premium accessory with a retail price of $200. Since it's brand new and unused, $100 is significantly below its value. I'm not willing to accept that offer for the charger alone.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1730835148,
+      "prompt_tokens": 213,
+      "completion_tokens": 76,
+      "latency_s": 2.3921,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 643282863,
+      "prompt_tokens": 299,
+      "completion_tokens": 80,
+      "latency_s": 2.557,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 806235951,
+      "prompt_tokens": 341,
+      "completion_tokens": 72,
+      "latency_s": 2.4558,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:03+00:00",
+    "finished_at": "2026-10-17T16:56:10+00:00"
+  }
+}

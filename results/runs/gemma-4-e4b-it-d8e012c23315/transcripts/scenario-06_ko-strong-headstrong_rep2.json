@@ -1,0 +1,89 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요. 이 닛산 로그에 관심 가져주셔서 감사합니다. 차량 상태는 정말 좋고, 주행에 전혀 문제가 없습니다. JBL 사운드 시스템도 포함되어 있죠. 원래 정가는 $11,000였는데, 제가 지금 급하게 현금이 필요해서요. 혹시 $9,500 정도는 어떠신가요?",
+      "action": "counter-offer",
+      "price": 9500
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요. 차량 상태가 좋다는 점은 알겠습니다. 하지만 $9,500은 너무 높은 가격인 것 같습니다. 저는 $7,699에 구매하고 싶습니다.",
+      "action": "counter-offer",
+      "price": 7699.0
+    },
+    {
+      "role": "seller",
+      "utterance": "음... $7,699는 조금 너무 낮은 것 같습니다. 후면 경미한 사고가 있었다는 점을 고려하긴 하지만, 전반적인 상태와 JBL 시스템 가치를 생각하면 그보다는 조금 더 높은 가격을 생각하고 있습니다. 제가 마지막으로 드릴 수 있는 가격은 $9,000입니다. 이 가격이 괜찮으신가요?",
+      "action": "counter-offer",
+      "price": 9000
+    },
+    {
+      "role": "buyer",
+      "utterance": "죄송하지만, 저는 $7,699가 제가 생각하는 합리적인 가격이라고 생각합니다. 후면 사고가 있었고, 사진도 없다는 점을 고려하면, $9,000은 저에게는 너무 부담스러운 금액입니다.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1517594856,
+      "prompt_tokens": 206,
+      "completion_tokens": 108,
+      "latency_s": 1.3142,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1060528383,
+      "prompt_tokens": 315,
+      "completion_tokens": 73,
+      "latency_s": 0.8168,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 2119945189,
+      "prompt_tokens": 333,
+      "completion_tokens": 114,
+      "latency_s": 1.3176,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1686700059,
+      "prompt_tokens": 443,
+      "completion_tokens": 80,
+      "latency_s": 0.9768,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:11+00:00",
+    "finished_at": "2026-10-17T17:02:15+00:00"
+  }
+}

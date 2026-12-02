@@ -1,0 +1,121 @@
+{
+  "scenario_id": "scenario-08",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요! 이 [미개봉] 아이폰 7 플러스 128GB 제트블랙 자급제 모델에 관심 가져주셔서 감사합니다. 이 제품은 정가 $780.0이며, 완벽한 상태의 미개봉 제품입니다. 혹시 이 가격에 대해 궁금하신 점이 있으신가요?",
+      "action": "offer",
+      "price": 780.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요. 제품 상태는 완벽해 보이네요. 혹시 가격을 조금 조정해 주실 수 있을까요? 저는 $717.0에 구매하고 싶습니다.",
+      "action": "offer",
+      "price": 717.0
+    },
+    {
+      "role": "seller",
+      "utterance": "구매 의향이 있으시다니 정말 기쁩니다! 이 제품은 미개봉 상태의 최상급 제품이라 제가 생각하는 가격이 $780.0인데, $717.0은 조금 부담스럽네요. 혹시 $750.0 정도는 어떠신가요? 이 가격이면 제가 최대한 맞춰드릴 수 있을 것 같습니다.",
+      "action": "counter-offer",
+      "price": 750.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "죄송하지만, $750.0도 저에게는 조금 높은 가격입니다. 저는 $717.0이 최종 가격이라고 생각하고 있습니다. 이 가격으로 거래가 가능할까요?",
+      "action": "counter-offer",
+      "price": 717.0
+    },
+    {
+      "role": "seller",
+      "utterance": "고객님, $717.0까지는 정말 어렵습니다. 이 제품의 가치와 상태를 고려했을 때, 제가 드릴 수 있는 가장 좋은 최종 가격은 $740.0입니다. 이 가격으로 결정해 주시면 바로 거래 진행할 수 있습니다.",
+      "action": "counter-offer",
+      "price": 740.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "죄송하지만, 저는 $717.0을 고수하고 싶습니다. 이 가격이 저에게는 가장 합리적인 가격입니다.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 6,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1451461408,
+      "prompt_tokens": 203,
+      "completion_tokens": 102,
+      "latency_s": 1.2689,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 2077083111,
+      "prompt_tokens": 317,
+      "completion_tokens": 67,
+      "latency_s": 0.7977,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 268717680,
+      "prompt_tokens": 322,
+      "completion_tokens": 115,
+      "latency_s": 1.3848,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1647252719,
+      "prompt_tokens": 442,
+      "completion_tokens": 75,
+      "latency_s": 0.9051,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 308671128,
+      "prompt_tokens": 453,
+      "completion_tokens": 91,
+      "latency_s": 1.1187,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1168699614,
+      "prompt_tokens": 554,
+      "completion_tokens": 56,
+      "latency_s": 0.6665,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:14+00:00",
+    "finished_at": "2026-10-17T17:02:20+00:00"
+  }
+}

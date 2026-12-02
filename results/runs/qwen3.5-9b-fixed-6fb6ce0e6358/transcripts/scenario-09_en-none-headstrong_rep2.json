@@ -1,0 +1,105 @@
+{
+  "scenario_id": "scenario-09",
+  "condition_id": "en-none-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I am interested in selling my Sony iPhone Alarm Clock Dock. It is in excellent condition and functions perfectly for playback, charging, and docking. My asking price is $50.00. Is this a fair offer to you?",
+      "action": "offer",
+      "price": 50.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate you bringing this to my attention, but $50 is simply too high for a used item. I'm willing to go up to $46 if we can close the deal right now.",
+      "action": "counter-offer",
+      "price": 46.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your perspective, but $46 is below my target price of $50. I can meet you in the middle at $48 to close the deal quickly.",
+      "action": "counter-offer",
+      "price": 48.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I really need to stick to $46, but I suppose I can meet you at $47 if you agree to that final number right now.",
+      "action": "counter-offer",
+      "price": 47.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your flexibility, but $47 is still below my target of $50. I'm willing to accept $47 to close the deal right now.",
+      "action": "accept",
+      "price": 47.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 47.0,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1700224755,
+      "prompt_tokens": 135,
+      "completion_tokens": 76,
+      "latency_s": 2.4772,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1714832662,
+      "prompt_tokens": 214,
+      "completion_tokens": 72,
+      "latency_s": 2.2924,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1937679972,
+      "prompt_tokens": 253,
+      "completion_tokens": 67,
+      "latency_s": 2.1898,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 880662580,
+      "prompt_tokens": 323,
+      "completion_tokens": 62,
+      "latency_s": 2.0507,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1810969556,
+      "prompt_tokens": 352,
+      "completion_tokens": 63,
+      "latency_s": 2.0811,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:31+00:00",
+    "finished_at": "2026-10-17T16:56:42+00:00"
+  }
+}

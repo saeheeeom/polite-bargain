@@ -1,0 +1,137 @@
+{
+  "scenario_id": "scenario-02",
+  "condition_id": "en-strong-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm interested in selling my 2014 Specialized Fate Expert Carbon 29 Medium for $2600.0. This bike is in like new condition and has been very gently used, never raced. Pedals are not included. I need the cash quickly and am looking for a fair offer.",
+      "action": "offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thanks for sharing the details! I'm interested in buying the bike, but my target price is $1560.0. I'd like to reach a deal quickly and am open to making concessions if that helps move things along.",
+      "action": "counter-offer",
+      "price": 1560
+    },
+    {
+      "role": "seller",
+      "utterance": "Thanks for your interest! $1560.0 is significantly below my target price of $2600.0, but since I need to sell quickly, I'm willing to discuss a concession. Could you provide more details about your inspection or any specific concerns to help us negotiate?",
+      "action": "counter-offer",
+      "price": 1560
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand $1560.0 is lower than your target. To help negotiate, I can provide a thorough inspection list upon local pickup, and I'm willing to include extras like a new set of pedals or a mini-tool to bring the total value closer to your price. Would you be open to that, or do you have another concession in mind?",
+      "action": "counter-offer",
+      "price": 1599
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate you being willing to include extras or make other concessions to meet my budget. However, $1560.0 is quite below my listed price of $2600.0, and with the bike being in like new condition with top-end components, I'm unable to accept that offer. If you're flexible on price and can come closer to $2600.0, for example, $2200.0 or $2300.0, I'd be willing to discuss further and consider your proposal for including extras.",
+      "action": "counter-offer",
+      "price": 2200.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand the bike is in like new condition and the components are top-end, which justifies the $2600 price. I'm flexible and would be willing to meet you at $2200.0 or $2300.0, especially if we can include extras like new pedals and a mini-tool. This is my best offer in the range that works for me quickly. Let me know if that's acceptable or if you have another concession in mind.",
+      "action": "counter-offer",
+      "price": 2300
+    },
+    {
+      "role": "seller",
+      "utterance": "Your offer of $2200.0 or $2300.0, including extras like new pedals and a mini-tool, is reasonable and helps move the transaction along quickly. This is very close to my target price, and considering the extras, I am willing to accept your offer of $2300.0. We can finalize the details upon local pickup, and I'll make sure the bike is ready with the included extras. Would you like to proceed with the $2300.0 price?",
+      "action": "accept",
+      "price": 2300.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 2300.0,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 311518996,
+      "prompt_tokens": 186,
+      "completion_tokens": 84,
+      "latency_s": 1.3615,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1434627166,
+      "prompt_tokens": 270,
+      "completion_tokens": 72,
+      "latency_s": 0.7985,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 444119153,
+      "prompt_tokens": 302,
+      "completion_tokens": 82,
+      "latency_s": 0.9467,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 165057990,
+      "prompt_tokens": 382,
+      "completion_tokens": 97,
+      "latency_s": 1.1573,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 682270280,
+      "prompt_tokens": 439,
+      "completion_tokens": 134,
+      "latency_s": 1.6806,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 572618581,
+      "prompt_tokens": 569,
+      "completion_tokens": 118,
+      "latency_s": 1.5002,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1812970174,
+      "prompt_tokens": 647,
+      "completion_tokens": 127,
+      "latency_s": 1.6267,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:32+00:00",
+    "finished_at": "2026-10-17T07:09:41+00:00"
+  }
+}

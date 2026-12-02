@@ -1,0 +1,265 @@
+{
+  "scenario_id": "scenario-10",
+  "condition_id": "en-strong-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "Hi, I'm interested in the vintage china hutch. Is the $329.0 firm?",
+      "action": "offer",
+      "price": 329.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I love the hutch! It's exactly what I've been looking for. Would you be willing to consider an offer of $230? I'm hoping we can make a quick deal today.",
+      "action": "offer",
+      "price": 230.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate the offer, but $230 is a bit low for this piece. Since I need to sell it quickly, how about we meet in the middle at $299? That would be a fair price for a fast sale.",
+      "action": "counter-offer",
+      "price": 299.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need to sell it quickly, and I appreciate your flexibility. How about we meet closer to the middle at $250? That feels like a fair compromise for both of us to move forward right away.",
+      "action": "counter-offer",
+      "price": 250.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I really need to get close to my asking price since it's in great condition. I can't go down to $250, but if you can meet me at $300, I can arrange for pickup this afternoon.",
+      "action": "counter-offer",
+      "price": 300.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I really want to take it off your hands today. To make this happen right now, how about we settle on $240? That's a significant step down from my initial offer, and I can pick it up this afternoon as well.",
+      "action": "counter-offer",
+      "price": 240.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you're eager to take it today, but $240 is just too far from what I need. I'm firm at $329, but because I want to make this quick and easy for you, I can accept $315 right now for immediate pickup.",
+      "action": "counter-offer",
+      "price": 315.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I really appreciate you meeting me halfway, but $315 is still a bit more than I budgeted for. Since we both want this done quickly, could we meet at $265? That would allow me to commit to picking it up this afternoon.",
+      "action": "counter-offer",
+      "price": 265.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm sorry, but I really can't go that low. My target price is $329, and I need to get close to that. How about this: if you can come up to $300, I will let you take it today, no questions asked.",
+      "action": "counter-offer",
+      "price": 300.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "Okay, $300 is a big jump for me, but I really want to make this work today. How about we settle at $285? That's the absolute highest I can go right now, and I'll come get it this afternoon.",
+      "action": "counter-offer",
+      "price": 285.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate you coming up to $285, but I really need to be closer to my asking price of $329. To make this happen today, I can accept $310. That's my final offer.",
+      "action": "counter-offer",
+      "price": 310.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I hear you, and I really want to buy it today. Since you're firm at $310, and I'm willing to stretch for this piece, how about we meet right in the middle at $290? That feels like a final, fair compromise for a quick sale.",
+      "action": "counter-offer",
+      "price": 290.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm sorry, but $290 is still too low for me to feel comfortable selling it today. I really need to get closer to $329. If you can meet me at $315, we can finalize this right now.",
+      "action": "counter-offer",
+      "price": 315.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "You know what, I really want this hutch. Since you're firm at $315, and I'm ready to commit to picking it up this afternoon, how about we meet at $305? That's my absolute final offer to close the deal right now.",
+      "action": "counter-offer",
+      "price": 305.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate you meeting me at $305, but I really need to stick closer to my target of $329. Since you are ready to commit to picking it up this afternoon, I will accept $310. That is my absolute final price.",
+      "action": "accept",
+      "price": 310.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 310.0,
+  "n_turns": 15,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1966781739,
+      "prompt_tokens": 187,
+      "completion_tokens": 53,
+      "latency_s": 0.7182,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1402945548,
+      "prompt_tokens": 234,
+      "completion_tokens": 74,
+      "latency_s": 0.9549,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1426047888,
+      "prompt_tokens": 285,
+      "completion_tokens": 74,
+      "latency_s": 0.9495,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1843302433,
+      "prompt_tokens": 359,
+      "completion_tokens": 69,
+      "latency_s": 0.9084,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1780255546,
+      "prompt_tokens": 413,
+      "completion_tokens": 74,
+      "latency_s": 0.9212,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1615692625,
+      "prompt_tokens": 487,
+      "completion_tokens": 75,
+      "latency_s": 1.0099,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 239042580,
+      "prompt_tokens": 547,
+      "completion_tokens": 85,
+      "latency_s": 0.9639,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 424133190,
+      "prompt_tokens": 632,
+      "completion_tokens": 77,
+      "latency_s": 0.8252,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1183781604,
+      "prompt_tokens": 694,
+      "completion_tokens": 84,
+      "latency_s": 0.8489,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 711494433,
+      "prompt_tokens": 778,
+      "completion_tokens": 79,
+      "latency_s": 0.7186,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1935541099,
+      "prompt_tokens": 842,
+      "completion_tokens": 73,
+      "latency_s": 0.6291,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 1021215423,
+      "prompt_tokens": 915,
+      "completion_tokens": 86,
+      "latency_s": 0.6829,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 1711843699,
+      "prompt_tokens": 986,
+      "completion_tokens": 77,
+      "latency_s": 0.5914,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 676074184,
+      "prompt_tokens": 1063,
+      "completion_tokens": 84,
+      "latency_s": 0.622,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 1328967700,
+      "prompt_tokens": 1132,
+      "completion_tokens": 77,
+      "latency_s": 0.5598,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "286edaaf72f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:48+00:00",
+    "finished_at": "2026-10-17T17:03:00+00:00"
+  }
+}

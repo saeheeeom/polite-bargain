@@ -1,0 +1,63 @@
+{
+  "scenario_id": "scenario-02",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "error": "protocol violation: opening_not_offer",
+      "raw": "{\n  \"utterance\": \"I understand you might be looking for a lower price, but this bike is in nearly new condition with no race history and high-end components like the RockShox SID and XTR rear derailleur. I need cash urgently, so I am willing to meet you at $2,400. If that works for you, let's finalize it now.\",\n  \"action\": \"counter-offer\",\n  \"price\": 2400\n}"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 677418727,
+      "prompt_tokens": 264,
+      "completion_tokens": 144,
+      "latency_s": 4.279,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 431145572,
+      "prompt_tokens": 264,
+      "completion_tokens": 112,
+      "latency_s": 3.4009,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 723290955,
+      "prompt_tokens": 264,
+      "completion_tokens": 103,
+      "latency_s": 3.0428,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:55:56+00:00",
+    "finished_at": "2026-10-17T16:56:07+00:00"
+  }
+}

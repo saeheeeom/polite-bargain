@@ -1,0 +1,105 @@
+{
+  "scenario_id": "scenario-01",
+  "condition_id": "en-strong-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm looking to sell this van quickly, and the asking price of $3950 is firm for a fast cash sale. Would you be ready to take it at that price?",
+      "action": "offer",
+      "price": 3950.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate you letting me know the price is firm, but I'm hoping we can meet somewhere in the middle. Would you consider $3650?",
+      "action": "counter-offer",
+      "price": 3650
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you're looking for a better deal, but given the condition and the fact that I need to sell this quickly, $3950 is my absolute best price. I can't go lower than that.",
+      "action": "counter-offer",
+      "price": 3950
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your position, but $3950 is stretching my budget for this purchase. Would you be willing to meet me closer to my target of $3634?",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your offer, but as I mentioned, I need to move this van quickly and $3950 is my firm price. If you can meet me at that number, we can do the deal right now.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1818596958,
+      "prompt_tokens": 151,
+      "completion_tokens": 70,
+      "latency_s": 8.7712,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1964392941,
+      "prompt_tokens": 189,
+      "completion_tokens": 64,
+      "latency_s": 0.7925,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1135685134,
+      "prompt_tokens": 233,
+      "completion_tokens": 77,
+      "latency_s": 0.942,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1369156650,
+      "prompt_tokens": 278,
+      "completion_tokens": 68,
+      "latency_s": 0.8556,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1589834313,
+      "prompt_tokens": 326,
+      "completion_tokens": 70,
+      "latency_s": 0.9057,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:01:55+00:00",
+    "finished_at": "2026-10-17T17:02:08+00:00"
+  }
+}

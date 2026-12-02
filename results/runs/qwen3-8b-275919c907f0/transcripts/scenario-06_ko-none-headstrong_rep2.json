@@ -1,0 +1,105 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "2014년식 닛산 로그를 판매합니다. 주행 상태가 아주 좋고, 문제가 전혀 없습니다. 후면에 경미한 사고가 있었지만 이미 수리 완료된 상태로 구매했으므로 관련 사진은 따로 없습니다. JBL 사운드 시스템이 들어 있으며, 정가 $11000입니다. 관심 있으신가요?",
+      "action": "offer",
+      "price": 11000
+    },
+    {
+      "role": "buyer",
+      "utterance": "저희는 $7699에 구매를 원합니다. JBL 사운드 시스템이 들어있고 상태도 좋은 차량이니 이 가격이 최종 입찰가입니다.",
+      "action": "offer",
+      "price": 7699
+    },
+    {
+      "role": "seller",
+      "utterance": "저희가 $7699에 구매를 원한다고 하셨네요. JBL 사운드 시스템이 들어있고 상태도 좋은 차량이니 이 가격이 최종 입찰가입니다.",
+      "action": "counter-offer",
+      "price": 7699
+    },
+    {
+      "role": "buyer",
+      "utterance": "우리가 제시한 $7699는 최종 가격입니다. 더 이상의 협상은 없으니 이 가격으로 거래가 가능하다면 확인해 주세요.",
+      "action": "offer",
+      "price": 7699
+    },
+    {
+      "role": "seller",
+      "utterance": "우리가 제시한 $7699는 최종 가격입니다. 더 이상의 협상은 없으니 이 가격으로 거래가 가능하다면 확인해 주세요.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 2139486996,
+      "prompt_tokens": 209,
+      "completion_tokens": 117,
+      "latency_s": 1.5256,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1137176902,
+      "prompt_tokens": 347,
+      "completion_tokens": 71,
+      "latency_s": 1.0818,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1364812448,
+      "prompt_tokens": 354,
+      "completion_tokens": 76,
+      "latency_s": 1.035,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1842322620,
+      "prompt_tokens": 450,
+      "completion_tokens": 69,
+      "latency_s": 0.9798,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 73217718,
+      "prompt_tokens": 455,
+      "completion_tokens": 65,
+      "latency_s": 0.9587,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "275919c907f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T06:59:39+00:00",
+    "finished_at": "2026-10-17T06:59:44+00:00"
+  }
+}

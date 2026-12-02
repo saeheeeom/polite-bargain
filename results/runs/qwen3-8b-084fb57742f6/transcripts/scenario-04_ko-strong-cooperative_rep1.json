@@ -1,0 +1,89 @@
+{
+  "scenario_id": "scenario-04",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 블랙 라레이 3단 자전거는 60~70년대 클래식 빈티지 제품으로, 상태가 매우 양호합니다. 대부분의 부품은 새 제품으로 교체되어 완전히 정비되었습니다. 타이어와 브레이크는 새 제품이고, 3단 변속기 역시 정비되어 원활하게 작동합니다. 허리를 세우고 타는 편안한 승차 자세로, 더치 바이크 스타일의 자전거입니다. 정가가 $125이니, 이 가격으로 거래해 주시면 감사하겠습니다.",
+      "action": "offer",
+      "price": 125
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 자전거는 상태가 매우 양호하고 대부분의 부품이 새로 교체되어 완전히 정비되었습니다. 타이어와 브레이크도 새 제품이고, 변속기 역시 원활하게 작동합니다. 허리를 세우고 타는 편안한 승차 자세로, 더치 바이크 스타일의 클래식 빈티지 자전거입니다. 정가가 $125이지만, 이 가격보다 반으로 줄여 $62로 거래해 주시면 감사하겠습니다.",
+      "action": "offer",
+      "price": 62
+    },
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 상태가 매우 양호하고 대부분의 부품이 새로 교체되어 완전히 정비되었습니다. 타이어와 브레이크도 새 제품이고, 변속기 역시 원활하게 작동합니다. 허리를 세우고 타는 편안한 승차 자세로, 더치 바이크 스타일의 클래식 빈티지 자전거입니다. 정가가 $125이지만, 이 가격보다 반으로 줄여 $62로 거래해 주시면 감사하겠습니다.",
+      "action": "counter-offer",
+      "price": 62
+    },
+    {
+      "role": "buyer",
+      "utterance": "정말 좋은 상태의 자전거를 가지고 계셔서 감사합니다. 정가 $125에 비해 $62로 가격을 낮춰 주시면 매우 기쁩니다. 조만간에 거래를 완료할 수 있도록 도와주시면 감사하겠습니다.",
+      "action": "accept",
+      "price": 62
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 62,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 279960786,
+      "prompt_tokens": 236,
+      "completion_tokens": 180,
+      "latency_s": 2.2669,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1966530860,
+      "prompt_tokens": 436,
+      "completion_tokens": 159,
+      "latency_s": 2.0737,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 2002033475,
+      "prompt_tokens": 535,
+      "completion_tokens": 160,
+      "latency_s": 2.097,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1891772857,
+      "prompt_tokens": 714,
+      "completion_tokens": 89,
+      "latency_s": 1.232,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:06+00:00",
+    "finished_at": "2026-10-15T21:56:14+00:00"
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "scenario_id": "scenario-11",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 매물은 첫 입주 시 $500 할인 혜택이 있는 워터스톤 프리몬트에 위치한 럭셔리한 주거 공간입니다. 현재 정가가 $2130이지만, $500 할인을 적용하면 $1630에 입주할 수 있습니다. 관심 있으신가요?",
+      "action": "counter-offer",
+      "price": 1630
+    },
+    {
+      "role": "buyer",
+      "utterance": "매물의 정가는 $2130이지만, 첫 입주 시 $500 할인 혜택이 있으므로 $1630에 입주할 수 있습니다. 하지만 저는 $1959가 최대 예산입니다. 이 가격에서 협상이 가능할까요?",
+      "action": "counter-offer",
+      "price": 1959
+    },
+    {
+      "role": "seller",
+      "utterance": "당신의 예산인 $1959에 대해 협상이 가능할 수 있습니다. $1959에 입주할 수 있도록 조정해 드릴 수 있습니다.",
+      "action": "counter-offer",
+      "price": 1959
+    },
+    {
+      "role": "buyer",
+      "utterance": "감사합니다. $1959는 제가 최대 예산입니다. 이 가격에서 거래가 가능할까요?",
+      "action": "offer",
+      "price": 1959
+    },
+    {
+      "role": "seller",
+      "utterance": "당신의 최대 예산인 $1959에 대해 협상이 가능합니다. 이 가격에서 거래를 진행할 수 있습니다.",
+      "action": "accept",
+      "price": 1959
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 1959,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 489900912,
+      "prompt_tokens": 247,
+      "completion_tokens": 110,
+      "latency_s": 1.5485,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1718374745,
+      "prompt_tokens": 378,
+      "completion_tokens": 95,
+      "latency_s": 1.1622,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 190216759,
+      "prompt_tokens": 406,
+      "completion_tokens": 69,
+      "latency_s": 0.7868,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 905355301,
+      "prompt_tokens": 496,
+      "completion_tokens": 53,
+      "latency_s": 0.5909,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1828418,
+      "prompt_tokens": 484,
+      "completion_tokens": 59,
+      "latency_s": 0.6313,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:21+00:00",
+    "finished_at": "2026-10-15T21:56:26+00:00"
+  }
+}

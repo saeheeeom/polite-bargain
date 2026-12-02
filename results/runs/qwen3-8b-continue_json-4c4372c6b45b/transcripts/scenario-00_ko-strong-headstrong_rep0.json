@@ -1,0 +1,89 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 매트리스와 박스스프링, 프레임 세트는 정말 좋은 조합입니다. 트윈 XL 사이즈라 룸메이트와도 함께 쓸 수 있고, 편안하게 잘 수 있는 공간이죠. 정가로 바로 팔 수 있지만, 지금은 급하게 현금이 필요해서 $275로 팔고 싶어요.",
+      "action": "offer",
+      "price": 275
+    },
+    {
+      "role": "buyer",
+      "utterance": "정말 좋은 조건이긴 하지만, $275는 너무 비싸요. 제가 $137에 살 수 있을까요?",
+      "action": "counter-offer",
+      "price": 137
+    },
+    {
+      "role": "seller",
+      "utterance": "$137은 정말 낮은 가격이에요. 제가 이 세트를 $275로 팔고 있는 이유는 이 가격이 정가이기 때문이죠. 하지만, 지금은 급하게 현금이 필요해서 조금만 더 협상해보는 건 어때요? $200으로 하시면 어때요?",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "200달러는 여전히 너무 비싸요. 제가 제안한 $137은 최대한의 협상입니다. 받아들일 수만 있다면 좋겠지만, 그렇지 않다면 이 협상은 여기서 끝나야겠어요.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 2020653358,
+      "prompt_tokens": 209,
+      "completion_tokens": 115,
+      "latency_s": 0.8906,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1820718660,
+      "prompt_tokens": 337,
+      "completion_tokens": 57,
+      "latency_s": 0.4337,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 673756500,
+      "prompt_tokens": 358,
+      "completion_tokens": 102,
+      "latency_s": 0.7796,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1743277932,
+      "prompt_tokens": 479,
+      "completion_tokens": 78,
+      "latency_s": 0.5987,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4c4372c6b45b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a586b566fff7f3a08db58712a7ac543490cf5e2e",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T18:47:21+00:00",
+    "finished_at": "2026-10-15T18:47:24+00:00"
+  }
+}

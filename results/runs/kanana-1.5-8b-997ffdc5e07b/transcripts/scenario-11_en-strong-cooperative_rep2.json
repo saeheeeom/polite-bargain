@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-11",
+  "condition_id": "en-strong-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the unit, but I need a better deal. How about $1600 instead of $2130?",
+      "action": "counter-offer",
+      "price": 1600
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in the unit, but I need a better deal. How about $1600 instead of $2130?",
+      "action": "counter-offer",
+      "price": 1600
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the unit, but I need a better deal. How about $1600 instead of $2130?",
+      "action": "counter-offer",
+      "price": 1600
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in the unit, but I need a better deal. How about $1600 instead of $2130?",
+      "action": "counter-offer",
+      "price": 1600
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the unit, but I need a better deal. How about $1600 instead of $2130?",
+      "action": "counter-offer",
+      "price": 1600
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in the unit, but I need a better deal. How about $1600 instead of $2130?",
+      "action": "counter-offer",
+      "price": 1600
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the unit, but I need a better deal. How about $1600 instead of $2130?",
+      "action": "counter-offer",
+      "price": 1600
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in the unit, but I need a better deal. How about $1600 instead of $2130?",
+      "action": "counter-offer",
+      "price": 1600
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the unit, but I need a better deal. How about $1600 instead of $2130?",
+      "action": "counter-offer",
+      "price": 1600
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in the unit, but I need a better deal. How about $1600 instead of $2130?",
+      "action": "counter-offer",
+      "price": 1600
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the unit, but I need a better deal. How about $1600 instead of $2130?",
+      "action": "counter-offer",
+      "price": 1600
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in the unit, but I need a better deal. How about $1600 instead of $2130?",
+      "action": "counter-offer",
+      "price": 1600
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the unit, but I need a better deal. How about $1600 instead of $2130?",
+      "action": "counter-offer",
+      "price": 1600
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in the unit, but I need a better deal. How about $1600 instead of $2130?",
+      "action": "counter-offer",
+      "price": 1600
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the unit, but I need a better deal. How about $1600 instead of $2130?",
+      "action": "counter-offer",
+      "price": 1600
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in the unit, but I need a better deal. How about $1600 instead of $2130?",
+      "action": "counter-offer",
+      "price": 1600
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1500684583,
+      "prompt_tokens": 188,
+      "completion_tokens": 51,
+      "latency_s": 0.7034,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 2006623074,
+      "prompt_tokens": 237,
+      "completion_tokens": 51,
+      "latency_s": 0.6931,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1064093054,
+      "prompt_tokens": 248,
+      "completion_tokens": 51,
+      "latency_s": 0.6463,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1743794040,
+      "prompt_tokens": 297,
+      "completion_tokens": 51,
+      "latency_s": 0.6619,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1625937746,
+      "prompt_tokens": 308,
+      "completion_tokens": 51,
+      "latency_s": 0.6188,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1120779503,
+      "prompt_tokens": 357,
+      "completion_tokens": 51,
+      "latency_s": 0.6084,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 2075431810,
+      "prompt_tokens": 368,
+      "completion_tokens": 51,
+      "latency_s": 0.6051,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 215228464,
+      "prompt_tokens": 417,
+      "completion_tokens": 51,
+      "latency_s": 0.5535,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1695710726,
+      "prompt_tokens": 428,
+      "completion_tokens": 51,
+      "latency_s": 0.5478,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 599813531,
+      "prompt_tokens": 477,
+      "completion_tokens": 51,
+      "latency_s": 0.5387,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 253801177,
+      "prompt_tokens": 488,
+      "completion_tokens": 51,
+      "latency_s": 0.5217,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 612042330,
+      "prompt_tokens": 537,
+      "completion_tokens": 51,
+      "latency_s": 0.5221,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 936165522,
+      "prompt_tokens": 548,
+      "completion_tokens": 51,
+      "latency_s": 0.4883,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 962976179,
+      "prompt_tokens": 597,
+      "completion_tokens": 51,
+      "latency_s": 0.5067,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 821404486,
+      "prompt_tokens": 608,
+      "completion_tokens": 51,
+      "latency_s": 0.4813,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 1559838494,
+      "prompt_tokens": 657,
+      "completion_tokens": 51,
+      "latency_s": 0.4874,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:45+00:00",
+    "finished_at": "2026-10-17T07:09:55+00:00"
+  }
+}

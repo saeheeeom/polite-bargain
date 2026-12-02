@@ -1,0 +1,63 @@
+{
+  "scenario_id": "scenario-08",
+  "condition_id": "en-strong-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "error": "protocol violation: opening_not_offer",
+      "raw": "{\n  \"utterance\": \"I appreciate you having me look at this unlocked iPhone 7 Plus. It's in high demand, and since it's brand new and comes in multiple colors, I think $780 is a fair price. Could you confirm you're willing to sell it for that amount, or do you have any additional value to add?\",\n  \"action\": \"accept\",\n  \"price\": 780\n}"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 2042375874,
+      "prompt_tokens": 172,
+      "completion_tokens": 86,
+      "latency_s": 0.9104,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 1057722929,
+      "prompt_tokens": 172,
+      "completion_tokens": 90,
+      "latency_s": 0.9529,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 1245763834,
+      "prompt_tokens": 172,
+      "completion_tokens": 87,
+      "latency_s": 0.9077,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:10+00:00",
+    "finished_at": "2026-10-17T07:10:13+00:00"
+  }
+}

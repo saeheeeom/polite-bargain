@@ -1,0 +1,89 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "솔직히 말씀드리면, 제가 지금 급하게 현금이 좀 필요해서요. 이 세트 전체를 얼마에 생각하고 계신가요? 제가 최대한 맞춰드릴 수 있도록 노력해 볼게요.",
+      "action": "offer",
+      "price": 225.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "제가 정말 급하게 필요해서 그러는데, 이 세트 전체를 $137에 주실 수 있나요? 이 가격이 제가 감당할 수 있는 최대치예요.",
+      "action": "offer",
+      "price": 137.0
+    },
+    {
+      "role": "seller",
+      "utterance": "음... $137은 제가 생각했던 것보다 좀 많이 낮은 가격이네요. 이 세트가 상태도 좋고, 트윈 XL이라 활용도도 높은데... 제가 정말 급한 건 맞지만, 이 정도 가격은 좀 어려울 것 같아요. 혹시 $200 정도는 괜찮으실까요? 이 가격이면 제가 정말 큰 도움이 될 것 같은데.",
+      "action": "counter-offer",
+      "price": 200.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "죄송하지만, $200은 저에게는 너무 부담스러운 가격입니다. 제가 정말 이 제품을 원하고, 이 가격이 제 예산의 한계선이에요. $137이 아니면 구매가 어려울 것 같습니다.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 482427781,
+      "prompt_tokens": 194,
+      "completion_tokens": 72,
+      "latency_s": 0.8745,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 616833264,
+      "prompt_tokens": 269,
+      "completion_tokens": 68,
+      "latency_s": 0.743,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1378938789,
+      "prompt_tokens": 305,
+      "completion_tokens": 105,
+      "latency_s": 1.2177,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1458355109,
+      "prompt_tokens": 419,
+      "completion_tokens": 69,
+      "latency_s": 0.8222,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "286edaaf72f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:30+00:00",
+    "finished_at": "2026-10-17T17:02:33+00:00"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I need to sell this quickly, so I'm willing to offer it for $275. That's my target price, and I can't go lower.",
+      "action": "offer",
+      "price": 275
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need to sell quickly, but $275 is way above my target price. I'm willing to offer $137, but I'm not sure if that's acceptable to you.",
+      "action": "counter-offer",
+      "price": 137
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm sorry, but $137 is significantly below my target price. I need to sell this quickly, but I can't go lower than $275. Is there any way we can find a middle ground?",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 4858737,
+      "prompt_tokens": 167,
+      "completion_tokens": 58,
+      "latency_s": 0.4998,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 473921331,
+      "prompt_tokens": 226,
+      "completion_tokens": 69,
+      "latency_s": 0.5085,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 436125350,
+      "prompt_tokens": 271,
+      "completion_tokens": 63,
+      "latency_s": 0.4847,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4c4372c6b45b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a586b566fff7f3a08db58712a7ac543490cf5e2e",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T18:47:21+00:00",
+    "finished_at": "2026-10-15T18:47:23+00:00"
+  }
+}

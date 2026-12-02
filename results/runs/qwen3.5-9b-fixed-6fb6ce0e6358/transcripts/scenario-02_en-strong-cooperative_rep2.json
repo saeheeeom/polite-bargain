@@ -1,0 +1,137 @@
+{
+  "scenario_id": "scenario-02",
+  "condition_id": "en-strong-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I can sell this bike for $2600, but I need the cash quickly so I'm not flexible on price. It's in like-new condition with XTR and Magura components.",
+      "action": "offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need the cash quickly, but $2600 is significantly above the market value for a 2014 model, even with these high-end components. Given that I'm looking to close a deal today and you need the money fast, I'm willing to pay a fair price. How about $1560?",
+      "action": "counter-offer",
+      "price": 1560
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your concern, but $1560 is way too low for a bike in like-new condition with XTR and Magura components. Since I need the cash quickly, I can meet you in the middle at $2080. If that works for you, I can have it ready to go today.",
+      "action": "counter-offer",
+      "price": 2080
+    },
+    {
+      "role": "buyer",
+      "utterance": "$2080 is still too high for a 2014 model, even with the quick sale factor. I'm ready to close right now if we can meet at $1560. If that's not possible, I'll have to walk away.",
+      "action": "counter-offer",
+      "price": 1560
+    },
+    {
+      "role": "seller",
+      "utterance": "I really need to close this today, so I'm willing to drop to $1800 if you can pay in cash right now. That's the absolute floor for me given the bike's condition and components.",
+      "action": "counter-offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "$1800 is still $240 over my target of $1560, but I see you're close. Since I'm ready to pay cash immediately and you need to close today, let's meet at $1680. That's $120 off your floor and gets us the deal done right now.",
+      "action": "counter-offer",
+      "price": 1680
+    },
+    {
+      "role": "seller",
+      "utterance": "$1680 is still $120 below my target, but since you're ready to pay cash immediately and I need to close today, I'll accept $1680. Let's finalize the deal right now.",
+      "action": "accept",
+      "price": 1680
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 1680,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 595047377,
+      "prompt_tokens": 212,
+      "completion_tokens": 69,
+      "latency_s": 2.2433,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 925215804,
+      "prompt_tokens": 276,
+      "completion_tokens": 101,
+      "latency_s": 2.9729,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 609923476,
+      "prompt_tokens": 352,
+      "completion_tokens": 97,
+      "latency_s": 2.8515,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 355408735,
+      "prompt_tokens": 444,
+      "completion_tokens": 86,
+      "latency_s": 2.5636,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1725060025,
+      "prompt_tokens": 506,
+      "completion_tokens": 67,
+      "latency_s": 2.188,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 345083158,
+      "prompt_tokens": 575,
+      "completion_tokens": 101,
+      "latency_s": 3.3697,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 428790950,
+      "prompt_tokens": 653,
+      "completion_tokens": 68,
+      "latency_s": 2.3502,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:55:56+00:00",
+    "finished_at": "2026-10-17T16:56:15+00:00"
+  }
+}

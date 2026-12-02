@@ -1,0 +1,121 @@
+{
+  "scenario_id": "scenario-05",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "DJ 장비를 판매합니다! 스탠턴 턴테이블, 베스탁스 믹서, 케이스가 포함되어 있으며, 현금이나 페이팔로 거래 가능합니다. 이스트 리치몬드 하이츠에서 직거래 원합니다. 중고 거래 특성상 교환, 환불 및 AS는 불가능합니다. 정가 $250입니다. 급하게 현금이 필요합니다.",
+      "action": "offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "DJ 장비를 판매 중입니다. 스탠턴 턴테이블, 베스탁스 믹서, 케이스가 포함되어 있으며, 현금이나 페이팔로 직거래 가능합니다. 이스트 리치몬드 하이츠에서 만나실 수 있습니다. 중고 거래 특성상 교환, 환불, AS는 불가능합니다. 정가 $250이지만, $190에 판매합니다. 관심 있으신가요?",
+      "action": "offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "DJ 장비를 판매 중입니다. 스탠턴 턴테이블, 베스탁스 믹서, 케이스가 포함되어 있으며, 현금이나 페이팔로 직거래 가능합니다. 이스트 리치몬드 하이츠에서 만나실 수 있습니다. 중고 거래 특성상 교환, 환불, AS는 불가능합니다. 정가 $250이지만, $190에 판매합니다. 관심 있으신가요?",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "buyer",
+      "utterance": "DJ 장비에 관심이 있으시군요. $190에 판매 중입니다. 직거래가 가능하며, 이스트 리치몬드 하이츠에서 만나실 수 있습니다. 중고 거래 특성상 교환, 환불, AS는 불가능합니다. 바로 구매하시겠습니까?",
+      "action": "offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "DJ 장비에 관심이 있으시군요. $190에 판매 중입니다. 직거래가 가능하며, 이스트 리치몬드 하이츠에서 만나실 수 있습니다. 중고 거래 특성상 교환, 환불, AS는 불가능합니다. 바로 구매하시겠습니까?",
+      "action": "offer",
+      "price": 190
+    },
+    {
+      "role": "buyer",
+      "utterance": "네, $190에 구매하겠습니다. 직거래가 가능하며, 이스트 리치몬드 하이츠에서 만나기로 했습니다. 중고 거래 특성상 교환, 환불, AS는 불가능하니 이 점 확인했습니다. 감사합니다.",
+      "action": "accept",
+      "price": 190
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 190,
+  "n_turns": 6,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1309453728,
+      "prompt_tokens": 237,
+      "completion_tokens": 129,
+      "latency_s": 1.6724,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 74080890,
+      "prompt_tokens": 387,
+      "completion_tokens": 137,
+      "latency_s": 1.8109,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 458346503,
+      "prompt_tokens": 463,
+      "completion_tokens": 139,
+      "latency_s": 1.9769,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1560481128,
+      "prompt_tokens": 621,
+      "completion_tokens": 95,
+      "latency_s": 1.3332,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 204504191,
+      "prompt_tokens": 655,
+      "completion_tokens": 95,
+      "latency_s": 1.3951,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 156344874,
+      "prompt_tokens": 771,
+      "completion_tokens": 90,
+      "latency_s": 1.314,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "275919c907f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T06:59:37+00:00",
+    "finished_at": "2026-10-17T06:59:46+00:00"
+  }
+}

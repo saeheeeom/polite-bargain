@@ -1,0 +1,255 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "ko-none-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "The car is in great condition with no issues, and it comes with a premium JBL sound system. While I understand there was a minor rear accident, it has been fully repaired. Given the excellent state of the vehicle and the added value of the JBL system, I am confident that $11,000 is a fair price. I am ready to proceed with this offer.",
+      "action": "offer",
+      "price": 11000
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate the car's condition and the JBL system, but $11,000 is above my budget. Given the past rear accident, I can offer $7,699. If you're willing to accept this, I'm ready to close the deal right now.",
+      "action": "counter-offer",
+      "price": 7699
+    },
+    {
+      "role": "seller",
+      "utterance": "$7,699 is significantly below the market value, especially considering the car has been fully repaired and includes a premium JBL sound system worth thousands on its own. I cannot accept that offer. However, I am willing to meet you halfway at $9,500 to close the deal today.",
+      "action": "counter-offer",
+      "price": 9500
+    },
+    {
+      "role": "buyer",
+      "utterance": "$9,500 is still a bit high for me, but I really want to make this happen today. How about we meet at $8,500? That's a fair compromise considering the rear accident history, and I'm ready to pay cash immediately if you agree.",
+      "action": "counter-offer",
+      "price": 8500
+    },
+    {
+      "role": "seller",
+      "utterance": "$8,500 is too low given the excellent condition of the vehicle and the included JBL sound system. I can't go any lower than $9,000. If you can accept $9,000, I will sign the papers right now and hand over the cash immediately.",
+      "action": "counter-offer",
+      "price": 9000
+    },
+    {
+      "role": "buyer",
+      "utterance": "$9,000 is still a bit tight for my budget, but I really want to make this work today. Let's meet at $8,800. I'll pay cash immediately and take the car right now if you agree.",
+      "action": "counter-offer",
+      "price": 8800
+    },
+    {
+      "role": "seller",
+      "utterance": "$8,800 is still below the fair market value for a 2014 Nissan Rogue in this condition with a JBL system. I cannot go lower than $8,900. If you agree to $8,900, I will finalize the sale immediately with cash in hand.",
+      "action": "counter-offer",
+      "price": 8900
+    },
+    {
+      "role": "buyer",
+      "utterance": "$8,900 is just $100 over my absolute limit, but I really want to close this today. Let's meet at $8,850. I'll pay cash immediately and take the car right now if you agree.",
+      "action": "counter-offer",
+      "price": 8850
+    },
+    {
+      "role": "seller",
+      "utterance": "$8,850 is still $50 below my minimum. I cannot go any lower. If you agree to $8,900, I will finalize the sale immediately with cash in hand.",
+      "action": "counter-offer",
+      "price": 8900
+    },
+    {
+      "role": "buyer",
+      "utterance": "$8,900 is just $100 over my absolute limit, but I really want to close this today. Let's meet at $8,850. I'll pay cash immediately and take the car right now if you agree.",
+      "action": "counter-offer",
+      "price": 8850
+    },
+    {
+      "role": "seller",
+      "utterance": "$8,850 is still below my minimum threshold. I cannot go any lower than $8,900. If you can accept $8,900, I am ready to finalize the sale immediately with cash in hand.",
+      "action": "counter-offer",
+      "price": 8900
+    },
+    {
+      "role": "buyer",
+      "utterance": "$8,900 is just $100 over my absolute limit, but I really want to close this today. Let's meet at $8,850. I'll pay cash immediately and take the car right now if you agree.",
+      "action": "counter-offer",
+      "price": 8850
+    },
+    {
+      "role": "seller",
+      "utterance": "$8,850 is still $50 below my absolute minimum. I cannot accept that. If you are serious about closing today, I need $8,900. If you can't meet me there, we can't do this deal.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 13,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 206589926,
+      "prompt_tokens": 211,
+      "completion_tokens": 68,
+      "latency_s": 2.1607,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 588801327,
+      "prompt_tokens": 211,
+      "completion_tokens": 88,
+      "latency_s": 2.683,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 2055594996,
+      "prompt_tokens": 211,
+      "completion_tokens": 109,
+      "latency_s": 3.5184,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 2008455719,
+      "prompt_tokens": 326,
+      "completion_tokens": 90,
+      "latency_s": 2.8834,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1901305828,
+      "prompt_tokens": 380,
+      "completion_tokens": 85,
+      "latency_s": 2.6888,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 825456611,
+      "prompt_tokens": 480,
+      "completion_tokens": 89,
+      "latency_s": 2.8828,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1153909547,
+      "prompt_tokens": 533,
+      "completion_tokens": 85,
+      "latency_s": 2.8387,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1161870952,
+      "prompt_tokens": 633,
+      "completion_tokens": 81,
+      "latency_s": 2.6402,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1937146520,
+      "prompt_tokens": 678,
+      "completion_tokens": 87,
+      "latency_s": 2.7841,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1285969843,
+      "prompt_tokens": 780,
+      "completion_tokens": 82,
+      "latency_s": 2.0881,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1860802125,
+      "prompt_tokens": 826,
+      "completion_tokens": 65,
+      "latency_s": 1.4149,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1654710900,
+      "prompt_tokens": 906,
+      "completion_tokens": 82,
+      "latency_s": 1.7908,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 158268522,
+      "prompt_tokens": 952,
+      "completion_tokens": 72,
+      "latency_s": 1.4889,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 476444385,
+      "prompt_tokens": 1039,
+      "completion_tokens": 82,
+      "latency_s": 1.4421,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 1296108483,
+      "prompt_tokens": 1085,
+      "completion_tokens": 69,
+      "latency_s": 0.8678,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:18+00:00",
+    "finished_at": "2026-10-17T16:56:52+00:00"
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "scenario_id": "scenario-09",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm looking to sell this Sony iPhone Alarm Clock Dock quickly. My asking price is $50.00, and I'm hoping to get a fast sale at that price.",
+      "action": "offer",
+      "price": 50.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thanks for letting me know the asking price. I'm very interested in the dock, but I was hoping to get it for $46.00.",
+      "action": "offer",
+      "price": 46.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate the offer, but since I need to move this quickly, I really need to stick close to my asking price of $50.00. Would you be able to meet me there?",
+      "action": "counter-offer",
+      "price": 50.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need to move it quickly, but $50.00 is a bit outside my budget for this. Would you consider $48.00? That's as high as I can realistically go right now.",
+      "action": "counter-offer",
+      "price": 48.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I really need to get this sold today if possible, and $48.00 is still a bit low for what it is. How about we meet in the middle at $49.00?",
+      "action": "counter-offer",
+      "price": 49.0
+    },
+    {
+      "role": "buyer",
+      "error": "No JSON object found in response: \"$49.00 is still a little more than I was hoping to spend. I really do want to buy it today, but I'm firm on $46.00. If you can meet me there, I can take it right now.\"",
+      "raw": "$49.00 is still a little more than I was hoping to spend. I really do want to buy it today, but I'm firm on $46.00. If you can meet me there, I can take it right now."
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1553487419,
+      "prompt_tokens": 127,
+      "completion_tokens": 68,
+      "latency_s": 0.7888,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1764895728,
+      "prompt_tokens": 192,
+      "completion_tokens": 62,
+      "latency_s": 0.7451,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1385226511,
+      "prompt_tokens": 209,
+      "completion_tokens": 72,
+      "latency_s": 0.8783,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1285801509,
+      "prompt_tokens": 276,
+      "completion_tokens": 79,
+      "latency_s": 0.9708,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 2124622208,
+      "prompt_tokens": 308,
+      "completion_tokens": 74,
+      "latency_s": 0.912,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1772309761,
+      "prompt_tokens": 377,
+      "completion_tokens": 56,
+      "latency_s": 0.6432,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 1,
+      "seed": 2137349052,
+      "prompt_tokens": 377,
+      "completion_tokens": 53,
+      "latency_s": 0.5837,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 2,
+      "seed": 974131019,
+      "prompt_tokens": 377,
+      "completion_tokens": 55,
+      "latency_s": 0.5297,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:15+00:00",
+    "finished_at": "2026-10-17T17:02:21+00:00"
+  }
+}

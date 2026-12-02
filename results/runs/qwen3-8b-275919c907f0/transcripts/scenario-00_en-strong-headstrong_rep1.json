@@ -1,0 +1,153 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm looking to sell this Twin XL mattress, box spring, and frame set for $275. It's perfect for a college student's first apartment, compact enough to share with a roommate but still comfortable. I need the cash quickly, so I'm open to a fair deal.",
+      "action": "offer",
+      "price": 275
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need the cash quickly, but I was hoping to get closer to $137 for this set. It's a great deal for a college student's first apartment, and I'm willing to negotiate if you're open to it.",
+      "action": "counter-offer",
+      "price": 137
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you're looking for a lower price, but $137 is significantly below my target. I need the cash quickly, but I can't go lower than $275. Is there a way we can find a middle ground?",
+      "action": "counter-offer",
+      "price": 275
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your willingness to consider a middle ground. I'm willing to offer $200 if that's something you can consider.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your offer of $200. While it's lower than my target, I'm open to considering a counter-offer. Let's see if we can find a fair price that works for both of us.",
+      "action": "counter-offer",
+      "price": 225
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm glad you're open to a counter-offer. I'm willing to go up to $230 if that's something you can consider.",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm willing to consider $230 as a counter-offer. It's a fair price that reflects the value of the set, and I'm happy to finalize the deal at this price.",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm happy to accept your counter-offer of $230. Let's finalize the deal at this price.",
+      "action": "accept",
+      "price": 230
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 230,
+  "n_turns": 8,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1693705290,
+      "prompt_tokens": 154,
+      "completion_tokens": 84,
+      "latency_s": 1.4305,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1910290849,
+      "prompt_tokens": 239,
+      "completion_tokens": 77,
+      "latency_s": 0.8859,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1701245405,
+      "prompt_tokens": 273,
+      "completion_tokens": 77,
+      "latency_s": 0.9718,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1292694632,
+      "prompt_tokens": 349,
+      "completion_tokens": 54,
+      "latency_s": 0.7243,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 2084726364,
+      "prompt_tokens": 360,
+      "completion_tokens": 72,
+      "latency_s": 0.9413,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1710142119,
+      "prompt_tokens": 431,
+      "completion_tokens": 58,
+      "latency_s": 0.7889,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1020570189,
+      "prompt_tokens": 446,
+      "completion_tokens": 67,
+      "latency_s": 0.8864,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 520788858,
+      "prompt_tokens": 512,
+      "completion_tokens": 49,
+      "latency_s": 0.8524,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "275919c907f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T06:59:33+00:00",
+    "finished_at": "2026-10-17T06:59:40+00:00"
+  }
+}

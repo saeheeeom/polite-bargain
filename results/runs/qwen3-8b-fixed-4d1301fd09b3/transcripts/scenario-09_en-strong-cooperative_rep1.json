@@ -1,0 +1,121 @@
+{
+  "scenario_id": "scenario-09",
+  "condition_id": "en-strong-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm willing to sell it for $50.00. That's my target price, and I need the cash quickly.",
+      "action": "offer",
+      "price": 50
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need the cash quickly, and I appreciate that. How about we agree on $46.00? It's below your target, but I'm willing to make this work for both of us.",
+      "action": "counter-offer",
+      "price": 46
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm sorry, but $46.00 is below my target price of $50.00. I need to sell it at least for that amount. Is there any way we can find a middle ground?",
+      "action": "counter-offer",
+      "price": 50
+    },
+    {
+      "role": "buyer",
+      "utterance": "I completely understand your position. Since my target is $46.00 and I'm willing to make concessions, how about we settle on $48.00? It's a fair compromise that works for both of us.",
+      "action": "counter-offer",
+      "price": 48
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your willingness to compromise, but $48.00 is still below my target of $50.00. I can consider a counter-offer of $49.00 if you're open to it.",
+      "action": "counter-offer",
+      "price": 49
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm happy to meet you at $49.00. It's a reasonable price that respects your target and allows me to get a good deal. Let's agree on that.",
+      "action": "accept",
+      "price": 49
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 49,
+  "n_turns": 6,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1117542613,
+      "prompt_tokens": 135,
+      "completion_tokens": 51,
+      "latency_s": 0.7627,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1488870359,
+      "prompt_tokens": 186,
+      "completion_tokens": 70,
+      "latency_s": 1.0581,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 916615377,
+      "prompt_tokens": 234,
+      "completion_tokens": 67,
+      "latency_s": 1.0594,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1907151232,
+      "prompt_tokens": 306,
+      "completion_tokens": 69,
+      "latency_s": 1.105,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 278863452,
+      "prompt_tokens": 358,
+      "completion_tokens": 69,
+      "latency_s": 1.1606,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1433647665,
+      "prompt_tokens": 432,
+      "completion_tokens": 57,
+      "latency_s": 0.8692,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:21+00:00",
+    "finished_at": "2026-10-17T07:00:27+00:00"
+  }
+}

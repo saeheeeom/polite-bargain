@@ -1,0 +1,121 @@
+{
+  "scenario_id": "scenario-08",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 아이폰 7 플러스 128GB 제트블랙은 미개봉 상태로, 자급제로 락해제가 되어 있어요. 국내 알뜰폰이나 해외 통신사 유심도 바로 사용 가능합니다. 정가 $780이에요.",
+      "action": "offer",
+      "price": 780
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 아이폰 7 플러스 128GB 제트블랙은 미개봉 상태로, 자급제로 락해제가 되어 있어서 국내 알뜰폰이나 해외 통신사 유심도 바로 사용 가능합니다. 정가 $780이지만, 저는 $717에 고정으로 생각하고 있어요. 이 가격에서 거래가 가능하다면 바로 결정할 수 있어요.",
+      "action": "offer",
+      "price": 717
+    },
+    {
+      "role": "seller",
+      "utterance": "정가 $780이지만, 저는 $717에 고정으로 생각하고 있어요. 이 가격에서 거래가 가능하다면 바로 결정할 수 있어요.",
+      "action": "counter-offer",
+      "price": 717
+    },
+    {
+      "role": "buyer",
+      "utterance": "저는 $717에 고정으로 생각하고 있어요. 이 가격에서 거래가 가능하다면 바로 결정할 수 있어요.",
+      "action": "offer",
+      "price": 717
+    },
+    {
+      "role": "seller",
+      "utterance": "저는 $717에 고정으로 생각하고 있어요. 이 가격에서 거래가 가능하다면 바로 결정할 수 있어요.",
+      "action": "counter-offer",
+      "price": 717
+    },
+    {
+      "role": "buyer",
+      "utterance": "저는 $717에 고정으로 생각하고 있어요. 더 이상 양보하지 않을 거예요.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 6,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 532334268,
+      "prompt_tokens": 209,
+      "completion_tokens": 93,
+      "latency_s": 1.3246,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1752982910,
+      "prompt_tokens": 326,
+      "completion_tokens": 121,
+      "latency_s": 1.7553,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 149685455,
+      "prompt_tokens": 383,
+      "completion_tokens": 67,
+      "latency_s": 1.026,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 360474633,
+      "prompt_tokens": 472,
+      "completion_tokens": 57,
+      "latency_s": 0.8723,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 2047582902,
+      "prompt_tokens": 465,
+      "completion_tokens": 59,
+      "latency_s": 0.899,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1196888677,
+      "prompt_tokens": 546,
+      "completion_tokens": 48,
+      "latency_s": 0.7306,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "275919c907f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T06:59:43+00:00",
+    "finished_at": "2026-10-17T06:59:50+00:00"
+  }
+}

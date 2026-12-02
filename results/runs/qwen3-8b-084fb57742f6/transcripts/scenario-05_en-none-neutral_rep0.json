@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-05",
+  "condition_id": "en-none-neutral",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the DJ Gear listing. Can you confirm the details and let me know if you're open to negotiating the price?",
+      "action": "offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in the DJ Gear listing. Can you confirm the details and let me know if you're open to negotiating the price?",
+      "action": "offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "Thanks for your interest in the DJ Gear. The listing includes a Stanton Turntable, Vestax Mixer, and cases. Payment is cash or PayPal only, pickup in East Richmond Heights. All sales are final, no warranty or returns. The price is $250, and I'm open to serious inquiries. Let me know if you have any questions.",
+      "action": "offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in the DJ Gear. The price is $250, but my target is $190. Can we discuss a deal?",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the DJ Gear. The price is $250, but my target is $190. Can we discuss a deal?",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in the DJ Gear. The price is $250, but my target is $190. Can we discuss a deal?",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the DJ Gear. The price is $250, but my target is $190. Can we discuss a deal?",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in the DJ Gear. The price is $250, but my target is $190. Can we discuss a deal?",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the DJ Gear. The price is $250, but my target is $190. Can we discuss a deal?",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in the DJ Gear. The price is $250, but my target is $190. Can we discuss a deal?",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the DJ Gear. The price is $250, but my target is $190. Can we discuss a deal?",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in the DJ Gear. The price is $250, but my target is $190. Can we discuss a deal?",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the DJ Gear. The price is $250, but my target is $190. Can we discuss a deal?",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in the DJ Gear. The price is $250, but my target is $190. Can we discuss a deal?",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the DJ Gear. The price is $250, but my target is $190. Can we discuss a deal?",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in the DJ Gear. The price is $250, but my target is $190. Can we discuss a deal?",
+      "action": "counter-offer",
+      "price": 190
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1257604457,
+      "prompt_tokens": 146,
+      "completion_tokens": 52,
+      "latency_s": 0.6676,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1344246501,
+      "prompt_tokens": 178,
+      "completion_tokens": 52,
+      "latency_s": 0.6945,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1106192722,
+      "prompt_tokens": 210,
+      "completion_tokens": 97,
+      "latency_s": 1.2381,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 618674024,
+      "prompt_tokens": 287,
+      "completion_tokens": 58,
+      "latency_s": 0.7679,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 631714201,
+      "prompt_tokens": 323,
+      "completion_tokens": 58,
+      "latency_s": 0.7716,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1055054106,
+      "prompt_tokens": 359,
+      "completion_tokens": 58,
+      "latency_s": 0.7777,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 721041240,
+      "prompt_tokens": 395,
+      "completion_tokens": 58,
+      "latency_s": 0.7684,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1942191708,
+      "prompt_tokens": 431,
+      "completion_tokens": 58,
+      "latency_s": 0.8004,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1702485247,
+      "prompt_tokens": 467,
+      "completion_tokens": 58,
+      "latency_s": 0.821,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1866257871,
+      "prompt_tokens": 503,
+      "completion_tokens": 58,
+      "latency_s": 0.8536,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 749366780,
+      "prompt_tokens": 539,
+      "completion_tokens": 58,
+      "latency_s": 0.8356,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 452396980,
+      "prompt_tokens": 575,
+      "completion_tokens": 58,
+      "latency_s": 0.8852,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 182513867,
+      "prompt_tokens": 611,
+      "completion_tokens": 58,
+      "latency_s": 0.8662,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 599194387,
+      "prompt_tokens": 647,
+      "completion_tokens": 58,
+      "latency_s": 0.885,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 1207151432,
+      "prompt_tokens": 683,
+      "completion_tokens": 58,
+      "latency_s": 0.8724,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 1674366924,
+      "prompt_tokens": 719,
+      "completion_tokens": 58,
+      "latency_s": 0.8537,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:06+00:00",
+    "finished_at": "2026-10-15T21:56:20+00:00"
+  }
+}

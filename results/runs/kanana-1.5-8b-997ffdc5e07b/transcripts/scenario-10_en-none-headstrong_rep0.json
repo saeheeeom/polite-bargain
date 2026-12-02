@@ -1,0 +1,137 @@
+{
+  "scenario_id": "scenario-10",
+  "condition_id": "en-none-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "This vintage china hutch is a great fit for my space. I'm interested in making an offer.",
+      "action": "offer",
+      "price": 329.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "That sounds like a great match! I’d like to make you an offer for $230.0, staying close to my target price.",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "Thank you for your offer. I appreciate your willingness to stay close to the target price. However, considering the condition, age, and desirability of this vintage piece, I am unable to accept $230.0. My target price is $329.0, as listed. If you are interested, I can discuss possible alternatives or wait for another offer, or we can explore a compromise.",
+      "action": "counter-offer",
+      "price": 329.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thank you for your response. I understand the piece is desirable and well-matched for my space. Given the listed price of $329.0 and my target of $230.0, it seems we have a significant difference. I appreciate you considering my offer and look forward to your next proposal or any compromise you may suggest.",
+      "action": "wait",
+      "price": null
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your reasonable offer and willingness to compromise. As a compromise, would you be interested in taking the hutch for $300.0? This is closer to my target price of $329.0 and reflects the hutch’s value and condition. I am willing to negotiate further if needed.",
+      "action": "counter-offer",
+      "price": 300
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your willingness to compromise and your assessment of the hutch’s value. $300.0 is closer to my target of $230.0, but still above my ideal price. To help move the deal forward, would you be willing to consider $275.0? This is my final offer on this round of negotiation.",
+      "action": "counter-offer",
+      "price": 275.0
+    },
+    {
+      "role": "seller",
+      "utterance": "Thank you for your final offer of $275.0. After reviewing your proposal and considering the hutch’s condition and market value, I am able to accept $275.0. We can proceed with the purchase at this amount. Thank you for your patience and understanding during the negotiation process.",
+      "action": "accept",
+      "price": 275.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 275.0,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 607656897,
+      "prompt_tokens": 156,
+      "completion_tokens": 46,
+      "latency_s": 0.6359,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1632422322,
+      "prompt_tokens": 209,
+      "completion_tokens": 53,
+      "latency_s": 0.7815,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1773239423,
+      "prompt_tokens": 215,
+      "completion_tokens": 107,
+      "latency_s": 1.4521,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1482722598,
+      "prompt_tokens": 327,
+      "completion_tokens": 88,
+      "latency_s": 1.1642,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 525220684,
+      "prompt_tokens": 371,
+      "completion_tokens": 86,
+      "latency_s": 1.0842,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 2143698087,
+      "prompt_tokens": 463,
+      "completion_tokens": 94,
+      "latency_s": 1.1052,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 213877449,
+      "prompt_tokens": 508,
+      "completion_tokens": 84,
+      "latency_s": 0.9522,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:43+00:00",
+    "finished_at": "2026-10-17T07:09:50+00:00"
+  }
+}

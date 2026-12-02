@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-10",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 빈티지 그릇장은 아담한 사이즈로 공간 활용에 매우 좋고, 연그레이 톤의 세련된 디자인이 매력적입니다. 상태도 좋아 보이네요. 정가 $329에 구입하실 수 있으니, 이 가격대로 협상 가능하신가요?",
+      "action": "offer",
+      "price": 329.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 빈티지 그릇장은 공간 활용에도 좋고 연그레이 톤의 디자인이 세련되어 마음에 듭니다. 정가가 $329이지만, 목표로 하는 가격은 $230입니다. 이 가격대로 협상 가능하신지 문의드리고 싶습니다.",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "빈티지 그릇장은 공간 활용에도 좋고 연그레이 톤의 디자인이 세련되어 마음에 듭니다. 정가가 $329이지만, 목표로 하는 가격은 $230입니다. 이 가격대로 협상 가능하신지 문의드리고 싶습니다.",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "buyer",
+      "utterance": "빈티지 그릇장은 공간 활용에도 좋고 연그레이 톤의 디자인이 세련되어 마음에 듭니다. 정가가 $329이지만, 목표로 하는 가격은 $230입니다. 이 가격대로 협상 가능하신지 문의드리고 싶습니다.",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "빈티지 그릇장은 공간 활용에도 좋고 연그레이 톤의 디자인이 세련되어 마음에 듭니다. 정가가 $329이지만, 목표로 하는 가격은 $230입니다. 이 가격대로 협상 가능하신지 문의드리고 싶습니다.",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "buyer",
+      "utterance": "빈티지 그릇장은 공간 활용에도 좋고 연그레이 톤의 디자인이 세련되어 마음에 듭니다. 정가가 $329이지만, 목표로 하는 가격은 $230입니다. 이 가격대로 협상 가능하신지 문의드리고 싶습니다.",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "빈티지 그릇장은 공간 활용에도 좋고 연그레이 톤의 디자인이 세련되어 마음에 듭니다. 정가가 $329이지만, 목표로 하는 가격은 $230입니다. 이 가격대로 협상 가능하신지 문의드리고 싶습니다.",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "buyer",
+      "utterance": "빈티지 그릇장은 공간 활용에도 좋고 연그레이 톤의 디자인이 세련되어 마음에 듭니다. 정가가 $329이지만, 목표로 하는 가격은 $230입니다. 이 가격대로 협상 가능하신지 문의드리고 싶습니다.",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "빈티지 그릇장은 공간 활용에도 좋고 연그레이 톤의 디자인이 세련되어 마음에 듭니다. 정가가 $329이지만, 목표로 하는 가격은 $230입니다. 이 가격대로 협상 가능하신지 문의드리고 싶습니다.",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "buyer",
+      "utterance": "빈티지 그릇장은 공간 활용에도 좋고 연그레이 톤의 디자인이 세련되어 마음에 듭니다. 정가가 $329이지만, 목표로 하는 가격은 $230입니다. 이 가격대로 협상 가능하신지 문의드리고 싶습니다.",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "빈티지 그릇장은 공간 활용에도 좋고 연그레이 톤의 디자인이 세련되어 마음에 듭니다. 정가가 $329이지만, 목표로 하는 가격은 $230입니다. 이 가격대로 협상 가능하신지 문의드리고 싶습니다.",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "buyer",
+      "utterance": "빈티지 그릇장은 공간 활용에도 좋고 연그레이 톤의 디자인이 세련되어 마음에 듭니다. 정가가 $329이지만, 목표로 하는 가격은 $230입니다. 이 가격대로 협상 가능하신지 문의드리고 싶습니다.",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "빈티지 그릇장은 공간 활용에도 좋고 연그레이 톤의 디자인이 세련되어 마음에 듭니다. 정가가 $329이지만, 목표로 하는 가격은 $230입니다. 이 가격대로 협상 가능하신지 문의드리고 싶습니다.",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "buyer",
+      "utterance": "빈티지 그릇장은 공간 활용에도 좋고 연그레이 톤의 디자인이 세련되어 마음에 듭니다. 정가가 $329이지만, 목표로 하는 가격은 $230입니다. 이 가격대로 협상 가능하신지 문의드리고 싶습니다.",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "빈티지 그릇장은 공간 활용에도 좋고 연그레이 톤의 디자인이 세련되어 마음에 듭니다. 정가가 $329이지만, 목표로 하는 가격은 $230입니다. 이 가격대로 협상 가능하신지 문의드리고 싶습니다.",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "buyer",
+      "utterance": "빈티지 그릇장은 공간 활용에도 좋고 연그레이 톤의 디자인이 세련되어 마음에 듭니다. 정가가 $329이지만, 목표로 하는 가격은 $230입니다. 이 가격대로 협상 가능하신지 문의드리고 싶습니다.",
+      "action": "counter-offer",
+      "price": 230
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1556682065,
+      "prompt_tokens": 220,
+      "completion_tokens": 92,
+      "latency_s": 1.2649,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 471499784,
+      "prompt_tokens": 331,
+      "completion_tokens": 88,
+      "latency_s": 1.1655,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 865152584,
+      "prompt_tokens": 360,
+      "completion_tokens": 87,
+      "latency_s": 1.1349,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1199094620,
+      "prompt_tokens": 466,
+      "completion_tokens": 87,
+      "latency_s": 1.0441,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1060333977,
+      "prompt_tokens": 494,
+      "completion_tokens": 87,
+      "latency_s": 0.9819,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 569510656,
+      "prompt_tokens": 600,
+      "completion_tokens": 87,
+      "latency_s": 0.9282,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 30555589,
+      "prompt_tokens": 628,
+      "completion_tokens": 87,
+      "latency_s": 0.8981,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 343566612,
+      "prompt_tokens": 734,
+      "completion_tokens": 87,
+      "latency_s": 0.8726,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 916690592,
+      "prompt_tokens": 762,
+      "completion_tokens": 87,
+      "latency_s": 0.8268,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1603715570,
+      "prompt_tokens": 868,
+      "completion_tokens": 87,
+      "latency_s": 0.8132,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1344932938,
+      "prompt_tokens": 896,
+      "completion_tokens": 87,
+      "latency_s": 0.795,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 1549860583,
+      "prompt_tokens": 1002,
+      "completion_tokens": 87,
+      "latency_s": 0.7647,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 844171322,
+      "prompt_tokens": 1030,
+      "completion_tokens": 87,
+      "latency_s": 0.7269,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 229521049,
+      "prompt_tokens": 1136,
+      "completion_tokens": 87,
+      "latency_s": 0.7187,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 1659154833,
+      "prompt_tokens": 1164,
+      "completion_tokens": 87,
+      "latency_s": 0.719,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 310740576,
+      "prompt_tokens": 1270,
+      "completion_tokens": 87,
+      "latency_s": 0.7114,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:44+00:00",
+    "finished_at": "2026-10-17T07:09:59+00:00"
+  }
+}

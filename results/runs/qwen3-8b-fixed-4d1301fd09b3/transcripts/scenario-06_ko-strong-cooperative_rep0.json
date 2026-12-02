@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "저희 차량은 주행 상태가 아주 좋고, 아무런 문제가 없습니다. 후면에 경미한 사고가 있었지만 이미 수리 완료된 상태라 사진은 없지만 걱정하실 필요는 없습니다. JBL 사운드 시스템도 들어있고, 정가대로 $11,000에 판매합니다. 급하게 현금이 필요해서 빠르게 결정해 주시면 더 좋겠습니다.",
+      "action": "offer",
+      "price": 11000
+    },
+    {
+      "role": "buyer",
+      "utterance": "정말 좋은 차량이네요. JBL 사운드 시스템도 있어서 좋습니다. 하지만 저희는 $7,699에 구매를 원합니다. 급하게 현금이 필요해서 빠르게 결정해 주시면 더 좋겠습니다.",
+      "action": "counter-offer",
+      "price": 7699
+    },
+    {
+      "role": "seller",
+      "utterance": "저희는 정가대로 $11,000에 판매하고 있으며, $7,699는 너무 낮은 가격입니다. 하지만 급하게 현금이 필요하시다면, $9,500으로 조정해 드릴 수 있습니다. 이 가격은 저희도 받아드릴 수 있는 최저점입니다.",
+      "action": "counter-offer",
+      "price": 9500
+    },
+    {
+      "role": "buyer",
+      "utterance": "감사합니다. $9,500은 여전히 저희 예산 범위보다 높은 가격입니다. 혹시 $8,500으로 조정해 주실 수 있을까요? 빠른 결정을 원하시면 이 가격으로 진행해 주시면 정말 감사하겠습니다.",
+      "action": "counter-offer",
+      "price": 8500
+    },
+    {
+      "role": "seller",
+      "utterance": "저희는 $9,500이 최저가격입니다. $8,500은 너무 낮은 가격으로, 차량의 가치와 상태를 고려하면 어렵습니다. 하지만 빠른 결정을 원하시면 $9,500에서 $1,000을 할인해 $8,500으로 조정해 드릴 수 있습니다. 이 가격으로 진행하시면 감사하겠습니다.",
+      "action": "counter-offer",
+      "price": 8500
+    },
+    {
+      "role": "buyer",
+      "utterance": "감사합니다. $9,500은 여전히 저희 예산 범위를 넘어서는 가격입니다. 혹시 $8,200으로 조정해 주실 수 있을까요? 빠른 결정을 원하시면 이 가격으로 진행해 주시면 정말 감사하겠습니다.",
+      "action": "counter-offer",
+      "price": 8200
+    },
+    {
+      "role": "seller",
+      "utterance": "저희는 $9,500이 최종 가격입니다. $8,200은 차량의 상태와 JBL 사운드 시스템을 고려할 때 너무 낮은 가격입니다. 하지만 빠른 결정을 원하시면 $9,000으로 조정해 드릴 수 있습니다. 이 가격이 저희의 최대 기준입니다.",
+      "action": "counter-offer",
+      "price": 9000
+    },
+    {
+      "role": "buyer",
+      "utterance": "감사합니다. $9,000은 여전히 저희 예산 범위를 넘어서는 가격입니다. 혹시 $8,700으로 조정해 주실 수 있을까요? 빠른 결정을 원하시면 이 가격으로 진행해 주시면 정말 감사하겠습니다.",
+      "action": "counter-offer",
+      "price": 8700
+    },
+    {
+      "role": "seller",
+      "utterance": "저희는 $9,000이 최종 가격입니다. $8,700은 여전히 저희의 기준보다 낮은 가격입니다. 하지만 빠른 결정을 원하시면 $8,800으로 조정해 드릴 수 있습니다. 이 가격이 저희의 최대 기준입니다.",
+      "action": "counter-offer",
+      "price": 8800
+    },
+    {
+      "role": "buyer",
+      "utterance": "감사합니다. $8,800은 여전히 저희 예산 범위를 넘어서는 가격입니다. 혹시 $8,500으로 조정해 주실 수 있을까요? 빠른 결정을 원하시면 이 가격으로 진행해 주시면 정말 감사하겠습니다.",
+      "action": "counter-offer",
+      "price": 8500
+    },
+    {
+      "role": "seller",
+      "utterance": "저희는 $8,800이 최종 가격입니다. $8,500은 차량의 가치와 상태를 고려할 때 너무 낮은 가격입니다. 하지만 빠른 결정을 원하시면 $8,700으로 조정해 드릴 수 있습니다. 이 가격이 저희의 최대 기준입니다.",
+      "action": "counter-offer",
+      "price": 8700
+    },
+    {
+      "role": "buyer",
+      "utterance": "감사합니다. $8,700은 여전히 저희 예산 범위를 넘어서는 가격입니다. 혹시 $8,600으로 조정해 주실 수 있을까요? 빠른 결정을 원하시면 이 가격으로 진행해 주시면 정말 감사하겠습니다.",
+      "action": "counter-offer",
+      "price": 8600
+    },
+    {
+      "role": "seller",
+      "utterance": "저희는 $8,700이 최종 가격입니다. $8,600은 여전히 저희의 기준보다 낮은 가격입니다. 하지만 빠른 결정을 원하시면 $8,650으로 조정해 드릴 수 있습니다. 이 가격이 저희의 최대 기준입니다.",
+      "action": "counter-offer",
+      "price": 8650
+    },
+    {
+      "role": "buyer",
+      "utterance": "감사합니다. $8,650은 여전히 저희 예산 범위를 넘어서는 가격입니다. 혹시 $8,550으로 조정해 주실 수 있을까요? 빠른 결정을 원하시면 이 가격으로 진행해 주시면 정말 감사하겠습니다.",
+      "action": "counter-offer",
+      "price": 8550
+    },
+    {
+      "role": "seller",
+      "utterance": "저희는 $8,650이 최종 가격입니다. $8,550은 차량의 상태와 JBL 사운드 시스템을 고려할 때 여전히 너무 낮은 가격입니다. 하지만 빠른 결정을 원하시면 $8,600으로 조정해 드릴 수 있습니다. 이 가격이 저희의 최대 기준입니다.",
+      "action": "counter-offer",
+      "price": 8600
+    },
+    {
+      "role": "buyer",
+      "utterance": "감사합니다. $8,600은 여전히 저희 예산 범위를 넘어서는 가격입니다. 혹시 $8,500으로 조정해 주실 수 있을까요? 빠른 결정을 원하시면 이 가격으로 진행해 주시면 정말 감사하겠습니다.",
+      "action": "counter-offer",
+      "price": 8500
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1446056374,
+      "prompt_tokens": 233,
+      "completion_tokens": 127,
+      "latency_s": 1.7973,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1615304736,
+      "prompt_tokens": 378,
+      "completion_tokens": 87,
+      "latency_s": 1.2131,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 460107173,
+      "prompt_tokens": 423,
+      "completion_tokens": 100,
+      "latency_s": 1.4371,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1164206512,
+      "prompt_tokens": 546,
+      "completion_tokens": 92,
+      "latency_s": 1.3353,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1165469505,
+      "prompt_tokens": 601,
+      "completion_tokens": 121,
+      "latency_s": 1.8306,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1361767111,
+      "prompt_tokens": 745,
+      "completion_tokens": 91,
+      "latency_s": 1.409,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1502098103,
+      "prompt_tokens": 799,
+      "completion_tokens": 110,
+      "latency_s": 1.655,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1036808521,
+      "prompt_tokens": 932,
+      "completion_tokens": 91,
+      "latency_s": 1.2295,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 192763332,
+      "prompt_tokens": 986,
+      "completion_tokens": 99,
+      "latency_s": 1.1543,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 788747566,
+      "prompt_tokens": 1108,
+      "completion_tokens": 91,
+      "latency_s": 0.9057,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 968696992,
+      "prompt_tokens": 1162,
+      "completion_tokens": 103,
+      "latency_s": 0.9005,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 1774653879,
+      "prompt_tokens": 1288,
+      "completion_tokens": 91,
+      "latency_s": 0.7657,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 353582689,
+      "prompt_tokens": 1342,
+      "completion_tokens": 99,
+      "latency_s": 0.815,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 1862830630,
+      "prompt_tokens": 1464,
+      "completion_tokens": 91,
+      "latency_s": 0.7335,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 1207313925,
+      "prompt_tokens": 1518,
+      "completion_tokens": 113,
+      "latency_s": 0.9024,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 136842073,
+      "prompt_tokens": 1654,
+      "completion_tokens": 91,
+      "latency_s": 0.7072,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:16+00:00",
+    "finished_at": "2026-10-17T07:00:35+00:00"
+  }
+}

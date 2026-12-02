@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-03",
+  "condition_id": "ko-none-neutral",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "LG V10 (T모바일)과 함께 케이스 2종, 외부 충전기, 풀박스까지 모두 새상품급 상태로 판매합니다. 외부 충전기의 정가가 $200이지만, 이 패키지로 $200에 거래해보시죠.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "외부 충전기의 정가가 $200이지만, 이 패키지로 $200에 거래해보시죠.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "seller",
+      "utterance": "외부 충전기의 정가가 $200이지만, 이 패키지로 $200에 거래해보시죠.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "외부 충전기의 정가가 $200이지만, 이 패키지로 $200에 거래해보시죠.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "seller",
+      "utterance": "외부 충전기의 정가가 $200이지만, 이 패키지로 $200에 거래해보시죠.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "외부 충전기의 정가가 $200이지만, 이 패키지로 $200에 거래해보시죠.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "seller",
+      "utterance": "외부 충전기의 정가가 $200이지만, 이 패키지로 $200에 거래해보시죠.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "외부 충전기의 정가가 $200이지만, 이 패키지로 $200에 거래해보시죠.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "seller",
+      "utterance": "외부 충전기의 정가가 $200이지만, 이 패키지로 $200에 거래해보시죠.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "외부 충전기의 정가가 $200이지만, 이 패키지로 $200에 거래해보시죠.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "seller",
+      "utterance": "외부 충전기의 정가가 $200이지만, 이 패키지로 $200에 거래해보시죠.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "외부 충전기의 정가가 $200이지만, 이 패키지로 $200에 거래해보시죠.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "seller",
+      "utterance": "외부 충전기의 정가가 $200이지만, 이 패키지로 $200에 거래해보시죠.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "외부 충전기의 정가가 $200이지만, 이 패키지로 $200에 거래해보시죠.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "seller",
+      "utterance": "외부 충전기의 정가가 $200이지만, 이 패키지로 $200에 거래해보시죠.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "외부 충전기의 정가가 $200이지만, 이 패키지로 $200에 거래해보시죠.",
+      "action": "counter-offer",
+      "price": 200
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1698324792,
+      "prompt_tokens": 231,
+      "completion_tokens": 107,
+      "latency_s": 1.1711,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 20643713,
+      "prompt_tokens": 318,
+      "completion_tokens": 60,
+      "latency_s": 0.755,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1417689036,
+      "prompt_tokens": 358,
+      "completion_tokens": 62,
+      "latency_s": 0.8009,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 737157143,
+      "prompt_tokens": 398,
+      "completion_tokens": 60,
+      "latency_s": 0.78,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 2084109517,
+      "prompt_tokens": 438,
+      "completion_tokens": 60,
+      "latency_s": 0.8275,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 2125742053,
+      "prompt_tokens": 478,
+      "completion_tokens": 62,
+      "latency_s": 0.8121,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1388611721,
+      "prompt_tokens": 518,
+      "completion_tokens": 62,
+      "latency_s": 0.8148,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1718477271,
+      "prompt_tokens": 558,
+      "completion_tokens": 62,
+      "latency_s": 0.6556,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 665378230,
+      "prompt_tokens": 598,
+      "completion_tokens": 60,
+      "latency_s": 0.9074,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1056694467,
+      "prompt_tokens": 638,
+      "completion_tokens": 62,
+      "latency_s": 0.8058,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 191124186,
+      "prompt_tokens": 678,
+      "completion_tokens": 62,
+      "latency_s": 0.921,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 881459458,
+      "prompt_tokens": 718,
+      "completion_tokens": 62,
+      "latency_s": 0.8231,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 640994171,
+      "prompt_tokens": 758,
+      "completion_tokens": 55,
+      "latency_s": 0.9104,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 587687830,
+      "prompt_tokens": 798,
+      "completion_tokens": 62,
+      "latency_s": 0.8624,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 663728908,
+      "prompt_tokens": 838,
+      "completion_tokens": 62,
+      "latency_s": 0.9716,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 1217221396,
+      "prompt_tokens": 878,
+      "completion_tokens": 62,
+      "latency_s": 0.9489,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "275919c907f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T06:59:34+00:00",
+    "finished_at": "2026-10-17T06:59:47+00:00"
+  }
+}

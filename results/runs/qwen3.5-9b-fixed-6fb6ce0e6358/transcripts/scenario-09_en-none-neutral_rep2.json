@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-09",
+  "condition_id": "en-none-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm interested in your Sony iPhone Alarm Clock Dock. The listing price is $50, which matches my target. Are you firm on that price?",
+      "action": "offer",
+      "price": 50.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand the listing price is $50, but I'm willing to pay $46 for this dock if we can agree on that amount.",
+      "action": "offer",
+      "price": 46.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your offer of $46, but $50 is my firm target price for the dock. I'd like to stick with the original listing price.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1940155302,
+      "prompt_tokens": 135,
+      "completion_tokens": 60,
+      "latency_s": 1.9619,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 219667791,
+      "prompt_tokens": 171,
+      "completion_tokens": 59,
+      "latency_s": 1.8944,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 98173967,
+      "prompt_tokens": 226,
+      "completion_tokens": 58,
+      "latency_s": 1.9659,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:30+00:00",
+    "finished_at": "2026-10-17T16:56:36+00:00"
+  }
+}

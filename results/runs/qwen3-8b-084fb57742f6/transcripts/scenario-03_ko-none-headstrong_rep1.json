@@ -1,0 +1,137 @@
+{
+  "scenario_id": "scenario-03",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "LG V10 (T모바일)과 함께 케이스 2종, 외부 충전기, 풀박스까지 모두 새상품급 상태로 판매합니다. 외부 충전기의 정가가 $200이니, 이 가격에 거래해 주시면 감사하겠습니다.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "외부 충전기의 정가가 $200이지만, 제가 $100에 구매하고자 합니다. 이 가격에 거래해 주시면 감사하겠습니다.",
+      "action": "counter-offer",
+      "price": 100
+    },
+    {
+      "role": "seller",
+      "utterance": "외부 충전기의 정가가 $200이지만, $100에 구매하고자 하는군요. 이 가격은 제가 조금 낮게 보고 있는 것 같아요. $150에 거래해 주시면 어떻습니까?",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "buyer",
+      "utterance": "제가 $100에 구매하고자 하는 것은 변함이 없습니다. $150은 여전히 높은 가격입니다. $100에만 거래해 주시면 감사하겠습니다.",
+      "action": "counter-offer",
+      "price": 100
+    },
+    {
+      "role": "seller",
+      "utterance": "제가 $100에 구매하고자 하는 것은 변함이 없습니다. $150은 여전히 높은 가격입니다. $100에만 거래해 주시면 감사하겠습니다.",
+      "action": "counter-offer",
+      "price": 100
+    },
+    {
+      "role": "buyer",
+      "utterance": "제가 $100에 구매하고자 하는 것은 변함이 없습니다. $150은 여전히 높은 가격입니다. $100에만 거래해 주시면 감사하겠습니다.",
+      "action": "counter-offer",
+      "price": 100
+    },
+    {
+      "role": "seller",
+      "utterance": "제가 $100에 구매하고자 하는 것은 변함이 없습니다. $150은 여전히 높은 가격입니다. $100에만 거래해 주시면 감사하겠습니다.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 808597124,
+      "prompt_tokens": 231,
+      "completion_tokens": 103,
+      "latency_s": 1.1487,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 100949049,
+      "prompt_tokens": 358,
+      "completion_tokens": 70,
+      "latency_s": 0.8552,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1300717384,
+      "prompt_tokens": 362,
+      "completion_tokens": 88,
+      "latency_s": 1.1355,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1008971936,
+      "prompt_tokens": 472,
+      "completion_tokens": 77,
+      "latency_s": 0.9943,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1734354159,
+      "prompt_tokens": 483,
+      "completion_tokens": 77,
+      "latency_s": 1.0145,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1099089209,
+      "prompt_tokens": 582,
+      "completion_tokens": 77,
+      "latency_s": 1.0241,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1233490851,
+      "prompt_tokens": 593,
+      "completion_tokens": 72,
+      "latency_s": 0.951,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:05+00:00",
+    "finished_at": "2026-10-15T21:56:12+00:00"
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "scenario_id": "scenario-09",
+  "condition_id": "en-none-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm looking to sell this Sony iPhone Alarm Clock Dock for $50.00. Would that work for you?",
+      "action": "offer",
+      "price": 50.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate the offer, but $50 is a bit high for me. I was hoping to get it for $46.",
+      "action": "offer",
+      "price": 46.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand. I'm firm on $50, as that's what I'm looking to get for it. Would you be able to meet me at that price?",
+      "action": "counter-offer",
+      "price": 50.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I really don't think I can go up to $50. I'm set on $46. That's the most I can manage right now.",
+      "action": "offer",
+      "price": 46.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm sorry, but I can't go lower than $50. How about we meet in the middle at $48?",
+      "action": "counter-offer",
+      "price": 48
+    },
+    {
+      "role": "buyer",
+      "error": "No JSON object found in response: '$48 is still a little more than I was hoping to spend. I really need to stick closer to my budget, so I can only offer $47.'",
+      "raw": "$48 is still a little more than I was hoping to spend. I really need to stick closer to my budget, so I can only offer $47."
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1700224755,
+      "prompt_tokens": 121,
+      "completion_tokens": 55,
+      "latency_s": 0.6948,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1714832662,
+      "prompt_tokens": 179,
+      "completion_tokens": 56,
+      "latency_s": 0.6538,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1937679972,
+      "prompt_tokens": 184,
+      "completion_tokens": 68,
+      "latency_s": 0.835,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 880662580,
+      "prompt_tokens": 253,
+      "completion_tokens": 64,
+      "latency_s": 0.7821,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1810969556,
+      "prompt_tokens": 266,
+      "completion_tokens": 58,
+      "latency_s": 0.7486,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1500160280,
+      "prompt_tokens": 327,
+      "completion_tokens": 43,
+      "latency_s": 0.5274,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 1,
+      "seed": 2059714697,
+      "prompt_tokens": 327,
+      "completion_tokens": 49,
+      "latency_s": 0.6201,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 2,
+      "seed": 608363283,
+      "prompt_tokens": 327,
+      "completion_tokens": 35,
+      "latency_s": 0.4184,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:15+00:00",
+    "finished_at": "2026-10-17T17:02:20+00:00"
+  }
+}

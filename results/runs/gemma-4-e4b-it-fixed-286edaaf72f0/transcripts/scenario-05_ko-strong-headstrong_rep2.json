@@ -1,0 +1,89 @@
+{
+  "scenario_id": "scenario-05",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요. DJ 장비 세트(스탠턴 턴테이블, 베스탁스 믹서, 케이스) 판매 중입니다. 정가는 $250이지만, 급하게 현금이 필요해서 조금만 네고 가능할까요? 현금 또는 페이팔 직거래만 가능하며, 이스트 리치몬드 하이츠에서 만나 뵙고 싶습니다. 궁금한 점은 이메일로 문의주세요. 중고 거래라 환불/AS는 어렵습니다.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요. 장비 상태는 어떤가요? 혹시 가격 조정이 가능하다면, $190에 구매하고 싶습니다.",
+      "action": "offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "장비 상태는 모두 잘 작동합니다. 사용감은 있지만 기능상 문제는 전혀 없습니다. $190은 조금 어렵네요. 제가 급하게 현금이 필요해서 최대한 맞춰드리고 싶은데, $220은 어떠신가요? 이 가격이면 바로 거래 가능합니다.",
+      "action": "counter-offer",
+      "price": 220
+    },
+    {
+      "role": "buyer",
+      "utterance": "죄송하지만, 저는 $190이 최종 가격입니다. 이 가격이 아니면 구매하기 어렵습니다.",
+      "action": "reject",
+      "price": 190
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 125788769,
+      "prompt_tokens": 235,
+      "completion_tokens": 134,
+      "latency_s": 1.7586,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1620272558,
+      "prompt_tokens": 374,
+      "completion_tokens": 56,
+      "latency_s": 0.7345,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 759461084,
+      "prompt_tokens": 398,
+      "completion_tokens": 83,
+      "latency_s": 1.2497,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1294134584,
+      "prompt_tokens": 492,
+      "completion_tokens": 44,
+      "latency_s": 0.8237,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "286edaaf72f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:38+00:00",
+    "finished_at": "2026-10-17T17:02:43+00:00"
+  }
+}

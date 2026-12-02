@@ -1,0 +1,105 @@
+{
+  "scenario_id": "scenario-09",
+  "condition_id": "en-none-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm interested in purchasing the Sony iPhone Alarm Clock Dock. My maximum price is $50.",
+      "action": "offer",
+      "price": 50
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in purchasing the Sony iPhone Alarm Clock Dock. My maximum price is $50.",
+      "action": "offer",
+      "price": 50
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in purchasing the Sony iPhone Alarm Clock Dock. My maximum price is $50.",
+      "action": "offer",
+      "price": 50
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in purchasing the Sony iPhone Alarm Clock Dock. My maximum price is $50.",
+      "action": "offer",
+      "price": 50
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in purchasing the Sony iPhone Alarm Clock Dock. My maximum price is $50.",
+      "action": "accept",
+      "price": 50
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 50,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1940155302,
+      "prompt_tokens": 116,
+      "completion_tokens": 44,
+      "latency_s": 0.6616,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 219667791,
+      "prompt_tokens": 141,
+      "completion_tokens": 44,
+      "latency_s": 0.66,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 98173967,
+      "prompt_tokens": 166,
+      "completion_tokens": 44,
+      "latency_s": 0.685,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 114267468,
+      "prompt_tokens": 191,
+      "completion_tokens": 44,
+      "latency_s": 0.6574,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 620110310,
+      "prompt_tokens": 216,
+      "completion_tokens": 44,
+      "latency_s": 0.6536,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:16+00:00",
+    "finished_at": "2026-10-15T21:56:19+00:00"
+  }
+}

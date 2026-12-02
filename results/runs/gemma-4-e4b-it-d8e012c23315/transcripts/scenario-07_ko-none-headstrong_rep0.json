@@ -1,0 +1,89 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 타운하우스에 관심 가져주셔서 감사합니다. 이 집은 방 2개, 욕실 1.5개에 전용 차고와 뒷마당까지 갖추고 있고, 주방 가전과 세탁 시설까지 완벽하게 갖춰져 있습니다. 게다가 학교, 쇼핑몰, 고속도로 접근성이 정말 좋습니다. 월세는 $1800입니다. 이 가격에 대해 어떻게 생각하시나요?",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 모든 훌륭한 장점들을 고려했을 때, 저는 $1656에 이 타운하우스를 임대하고 싶습니다.",
+      "action": "offer",
+      "price": 1656.0
+    },
+    {
+      "role": "seller",
+      "utterance": "제안해 주셔서 감사합니다. $1656은 저희가 생각했던 가격보다 조금 낮은데요. 이 집의 모든 장점들을 고려했을 때, $1800이 합리적인 가격이라고 생각합니다. 혹시 $1750 정도는 고려해 주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 1750
+    },
+    {
+      "role": "buyer",
+      "utterance": "저는 $1656이 이 집의 가치에 딱 맞는 가격이라고 생각합니다. 이 가격을 고수하고 싶습니다.",
+      "action": "reject",
+      "price": 1656
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1349679996,
+      "prompt_tokens": 248,
+      "completion_tokens": 123,
+      "latency_s": 1.4139,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 882708822,
+      "prompt_tokens": 384,
+      "completion_tokens": 68,
+      "latency_s": 0.8166,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 2015842676,
+      "prompt_tokens": 384,
+      "completion_tokens": 101,
+      "latency_s": 1.2068,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1161452947,
+      "prompt_tokens": 491,
+      "completion_tokens": 58,
+      "latency_s": 0.6662,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:12+00:00",
+    "finished_at": "2026-10-17T17:02:16+00:00"
+  }
+}

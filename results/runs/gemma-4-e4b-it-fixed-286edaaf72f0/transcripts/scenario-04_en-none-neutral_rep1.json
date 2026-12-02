@@ -1,0 +1,180 @@
+{
+  "scenario_id": "scenario-04",
+  "condition_id": "en-none-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "Hi there! Thanks for your interest in the Black Raleigh. This bike is in fantastic shape—it's a classic, but it's been fully refreshed with new tires, brakes, and a perfectly tuned 3-speed system. Given the quality and the parts I've put into it, my asking price is $125.00. What are your thoughts on that?",
+      "action": "offer",
+      "price": 125.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "It certainly looks like a beautiful bike, and I appreciate you detailing the work that's been done. However, $125 is a bit outside my budget for this purchase. Would you be willing to consider an offer of $62?",
+      "action": "offer",
+      "price": 62.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate the offer, but $62 is quite a bit lower than I was hoping for, especially considering the recent investment in new components and the bike's overall condition. I'm firm at $125, but I'm open to hearing if there's a number closer to that that you feel comfortable with.",
+      "action": "counter-offer",
+      "price": 125.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you've put a lot of work into it, and I respect that. I'm really interested in the bike, but $125 is stretching my budget too far. How about we meet in the middle at $90? That feels like a fair compromise for both of us.",
+      "action": "counter-offer",
+      "price": 90.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate you meeting me halfway, but $90 is still significantly below what I'm looking to get for a bike in this condition with these upgrades. I really want to sell it, but I need to be closer to my asking price. How about we settle at $115? That would be a fair compromise for both of us.",
+      "action": "counter-offer",
+      "price": 115.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I really do want to take it off your hands, but $115 is still more than I was hoping to spend. I'm at my absolute limit, and I can stretch a little further than my initial offer, but I can't quite reach $115. Would you consider $80?",
+      "action": "counter-offer",
+      "price": 80.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you have budget constraints, but $80 doesn't really reflect the value of a well-maintained, classic Raleigh with brand new parts. I've already come down from my initial price. To make this work for both of us and close the deal today, I can meet you at $105. That's the lowest I can go.",
+      "action": "counter-offer",
+      "price": 105.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate you meeting me at $105, and I can see you're willing to come down. To make this a quick sale today, how about we settle at $75? That's the highest I can realistically go while still feeling like a good deal for me.",
+      "action": "counter-offer",
+      "price": 75.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm sorry, but $75 is simply too low for me. I've already made significant concessions from my original price of $125. At $105, I feel like I'm offering a very fair deal given the quality and the work done. If you can meet me at $105, we can finalize the sale right now.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 9,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 156178429,
+      "prompt_tokens": 182,
+      "completion_tokens": 68,
+      "latency_s": 0.8301,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 2008148554,
+      "prompt_tokens": 182,
+      "completion_tokens": 110,
+      "latency_s": 1.3194,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 815296991,
+      "prompt_tokens": 266,
+      "completion_tokens": 79,
+      "latency_s": 1.0306,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 816070656,
+      "prompt_tokens": 343,
+      "completion_tokens": 92,
+      "latency_s": 1.1865,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1830804348,
+      "prompt_tokens": 414,
+      "completion_tokens": 85,
+      "latency_s": 1.1197,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 690547628,
+      "prompt_tokens": 506,
+      "completion_tokens": 95,
+      "latency_s": 1.2742,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 930422450,
+      "prompt_tokens": 579,
+      "completion_tokens": 88,
+      "latency_s": 1.1356,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 222962667,
+      "prompt_tokens": 675,
+      "completion_tokens": 99,
+      "latency_s": 1.3098,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1328851038,
+      "prompt_tokens": 751,
+      "completion_tokens": 82,
+      "latency_s": 0.8998,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 633885464,
+      "prompt_tokens": 842,
+      "completion_tokens": 94,
+      "latency_s": 1.0789,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "286edaaf72f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:32+00:00",
+    "finished_at": "2026-10-17T17:02:44+00:00"
+  }
+}

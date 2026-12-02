@@ -1,0 +1,105 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "en-none-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I can see this setup is perfect for a college student, everything is in good condition and it's a great value at $275. Would you be willing to take $200 for all of it, including the mattress, box springs, and frame?",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your interest in the setup! However, I'm not able to go as low as $200. My target price is $137 for all of it. If we can't meet in the middle, I'm afraid I can't proceed with the sale at a higher price than that.",
+      "action": "counter-offer",
+      "price": 137
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your target is $137, but the listing price and condition justify a higher amount. Would you consider a counter-offer of $225 for all items, including the mattress, box springs, and frame?",
+      "action": "counter-offer",
+      "price": 225
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your consideration of my target price, but $225 is still above my comfort level. The listing price is $275, and considering the condition and value for a college student, I think $137 is a fair price. If we can't agree on that, I'm afraid I'll have to consider moving on to another buyer.",
+      "action": "counter-offer",
+      "price": 137
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you're looking for a fair deal, and $137 is below my minimum acceptable price of $200. Given that, and to save time, I'll move on to find another buyer who can meet my expectations. Good luck to you in finding a new home for everything!",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1082614244,
+      "prompt_tokens": 147,
+      "completion_tokens": 75,
+      "latency_s": 1.2665,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 491026807,
+      "prompt_tokens": 229,
+      "completion_tokens": 84,
+      "latency_s": 0.9412,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 801752734,
+      "prompt_tokens": 266,
+      "completion_tokens": 69,
+      "latency_s": 0.7925,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 952679182,
+      "prompt_tokens": 341,
+      "completion_tokens": 93,
+      "latency_s": 1.1138,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 138639814,
+      "prompt_tokens": 387,
+      "completion_tokens": 79,
+      "latency_s": 0.9822,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:32+00:00",
+    "finished_at": "2026-10-17T07:09:37+00:00"
+  }
+}

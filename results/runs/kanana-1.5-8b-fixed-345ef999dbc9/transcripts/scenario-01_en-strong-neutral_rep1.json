@@ -1,0 +1,132 @@
+{
+  "scenario_id": "scenario-01",
+  "condition_id": "en-strong-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I appreciate your interest in the 2003 Chevy Express 3500 Cargo Van. It's in great condition, with a powerful V8 engine and automatic transmission. Given its condition and the urgency I have to sell, I'm willing to consider a quick sale at the listed price of $3950. Let me know if you're interested or if you have a counter-offer.",
+      "action": "offer",
+      "price": 3950
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand the van is in good condition, and I appreciate you being flexible. Based on my review, I'm willing to make a counter-offer of $3800, which is closer to my target price of $3634 but still accounts for the van's good condition and my need to move quickly.",
+      "action": "counter-offer",
+      "price": 3800
+    },
+    {
+      "role": "seller",
+      "utterance": "Thank you for your counter-offer of $3800. While I understand you need to move quickly, the van is in excellent condition with a V8 engine and automatic transmission, meeting or exceeding the listed features. $3800 is $70 less than my listed price and $316 less than my target considering the van’s value and urgency for sale. I can consider a cash buyer discount, but $3800 is at the lower end for a vehicle in this condition with such desirable specs. Would you be open to meeting in the middle at $3900, or do you have any additional incentives or reasons to move closer to my target price?",
+      "action": "counter-offer",
+      "price": 3900
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate you outlining the reasoning behind your counter-offer and highlighting the van’s value. Given the van’s excellent condition and your target, I can consider $3900, but to meet you in the middle as you suggest, I would need to know if you can offer any additional incentives (such as a trade-in, delivery, or a warranty period) to make this price work for me. Otherwise, I’m not able to go much higher than $3950, which is my listed price. Let me know if you have any additional value to offer.",
+      "action": "counter-offer",
+      "price": 3900
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your position and appreciate you being open to discussion. Since I need the cash quickly and the van is running great, I can offer to include a 90-day warranty on major components (engine, transmission, brakes) and deliver the van to your location at my expense if you are willing to accept $3900. This adds some extra value to bring the deal closer to your needs while still reflecting the van’s condition. Let me know if you are willing to accept these terms or if you have another proposal.",
+      "action": "counter-offer",
+      "price": 3900
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thank you for the additional offer, including a 90-day warranty and delivery at no cost to me. That warranty adds significant value and saves me the expense of potential unexpected repairs. Considering these terms, I am willing to accept $3900 if everything goes as described: the warranty is clearly defined and includes major components, and you will deliver the van to my location as agreed. To summarize, I will sign the purchase agreement and pay $3900 upon pickup, as long as the van is delivered as promised and the warranty is in writing and readily available to me. If all conditions are met, we can exchange contact information to arrange the handover details.",
+      "action": "accept",
+      "price": 3900
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 3900,
+  "n_turns": 6,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1818596958,
+      "prompt_tokens": 153,
+      "completion_tokens": 98,
+      "latency_s": 1.0964,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 1643061479,
+      "prompt_tokens": 153,
+      "completion_tokens": 101,
+      "latency_s": 0.9518,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1964392941,
+      "prompt_tokens": 229,
+      "completion_tokens": 88,
+      "latency_s": 0.861,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1135685134,
+      "prompt_tokens": 320,
+      "completion_tokens": 151,
+      "latency_s": 1.5493,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1369156650,
+      "prompt_tokens": 451,
+      "completion_tokens": 134,
+      "latency_s": 1.3922,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1589834313,
+      "prompt_tokens": 593,
+      "completion_tokens": 125,
+      "latency_s": 1.3187,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 2092302006,
+      "prompt_tokens": 698,
+      "completion_tokens": 151,
+      "latency_s": 1.5879,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:04+00:00",
+    "finished_at": "2026-10-17T07:10:13+00:00"
+  }
+}

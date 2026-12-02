@@ -1,0 +1,57 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "Hi, I'm interested in the 2014 Nissan Rogue. Is the $11,000 price firm?",
+      "action": "offer",
+      "price": 11000
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your interest. While I'm open to discussion, I feel that $11,000 is a very fair price considering the condition and features of the Rogue. It drives perfectly, and it has the JBL sound system.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 2,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1005082843,
+      "prompt_tokens": 173,
+      "completion_tokens": 58,
+      "latency_s": 0.7439,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1999935670,
+      "prompt_tokens": 226,
+      "completion_tokens": 79,
+      "latency_s": 0.9592,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:10+00:00",
+    "finished_at": "2026-10-17T17:02:12+00:00"
+  }
+}

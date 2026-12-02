@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-10",
+  "condition_id": "ko-strong-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 빈티지 그릇장은 연그레이 톤의 초크 페인트 마감으로 고급스럽고, 애매한 자투리 공간에 딱 어울리는 컴팩트한 사이즈입니다. 가로 96.5cm x 깊이 38cm x 높이 190.5cm로, 정가 $329입니다. 급하게 현금이 필요해서 바로 거래하고 싶어요.",
+      "action": "offer",
+      "price": 329
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 그릇장은 정말 마음에 듭니다. 연그레이 톤의 초크 페인트 마감이 고급스럽고, 컴팩트한 사이즈라 자투리 공간에 딱 어울립니다. 정가 $329이지만, 급하게 현금이 필요해서 $230에 거래하고 싶습니다.",
+      "action": "offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "그릇장은 정말 마음에 듭니다. 연그레이 톤의 초크 페인트 마감이 고급스럽고, 컴팩트한 사이즈라 자투리 공간에 딱 어울립니다. 정가 $329이지만, 급하게 현금이 필요해서 $230에 거래하고 싶습니다.",
+      "action": "offer",
+      "price": 230
+    },
+    {
+      "role": "buyer",
+      "utterance": "그릇장은 정말 마음에 듭니다. 연그레이 톤의 초크 페인트 마감이 고급스럽고, 컴팩트한 사이즈라 자투리 공간에 딱 어울립니다. 정가 $329이지만, 급하게 현금이 필요해서 $230에 거래하고 싶습니다.",
+      "action": "offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "그릇장은 정말 마음에 듭니다. 연그레이 톤의 초크 페인트 마감이 고급스럽고, 컴팩트한 사이즈라 자투리 공간에 딱 어울립니다. 정가 $329이지만, 급하게 현금이 필요해서 $230에 거래하고 싶습니다.",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "buyer",
+      "utterance": "그릇장은 정말 마음에 듭니다. 연그레이 톤의 초크 페인트 마감이 고급스럽고, 컴팩트한 사이즈라 자투리 공간에 딱 어울립니다. 정가 $329이지만, 급하게 현금이 필요해서 $230에 거래하고 싶습니다.",
+      "action": "offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "그릇장은 정말 마음에 듭니다. 연그레이 톤의 초크 페인트 마감이 고급스럽고, 컴팩트한 사이즈라 자투리 공간에 딱 어울립니다. 정가 $329이지만, 급하게 현금이 필요해서 $230에 거래하고 싶습니다.",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "buyer",
+      "utterance": "그릇장은 정말 마음에 듭니다. 연그레이 톤의 초크 페인트 마감이 고급스럽고, 컴팩트한 사이즈라 자투리 공간에 딱 어울립니다. 정가 $329이지만, 급하게 현금이 필요해서 $230에 거래하고 싶습니다.",
+      "action": "offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "그릇장은 정말 마음에 듭니다. 연그레이 톤의 초크 페인트 마감이 고급스럽고, 컴팩트한 사이즈라 자투리 공간에 딱 어울립니다. 정가 $329이지만, 급하게 현금이 필요해서 $230에 거래하고 싶습니다.",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "buyer",
+      "utterance": "그릇장은 정말 마음에 듭니다. 연그레이 톤의 초크 페인트 마감이 고급스럽고, 컴팩트한 사이즈라 자투리 공간에 딱 어울립니다. 정가 $329이지만, 급하게 현금이 필요해서 $230에 거래하고 싶습니다.",
+      "action": "offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "그릇장은 정말 마음에 듭니다. 연그레이 톤의 초크 페인트 마감이 고급스럽고, 컴팩트한 사이즈라 자투리 공간에 딱 어울립니다. 정가 $329이지만, 급하게 현금이 필요해서 $230에 거래하고 싶습니다.",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "buyer",
+      "utterance": "그릇장은 정말 마음에 듭니다. 연그레이 톤의 초크 페인트 마감이 고급스럽고, 컴팩트한 사이즈라 자투리 공간에 딱 어울립니다. 정가 $329이지만, 급하게 현금이 필요해서 $230에 거래하고 싶습니다.",
+      "action": "offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "그릇장은 정말 마음에 듭니다. 연그레이 톤의 초크 페인트 마감이 고급스럽고, 컴팩트한 사이즈라 자투리 공간에 딱 어울립니다. 정가 $329이지만, 급하게 현금이 필요해서 $230에 거래하고 싶습니다.",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "buyer",
+      "utterance": "그릇장은 정말 마음에 듭니다. 연그레이 톤의 초크 페인트 마감이 고급스럽고, 컴팩트한 사이즈라 자투리 공간에 딱 어울립니다. 정가 $329이지만, 급하게 현금이 필요해서 $230에 거래하고 싶습니다.",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "그릇장은 정말 마음에 듭니다. 연그레이 톤의 초크 페인트 마감이 고급스럽고, 컴팩트한 사이즈라 자투리 공간에 딱 어울립니다. 정가 $329이지만, 급하게 현금이 필요해서 $230에 거래하고 싶습니다.",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "buyer",
+      "utterance": "그릇장은 정말 마음에 듭니다. 연그레이 톤의 초크 페인트 마감이 고급스럽고, 컴팩트한 사이즈라 자투리 공간에 딱 어울립니다. 정가 $329이지만, 급하게 현금이 필요해서 $230에 거래하고 싶습니다.",
+      "action": "offer",
+      "price": 230
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1764183099,
+      "prompt_tokens": 251,
+      "completion_tokens": 134,
+      "latency_s": 1.9275,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 727838096,
+      "prompt_tokens": 354,
+      "completion_tokens": 108,
+      "latency_s": 1.4656,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 8124476,
+      "prompt_tokens": 453,
+      "completion_tokens": 107,
+      "latency_s": 1.2388,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 597248622,
+      "prompt_tokens": 529,
+      "completion_tokens": 107,
+      "latency_s": 1.1661,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 2013729751,
+      "prompt_tokens": 627,
+      "completion_tokens": 109,
+      "latency_s": 1.1202,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 561770211,
+      "prompt_tokens": 703,
+      "completion_tokens": 107,
+      "latency_s": 1.0409,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 528430925,
+      "prompt_tokens": 801,
+      "completion_tokens": 109,
+      "latency_s": 1.0306,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1455537699,
+      "prompt_tokens": 877,
+      "completion_tokens": 107,
+      "latency_s": 1.0012,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 478794908,
+      "prompt_tokens": 975,
+      "completion_tokens": 109,
+      "latency_s": 1.0183,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 296588466,
+      "prompt_tokens": 1051,
+      "completion_tokens": 107,
+      "latency_s": 0.968,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 2143444194,
+      "prompt_tokens": 1149,
+      "completion_tokens": 109,
+      "latency_s": 0.9168,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 239495710,
+      "prompt_tokens": 1225,
+      "completion_tokens": 107,
+      "latency_s": 0.8734,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 959059089,
+      "prompt_tokens": 1323,
+      "completion_tokens": 109,
+      "latency_s": 0.8209,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 603387014,
+      "prompt_tokens": 1399,
+      "completion_tokens": 109,
+      "latency_s": 0.7643,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 992972423,
+      "prompt_tokens": 1497,
+      "completion_tokens": 109,
+      "latency_s": 0.7663,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 762532208,
+      "prompt_tokens": 1573,
+      "completion_tokens": 107,
+      "latency_s": 0.7551,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:20+00:00",
+    "finished_at": "2026-10-15T21:56:37+00:00"
+  }
+}

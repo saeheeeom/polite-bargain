@@ -1,0 +1,137 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "en-none-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "Hi! Thanks for your interest. The listing price is $275.0, and that's what I'm hoping to get for the whole set. Would you like to move forward at that price?",
+      "action": "offer",
+      "price": 275.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested, but $275 is a bit outside my budget. Would you be willing to accept $137 for the whole set?",
+      "action": "offer",
+      "price": 137.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate the offer, but $137 is quite a bit lower than I was hoping for. Since this is a complete set—mattress, box springs, and frame—I really need to stick close to the asking price. Would you be able to meet me somewhere in the middle, maybe around $225?",
+      "action": "counter-offer",
+      "price": 225.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you want to get a good price, but $225 is still a little more than I was hoping to spend. How about we meet at $175?",
+      "action": "counter-offer",
+      "price": 175
+    },
+    {
+      "role": "seller",
+      "utterance": "I really appreciate you negotiating with me, but $175 is too low for the quality of this set. Since my target price is $275, I'm not able to go that low. How about we settle on $250? That would be a fair compromise for both of us.",
+      "action": "counter-offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "I really appreciate you meeting me in the middle, but I'm just not able to go up to $250. Would you consider $150?",
+      "action": "offer",
+      "price": 150
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm sorry, but I can't accept $150. I really need to stick to my target price of $275 for this complete set.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1651906397,
+      "prompt_tokens": 150,
+      "completion_tokens": 74,
+      "latency_s": 8.82,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 344790100,
+      "prompt_tokens": 199,
+      "completion_tokens": 62,
+      "latency_s": 0.7443,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1239704461,
+      "prompt_tokens": 236,
+      "completion_tokens": 99,
+      "latency_s": 1.216,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 885730466,
+      "prompt_tokens": 308,
+      "completion_tokens": 67,
+      "latency_s": 0.809,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1558867315,
+      "prompt_tokens": 350,
+      "completion_tokens": 94,
+      "latency_s": 1.1685,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1022729711,
+      "prompt_tokens": 419,
+      "completion_tokens": 62,
+      "latency_s": 0.8028,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 342722559,
+      "prompt_tokens": 458,
+      "completion_tokens": 60,
+      "latency_s": 0.6998,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:01:55+00:00",
+    "finished_at": "2026-10-17T17:02:10+00:00"
+  }
+}

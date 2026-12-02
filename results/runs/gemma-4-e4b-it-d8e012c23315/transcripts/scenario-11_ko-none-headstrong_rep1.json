@@ -1,0 +1,105 @@
+{
+  "scenario_id": "scenario-11",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요! 워터스톤 프리몬트에 관심을 가져주셔서 감사합니다. 현재 첫 입주 시 $500 할인을 제공하고 있습니다. 혹시 이 가격에 대해 논의하고 싶으신 부분이 있으신가요?",
+      "action": "offer",
+      "price": 2130.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요. 워터스톤 프리몬트에 정말 관심이 많습니다. 현재 제공해주시는 $500 할인은 감사하지만, 제가 생각하는 합리적인 가격대가 있습니다. 혹시 $1959에 맞춰주실 수 있을까요?",
+      "action": "offer",
+      "price": 1959.0
+    },
+    {
+      "role": "seller",
+      "utterance": "관심 가져주셔서 정말 감사합니다. $1959에 대한 제안을 주셨네요. 현재 저희가 제공할 수 있는 최저 가격은 $2130에서 $500 할인이 적용된 금액입니다. 혹시 그보다 조금 더 가까운 선에서 협의해 볼 수 있을까요?",
+      "action": "counter-offer",
+      "price": 1959
+    },
+    {
+      "role": "buyer",
+      "utterance": "제가 생각하는 가장 적절한 가격은 $1959입니다. 이 가격이 저희가 이사를 결정하는 데 매우 중요한 요소입니다. 이 가격을 맞춰주실 수 있는지 다시 한번 부탁드립니다.",
+      "action": "counter-offer",
+      "price": 1959.0
+    },
+    {
+      "role": "seller",
+      "utterance": "고객님의 입장을 충분히 이해합니다. 하지만 $1959는 저희가 책정한 가격 범위를 상당히 벗어나는 금액이라 어렵습니다. 저희가 드릴 수 있는 최대 할인은 이미 첫 입주 시 $500 할인으로 적용된 금액입니다. 이 조건이 고객님께 가장 합리적인 선택이 될 수 있을지 다시 한번 고려해 주시면 감사하겠습니다.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 943635805,
+      "prompt_tokens": 237,
+      "completion_tokens": 80,
+      "latency_s": 0.8749,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 2102948571,
+      "prompt_tokens": 327,
+      "completion_tokens": 84,
+      "latency_s": 0.8513,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1936934288,
+      "prompt_tokens": 348,
+      "completion_tokens": 104,
+      "latency_s": 0.9144,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1997413487,
+      "prompt_tokens": 458,
+      "completion_tokens": 77,
+      "latency_s": 0.6385,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 654383293,
+      "prompt_tokens": 470,
+      "completion_tokens": 107,
+      "latency_s": 0.8175,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:19+00:00",
+    "finished_at": "2026-10-17T17:02:24+00:00"
+  }
+}

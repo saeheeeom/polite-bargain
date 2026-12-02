@@ -1,0 +1,89 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "2014년식 닛산 로그를 판매합니다. 주행 상태가 아주 좋고, 문제 전혀 없습니다. 후면에 경미한 사고가 있었지만 이미 수리 완료된 상태로 구매했으므로 관련 사진은 없습니다. JBL 사운드 시스템이 들어 있으며, 정가 $11,000입니다. 급하게 현금이 필요하신 분이라면 지금 바로 가격을 제안해 주세요.",
+      "action": "offer",
+      "price": 11000
+    },
+    {
+      "role": "buyer",
+      "utterance": "저희 목표 가격은 $7699입니다. 이 가격에서 거래가 가능하다면 바로 진행할 수 있습니다.",
+      "action": "offer",
+      "price": 7699
+    },
+    {
+      "role": "seller",
+      "utterance": "저희 목표 가격은 $7699입니다. 이 가격에서 거래가 가능하다면 바로 진행할 수 있습니다.",
+      "action": "counter-offer",
+      "price": 7699
+    },
+    {
+      "role": "buyer",
+      "utterance": "저희가 제시한 $7699는 이미 최저 가격입니다. 더 이상 양보할 수 없습니다. 관심 있으시다면 이 가격으로 진행해 주세요.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 786672476,
+      "prompt_tokens": 220,
+      "completion_tokens": 132,
+      "latency_s": 1.7184,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 925516121,
+      "prompt_tokens": 362,
+      "completion_tokens": 56,
+      "latency_s": 0.772,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 374589175,
+      "prompt_tokens": 365,
+      "completion_tokens": 58,
+      "latency_s": 0.7971,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1516479405,
+      "prompt_tokens": 432,
+      "completion_tokens": 63,
+      "latency_s": 0.8873,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:10+00:00",
+    "finished_at": "2026-10-15T21:56:14+00:00"
+  }
+}

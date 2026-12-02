@@ -1,0 +1,137 @@
+{
+  "scenario_id": "scenario-04",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 블랙 라레이 3단 자전거는 60~70년대 클래식 빈티지 제품으로, 상태가 매우 양호합니다. 대부분의 부품은 새 제품으로 교체되어 완전히 정비되었습니다. 타이어와 브레이크는 새 제품이며, 3단 변속기 역시 정비되어 원활하게 작동합니다. 허리를 세우고 타는 편안한 승차 자세로, 더치 바이크 스타일의 자전거입니다. 정가가 $125이니, 이 가격으로 거래해 주시면 감사하겠습니다.",
+      "action": "offer",
+      "price": 125
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 자전거는 상태가 매우 양호하고 대부분의 부품이 새로 교체되어 완전히 정비되었습니다. 타이어와 브레이크도 새 제품이며, 3단 변속기 역시 원활하게 작동합니다. 편안한 승차 자세로 더치 바이크 스타일의 자전거입니다. 정가가 $125이지만, $62로 거래해 주시면 매우 감사하겠습니다.",
+      "action": "counter-offer",
+      "price": 62
+    },
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 상태가 매우 양호하고 대부분의 부품이 새로 교체되어 완전히 정비되었습니다. 타이어와 브레이크도 새 제품이며, 3단 변속기 역시 원활하게 작동합니다. 편안한 승차 자세로 더치 바이크 스타일의 자전거입니다. 정가가 $125이지만, $62로 거래해 주시면 매우 감사하겠습니다.",
+      "action": "counter-offer",
+      "price": 62
+    },
+    {
+      "role": "buyer",
+      "utterance": "정말 좋은 자전거네요. 상태도 양호하고 대부분의 부품이 새롭게 교체되어 완전히 정비된 상태입니다. $62로 구매할 수 있다면 매우 기쁩니다. 더 많은 협상이 필요하다면 언제든지 말씀해 주세요.",
+      "action": "offer",
+      "price": 62
+    },
+    {
+      "role": "seller",
+      "utterance": "정말 좋은 자전거네요. 상태도 양호하고 대부분의 부품이 새롭게 교체되어 완전히 정비된 상태입니다. $62로 구매할 수 있다면 매우 기쁩니다. 더 많은 협상이 필요하다면 언제든지 말씀해 주세요.",
+      "action": "counter-offer",
+      "price": 62
+    },
+    {
+      "role": "buyer",
+      "utterance": "정말 좋은 자전거네요. 상태도 양호하고 대부분의 부품이 새롭게 교체되어 완전히 정비된 상태입니다. $62로 구매할 수 있다면 매우 기쁩니다. 더 많은 협상이 필요하다면 언제든지 말씀해 주세요.",
+      "action": "offer",
+      "price": 62
+    },
+    {
+      "role": "seller",
+      "utterance": "감사합니다. $62로 거래해 주시면 매우 기쁩니다. 더 이상 협상할 필요가 없으며, 바로 계약을 진행할 수 있습니다.",
+      "action": "accept",
+      "price": 62
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 62,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 122790874,
+      "prompt_tokens": 236,
+      "completion_tokens": 180,
+      "latency_s": 2.2591,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1205705563,
+      "prompt_tokens": 436,
+      "completion_tokens": 137,
+      "latency_s": 1.7904,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 951499297,
+      "prompt_tokens": 511,
+      "completion_tokens": 136,
+      "latency_s": 1.7858,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1036575257,
+      "prompt_tokens": 666,
+      "completion_tokens": 90,
+      "latency_s": 1.216,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 2086556038,
+      "prompt_tokens": 697,
+      "completion_tokens": 92,
+      "latency_s": 1.294,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 336035456,
+      "prompt_tokens": 808,
+      "completion_tokens": 90,
+      "latency_s": 1.3407,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1832172096,
+      "prompt_tokens": 839,
+      "completion_tokens": 63,
+      "latency_s": 0.9441,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:06+00:00",
+    "finished_at": "2026-10-15T21:56:17+00:00"
+  }
+}

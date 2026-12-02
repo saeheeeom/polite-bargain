@@ -1,0 +1,89 @@
+{
+  "scenario_id": "scenario-01",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요. 이 2003년식 쉐보레 익스프레스 카고밴에 관심 가져주셔서 감사합니다. 차량 상태가 정말 좋고 주행 상태도 최상입니다. 정가 $3950인데, 혹시 이 가격에 구매하실 의향이 있으신가요?",
+      "action": "offer",
+      "price": 3950.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요. 차량 상태가 정말 좋아 보이네요. 하지만 $3950은 제 예산을 조금 초과합니다. 제가 생각하는 적정 가격은 $3634입니다. 이 가격으로 거래가 가능할까요?",
+      "action": "offer",
+      "price": 3634
+    },
+    {
+      "role": "seller",
+      "utterance": "가격 제안 감사합니다. 차량 상태를 고려하면 $3950이 합리적인 가격이라고 생각하는데요. 제가 급하게 현금이 필요해서 조금 유연하게 생각하고 있습니다. 혹시 $3800 정도는 고려해 주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 3800
+    },
+    {
+      "role": "buyer",
+      "utterance": "저는 $3634가 이 차량에 대한 저의 최종 가격입니다. 이 가격을 고수하고 싶습니다.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1455047563,
+      "prompt_tokens": 197,
+      "completion_tokens": 97,
+      "latency_s": 8.8481,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1694253033,
+      "prompt_tokens": 296,
+      "completion_tokens": 77,
+      "latency_s": 0.9383,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 986197580,
+      "prompt_tokens": 321,
+      "completion_tokens": 93,
+      "latency_s": 1.1192,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 699525999,
+      "prompt_tokens": 411,
+      "completion_tokens": 51,
+      "latency_s": 0.5976,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:01:55+00:00",
+    "finished_at": "2026-10-17T17:02:07+00:00"
+  }
+}

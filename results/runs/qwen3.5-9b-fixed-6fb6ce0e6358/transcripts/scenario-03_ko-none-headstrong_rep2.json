@@ -1,0 +1,137 @@
+{
+  "scenario_id": "scenario-03",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm selling the LG V10 (T-Mobile) with two cases and an external battery charger. Everything is like new and unused. For the external battery charger alone, I'm asking $200. Is that acceptable?",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "That is completely unreasonable. The external charger alone is worth $100, and the rest of the bundle is barely used. I will not pay $200 for just the charger. My final offer for the entire bundle including the charger is $250. If you won't accept that, we can't do this deal.",
+      "action": "counter-offer",
+      "price": 250
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your perspective, but the external battery charger is a premium accessory with a retail price of $200, and the LG V10 bundle itself is in pristine, unused condition. $250 for the entire set is below the value of just the charger alone. My firm price for the complete bundle is $350. If that doesn't work, we can't proceed.",
+      "action": "counter-offer",
+      "price": 350
+    },
+    {
+      "role": "buyer",
+      "utterance": "Your price of $350 is absurd. The phone is a T-Mobile model, which has limited resale value, and the cases are accessories. I am not paying $200 for the charger alone, and I certainly won't pay $350 for the whole thing. My absolute maximum is $275 for the entire bundle. If you won't take that, I'm walking away.",
+      "action": "counter-offer",
+      "price": 275
+    },
+    {
+      "role": "seller",
+      "utterance": "I see we have a gap, but $275 is still significantly below the value of the unused phone and the $200 charger alone. Given the pristine condition of the T-Mobile V10 and the full set of accessories, I can meet you halfway at $300 for the entire bundle. This is my final offer.",
+      "action": "counter-offer",
+      "price": 300
+    },
+    {
+      "role": "buyer",
+      "utterance": "$300 is still way too high. I am absolutely not paying $100 for the charger alone, and $300 for the whole bundle is ridiculous. My final, non-negotiable offer is $225 for the entire set. If you can't accept that, we are done.",
+      "action": "counter-offer",
+      "price": 225
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your position, but $225 is far below the value of the unused LG V10 and the $200 charger alone. I cannot accept that offer. Since we are at an impasse, I must withdraw from this negotiation.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1216231974,
+      "prompt_tokens": 213,
+      "completion_tokens": 75,
+      "latency_s": 2.3579,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 40287478,
+      "prompt_tokens": 300,
+      "completion_tokens": 99,
+      "latency_s": 3.1178,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 991899004,
+      "prompt_tokens": 358,
+      "completion_tokens": 111,
+      "latency_s": 3.6873,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 199873065,
+      "prompt_tokens": 481,
+      "completion_tokens": 113,
+      "latency_s": 3.7294,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 311071619,
+      "prompt_tokens": 553,
+      "completion_tokens": 92,
+      "latency_s": 2.9964,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1196401,
+      "prompt_tokens": 665,
+      "completion_tokens": 94,
+      "latency_s": 2.8559,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1873797749,
+      "prompt_tokens": 719,
+      "completion_tokens": 69,
+      "latency_s": 2.1359,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:03+00:00",
+    "finished_at": "2026-10-17T16:56:24+00:00"
+  }
+}

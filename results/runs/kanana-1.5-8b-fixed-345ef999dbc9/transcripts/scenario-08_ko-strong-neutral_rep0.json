@@ -1,0 +1,99 @@
+{
+  "scenario_id": "scenario-08",
+  "condition_id": "ko-strong-neutral",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요! 급하게 현금이 필요해서 판매를 원하시는 건 잘 이해했습니다. 혹시 색상에 선호도가 있으신가요? 그리고 혹시 바로 현금 거래도 가능하신가요? 추가로, 구매하시는 분께 박스와 충전기 등 구성품도 모두 포함해서 드릴 수 있습니다.",
+      "action": "offer",
+      "price": 780.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 색상 선호가 있으시면 맞춰드릴 수 있습니다. 그리고 현금 거래도 가능합니다. 구성품 모두 포함해서 드릴게요. 혹시 최종적으로 생각하신 가격대도 알려주시면 더 빠르게 협의할 수 있을 것 같아요!",
+      "action": "counter-offer",
+      "price": 710
+    },
+    {
+      "role": "seller",
+      "utterance": "감사합니다! 그럼 구매자분께서 원하시는 색상과, 받으실 수 있는 최대 금액(구성품 모두 포함)을 알려주시면 바로 맞춰드리겠습니다. 빠른 거래를 원하시면 제가 약간의 할인도 고려해볼 수 있습니다. 어떻게 진행할까요?",
+      "action": "counter-offer",
+      "price": 780.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "네, 빠른 거래를 원하신다면 710달러로 맞춰드릴 수 있습니다. 색상은 원하시는 대로 제트블랙으로 준비해드릴게요. 구성품 모두 포함입니다! 바로 거래 가능합니다.",
+      "action": "accept",
+      "price": 710
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 710,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1978854894,
+      "prompt_tokens": 220,
+      "completion_tokens": 95,
+      "latency_s": 1.0074,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 1602864698,
+      "prompt_tokens": 220,
+      "completion_tokens": 96,
+      "latency_s": 1.0016,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 774463615,
+      "prompt_tokens": 286,
+      "completion_tokens": 88,
+      "latency_s": 0.9074,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1655938266,
+      "prompt_tokens": 383,
+      "completion_tokens": 87,
+      "latency_s": 0.8806,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1489031917,
+      "prompt_tokens": 443,
+      "completion_tokens": 71,
+      "latency_s": 0.6256,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:11+00:00",
+    "finished_at": "2026-10-17T07:10:15+00:00"
+  }
+}

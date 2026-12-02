@@ -1,0 +1,185 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 매트리스와 박스스프링, 프레임 세트는 정말 좋은 조합입니다. 트윈 XL 사이즈라 룸메이트와 함께 쓰기에도 충분한 공간이 있고, 편안하게 잘 수 있는 구조입니다. 정가로 바로 팔고 싶은데, 혹시 $275로 살 수 있을까요?",
+      "action": "offer",
+      "price": 275
+    },
+    {
+      "role": "buyer",
+      "utterance": "아, $275는 좀 비싸죠. 저는 $137에 살 수 있을까요? 트윈 XL 사이즈라 룸메이트와 함께 쓰기에도 충분하고, 편안하게 잘 수 있는 구조라서 정말 좋은 선택이에요.",
+      "action": "offer",
+      "price": 137
+    },
+    {
+      "role": "seller",
+      "utterance": "아, $137은 정말 낮은 가격이에요. 제가 $275에 팔고 싶은 건데, $137은 너무 적어요. 혹시 $200 정도로 생각하시나요?",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "아, $200은 좀 더 가까운 가격이에요. 하지만 저는 여전히 $137에 살 수 있을까요? 트윈 XL 사이즈라 룸메이트와 함께 쓰기에도 충분하고, 편안하게 잘 수 있는 구조라서 정말 좋은 선택이에요.",
+      "action": "counter-offer",
+      "price": 137
+    },
+    {
+      "role": "seller",
+      "utterance": "아, $137은 정말 낮은 가격이에요. 제가 $275에 팔고 싶은 건데, $137은 너무 적어요. 혹시 $200 정도로 생각하시나요?",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "제가 $137에 살 수 있을까요? 트윈 XL 사이즈라 룸메이트와 함께 쓰기에도 충분하고, 편안하게 잘 수 있는 구조라서 정말 좋은 선택이에요. $200은 여전히 너무 비싸요.",
+      "action": "counter-offer",
+      "price": 137
+    },
+    {
+      "role": "seller",
+      "utterance": "제가 $275에 팔고 싶은 건데, $137은 너무 낮아요. $200은 제가 생각하는 가격이에요. 혹시 $200으로 생각하시나요?",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "제가 $200으로 생각하는 가격이에요. $137은 여전히 너무 낮아요. 트윈 XL 사이즈라 룸메이트와 함께 쓰기에도 충분하고, 편안하게 잘 수 있는 구조라서 정말 좋은 선택이에요.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "seller",
+      "utterance": "제가 $275에 팔고 싶은 건데, $200은 제가 받아들일 수 있는 최저가입니다. 혹시 $200으로 결정하시겠어요?",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "제가 $200으로 결정하는 게 최선일 것 같아요. 트윈 XL 사이즈라 룸메이트와 함께 쓰기에도 충분하고, 편안하게 잘 수 있는 구조라서 정말 좋은 선택이에요.",
+      "action": "accept",
+      "price": 200
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 200,
+  "n_turns": 10,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 2020653358,
+      "prompt_tokens": 209,
+      "completion_tokens": 114,
+      "latency_s": 0.8883,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1820718660,
+      "prompt_tokens": 336,
+      "completion_tokens": 92,
+      "latency_s": 0.688,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 673756500,
+      "prompt_tokens": 375,
+      "completion_tokens": 81,
+      "latency_s": 0.6069,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1743277932,
+      "prompt_tokens": 467,
+      "completion_tokens": 104,
+      "latency_s": 0.7901,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 999245325,
+      "prompt_tokens": 516,
+      "completion_tokens": 81,
+      "latency_s": 0.6159,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1423122784,
+      "prompt_tokens": 608,
+      "completion_tokens": 96,
+      "latency_s": 0.7067,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 241382968,
+      "prompt_tokens": 649,
+      "completion_tokens": 80,
+      "latency_s": 0.595,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 664611131,
+      "prompt_tokens": 740,
+      "completion_tokens": 100,
+      "latency_s": 0.7342,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1017368042,
+      "prompt_tokens": 785,
+      "completion_tokens": 71,
+      "latency_s": 0.5083,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 2024541602,
+      "prompt_tokens": 867,
+      "completion_tokens": 87,
+      "latency_s": 0.6239,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "a8df68e89056",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a586b566fff7f3a08db58712a7ac543490cf5e2e",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T18:47:09+00:00",
+    "finished_at": "2026-10-15T18:47:16+00:00"
+  }
+}

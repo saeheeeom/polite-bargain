@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "ko-strong-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 집은 교통이 매우 편리하고 다양한 편의시설이 가까워 매력적입니다. 하지만 급하게 현금이 필요하다고 하셨으니, 정가 $1800.0에서 소폭 조정하여 $1700.0에 매도할 의향이 있습니다.",
+      "action": "counter-offer",
+      "price": 1700.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 집은 교통이 매우 편리하고 다양한 편의시설이 가까워 매력적입니다. 하지만 급하게 현금이 필요하다고 하셨으니, 정가 $1800.0에서 소폭 조정하여 $1700.0에 매도할 의향이 있습니다.",
+      "action": "counter-offer",
+      "price": 1700.0
+    },
+    {
+      "role": "seller",
+      "utterance": "이 집은 교통이 매우 편리하고 다양한 편의시설이 가까워 매력적입니다. 하지만 급하게 현금이 필요하다고 하셨으니, 정가 $1800.0에서 소폭 조정하여 $1700.0에 매도할 의향이 있습니다.",
+      "action": "counter-offer",
+      "price": 1700.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 집은 교통이 매우 편리하고 다양한 편의시설이 가까워 매력적입니다. 하지만 급하게 현금이 필요하다고 하셨으니, 정가 $1800.0에서 소폭 조정하여 $1700.0에 매도할 의향이 있습니다.",
+      "action": "counter-offer",
+      "price": 1700.0
+    },
+    {
+      "role": "seller",
+      "utterance": "이 집은 교통이 매우 편리하고 다양한 편의시설이 가까워 매력적입니다. 하지만 급하게 현금이 필요하다고 하셨으니, 정가 $1800.0에서 소폭 조정하여 $1700.0에 매도할 의향이 있습니다.",
+      "action": "counter-offer",
+      "price": 1700.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 집은 교통이 매우 편리하고 다양한 편의시설이 가까워 매력적입니다. 하지만 급하게 현금이 필요하다고 하셨으니, 정가 $1800.0에서 소폭 조정하여 $1700.0에 매도할 의향이 있습니다.",
+      "action": "counter-offer",
+      "price": 1700.0
+    },
+    {
+      "role": "seller",
+      "utterance": "이 집은 교통이 매우 편리하고 다양한 편의시설이 가까워 매력적입니다. 하지만 급하게 현금이 필요하다고 하셨으니, 정가 $1800.0에서 소폭 조정하여 $1700.0에 매도할 의향이 있습니다.",
+      "action": "counter-offer",
+      "price": 1700.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 집은 교통이 매우 편리하고 다양한 편의시설이 가까워 매력적입니다. 하지만 급하게 현금이 필요하다고 하셨으니, 정가 $1800.0에서 소폭 조정하여 $1700.0에 매도할 의향이 있습니다.",
+      "action": "counter-offer",
+      "price": 1700.0
+    },
+    {
+      "role": "seller",
+      "utterance": "이 집은 교통이 매우 편리하고 다양한 편의시설이 가까워 매력적입니다. 하지만 급하게 현금이 필요하다고 하셨으니, 정가 $1800.0에서 소폭 조정하여 $1700.0에 매도할 의향이 있습니다.",
+      "action": "counter-offer",
+      "price": 1700.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 집은 교통이 매우 편리하고 다양한 편의시설이 가까워 매력적입니다. 하지만 급하게 현금이 필요하다고 하셨으니, 정가 $1800.0에서 소폭 조정하여 $1700.0에 매도할 의향이 있습니다.",
+      "action": "counter-offer",
+      "price": 1700.0
+    },
+    {
+      "role": "seller",
+      "utterance": "이 집은 교통이 매우 편리하고 다양한 편의시설이 가까워 매력적입니다. 하지만 급하게 현금이 필요하다고 하셨으니, 정가 $1800.0에서 소폭 조정하여 $1700.0에 매도할 의향이 있습니다.",
+      "action": "counter-offer",
+      "price": 1700.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 집은 교통이 매우 편리하고 다양한 편의시설이 가까워 매력적입니다. 하지만 급하게 현금이 필요하다고 하셨으니, 정가 $1800.0에서 소폭 조정하여 $1700.0에 매도할 의향이 있습니다.",
+      "action": "counter-offer",
+      "price": 1700.0
+    },
+    {
+      "role": "seller",
+      "utterance": "이 집은 교통이 매우 편리하고 다양한 편의시설이 가까워 매력적입니다. 하지만 급하게 현금이 필요하다고 하셨으니, 정가 $1800.0에서 소폭 조정하여 $1700.0에 매도할 의향이 있습니다.",
+      "action": "counter-offer",
+      "price": 1700.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 집은 교통이 매우 편리하고 다양한 편의시설이 가까워 매력적입니다. 하지만 급하게 현금이 필요하다고 하셨으니, 정가 $1800.0에서 소폭 조정하여 $1700.0에 매도할 의향이 있습니다.",
+      "action": "counter-offer",
+      "price": 1700.0
+    },
+    {
+      "role": "seller",
+      "utterance": "이 집은 교통이 매우 편리하고 다양한 편의시설이 가까워 매력적입니다. 하지만 급하게 현금이 필요하다고 하셨으니, 정가 $1800.0에서 소폭 조정하여 $1700.0에 매도할 의향이 있습니다.",
+      "action": "counter-offer",
+      "price": 1700.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 집은 교통이 매우 편리하고 다양한 편의시설이 가까워 매력적입니다. 하지만 급하게 현금이 필요하다고 하셨으니, 정가 $1800.0에서 소폭 조정하여 $1700.0에 매도할 의향이 있습니다.",
+      "action": "counter-offer",
+      "price": 1700.0
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 905810065,
+      "prompt_tokens": 260,
+      "completion_tokens": 91,
+      "latency_s": 1.1885,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 794591620,
+      "prompt_tokens": 318,
+      "completion_tokens": 91,
+      "latency_s": 1.1821,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1544178842,
+      "prompt_tokens": 396,
+      "completion_tokens": 91,
+      "latency_s": 1.166,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 498686155,
+      "prompt_tokens": 454,
+      "completion_tokens": 91,
+      "latency_s": 1.2418,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1513113236,
+      "prompt_tokens": 532,
+      "completion_tokens": 91,
+      "latency_s": 1.2381,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 346732923,
+      "prompt_tokens": 590,
+      "completion_tokens": 91,
+      "latency_s": 1.2486,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 556231352,
+      "prompt_tokens": 668,
+      "completion_tokens": 91,
+      "latency_s": 1.1648,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 425140644,
+      "prompt_tokens": 726,
+      "completion_tokens": 91,
+      "latency_s": 1.1189,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 839635320,
+      "prompt_tokens": 804,
+      "completion_tokens": 91,
+      "latency_s": 1.0559,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1613667745,
+      "prompt_tokens": 862,
+      "completion_tokens": 91,
+      "latency_s": 0.9851,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1648694989,
+      "prompt_tokens": 940,
+      "completion_tokens": 91,
+      "latency_s": 0.9361,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 1826110926,
+      "prompt_tokens": 998,
+      "completion_tokens": 91,
+      "latency_s": 0.92,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 1495864979,
+      "prompt_tokens": 1076,
+      "completion_tokens": 91,
+      "latency_s": 0.8649,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 347824074,
+      "prompt_tokens": 1134,
+      "completion_tokens": 91,
+      "latency_s": 0.8464,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 1501088470,
+      "prompt_tokens": 1212,
+      "completion_tokens": 91,
+      "latency_s": 0.8274,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 1305342067,
+      "prompt_tokens": 1270,
+      "completion_tokens": 91,
+      "latency_s": 0.7859,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:39+00:00",
+    "finished_at": "2026-10-17T07:09:56+00:00"
+  }
+}

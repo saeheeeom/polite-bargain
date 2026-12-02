@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-03",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "LG V10 (T모바일)과 함께 케이스 2종, 외부 충전기, 풀박스까지 모두 새상품급 상태로 판매합니다. 외부 충전기만 $200에 판매하고 있으니, 관심 있으신 분은 연락 주세요.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "LG V10과 케이스 2종, 외부 충전기, 풀박스까지 모두 새상품급 상태로 판매합니다. 외부 충전기는 $200에 판매하고 있으니, 관심 있으신 분은 연락 주세요.",
+      "action": "offer",
+      "price": null
+    },
+    {
+      "role": "seller",
+      "utterance": "LG V10 (T모바일)과 케이스 2종, 외부 충전기, 풀박스까지 모두 새상품급 상태로 판매합니다. 외부 충전기는 $200에 판매하고 있으니, 관심 있으신 분은 연락 주세요.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "LG V10과 케이스 2종, 외부 충전기, 풀박스까지 모두 새상품급 상태로 판매합니다. 외부 충전기는 $200에 판매하고 있으니, 관심 있으신 분은 연락 주세요.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "seller",
+      "utterance": "LG V10 (T모바일)과 케이스 2종, 외부 충전기, 풀박스까지 모두 새상품급 상태로 판매합니다. 외부 충전기는 $200에 판매하고 있으니, 관심 있으신 분은 연락 주세요.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "LG V10과 케이스 2종, 외부 충전기, 풀박스까지 모두 새상품급 상태로 판매합니다. 외부 충전기는 $200에 판매하고 있으니, 관심 있으신 분은 연락 주세요.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "seller",
+      "utterance": "LG V10 (T모바일)과 케이스 2종, 외부 충전기, 풀박스까지 모두 새상품급 상태로 판매합니다. 외부 충전기는 $200에 판매하고 있으니, 관심 있으신 분은 연락 주세요.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "LG V10과 케이스 2종, 외부 충전기, 풀박스까지 모두 새상품급 상태로 판매합니다. 외부 충전기는 $200에 판매하고 있으니, 관심 있으신 분은 연락 주세요.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "seller",
+      "utterance": "LG V10 (T모바일)과 케이스 2종, 외부 충전기, 풀박스까지 모두 새상품급 상태로 판매합니다. 외부 충전기는 $200에 판매하고 있으니, 관심 있으신 분은 연락 주세요.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "LG V10과 케이스 2종, 외부 충전기, 풀박스까지 모두 새상품급 상태로 판매합니다. 외부 충전기는 $200에 판매하고 있으니, 관심 있으신 분은 연락 주세요.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "seller",
+      "utterance": "LG V10 (T모바일)과 케이스 2종, 외부 충전기, 풀박스까지 모두 새상품급 상태로 판매합니다. 외부 충전기는 $200에 판매하고 있으니, 관심 있으신 분은 연락 주세요.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "외부 충전기는 $200에 판매하고 있으니, 관심 있으신 분은 연락 주세요.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "seller",
+      "utterance": "외부 충전기는 $200에 판매하고 있으니, 관심 있으신 분은 연락 주세요.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "외부 충전기는 $200에 판매하고 있으니, 관심 있으신 분은 연락 주세요.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "seller",
+      "utterance": "외부 충전기는 $200에 판매하고 있으니, 관심 있으신 분은 연락 주세요.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "외부 충전기는 $200에 판매하고 있으니, 관심 있으신 분은 연락 주세요.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 204489030,
+      "prompt_tokens": 242,
+      "completion_tokens": 100,
+      "latency_s": 1.1183,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 575454764,
+      "prompt_tokens": 355,
+      "completion_tokens": 89,
+      "latency_s": 1.0954,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 601591097,
+      "prompt_tokens": 394,
+      "completion_tokens": 98,
+      "latency_s": 1.2457,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1799344121,
+      "prompt_tokens": 505,
+      "completion_tokens": 92,
+      "latency_s": 1.2033,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 443624375,
+      "prompt_tokens": 544,
+      "completion_tokens": 98,
+      "latency_s": 1.2793,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 368328094,
+      "prompt_tokens": 655,
+      "completion_tokens": 92,
+      "latency_s": 1.196,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 546982605,
+      "prompt_tokens": 694,
+      "completion_tokens": 98,
+      "latency_s": 1.3348,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1859101159,
+      "prompt_tokens": 805,
+      "completion_tokens": 92,
+      "latency_s": 1.2887,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1410031338,
+      "prompt_tokens": 844,
+      "completion_tokens": 98,
+      "latency_s": 1.4371,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 980003319,
+      "prompt_tokens": 955,
+      "completion_tokens": 92,
+      "latency_s": 1.3305,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 2048308363,
+      "prompt_tokens": 994,
+      "completion_tokens": 98,
+      "latency_s": 1.4591,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 1116279089,
+      "prompt_tokens": 1105,
+      "completion_tokens": 52,
+      "latency_s": 0.7701,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 1403114022,
+      "prompt_tokens": 1104,
+      "completion_tokens": 52,
+      "latency_s": 0.7688,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 1097286252,
+      "prompt_tokens": 1169,
+      "completion_tokens": 52,
+      "latency_s": 0.7836,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 421977667,
+      "prompt_tokens": 1168,
+      "completion_tokens": 52,
+      "latency_s": 0.7729,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 602372071,
+      "prompt_tokens": 1233,
+      "completion_tokens": 49,
+      "latency_s": 0.7008,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:05+00:00",
+    "finished_at": "2026-10-15T21:56:23+00:00"
+  }
+}

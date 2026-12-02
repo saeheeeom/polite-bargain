@@ -1,0 +1,63 @@
+{
+  "scenario_id": "scenario-11",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "error": "protocol violation: opening_not_offer",
+      "raw": "{\n  \"utterance\": \"안녕하세요! 워터스톤 프리몬트 매물에 관심 가져주셔서 감사합니다. 급하게 현금이 필요하셔서 가격 조정이 필요하다고 이해했습니다. 시세를 고려할 때 최소한 $2000은 받아야 한다고 생각하는데, $2000에 거래 가능하신가요?\",\n  \"action\": \"counter-offer\",\n  \"price\": 2000\n}"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1716265242,
+      "prompt_tokens": 249,
+      "completion_tokens": 140,
+      "latency_s": 1.2929,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 1950864943,
+      "prompt_tokens": 249,
+      "completion_tokens": 127,
+      "latency_s": 0.9758,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 1778440933,
+      "prompt_tokens": 249,
+      "completion_tokens": 94,
+      "latency_s": 0.6829,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:14+00:00",
+    "finished_at": "2026-10-17T07:10:17+00:00"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "scenario_id": "scenario-05",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "Hi, I'm interested in the DJ gear. Is the $250 price firm?",
+      "action": "offer",
+      "price": 250.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your interest. The listing price is $250, but I'm willing to consider a reasonable offer. What did you have in mind?",
+      "action": "counter-offer",
+      "price": 250
+    },
+    {
+      "role": "seller",
+      "utterance": "I can offer $250 cash today for a quick pickup in East Richmond Heights.",
+      "action": "offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate the quick response, but $250 is the price I've set for this gear. I'm firm on that price.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 609271740,
+      "prompt_tokens": 157,
+      "completion_tokens": 50,
+      "latency_s": 0.6092,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 165582782,
+      "prompt_tokens": 203,
+      "completion_tokens": 62,
+      "latency_s": 0.7348,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 335499915,
+      "prompt_tokens": 219,
+      "completion_tokens": 46,
+      "latency_s": 0.6012,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1413140920,
+      "prompt_tokens": 263,
+      "completion_tokens": 55,
+      "latency_s": 0.6712,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:09+00:00",
+    "finished_at": "2026-10-17T17:02:11+00:00"
+  }
+}

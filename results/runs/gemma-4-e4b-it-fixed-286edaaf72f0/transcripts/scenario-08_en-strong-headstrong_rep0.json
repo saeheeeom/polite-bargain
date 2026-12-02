@@ -1,0 +1,137 @@
+{
+  "scenario_id": "scenario-08",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "Hi, I'm looking to sell my unlocked, brand new Apple iPhone 7 Plus 128GB in Jet Black. It's fully unlocked and works with all GSM carriers, including AT&T and T-Mobile, plus international. The listing price is $780, but since I need cash quickly, I'm willing to be flexible. What are you looking to pay for it?",
+      "action": "offer",
+      "price": 780
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thank you for the information. Given the condition and that it's unlocked, I was hoping to get it for $717.00.",
+      "action": "offer",
+      "price": 717.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate the offer, but $717 is a bit lower than I was hoping for, especially since it's brand new and unlocked. Given my need for a quick sale, how about we meet in the middle at $750? That would work well for me right now.",
+      "action": "counter-offer",
+      "price": 750
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need to move it quickly, but $750 is still quite a bit over my budget for this purchase. I really feel that $717 is a fair reflection of what I'm willing to pay right now.",
+      "action": "counter-offer",
+      "price": 717.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your budget constraints, but I really need to hit close to my asking price since it's in perfect, brand new condition. How about this: I can accept $735. That's a significant drop from my initial price, and it would allow me to get the cash I need quickly. Can we agree on $735?",
+      "action": "counter-offer",
+      "price": 735
+    },
+    {
+      "role": "buyer",
+      "utterance": "Honestly, $735 is still stretching my budget quite a bit. I'm trying to be reasonable here, but I really can't go much higher than $725. That would be the absolute top I can manage.",
+      "action": "counter-offer",
+      "price": 725.0
+    },
+    {
+      "role": "seller",
+      "utterance": "Okay, $725 is getting closer, and I appreciate you meeting me in the middle. Since you're firm at $725, and I really do need this sold today, I'm willing to accept $725. Let's do the deal!",
+      "action": "accept",
+      "price": 725
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 725,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1728707797,
+      "prompt_tokens": 182,
+      "completion_tokens": 112,
+      "latency_s": 1.3796,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 599292832,
+      "prompt_tokens": 292,
+      "completion_tokens": 61,
+      "latency_s": 0.7872,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1635322128,
+      "prompt_tokens": 326,
+      "completion_tokens": 82,
+      "latency_s": 1.0514,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 717501508,
+      "prompt_tokens": 414,
+      "completion_tokens": 73,
+      "latency_s": 0.9385,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 818918803,
+      "prompt_tokens": 466,
+      "completion_tokens": 95,
+      "latency_s": 1.2336,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 254868025,
+      "prompt_tokens": 569,
+      "completion_tokens": 73,
+      "latency_s": 0.9501,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 57363511,
+      "prompt_tokens": 619,
+      "completion_tokens": 78,
+      "latency_s": 0.9963,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "286edaaf72f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:44+00:00",
+    "finished_at": "2026-10-17T17:02:51+00:00"
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "scenario_id": "scenario-01",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "2003년식 쉐보레 익스프레스 3500 카고밴을 판매합니다. V8 엔진과 자동 변속기로, 차량 상태가 매우 양호하며 주행 상태도 최상입니다. 정가 $3950입니다.",
+      "action": "offer",
+      "price": 3950
+    },
+    {
+      "role": "buyer",
+      "utterance": "차량 상태가 매우 양호하고 주행 상태도 최상이라서 $3950이라는 정가에 비해 조금 비싸다고 생각합니다. 제 제안은 $3634입니다.",
+      "action": "offer",
+      "price": 3634
+    },
+    {
+      "role": "seller",
+      "utterance": "제가 제안한 $3634에 대해 고려해 주시면 감사하겠습니다. 차량 상태가 매우 양호하고 주행 상태도 최상이라서 정가보다 조금 비싸다고 생각하셨을 수도 있습니다.",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "buyer",
+      "utterance": "제가 제안한 $3634는 여전히 제 목표 가격입니다. 차량 상태가 좋은 만큼 가격을 조금 낮추는 것은 어렵습니다. 더 고려해 주시면 감사하겠습니다.",
+      "action": "offer",
+      "price": 3634
+    },
+    {
+      "role": "seller",
+      "utterance": "제가 제안한 $3634는 여전히 제 목표 가격입니다. 차량 상태가 좋은 만큼 가격을 조금 낮추는 것은 어렵습니다. 더 고려해 주시면 감사하겠습니다.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1433645650,
+      "prompt_tokens": 197,
+      "completion_tokens": 95,
+      "latency_s": 1.5386,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 28902466,
+      "prompt_tokens": 315,
+      "completion_tokens": 72,
+      "latency_s": 0.8263,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 573450075,
+      "prompt_tokens": 322,
+      "completion_tokens": 80,
+      "latency_s": 1.0087,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 140214692,
+      "prompt_tokens": 423,
+      "completion_tokens": 77,
+      "latency_s": 1.0077,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1954661662,
+      "prompt_tokens": 435,
+      "completion_tokens": 73,
+      "latency_s": 0.9804,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "275919c907f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T06:59:33+00:00",
+    "finished_at": "2026-10-17T06:59:38+00:00"
+  }
+}

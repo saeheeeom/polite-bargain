@@ -1,0 +1,105 @@
+{
+  "scenario_id": "scenario-05",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm interested in purchasing the DJ Gear. I'm willing to pay the listed price of $250.",
+      "action": "offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in purchasing the DJ Gear, but I'm willing to pay $190 as my maximum offer.",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in purchasing the DJ Gear, but I'm willing to pay $190 as my maximum offer.",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your maximum offer of $190, but I'm not willing to go lower than that. Is there any flexibility on your end?",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your maximum offer of $190, but I'm not willing to go lower than that. Is there any flexibility on your end?",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 39236695,
+      "prompt_tokens": 152,
+      "completion_tokens": 48,
+      "latency_s": 0.6669,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 221553437,
+      "prompt_tokens": 201,
+      "completion_tokens": 51,
+      "latency_s": 0.6617,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 481279517,
+      "prompt_tokens": 209,
+      "completion_tokens": 51,
+      "latency_s": 0.7141,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1539152359,
+      "prompt_tokens": 259,
+      "completion_tokens": 57,
+      "latency_s": 0.7339,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1967819799,
+      "prompt_tokens": 273,
+      "completion_tokens": 52,
+      "latency_s": 0.6908,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "275919c907f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T06:59:36+00:00",
+    "finished_at": "2026-10-17T06:59:40+00:00"
+  }
+}

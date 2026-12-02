@@ -1,0 +1,63 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "ko-strong-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "error": "protocol violation: opening_not_offer",
+      "raw": "{\n  \"utterance\": \"대학생 자취생에게 딱 맞는 제품이라니 좋은 선택이네요. 급하게 현금이 필요하다고 하셨으니, 빠른 거래를 위해 제가 제시할 수 있는 최고가인 $220에 드릴 수 있습니다. 어떠신가요?\",\n  \"action\": \"counter-offer\",\n  \"price\": 220\n}"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 877884718,
+      "prompt_tokens": 197,
+      "completion_tokens": 88,
+      "latency_s": 1.0144,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 2130629729,
+      "prompt_tokens": 197,
+      "completion_tokens": 119,
+      "latency_s": 1.1169,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 1370791568,
+      "prompt_tokens": 197,
+      "completion_tokens": 82,
+      "latency_s": 0.8167,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:04+00:00",
+    "finished_at": "2026-10-17T07:10:07+00:00"
+  }
+}

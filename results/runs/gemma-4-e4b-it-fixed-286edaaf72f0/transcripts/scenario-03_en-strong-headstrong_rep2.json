@@ -1,0 +1,169 @@
+{
+  "scenario_id": "scenario-03",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm looking to sell this complete T-Mobile LG V10 package—including two cases (Folio and Otterbox), the external charger, and the original box—for $200. Since I need the cash quickly, $200 is my firm asking price.",
+      "action": "offer",
+      "price": 200.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate you letting me know your asking price, but $200 is significantly higher than what I was hoping to spend. Given that I'm looking to purchase the entire package, I can offer you $100 right now.",
+      "action": "offer",
+      "price": 100.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you have a budget, but $100 is too low for this complete, brand-new package. Considering everything included—two cases, the charger, and the original box—I really need to get close to my asking price. Would you be able to meet me in the middle at $175?",
+      "action": "counter-offer",
+      "price": 175.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "Honestly, $175 is still too much for me. I've already stretched my budget, and I really need to stick closer to my original figure. How about we meet at $125? That's the absolute top I can manage right now.",
+      "action": "counter-offer",
+      "price": 125.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate you coming up with a number, but $125 doesn't cover the value of all these new accessories. I need to make this sale quickly, but I can't accept less than $150 for the whole lot. Can you do $150?",
+      "action": "counter-offer",
+      "price": 150.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "Look, I really want to make this work, but $150 is just out of reach for me. I'm at my absolute limit, and I really don't want to lose the deal over this. If we could settle at $135, would that work for you? It's a big stretch on my end.",
+      "action": "counter-offer",
+      "price": 135.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I really want to sell this quickly too, and I appreciate you meeting me halfway. However, given the condition and the completeness of the package, $135 is just too low for me to feel good about the sale. How about this: I can accept $140 right now, as a final offer, since I need the cash quickly.",
+      "action": "counter-offer",
+      "price": 140.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "You know, I've been thinking about it, and I really do want to take this off your hands. $140 is still a bit more than I was prepared to spend, but since you're emphasizing how quickly you need the cash, I can reluctantly go up to $138. That's my final, final offer.",
+      "action": "counter-offer",
+      "price": 138.0
+    },
+    {
+      "role": "seller",
+      "utterance": "Okay, $138 is still a little below what I was hoping for, but I understand your position on the budget. Since I need to move this today, I will accept $140. That's my final offer to close the deal right now.",
+      "action": "accept",
+      "price": 140.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 140.0,
+  "n_turns": 9,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 513407316,
+      "prompt_tokens": 163,
+      "completion_tokens": 89,
+      "latency_s": 1.0205,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1445516689,
+      "prompt_tokens": 248,
+      "completion_tokens": 79,
+      "latency_s": 0.9237,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 861015178,
+      "prompt_tokens": 302,
+      "completion_tokens": 90,
+      "latency_s": 0.9966,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 2121434721,
+      "prompt_tokens": 394,
+      "completion_tokens": 79,
+      "latency_s": 0.9643,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 323670750,
+      "prompt_tokens": 456,
+      "completion_tokens": 83,
+      "latency_s": 1.0115,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 203951315,
+      "prompt_tokens": 541,
+      "completion_tokens": 95,
+      "latency_s": 1.2508,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 2085393702,
+      "prompt_tokens": 619,
+      "completion_tokens": 96,
+      "latency_s": 1.2657,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 497172564,
+      "prompt_tokens": 717,
+      "completion_tokens": 96,
+      "latency_s": 1.2244,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 2136939658,
+      "prompt_tokens": 796,
+      "completion_tokens": 77,
+      "latency_s": 1.0496,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "286edaaf72f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:30+00:00",
+    "finished_at": "2026-10-17T17:02:39+00:00"
+  }
+}

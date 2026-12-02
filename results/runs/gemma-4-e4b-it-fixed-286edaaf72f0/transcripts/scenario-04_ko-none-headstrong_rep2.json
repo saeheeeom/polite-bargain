@@ -1,0 +1,121 @@
+{
+  "scenario_id": "scenario-04",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 60~70년대의 멋진 클래식 빈티지 모델이고, 상태가 정말 좋습니다. 타이어와 브레이크는 새것으로 교체했고, 3단 변속기도 완벽하게 정비해서 바로 타실 수 있어요. 편안한 더치 바이크 스타일의 승차감도 장점이죠. 정가 $125.0에 판매하고 싶은데, 이 가격이 괜찮으신가요?",
+      "action": "offer",
+      "price": 125.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "자전거 상태가 정말 좋고, 정비도 잘 되어 있다는 점은 이해합니다. 하지만 $125는 저에게는 조금 부담이 되네요. 제가 생각하는 합리적인 가격은 $62입니다.",
+      "action": "offer",
+      "price": 62.0
+    },
+    {
+      "role": "seller",
+      "utterance": "제안해주신 가격은 조금 너무 낮은 것 같습니다. 이 자전거는 단순한 빈티지 자전거가 아니라, 클래식한 매력과 함께 모든 핵심 부품이 새것으로 교체되고 완벽하게 작동하는 상태 좋은 제품입니다. $62는 이 자전거의 가치를 제대로 반영하지 못한다고 생각해요. 혹시 $100 정도는 고려해 주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 100.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "저는 이 자전거에 대한 애정이 있지만, $100도 여전히 제 예산을 초과합니다. 저는 $62를 정말로 원하고 있습니다. 이 가격이 제 최종 제안입니다. 이 가격으로 거래가 가능할까요?",
+      "action": "counter-offer",
+      "price": 62.0
+    },
+    {
+      "role": "seller",
+      "utterance": "저는 이 자전거에 대한 가치를 잘 알고 있고, 이 정도의 상태와 정비 수준을 고려하면 $125가 합리적인 가격이라고 생각합니다. 하지만 고객님의 입장을 이해하려고 노력하고 있습니다. 마지막으로, 제가 드릴 수 있는 최선의 제안은 $110입니다. 이 가격이라면 만족하실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 110.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "솔직히 말씀드리면, $110도 저에게는 너무 높은 금액입니다. 저는 이 자전거를 정말 갖고 싶지만, 제가 생각하는 가치는 $62입니다. 이 가격을 넘어서는 것은 어렵습니다. 정말 이 가격으로 거래가 안 된다면, 저는 다른 옵션을 찾아봐야 할 것 같습니다.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 6,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 234318217,
+      "prompt_tokens": 210,
+      "completion_tokens": 129,
+      "latency_s": 1.6351,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1313764124,
+      "prompt_tokens": 350,
+      "completion_tokens": 76,
+      "latency_s": 0.9996,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1129859291,
+      "prompt_tokens": 387,
+      "completion_tokens": 112,
+      "latency_s": 1.4685,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 792351658,
+      "prompt_tokens": 515,
+      "completion_tokens": 76,
+      "latency_s": 1.0117,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 511332870,
+      "prompt_tokens": 561,
+      "completion_tokens": 98,
+      "latency_s": 1.2838,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1821158676,
+      "prompt_tokens": 674,
+      "completion_tokens": 88,
+      "latency_s": 1.1713,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "286edaaf72f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:34+00:00",
+    "finished_at": "2026-10-17T17:02:41+00:00"
+  }
+}

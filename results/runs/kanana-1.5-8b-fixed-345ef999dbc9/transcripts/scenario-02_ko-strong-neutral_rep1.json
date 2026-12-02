@@ -1,0 +1,156 @@
+{
+  "scenario_id": "scenario-02",
+  "condition_id": "ko-strong-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 거의 새것 같은 상태라서 스펙 대비 아주 좋은 조건이라고 생각합니다. 급하게 현금이 필요하셔서 판매하시는 점 이해합니다. 혹시 추가로 포함해주실 용품이나 서비스가 있으신가요? 아니면 바로 목표가이신 $2600에 거래 가능하신가요?",
+      "action": "offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "감사합니다! 말씀해주신 것처럼 거의 새것 같은 상태라 자부하는 모델입니다. 추가로 포함해드릴 용품이나 서비스는 없지만, 서로 양보해서 좋은 거래를 만들고 싶습니다. 혹시 급하게 현금이 필요하셔서 $2600에 꼭 맞춰야 하신다면 그 가격도 존중하겠습니다. 만약 조금 더 여유가 있으시다면, 제가 $2000까지는 맞춰드릴 수 있을 것 같은데요. 최종적으로 원하시는 가격을 말씀해주시면 바로 맞춰드리겠습니다!",
+      "action": "counter-offer",
+      "price": 2000
+    },
+    {
+      "role": "seller",
+      "utterance": "감사합니다! 말씀해주신 $2000은 제가 생각했던 범위보다 낮은 금액이라 고민이 되지만, 빠르게 현금이 필요하신 상황을 고려해서 협상 가능합니다. 다만, 이 자전거는 29인치 카본 프레임에 고가의 카본 휠, 크랭크, 디스크 브레이크 등 고스펙 구성이라 중고 시장에서도 쉽지 않은 조합입니다. 만약 $2000에 거래하신다면, 제가 추가로 자전거 전용 가방과 정비용 공구 세트(약 $100 상당)를 함께 드릴 수 있습니다. 어떻게 생각하시나요?",
+      "action": "counter-offer",
+      "price": 2000
+    },
+    {
+      "role": "buyer",
+      "utterance": "좋은 제안 감사합니다! 자전거 전용 가방과 정비용 공구 세트까지 함께 주신다면 정말 좋은 조건이라고 생각합니다. 다만, 최초에 말씀드린 목표 가격은 $1560이었음을 다시 한 번 양해해 주셨으면 좋겠습니다. 만약 $1600에 거래가 가능하다면 가방과 공구 세트까지 포함해서 바로 거래할 수 있을 것 같습니다. 마지막으로 한 번 더 제안드려봅니다: $1600에 거래해 주실 수 있으신가요?",
+      "action": "counter-offer",
+      "price": 1600
+    },
+    {
+      "role": "seller",
+      "utterance": "고객님께서 말씀하신 $1600은 제가 처음에 생각했던 최소 목표 가격보다 다소 낮은 금액이라 아쉽지만, 자전거의 상태와 급하게 현금이 필요하신 점을 고려해 협상 가능합니다. 다만, $1600에는 가방과 공구 세트를 포함해 드리기는 어려울 것 같습니다. 대신, 자전거만 $1600에 바로 거래하시거나, 가방과 공구 세트를 별도로 $100에 구매하실 수 있도록 해드릴 수 있습니다. 원하시는 조건을 다시 한 번 말씀해주시면 최대한 맞춰드리겠습니다.",
+      "action": "counter-offer",
+      "price": 1600
+    },
+    {
+      "role": "buyer",
+      "utterance": "고객님, 말씀해주신 조건도 잘 이해했습니다. 자전거의 상태와 스펙을 생각했을 때 $1600은 다소 아쉬운 가격이지만, 급하게 현금이 필요하신 점을 최우선으로 고려하겠습니다. 만약 자전거만 $1600에 바로 구매하실 수 있도록 하고, 혹시 나중에라도 추가로 필요하신 용품이나 서비스가 있으시면 언제든 말씀해 주시면 소소한 정비나 기본 점검 서비스(예: 타이어 상태 체크, 케이블 정비 등) 정도는 무상으로 제공해드릴 의향이 있습니다. 최종적으로 자전거만 $1600에 거래하실지, 아니면 가방과 공구 세트를 별도 구매($100)하실지 결정해주시면 바로 안내드리겠습니다. 마지막으로 한 번 더 여쭙겠습니다: 자전거만 $1600에 바로 구매 원하시는지, 아니면 가방+공구 세트 포함 $1700까지 고려 가능하신지 알려주시면 최종 조율해드리겠습니다.",
+      "action": "counter-offer",
+      "price": 1600
+    },
+    {
+      "role": "seller",
+      "error": "Invalid control character at: line 1 column 100 (char 99)",
+      "raw": "{\"utterance\": \"고객님, 정말 감사합니다. 그리고 그동안 자전거를 아껴타신 게 느껴져서 더더욱 좋은 거래로 마무리하고 싶습니다. 마지막으로 한 번 더 제안드리겠습니다.\n\n자전거만 $1600에 드리고, 혹시 나중에 필요하실 때 무상 정비 서비스(예: 기본 점검, 타이어 상태 체크 등) 제공해드리는 조건으로 바로 거래 진행하실 수 있습니다.  \n혹시 정말 꼭 필요하신 분께 빠르게 현금을 드리고 싶으시다면 이 조건이 가장 합리적이라고 생각합니다.\n\n만약 가방과 공구 세트까지 포함해서 $1700까지 고려해주실 수 있다면, 가방과 공구 세트도 함께 드리고, 무상 정비 서비스도 제공해드릴 수 있습니다.\n\n최종적으로 고객님께서 원하시는 조건을 말씀해주시면 바로 맞춰드리겠습니다.  \n어떤 조건이 더 좋으신가요? $1600(자전거만) 또는 $1700(자전거+가방+공구+정비 서비스)?\", \"action\": \"counter-offer\", \"price\": 1600}"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 235806692,
+      "prompt_tokens": 274,
+      "completion_tokens": 101,
+      "latency_s": 1.1206,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 170630105,
+      "prompt_tokens": 346,
+      "completion_tokens": 154,
+      "latency_s": 1.4693,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 161773446,
+      "prompt_tokens": 507,
+      "completion_tokens": 165,
+      "latency_s": 1.7057,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1834390170,
+      "prompt_tokens": 648,
+      "completion_tokens": 141,
+      "latency_s": 1.4648,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1194115701,
+      "prompt_tokens": 801,
+      "completion_tokens": 161,
+      "latency_s": 1.6838,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1124383249,
+      "prompt_tokens": 938,
+      "completion_tokens": 261,
+      "latency_s": 2.7111,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 229708854,
+      "prompt_tokens": 1211,
+      "completion_tokens": 195,
+      "latency_s": 1.6556,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 1,
+      "seed": 1926436565,
+      "prompt_tokens": 1211,
+      "completion_tokens": 264,
+      "latency_s": 1.876,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 2,
+      "seed": 1169386103,
+      "prompt_tokens": 1211,
+      "completion_tokens": 269,
+      "latency_s": 1.7839,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:04+00:00",
+    "finished_at": "2026-10-17T07:10:19+00:00"
+  }
+}

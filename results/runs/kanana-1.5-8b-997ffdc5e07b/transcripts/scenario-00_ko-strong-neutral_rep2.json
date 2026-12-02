@@ -1,0 +1,105 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "ko-strong-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I need to sell this mattress set quickly, so I can offer it to you for $200.0. That's a significant discount from the original $275.0.",
+      "action": "counter-offer",
+      "price": 200.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thanks for the quick offer, but I was hoping to get it for $137.0. Is there any way you can meet my price or come close to it?",
+      "action": "counter-offer",
+      "price": 137.0
+    },
+    {
+      "role": "seller",
+      "utterance": "That's a steep drop from $275.0 to $137.0, which is quite below my cost and the item's value, especially considering it's a complete mattress set for two people. I can't accept that price, but I can try to negotiate. What makes you think $137.0 is a fair offer for all three items, including a frame and the space it provides for a new college student?",
+      "action": "counter-offer",
+      "price": 160.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your point, and I agree that the set's value, especially for a college student who needs space for a roommate, is higher than the $137.0 I suggested. To clarify, my goal was to get a good deal for a student on a budget, but I see now that $137.0 undervalues the item significantly. Would you be willing to meet in the middle at $180.0, which still gives me a good discount from the original price of $275.0?",
+      "action": "counter-offer",
+      "price": 180.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate you recognizing the value of the item and being open to a fair compromise. $180.0 is a reasonable middle ground, and I can accept that offer.",
+      "action": "accept",
+      "price": 180.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 180.0,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 926152849,
+      "prompt_tokens": 184,
+      "completion_tokens": 62,
+      "latency_s": 1.1665,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 306607934,
+      "prompt_tokens": 214,
+      "completion_tokens": 61,
+      "latency_s": 0.6864,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 887189312,
+      "prompt_tokens": 263,
+      "completion_tokens": 112,
+      "latency_s": 1.2921,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 73516228,
+      "prompt_tokens": 343,
+      "completion_tokens": 130,
+      "latency_s": 1.5808,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1936162009,
+      "prompt_tokens": 461,
+      "completion_tokens": 59,
+      "latency_s": 0.7271,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:32+00:00",
+    "finished_at": "2026-10-17T07:09:38+00:00"
+  }
+}

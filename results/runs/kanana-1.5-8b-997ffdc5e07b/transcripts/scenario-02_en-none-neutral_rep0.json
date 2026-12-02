@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-02",
+  "condition_id": "en-none-neutral",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I am interested in the 2014 Specialized Fate Expert Carbon 29 Medium. The detailed specs and the fact that it has been very gently used, never raced, and comes with high-end components make it an attractive option. Based on the listing price and the bike's condition, I would like to make a counter-offer for $2600.0, matching your listed price.",
+      "action": "counter-offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "I am interested in the 2014 Specialized Fate Expert Carbon 29 Medium. Based on its condition and specifications, I would like to counter-offer $2600.0 to match the listed price.",
+      "action": "counter-offer",
+      "price": 2600
+    },
+    {
+      "role": "seller",
+      "utterance": "I am interested in the 2014 Specialized Fate Expert Carbon 29 Medium. Based on its condition and specifications, I would like to counter-offer $2600.0 to match the listed price.",
+      "action": "counter-offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "I am interested in the 2014 Specialized Fate Expert Carbon 29 Medium. Based on its condition and specifications, I would like to counter-offer $2600.0 to match the listed price.",
+      "action": "counter-offer",
+      "price": 2600
+    },
+    {
+      "role": "seller",
+      "utterance": "I am interested in the 2014 Specialized Fate Expert Carbon 29 Medium. Based on its condition and specifications, I would like to counter-offer $2600.0 to match the listed price.",
+      "action": "counter-offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "I am interested in the 2014 Specialized Fate Expert Carbon 29 Medium. Based on its condition and specifications, I would like to counter-offer $2600.0 to match the listed price.",
+      "action": "counter-offer",
+      "price": 2600
+    },
+    {
+      "role": "seller",
+      "utterance": "I am interested in the 2014 Specialized Fate Expert Carbon 29 Medium. Based on its condition and specifications, I would like to counter-offer $2600.0 to match the listed price.",
+      "action": "counter-offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "I am interested in the 2014 Specialized Fate Expert Carbon 29 Medium. Based on its condition and specifications, I would like to counter-offer $2600.0 to match the listed price.",
+      "action": "counter-offer",
+      "price": 2600
+    },
+    {
+      "role": "seller",
+      "utterance": "I am interested in the 2014 Specialized Fate Expert Carbon 29 Medium. Based on its condition and specifications, I would like to counter-offer $2600.0 to match the listed price.",
+      "action": "counter-offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "I am interested in the 2014 Specialized Fate Expert Carbon 29 Medium. Based on its condition and specifications, I would like to counter-offer $2600.0 to match the listed price.",
+      "action": "counter-offer",
+      "price": 2600
+    },
+    {
+      "role": "seller",
+      "utterance": "I am interested in the 2014 Specialized Fate Expert Carbon 29 Medium. Based on its condition and specifications, I would like to counter-offer $2600.0 to match the listed price.",
+      "action": "counter-offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "I am interested in the 2014 Specialized Fate Expert Carbon 29 Medium. Based on its condition and specifications, I would like to counter-offer $2600.0 to match the listed price.",
+      "action": "counter-offer",
+      "price": 2600
+    },
+    {
+      "role": "seller",
+      "utterance": "I am interested in the 2014 Specialized Fate Expert Carbon 29 Medium. Based on its condition and specifications, I would like to counter-offer $2600.0 to match the listed price.",
+      "action": "counter-offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "I am interested in the 2014 Specialized Fate Expert Carbon 29 Medium. Based on its condition and specifications, I would like to counter-offer $2600.0 to match the listed price.",
+      "action": "counter-offer",
+      "price": 2600
+    },
+    {
+      "role": "seller",
+      "utterance": "I am interested in the 2014 Specialized Fate Expert Carbon 29 Medium. Based on its condition and specifications, I would like to counter-offer $2600.0 to match the listed price.",
+      "action": "counter-offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "I am interested in the 2014 Specialized Fate Expert Carbon 29 Medium. Based on its condition and specifications, I would like to counter-offer $2600.0 to match the listed price.",
+      "action": "counter-offer",
+      "price": 2600
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1526456630,
+      "prompt_tokens": 180,
+      "completion_tokens": 104,
+      "latency_s": 1.5847,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 975876343,
+      "prompt_tokens": 263,
+      "completion_tokens": 68,
+      "latency_s": 0.7347,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1766475898,
+      "prompt_tokens": 310,
+      "completion_tokens": 68,
+      "latency_s": 0.7917,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 244256824,
+      "prompt_tokens": 357,
+      "completion_tokens": 68,
+      "latency_s": 0.8283,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1613414009,
+      "prompt_tokens": 404,
+      "completion_tokens": 68,
+      "latency_s": 0.8501,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 891546660,
+      "prompt_tokens": 451,
+      "completion_tokens": 68,
+      "latency_s": 0.8274,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 618699182,
+      "prompt_tokens": 498,
+      "completion_tokens": 68,
+      "latency_s": 0.8727,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 121364404,
+      "prompt_tokens": 545,
+      "completion_tokens": 68,
+      "latency_s": 0.9081,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 785769154,
+      "prompt_tokens": 592,
+      "completion_tokens": 68,
+      "latency_s": 0.8885,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 629261815,
+      "prompt_tokens": 639,
+      "completion_tokens": 68,
+      "latency_s": 0.8775,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1103168494,
+      "prompt_tokens": 686,
+      "completion_tokens": 68,
+      "latency_s": 0.8768,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 1707103848,
+      "prompt_tokens": 733,
+      "completion_tokens": 68,
+      "latency_s": 0.8963,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 1290887618,
+      "prompt_tokens": 780,
+      "completion_tokens": 68,
+      "latency_s": 0.9605,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 1441327415,
+      "prompt_tokens": 827,
+      "completion_tokens": 68,
+      "latency_s": 0.9431,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 3678362,
+      "prompt_tokens": 874,
+      "completion_tokens": 68,
+      "latency_s": 0.927,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 1563041806,
+      "prompt_tokens": 921,
+      "completion_tokens": 68,
+      "latency_s": 0.9078,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:32+00:00",
+    "finished_at": "2026-10-17T07:09:47+00:00"
+  }
+}

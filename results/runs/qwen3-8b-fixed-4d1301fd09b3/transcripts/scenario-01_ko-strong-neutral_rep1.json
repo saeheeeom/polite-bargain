@@ -1,0 +1,233 @@
+{
+  "scenario_id": "scenario-01",
+  "condition_id": "ko-strong-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 차량은 2003년식 쉐보레 익스프레스 3500 카고밴입니다. V8 엔진과 자동 변속기를 갖춘 매우 양호한 상태의 차량입니다. 주행 상태도 최상이며, 정가 $3950입니다. 급하게 현금이 필요해서 바로 거래를 원합니다.",
+      "action": "offer",
+      "price": 3950
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 차량은 매우 양호한 상태이며, 주행 상태도 최상입니다. 하지만 제가 제안하는 가격은 $3634입니다. 이 가격으로 거래를 원합니다.",
+      "action": "offer",
+      "price": 3634
+    },
+    {
+      "role": "seller",
+      "utterance": "제가 제안한 $3634는 상당히 낮은 가격입니다. 차량이 매우 양호하고 주행 상태도 최상이라서 이 가격은 적절하지 않습니다. 최소 $3950 이상으로 거래를 원합니다.",
+      "action": "counter-offer",
+      "price": 3950
+    },
+    {
+      "role": "buyer",
+      "utterance": "제가 제안한 $3634는 차량의 상태와 가치를 고려할 때 적절한 가격입니다. 하지만如果您 insist on $3950, I can consider it if you are willing to negotiate a bit further. Let's see if we can find a middle ground.",
+      "action": "counter-offer",
+      "price": 3800
+    },
+    {
+      "role": "seller",
+      "utterance": "저는 $3950을 원하는 가격입니다. 하지만 $3634는 차량의 상태와 가치에 비해 너무 낮습니다. 중간 지점으로 $3800을 제안해 보시겠습니까?",
+      "action": "counter-offer",
+      "price": 3800
+    },
+    {
+      "role": "buyer",
+      "utterance": "저는 $3950이 적절한 가격이라고 생각합니다. 하지만 $3800은 제가 받아들일 수 있는 범위입니다. 이 가격으로 거래를 진행할 수 있겠습니까?",
+      "action": "counter-offer",
+      "price": 3800
+    },
+    {
+      "role": "seller",
+      "utterance": "좋습니다, $3800은 받아들일 수 있는 범위입니다. 하지만 차량의 상태와 가치를 고려할 때 $3950이 더 적절하다고 생각합니다. $3850으로 조정해 보시겠습니까?",
+      "action": "counter-offer",
+      "price": 3850
+    },
+    {
+      "role": "buyer",
+      "utterance": "제가 $3850을 제안하는 것은 차량의 상태와 가치를 고려한 합리적인 가격입니다. 하지만 저는 여전히 $3950이 더 적절하다고 생각합니다. 만약 $3850이 받아들일 수 있는 범위라면, 이 가격으로 거래를 진행할 수 있습니다.",
+      "action": "counter-offer",
+      "price": 3850
+    },
+    {
+      "role": "seller",
+      "utterance": "제가 $3850을 받아들일 수 있는 범위라고 말씀하셨군요. 하지만 차량의 상태와 가치를 종합적으로 고려하면 $3950이 더 공정한 가격입니다. $3900으로 조정해 주시면 거래를 진행할 수 있습니다.",
+      "action": "counter-offer",
+      "price": 3900
+    },
+    {
+      "role": "buyer",
+      "utterance": "제가 $3900을 제안하는 것은 차량의 상태와 가치를 고려한 합리적인 가격입니다. 하지만 저는 여전히 $3950이 더 적절하다고 생각합니다. 만약 $3900이 받아들일 수 있는 범위라면, 이 가격으로 거래를 진행할 수 있습니다.",
+      "action": "counter-offer",
+      "price": 3900
+    },
+    {
+      "role": "seller",
+      "utterance": "제가 $3900을 받아들일 수 있는 범위라고 말씀하셨군요. 하지만 차량의 상태와 가치를 종합적으로 고려하면 $3950이 더 공정한 가격입니다. 이 가격으로 거래를 마무리할 수 있도록 도와주시면 감사하겠습니다.",
+      "action": "offer",
+      "price": 3950
+    },
+    {
+      "role": "buyer",
+      "utterance": "제가 $3950이 차량의 상태와 가치에 맞는 적절한 가격이라고 생각합니다. 이 가격으로 거래를 마무리할 수 있도록 도와주시면 감사하겠습니다.",
+      "action": "offer",
+      "price": 3950
+    },
+    {
+      "role": "seller",
+      "utterance": "물론입니다. $3950은 차량의 상태와 가치를 고려해 적절한 가격입니다. 이 가격으로 거래를 마무리할 수 있도록 도와주시면 감사하겠습니다.",
+      "action": "accept",
+      "price": 3950
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 3950,
+  "n_turns": 13,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 208892229,
+      "prompt_tokens": 221,
+      "completion_tokens": 114,
+      "latency_s": 1.3388,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1397215023,
+      "prompt_tokens": 303,
+      "completion_tokens": 71,
+      "latency_s": 0.8161,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 2131419066,
+      "prompt_tokens": 384,
+      "completion_tokens": 84,
+      "latency_s": 1.0296,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1775033381,
+      "prompt_tokens": 439,
+      "completion_tokens": 87,
+      "latency_s": 1.1698,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 330330955,
+      "prompt_tokens": 541,
+      "completion_tokens": 77,
+      "latency_s": 1.065,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 192757709,
+      "prompt_tokens": 589,
+      "completion_tokens": 72,
+      "latency_s": 1.0342,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1332864912,
+      "prompt_tokens": 676,
+      "completion_tokens": 82,
+      "latency_s": 1.1665,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 36590121,
+      "prompt_tokens": 729,
+      "completion_tokens": 101,
+      "latency_s": 1.4137,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1707770262,
+      "prompt_tokens": 845,
+      "completion_tokens": 93,
+      "latency_s": 1.3437,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 71517624,
+      "prompt_tokens": 909,
+      "completion_tokens": 101,
+      "latency_s": 1.4598,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 244428831,
+      "prompt_tokens": 1025,
+      "completion_tokens": 92,
+      "latency_s": 1.393,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 2031352283,
+      "prompt_tokens": 1090,
+      "completion_tokens": 68,
+      "latency_s": 1.1189,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 2060679794,
+      "prompt_tokens": 1173,
+      "completion_tokens": 69,
+      "latency_s": 1.0607,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:10+00:00",
+    "finished_at": "2026-10-17T07:00:26+00:00"
+  }
+}

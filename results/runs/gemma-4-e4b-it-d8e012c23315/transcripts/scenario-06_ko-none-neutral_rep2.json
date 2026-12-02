@@ -1,0 +1,185 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "ko-none-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요. 닛산 로그에 관심 가져주셔서 감사합니다. 차량 상태는 정말 좋고, 주행에 전혀 문제가 없습니다. JBL 사운드 시스템도 포함되어 있고요. 원래 가격은 $11,000이지만, 이 차량을 빨리 판매하고 싶어서 조금 협상할 여지가 있을 것 같습니다. 혹시 생각하고 계신 가격대가 어떻게 되시나요?",
+      "action": "counter-offer",
+      "price": 10500
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요. 차량 상태가 좋고 JBL 시스템이 포함되어 있어서 관심이 많습니다. 후면 경미한 사고가 있었다고 하셨는데, 수리된 상태라는 점을 감안해서, $7,500 정도를 제안드리고 싶습니다.",
+      "action": "offer",
+      "price": 7500
+    },
+    {
+      "role": "seller",
+      "utterance": "제안해 주셔서 감사합니다. 차량 상태가 좋다는 점은 저도 알고 있습니다. 하지만 후면 경미한 사고가 있었고, JBL 사운드 시스템과 전반적인 상태를 고려하면 $7,500은 조금 낮은 것 같습니다. 저희가 생각하는 최소한의 가격은 $10,000입니다. 이 가격에서 다시 한번 고려해 주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 10000
+    },
+    {
+      "role": "buyer",
+      "utterance": "제가 $7,500을 제안드렸는데, $10,000은 조금 부담스럽네요. 혹시 $8,500 정도는 가능하실까요? 이 정도면 서로 만족할 만한 선이라고 생각합니다.",
+      "action": "counter-offer",
+      "price": 8500
+    },
+    {
+      "role": "seller",
+      "utterance": "음... $8,500은 여전히 저희가 기대하는 가격보다는 낮은 편입니다. 하지만 고객님과의 거래를 원하기 때문에, 저희가 마지막으로 드릴 수 있는 제안으로 $9,500을 생각하고 있습니다. 이 가격은 저희가 드릴 수 있는 최대한의 할인입니다.",
+      "action": "counter-offer",
+      "price": 9500
+    },
+    {
+      "role": "buyer",
+      "utterance": "9,500달러도 여전히 예산보다 조금 높습니다. 저희가 제시했던 목표 가격인 $7,699에 최대한 가깝게 맞춰주시면 정말 감사하겠습니다. $8,000은 어떠신가요?",
+      "action": "counter-offer",
+      "price": 8000
+    },
+    {
+      "role": "seller",
+      "utterance": "고객님의 예산 제약은 이해합니다. 하지만 이 차량의 가치를 고려했을 때, $8,000은 저희가 받아들이기에는 너무 낮은 가격입니다. 저희가 제시한 $9,500이 최선이지만, 고객님을 위해 한 번 더 양보해서 $9,000에 최종적으로 맞춰드릴 수는 있습니다. 이 가격으로 결정해 주시면 감사하겠습니다.",
+      "action": "counter-offer",
+      "price": 9000
+    },
+    {
+      "role": "buyer",
+      "utterance": "9,000달러도 조금 부담스럽습니다. 저희가 생각하는 가장 합리적인 가격은 $8,000입니다. 이 가격으로 최종 결정해 주시면 바로 계약 진행하겠습니다.",
+      "action": "counter-offer",
+      "price": 8000
+    },
+    {
+      "role": "seller",
+      "utterance": "고객님, 정말 죄송하지만 $8,000으로는 판매가 어렵습니다. 저희가 드릴 수 있는 가장 마지막 제안은 $9,000입니다. 이 가격으로 결정해 주시면 바로 계약 진행 도와드리겠습니다.",
+      "action": "counter-offer",
+      "price": 9000
+    },
+    {
+      "role": "buyer",
+      "utterance": "알겠습니다. $9,000에 구매하겠습니다.",
+      "action": "accept",
+      "price": 9000
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 9000,
+  "n_turns": 10,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 104385468,
+      "prompt_tokens": 197,
+      "completion_tokens": 117,
+      "latency_s": 1.4032,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 505004895,
+      "prompt_tokens": 281,
+      "completion_tokens": 86,
+      "latency_s": 0.9877,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 430612598,
+      "prompt_tokens": 344,
+      "completion_tokens": 123,
+      "latency_s": 1.4182,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 691591675,
+      "prompt_tokens": 434,
+      "completion_tokens": 89,
+      "latency_s": 1.0611,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 209211639,
+      "prompt_tokens": 493,
+      "completion_tokens": 96,
+      "latency_s": 1.1411,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1235261928,
+      "prompt_tokens": 562,
+      "completion_tokens": 86,
+      "latency_s": 1.0177,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 89536971,
+      "prompt_tokens": 623,
+      "completion_tokens": 119,
+      "latency_s": 1.4731,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1056803106,
+      "prompt_tokens": 715,
+      "completion_tokens": 75,
+      "latency_s": 0.8761,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1673488366,
+      "prompt_tokens": 765,
+      "completion_tokens": 83,
+      "latency_s": 0.8719,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1824041004,
+      "prompt_tokens": 821,
+      "completion_tokens": 42,
+      "latency_s": 0.4276,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:11+00:00",
+    "finished_at": "2026-10-17T17:02:21+00:00"
+  }
+}

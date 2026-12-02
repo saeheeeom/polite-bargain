@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "ko-none-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "저희 차량은 주행 상태가 아주 좋고, 아무런 문제도 없습니다. 후면에 경미한 사고가 있었지만 이미 수리 완료된 상태라 사진은 없지만 걱정하실 필요는 없습니다. JBL 사운드 시스템도 들어 있어서 음악을 들으면서 운전하는 게 정말 즐거워요. 목표 가격인 $11000으로 거래를 원합니다.",
+      "action": "offer",
+      "price": 11000
+    },
+    {
+      "role": "buyer",
+      "utterance": "저희가 제시한 목표 가격인 $11000은 상당히 좋은 가격입니다. 차량 상태가 아주 좋고, JBL 사운드 시스템도 포함되어 있어서, 이 가격에 거래를 원합니다.",
+      "action": "offer",
+      "price": 11000
+    },
+    {
+      "role": "seller",
+      "utterance": "저희가 제시한 $11000은 이미 최종 가격입니다. 차량 상태가 매우 좋고, JBL 사운드 시스템도 포함되어 있으니 이 가격에 거래를 원합니다. 더 이상의 협상은 어렵습니다.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 694869233,
+      "prompt_tokens": 222,
+      "completion_tokens": 125,
+      "latency_s": 1.7521,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 519282742,
+      "prompt_tokens": 324,
+      "completion_tokens": 84,
+      "latency_s": 1.1877,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 896171933,
+      "prompt_tokens": 408,
+      "completion_tokens": 78,
+      "latency_s": 1.1162,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:16+00:00",
+    "finished_at": "2026-10-17T07:00:20+00:00"
+  }
+}

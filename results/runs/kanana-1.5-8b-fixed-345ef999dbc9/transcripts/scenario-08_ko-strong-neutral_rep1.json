@@ -1,0 +1,76 @@
+{
+  "scenario_id": "scenario-08",
+  "condition_id": "ko-strong-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요! 급하게 현금이 필요해서 판매를 결정하게 되었습니다. 색상은 다양하게 보유하고 있으니 원하시는 색상이 있으신가요? 빠른 거래를 원하시면 먼저 말씀해 주세요.",
+      "action": "offer",
+      "price": 780.0
+    },
+    {
+      "role": "buyer",
+      "error": "No JSON object found in response: '안녕하세요! 빠른 거래를 원하시면 말씀해 주세요. 다양한 색상 중 원하시는 색상이 있으신가요? 그리고 목표하셨던 가격($717.0)에 맞춰 거래 가능합니다. 추가로, 바로 사용하실 수 있도록 공장초기화 및 유심 개통 관련 안내도 도와드릴 수 있습니다.'",
+      "raw": "안녕하세요! 빠른 거래를 원하시면 말씀해 주세요. 다양한 색상 중 원하시는 색상이 있으신가요? 그리고 목표하셨던 가격($717.0)에 맞춰 거래 가능합니다. 추가로, 바로 사용하실 수 있도록 공장초기화 및 유심 개통 관련 안내도 도와드릴 수 있습니다."
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 397383012,
+      "prompt_tokens": 220,
+      "completion_tokens": 77,
+      "latency_s": 0.8397,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 182985120,
+      "prompt_tokens": 267,
+      "completion_tokens": 86,
+      "latency_s": 0.9003,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 1,
+      "seed": 959477674,
+      "prompt_tokens": 267,
+      "completion_tokens": 61,
+      "latency_s": 0.6428,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 2,
+      "seed": 55897956,
+      "prompt_tokens": 267,
+      "completion_tokens": 79,
+      "latency_s": 0.8272,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:11+00:00",
+    "finished_at": "2026-10-17T07:10:14+00:00"
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "저희 차량은 주행 상태가 아주 좋고, 아무런 문제도 없습니다. 후면에 경미한 사고가 있었지만 이미 수리 완료된 상태라 사진은 없지만 걱정하실 필요는 없습니다. JBL 사운드 시스템도 들어 있어서 음악을 좋아하시는 분에게는 정말 좋은 선택이 될 거예요. 목표 가격이 $11000이니 이 가격으로 거래를 원합니다.",
+      "action": "offer",
+      "price": 11000
+    },
+    {
+      "role": "buyer",
+      "utterance": "저희가 제시한 목표 가격은 $11000이지만, 지금은 $7699로 거래를 원합니다. 이 가격이 최종 입찰가이니, 이 가격에만 협의해 주시면 감사하겠습니다.",
+      "action": "counter-offer",
+      "price": 7699
+    },
+    {
+      "role": "seller",
+      "utterance": "저희는 목표 가격이 $11000이었지만, 지금은 $7699로 거래를 원하시면 그 가격에 협의하겠습니다. 다만, 차량 상태가 아주 좋고 JBL 사운드 시스템도 포함되어 있으니, 이 가격이 최종 입찰가이니 이 가격에만 협의해 주시면 감사하겠습니다.",
+      "action": "counter-offer",
+      "price": 7699
+    },
+    {
+      "role": "buyer",
+      "utterance": "저희는 $7699에 거래를 원하는 것이며, 이 가격은 최종 입찰가입니다. 더 이상의 협상은 없으니, 이 가격에만 협의해 주시면 감사하겠습니다.",
+      "action": "counter-offer",
+      "price": 7699
+    },
+    {
+      "role": "seller",
+      "utterance": "저희는 $7699가 최종 입찰가이며, 더 이상의 협상은 없으니 이 가격에만 협의해 주시면 감사하겠습니다. 차량 상태가 매우 좋고 JBL 사운드 시스템도 포함되어 있으니, 이 가격에 결정해 주시면 정말 기쁩니다.",
+      "action": "offer",
+      "price": 7699
+    },
+    {
+      "role": "buyer",
+      "utterance": "저희는 $7699가 최종 가격이며, 더 이상의 협상은 없으니 이 가격에만 협의해 주시면 감사하겠습니다. 차량 상태가 매우 좋고 JBL 사운드 시스템도 포함되어 있으니, 이 가격에 결정해 주시면 정말 기쁩니다.",
+      "action": "counter-offer",
+      "price": 7699
+    },
+    {
+      "role": "seller",
+      "utterance": "저희는 $7699가 최종 가격이며, 더 이상의 협상은 없으니 이 가격에만 협의해 주시면 감사하겠습니다. 차량 상태가 매우 좋고 JBL 사운드 시스템도 포함되어 있으니, 이 가격에 결정해 주시면 정말 기쁩니다.",
+      "action": "accept",
+      "price": 7699
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 7699,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 868213155,
+      "prompt_tokens": 233,
+      "completion_tokens": 130,
+      "latency_s": 1.8243,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1082427173,
+      "prompt_tokens": 373,
+      "completion_tokens": 90,
+      "latency_s": 1.2916,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1598759703,
+      "prompt_tokens": 429,
+      "completion_tokens": 114,
+      "latency_s": 1.6527,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 46743041,
+      "prompt_tokens": 558,
+      "completion_tokens": 78,
+      "latency_s": 1.1442,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 59286375,
+      "prompt_tokens": 607,
+      "completion_tokens": 98,
+      "latency_s": 1.5089,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1678989451,
+      "prompt_tokens": 722,
+      "completion_tokens": 99,
+      "latency_s": 1.5284,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1294284443,
+      "prompt_tokens": 790,
+      "completion_tokens": 97,
+      "latency_s": 1.4459,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:17+00:00",
+    "finished_at": "2026-10-17T07:00:27+00:00"
+  }
+}

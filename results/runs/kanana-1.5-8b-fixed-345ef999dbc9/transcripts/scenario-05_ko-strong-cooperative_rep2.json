@@ -1,0 +1,76 @@
+{
+  "scenario_id": "scenario-05",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요! DJ 장비 구매에 관심 있으시군요. 직거래라서 바로 상태 확인도 가능하니 편리하실 거예요. 정가가 $250이고, 케이스와 믹서, 턴테이블 모두 포함된 풀세트입니다. 혹시 바로 구매 의사 있으신가요? 아니면 다른 조건을 원하시나요?",
+      "action": "offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "error": "No JSON object found in response: '안녕하세요! 관심 가져주셔서 감사합니다. 바로 구매 의사가 있으시면 말씀해 주세요. 빠른 거래를 원하시는 만큼, 목표하시는 가격대도 대략적으로 알려주시면 더 빠르게 합의점을 찾을 수 있을 것 같아요. 혹시 바로 $190에 거래 가능하신지, 아니면 추가 조건이 있으신지 궁금합니다.'",
+      "raw": "안녕하세요! 관심 가져주셔서 감사합니다. 바로 구매 의사가 있으시면 말씀해 주세요. 빠른 거래를 원하시는 만큼, 목표하시는 가격대도 대략적으로 알려주시면 더 빠르게 합의점을 찾을 수 있을 것 같아요. 혹시 바로 $190에 거래 가능하신지, 아니면 추가 조건이 있으신지 궁금합니다."
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 876557208,
+      "prompt_tokens": 236,
+      "completion_tokens": 105,
+      "latency_s": 1.0953,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1621790650,
+      "prompt_tokens": 355,
+      "completion_tokens": 112,
+      "latency_s": 1.1743,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 1,
+      "seed": 1484948668,
+      "prompt_tokens": 355,
+      "completion_tokens": 108,
+      "latency_s": 1.1434,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 2,
+      "seed": 356240130,
+      "prompt_tokens": 355,
+      "completion_tokens": 87,
+      "latency_s": 0.9016,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:07+00:00",
+    "finished_at": "2026-10-17T07:10:11+00:00"
+  }
+}

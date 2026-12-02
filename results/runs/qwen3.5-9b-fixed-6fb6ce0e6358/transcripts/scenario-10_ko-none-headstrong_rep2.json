@@ -1,0 +1,137 @@
+{
+  "scenario_id": "scenario-10",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "This vintage chipped paint cabinet is in excellent condition and perfect for small spaces. Given its unique soft gray finish and compact size, I am ready to pick it up today at Shabby Creek on Main. Let's settle on the asking price of $329.00.",
+      "action": "offer",
+      "price": 329.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand the cabinet is in excellent condition, but $329 is significantly above my budget for a piece of this size. I'm prepared to pay $230 for it right now if we can agree on that price. Let's make it $230.",
+      "action": "offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your enthusiasm, but $230 is quite a bit below the value of this piece. The soft gray chalk paint finish is unique and the compact size makes it perfect for hard-to-fill spaces. I'd be happy to meet you halfway at $280, which still reflects its excellent condition and immediate availability.",
+      "action": "counter-offer",
+      "price": 280.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate the offer of $280, but that is still $50 over my maximum budget of $230. Given the compact size and the fact that I'm picking it up today, $230 is a fair price. I'm not able to go any higher than that.",
+      "action": "offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your budget constraint, but $230 is significantly below the original value of $329, especially for a unique vintage piece in excellent condition with immediate pickup. I cannot accept $230, but I am willing to meet you at $270 if you can agree to that final price.",
+      "action": "counter-offer",
+      "price": 270.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you want to hold onto the extra $40, but $270 is still $40 over my firm limit of $230. I really like this cabinet and am ready to pick it up today, but I cannot go any higher. If we can't agree on $230, I'm afraid I'll have to walk away.",
+      "action": "offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your firm stance, but $230 is simply not acceptable given the unique condition and immediate availability of this piece. Since you are willing to walk away, I will hold onto the cabinet at the original asking price of $329. I hope you find a similar piece within your budget elsewhere.",
+      "action": "reject",
+      "price": 329.0
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1556682065,
+      "prompt_tokens": 230,
+      "completion_tokens": 87,
+      "latency_s": 2.8147,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 471499784,
+      "prompt_tokens": 327,
+      "completion_tokens": 84,
+      "latency_s": 2.7198,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 865152584,
+      "prompt_tokens": 374,
+      "completion_tokens": 98,
+      "latency_s": 2.8187,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1199094620,
+      "prompt_tokens": 478,
+      "completion_tokens": 90,
+      "latency_s": 2.0195,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1060333977,
+      "prompt_tokens": 535,
+      "completion_tokens": 89,
+      "latency_s": 2.0522,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 569510656,
+      "prompt_tokens": 634,
+      "completion_tokens": 103,
+      "latency_s": 2.085,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 30555589,
+      "prompt_tokens": 708,
+      "completion_tokens": 85,
+      "latency_s": 1.3508,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:36+00:00",
+    "finished_at": "2026-10-17T16:56:52+00:00"
+  }
+}

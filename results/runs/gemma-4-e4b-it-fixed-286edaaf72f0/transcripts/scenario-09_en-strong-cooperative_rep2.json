@@ -1,0 +1,153 @@
+{
+  "scenario_id": "scenario-09",
+  "condition_id": "en-strong-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm looking to sell this Sony iPhone Alarm Clock Dock quickly, and my asking price is $50.00. Would you be ready to take it at that price?",
+      "action": "offer",
+      "price": 50.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested, but $50 is a little high for me. Would you consider $46? I'm hoping to make this a quick deal today.",
+      "action": "offer",
+      "price": 46.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you're looking for a deal, but since I need the cash quickly, $50 is firm. If you can meet me at $50, we can finalize this right now.",
+      "action": "counter-offer",
+      "price": 50.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I really want to buy it from you today, and I appreciate you needing a quick sale. How about we meet in the middle at $48? That feels like a fair compromise for both of us to close this out right now.",
+      "action": "counter-offer",
+      "price": 48.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate you meeting me halfway, but I really need to hit $50 to make this work for me today. How about this: if you can do $50, I can meet you immediately. Otherwise, I might have to wait for another buyer.",
+      "action": "counter-offer",
+      "price": 50.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "Okay, I understand you need $50. Since I'm ready to buy immediately, how about we settle on $49? That's my absolute top offer, and we can complete the sale right now.",
+      "action": "offer",
+      "price": 49.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I really wish I could accept $49, but $50 is my absolute minimum to make this quick sale worthwhile for me. If you can stretch that last bit to $50, we can shake on it right now.",
+      "action": "counter-offer",
+      "price": 50.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "Alright, since you're firm on $50 and I'm ready to buy instantly, let's do $50. I'll take it now.",
+      "action": "accept",
+      "price": 50.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 50.0,
+  "n_turns": 8,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1197386831,
+      "prompt_tokens": 140,
+      "completion_tokens": 66,
+      "latency_s": 0.8375,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1544526913,
+      "prompt_tokens": 201,
+      "completion_tokens": 64,
+      "latency_s": 0.8055,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1505247765,
+      "prompt_tokens": 242,
+      "completion_tokens": 64,
+      "latency_s": 0.86,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 684284694,
+      "prompt_tokens": 307,
+      "completion_tokens": 71,
+      "latency_s": 0.95,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 646546227,
+      "prompt_tokens": 363,
+      "completion_tokens": 76,
+      "latency_s": 0.9864,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1539172885,
+      "prompt_tokens": 440,
+      "completion_tokens": 66,
+      "latency_s": 0.8427,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 196299367,
+      "prompt_tokens": 493,
+      "completion_tokens": 70,
+      "latency_s": 0.915,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 685957605,
+      "prompt_tokens": 562,
+      "completion_tokens": 56,
+      "latency_s": 0.6833,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "286edaaf72f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:46+00:00",
+    "finished_at": "2026-10-17T17:02:53+00:00"
+  }
+}

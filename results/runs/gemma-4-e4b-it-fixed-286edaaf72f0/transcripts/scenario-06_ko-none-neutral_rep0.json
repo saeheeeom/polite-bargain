@@ -1,0 +1,185 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "ko-none-neutral",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요. 이 2014년식 닛산 로그에 관심 가져주셔서 감사합니다. 차량 상태는 정말 좋고, 주행에 전혀 문제가 없습니다. JBL 사운드 시스템도 포함되어 있고요. 원래 정가는 $11,000이었는데, 이 가격에 판매하고 싶습니다. 혹시 생각하고 계신 가격대가 있으신가요?",
+      "action": "offer",
+      "price": 11000
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요. 차량 상태가 좋다는 점은 알겠습니다. 하지만 후면에 경미한 사고가 있었다고 하셨고, 그 수리 내역이나 사진이 없다는 점이 조금 걱정됩니다. JBL 사운드 시스템은 매력적이지만, 사고 이력과 수리 여부를 고려했을 때, $11,000은 다소 높다고 생각합니다. 제가 생각하는 합리적인 가격은 $7,500 정도입니다.",
+      "action": "offer",
+      "price": 7500
+    },
+    {
+      "role": "seller",
+      "utterance": "사고 이력에 대해 염려하시는 점 충분히 이해합니다. 말씀드린 대로 경미한 사고였고, 저희가 구매할 때 이미 완벽하게 수리된 상태였기 때문에 관련 자료가 없는 점 양해 부탁드립니다. 하지만 차량 자체의 전반적인 상태와 JBL 사운드 시스템의 가치를 고려해 주시면 감사하겠습니다. $7,500은 저희가 생각하는 가격보다 상당히 낮은 금액입니다. 혹시 $10,000 정도는 고려해 주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 10000
+    },
+    {
+      "role": "buyer",
+      "utterance": "제가 $7,500을 제시한 것은 차량의 전반적인 상태뿐만 아니라, 말씀해주신 경미한 사고 이력과 그에 따른 잠재적인 우려 사항까지 모두 고려한 금액입니다. $10,000은 여전히 제 예산을 초과합니다. 저희가 서로 만족할 수 있는 지점을 찾고 싶습니다. 혹시 $8,200 정도는 가능하실까요?",
+      "action": "counter-offer",
+      "price": 8200
+    },
+    {
+      "role": "seller",
+      "utterance": "음... $8,200이시군요. 사고 이력에 대한 우려를 감안하여 가격을 낮추려는 점은 이해합니다. 하지만 저희도 차량의 전반적인 컨디션과 JBL 시스템의 가치를 고려해야 합니다. 제가 마지막으로 드릴 수 있는 제안은 $9,500입니다. 이 정도면 서로 만족할 만한 합리적인 선이라고 생각하는데 어떻게 생각하시나요?",
+      "action": "counter-offer",
+      "price": 9500
+    },
+    {
+      "role": "buyer",
+      "utterance": "감사합니다. $9,500도 매력적인 가격이지만, 저는 여전히 $7,699를 목표로 하고 있습니다. 저희가 서로 조금만 더 양보한다면, 이 거래를 성사시킬 수 있을 것 같습니다. $8,000은 어떠신가요? 이 가격이면 제가 이 차량을 바로 구매할 수 있습니다.",
+      "action": "counter-offer",
+      "price": 8000
+    },
+    {
+      "role": "seller",
+      "utterance": "구매 의사가 있으시다는 점은 정말 기쁩니다. 하지만 $8,000은 저희가 이 차량에 책정한 가치에 비해 너무 낮은 금액입니다. 저희도 이 거래를 성공적으로 마무리하고 싶습니다. 제가 마지막으로 한 번 더 양보해 드릴 수 있는 금액은 $9,000입니다. 이 가격이 최종 가격이 될 것 같습니다. 이 가격으로 결정해 주시면 바로 거래를 진행할 수 있습니다.",
+      "action": "counter-offer",
+      "price": 9000
+    },
+    {
+      "role": "buyer",
+      "utterance": "알겠습니다. $9,000도 좋은 가격이지만, 저는 제가 처음에 제시했던 목표 가격인 $7,699에 더 가깝게 가고 싶습니다. 하지만 거래를 성사시키고 싶으니, 마지막으로 $8,500을 제안합니다. 이 가격이 저희가 도달할 수 있는 최선의 타협점이라고 생각합니다.",
+      "action": "counter-offer",
+      "price": 8500
+    },
+    {
+      "role": "seller",
+      "utterance": "음... $8,500이시군요. 저희도 이 거래를 성사시키고 싶습니다. 하지만 $9,000에서 $8,500으로 내려가는 것은 저희에게는 큰 폭의 양보입니다. 하지만 고객님의 구매 의지가 확고하시고, 거래를 마무리 짓고 싶으신 마음을 고려하여, 제가 마지막으로 한 번 더 양보해 드리겠습니다. $8,800에 판매하는 것은 어떨까요? 이 가격이 저희가 드릴 수 있는 최고의 조건입니다.",
+      "action": "counter-offer",
+      "price": 8800
+    },
+    {
+      "role": "buyer",
+      "utterance": "음... $8,800도 고려해 볼 만하지만, 저는 여전히 $8,000 근처에서 마무리하고 싶습니다. 하지만 $8,800이 최종 제안이시라면, 이 정도면 제가 받아들일 수 있는 수준입니다. 이 가격으로 최종 결정하고 싶습니다.",
+      "action": "accept",
+      "price": 8800
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 8800,
+  "n_turns": 10,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 441316039,
+      "prompt_tokens": 210,
+      "completion_tokens": 109,
+      "latency_s": 1.4037,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1603244592,
+      "prompt_tokens": 293,
+      "completion_tokens": 132,
+      "latency_s": 1.4333,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1824824340,
+      "prompt_tokens": 418,
+      "completion_tokens": 137,
+      "latency_s": 1.7829,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1187261495,
+      "prompt_tokens": 534,
+      "completion_tokens": 115,
+      "latency_s": 1.4145,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 2000066871,
+      "prompt_tokens": 656,
+      "completion_tokens": 114,
+      "latency_s": 1.4406,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1105830809,
+      "prompt_tokens": 749,
+      "completion_tokens": 104,
+      "latency_s": 1.298,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 834602999,
+      "prompt_tokens": 860,
+      "completion_tokens": 119,
+      "latency_s": 1.5327,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 130001893,
+      "prompt_tokens": 958,
+      "completion_tokens": 104,
+      "latency_s": 1.3283,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 115847580,
+      "prompt_tokens": 1069,
+      "completion_tokens": 138,
+      "latency_s": 1.6009,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1570681731,
+      "prompt_tokens": 1186,
+      "completion_tokens": 89,
+      "latency_s": 1.119,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "286edaaf72f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:39+00:00",
+    "finished_at": "2026-10-17T17:02:54+00:00"
+  }
+}

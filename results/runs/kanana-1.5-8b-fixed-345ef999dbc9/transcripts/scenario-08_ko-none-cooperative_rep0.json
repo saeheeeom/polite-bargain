@@ -1,0 +1,63 @@
+{
+  "scenario_id": "scenario-08",
+  "condition_id": "ko-none-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "error": "protocol violation: opening_not_offer",
+      "raw": "{\n  \"utterance\": \"Thank you for sharing that the iPhone 7 Plus is a fully unlocked (sim-free) device, compatible with all major domestic and international networks. This flexibility is a significant advantage for international buyers. However, given the device is pre-owned but in pristine condition, I understand your listed price is based on the original retail value. Considering market rates for used, unopened iPhone 7 Pluses, would you be open to a slightly lower offer, such as $720, while still respecting the device’s condition and rarity?\",\n  \"action\": \"counter-offer\",\n  \"price\": 720\n}"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1003092027,
+      "prompt_tokens": 210,
+      "completion_tokens": 136,
+      "latency_s": 1.4283,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 1208880260,
+      "prompt_tokens": 210,
+      "completion_tokens": 116,
+      "latency_s": 1.2159,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 1112040027,
+      "prompt_tokens": 210,
+      "completion_tokens": 129,
+      "latency_s": 1.3454,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:10+00:00",
+    "finished_at": "2026-10-17T07:10:14+00:00"
+  }
+}

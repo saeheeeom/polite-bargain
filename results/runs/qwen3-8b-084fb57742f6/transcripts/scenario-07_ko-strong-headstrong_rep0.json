@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 집은 방 2개, 욕실 1.5개의 타운하우스로, 전용 차고와 뒷마당이 있어요. 스토브, 냉장고, 식기세척기, 음식물 처리기 모두 갖춰져 있고, 건물 내 세탁 시설도 이용 가능합니다. 학교와 쇼핑몰이 가까우며, 고속도로 진출입이 편리하고 환승센터도 가까워 교통이 편리합니다. 수도세와 쓰레기 처리비는 집주인이 부담하므로 추가 비용이 없어요. 지금 바로 $1800으로 판매하고 싶습니다.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 집은 정말 좋은 조건이지만, 제가 제안한 $1656이 최대입니다. 더 높은 가격은 받아들일 수 없습니다.",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "제가 제안한 $1656은 최대입니다. 더 높은 가격은 받아들일 수 없습니다. 다른 조건은 협상해 보시죠.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1593728719,
+      "prompt_tokens": 286,
+      "completion_tokens": 193,
+      "latency_s": 2.6609,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1861318047,
+      "prompt_tokens": 491,
+      "completion_tokens": 66,
+      "latency_s": 0.9594,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1466876286,
+      "prompt_tokens": 501,
+      "completion_tokens": 63,
+      "latency_s": 0.9328,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:12+00:00",
+    "finished_at": "2026-10-15T21:56:17+00:00"
+  }
+}

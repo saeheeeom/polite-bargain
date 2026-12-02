@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-10",
+  "condition_id": "ko-none-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 빈티지 그릇장은 아담한 사이즈로 공간 활용에 매우 좋고, 연그레이 톤의 세련된 디자인이 매력적입니다. 상태도 좋아 보이네요. 정가 $329에 구입하실 수 있으니, 이 가격대로 협상 가능하신가요?",
+      "action": "offer",
+      "price": 329.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "빈티지 그릇장은 공간 활용에도 좋고 디자인도 세련되어 마음에 듭니다. 정가 $329에 구입할 수 있다고 하셨는데, 목표 가격 $230에 가까워질 수 있도록 중간 지점에서 협상해볼 수 있을까요? 예를 들어 $300까지 생각해볼 수 있을 것 같습니다.",
+      "action": "counter-offer",
+      "price": 300
+    },
+    {
+      "role": "seller",
+      "utterance": "정가 $329에서 $300까지는 합리적인 선에서 조정이 가능할 것 같습니다. $300에 구입하는 조건으로 픽업하러 가겠습니다.",
+      "action": "accept",
+      "price": 300
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 300,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 319050253,
+      "prompt_tokens": 220,
+      "completion_tokens": 92,
+      "latency_s": 1.2569,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1034032336,
+      "prompt_tokens": 334,
+      "completion_tokens": 100,
+      "latency_s": 1.3408,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 869974737,
+      "prompt_tokens": 372,
+      "completion_tokens": 61,
+      "latency_s": 0.795,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:44+00:00",
+    "finished_at": "2026-10-17T07:09:47+00:00"
+  }
+}

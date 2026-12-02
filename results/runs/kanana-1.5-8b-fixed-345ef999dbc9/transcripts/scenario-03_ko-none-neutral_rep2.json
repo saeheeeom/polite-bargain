@@ -1,0 +1,62 @@
+{
+  "scenario_id": "scenario-03",
+  "condition_id": "ko-none-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "error": "protocol violation: opening_not_offer",
+      "raw": "{\n  \"utterance\": \"Your offer looks great! The full set with both high-quality cases and a power bank charger is exactly what I was looking for. Everything is in nearly new condition, so I appreciate you keeping it in such good shape. Would you be open to a small discount, say $180, while still keeping the overall value fair for all the included accessories?\",\n  \"action\": \"counter-offer\",\n  \"price\": 180\n}"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 749942695,
+      "prompt_tokens": 214,
+      "completion_tokens": 217,
+      "latency_s": 2.1295,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 1049598791,
+      "prompt_tokens": 214,
+      "completion_tokens": 112,
+      "latency_s": 1.1902,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 893297481,
+      "prompt_tokens": 214,
+      "completion_tokens": 95,
+      "latency_s": 1.0028,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:06+00:00",
+    "finished_at": "2026-10-17T07:10:10+00:00"
+  }
+}

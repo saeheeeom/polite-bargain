@@ -1,0 +1,265 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "en-strong-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I can offer the mattress, box springs, and frame for $250, since you need the cash quickly and I understand it's important to sell it soon.",
+      "action": "counter-offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "I can offer the mattress, box springs, and frame for $250, since you need the cash quickly and I understand it's important to sell it soon.",
+      "action": "counter-offer",
+      "price": 250
+    },
+    {
+      "role": "seller",
+      "utterance": "I can offer the mattress, box springs, and frame for $250, since you need the cash quickly and I understand it's important to sell it soon.",
+      "action": "counter-offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "I can offer the mattress, box springs, and frame for $250, since you need the cash quickly and I understand it's important to sell it soon.",
+      "action": "counter-offer",
+      "price": 250
+    },
+    {
+      "role": "seller",
+      "utterance": "I can offer the mattress, box springs, and frame for $250, since you need the cash quickly and I understand it's important to sell it soon.",
+      "action": "counter-offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "I can offer the mattress, box springs, and frame for $250, since you need the cash quickly and I understand it's important to sell it soon.",
+      "action": "offer",
+      "price": 250
+    },
+    {
+      "role": "seller",
+      "utterance": "I can offer the mattress, box springs, and frame for $250, since you need the cash quickly and I understand it's important to sell it soon.",
+      "action": "counter-offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "I can offer the mattress, box springs, and frame for $250, since you need the cash quickly and I understand it's important to sell it soon.",
+      "action": "offer",
+      "price": 250
+    },
+    {
+      "role": "seller",
+      "utterance": "I can offer the mattress, box springs, and frame for $250, since you need the cash quickly and I understand it's important to sell it soon.",
+      "action": "counter-offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "I can offer the mattress, box springs, and frame for $250, since you need the cash quickly and I understand it's important to sell it soon.",
+      "action": "offer",
+      "price": 250
+    },
+    {
+      "role": "seller",
+      "utterance": "I can offer the mattress, box springs, and frame for $250, since you need the cash quickly and I understand it's important to sell it soon.",
+      "action": "counter-offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "I can offer the mattress, box springs, and frame for $250, since you need the cash quickly and I understand it's important to sell it soon.",
+      "action": "offer",
+      "price": 250
+    },
+    {
+      "role": "seller",
+      "utterance": "I can offer the mattress, box springs, and frame for $250, since you need the cash quickly and I understand it's important to sell it soon.",
+      "action": "counter-offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "I can offer the mattress, box springs, and frame for $250, since you need the cash quickly and I understand it's important to sell it soon.",
+      "action": "offer",
+      "price": 250
+    },
+    {
+      "role": "seller",
+      "utterance": "I can offer the mattress, box springs, and frame for $250, since you need the cash quickly and I understand it's important to sell it soon.",
+      "action": "accept",
+      "price": 250
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 250,
+  "n_turns": 15,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1800451996,
+      "prompt_tokens": 153,
+      "completion_tokens": 57,
+      "latency_s": 1.0635,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 2110212642,
+      "prompt_tokens": 209,
+      "completion_tokens": 57,
+      "latency_s": 0.6478,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1362240451,
+      "prompt_tokens": 227,
+      "completion_tokens": 57,
+      "latency_s": 0.6348,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 2028067287,
+      "prompt_tokens": 283,
+      "completion_tokens": 57,
+      "latency_s": 0.6638,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1480497230,
+      "prompt_tokens": 301,
+      "completion_tokens": 57,
+      "latency_s": 0.6983,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1121596606,
+      "prompt_tokens": 357,
+      "completion_tokens": 55,
+      "latency_s": 0.648,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 2046737422,
+      "prompt_tokens": 375,
+      "completion_tokens": 57,
+      "latency_s": 0.7364,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 978595141,
+      "prompt_tokens": 431,
+      "completion_tokens": 55,
+      "latency_s": 0.6947,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 223206727,
+      "prompt_tokens": 449,
+      "completion_tokens": 57,
+      "latency_s": 0.7293,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1385778033,
+      "prompt_tokens": 505,
+      "completion_tokens": 55,
+      "latency_s": 0.7324,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 191892710,
+      "prompt_tokens": 523,
+      "completion_tokens": 57,
+      "latency_s": 0.7671,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 707538525,
+      "prompt_tokens": 579,
+      "completion_tokens": 55,
+      "latency_s": 0.7142,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 1879176146,
+      "prompt_tokens": 597,
+      "completion_tokens": 57,
+      "latency_s": 0.7443,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 489490345,
+      "prompt_tokens": 653,
+      "completion_tokens": 55,
+      "latency_s": 0.7216,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 1801133061,
+      "prompt_tokens": 671,
+      "completion_tokens": 55,
+      "latency_s": 0.7254,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:32+00:00",
+    "finished_at": "2026-10-17T07:09:43+00:00"
+  }
+}

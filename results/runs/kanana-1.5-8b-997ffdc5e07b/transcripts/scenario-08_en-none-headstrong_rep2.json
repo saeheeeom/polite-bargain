@@ -1,0 +1,108 @@
+{
+  "scenario_id": "scenario-08",
+  "condition_id": "en-none-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm interested in purchasing the unlocked Apple iPhone 7 Plus 128GB in Jet Black. Could you please confirm the availability of the phone and whether it comes with any accessories or warranty?",
+      "action": "ask",
+      "price": null
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thank you for your interest! The unlocked Apple iPhone 7 Plus 128GB in Jet Black is in stock. This phone is brand new and comes as advertised—unlocked and in jet black. It does not come with original Apple accessories by default, but we can negotiate included accessories if that's important to you. As for warranty, it comes with the standard Apple warranty, which covers manufacturing defects for the stated period.",
+      "action": "offer",
+      "price": 780.0
+    },
+    {
+      "role": "seller",
+      "utterance": "Great, thanks for the details! Since the phone is new, unlocked, and comes with the full Apple warranty, I'm willing to consider the $780 listing price. Would you be open to including a few accessories (like a charging cable and earbuds) with the sale to help with the value?",
+      "action": "counter-offer",
+      "price": 780
+    },
+    {
+      "role": "buyer",
+      "error": "No JSON object found in response: 'That sounds reasonable. I can offer the charging cable and earbuds with the phone to enhance the value of the purchase. However, please note that including accessories is a courtesy, and it does not change the base price of $780. If you would like to proceed with the full price but need the accessories, that can be arranged. If the accessories are a deal-breaker or of significant value to you, we can also discuss a slight adjustment, but I want to make this a good deal for you without going below my firm target of $780. Let me know how you’d like to proceed!'",
+      "raw": "That sounds reasonable. I can offer the charging cable and earbuds with the phone to enhance the value of the purchase. However, please note that including accessories is a courtesy, and it does not change the base price of $780. If you would like to proceed with the full price but need the accessories, that can be arranged. If the accessories are a deal-breaker or of significant value to you, we can also discuss a slight adjustment, but I want to make this a good deal for you without going below my firm target of $780. Let me know how you’d like to proceed!"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 2137086119,
+      "prompt_tokens": 153,
+      "completion_tokens": 60,
+      "latency_s": 0.813,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 943362466,
+      "prompt_tokens": 223,
+      "completion_tokens": 110,
+      "latency_s": 1.4123,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1628214311,
+      "prompt_tokens": 286,
+      "completion_tokens": 87,
+      "latency_s": 1.1308,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1100495717,
+      "prompt_tokens": 380,
+      "completion_tokens": 102,
+      "latency_s": 1.3929,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 1,
+      "seed": 1872710081,
+      "prompt_tokens": 380,
+      "completion_tokens": 66,
+      "latency_s": 0.9038,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 2,
+      "seed": 702776940,
+      "prompt_tokens": 380,
+      "completion_tokens": 123,
+      "latency_s": 1.6311,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:40+00:00",
+    "finished_at": "2026-10-17T07:09:47+00:00"
+  }
+}

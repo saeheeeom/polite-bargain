@@ -1,0 +1,63 @@
+{
+  "scenario_id": "scenario-02",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "error": "protocol violation: opening_not_offer",
+      "raw": "{\n  \"utterance\": \"이 자전거는 정말 잘 관리된 상태로 보여서 마음에 듭니다. 대회 이력은 없다고 하셨으니, 안전성과 컨디션은 확실히 보장되는 것 같네요. 다만, 2014년식이라는 점을 고려해 시세를 감안할 때, 정가 $2600은 다소 높아 보입니다. 중고 시장에서 비슷한 스펙의 29인치 카본 자전거는 보통 1800~2200달러 선에서 거래되는 경우가 많습니다. 현실적으로 $2200까지는 맞춰주실 수 있으신가요?\",\n  \"action\": \"counter-offer\",\n  \"price\": 2200\n}"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 93968599,
+      "prompt_tokens": 264,
+      "completion_tokens": 94,
+      "latency_s": 1.0605,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "unknown_action"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 331489536,
+      "prompt_tokens": 264,
+      "completion_tokens": 110,
+      "latency_s": 1.0285,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 1374625923,
+      "prompt_tokens": 264,
+      "completion_tokens": 169,
+      "latency_s": 1.6497,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:04+00:00",
+    "finished_at": "2026-10-17T07:10:08+00:00"
+  }
+}

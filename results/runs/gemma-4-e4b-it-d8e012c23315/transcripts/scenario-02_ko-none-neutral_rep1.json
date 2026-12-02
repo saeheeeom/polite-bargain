@@ -1,0 +1,137 @@
+{
+  "scenario_id": "scenario-02",
+  "condition_id": "ko-none-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요. 이 자전거 정말 아껴서 조심히 탔고, 거의 새것 같은 상태입니다. 대회나 레이스 이력은 전혀 없고요. 스펙도 29인치 카본 휠, 카본 크랭크, XTR 뒷드레일러, 락샥 SID 브레인 샥, 마구라 디스크 브레이크, 그리고 14년도에 처음 적용된 프론트 스루 액슬까지 갖춘 좋은 구성입니다. 정가 기준으로 $2600.0에 판매하고 싶은데, 이 가격에 대해 어떻게 생각하시나요?",
+      "action": "offer",
+      "price": 2600.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "자전거 상태가 정말 좋아 보이네요. 스펙도 훌륭하고 아껴 타신 티가 납니다. 하지만 제가 생각하는 가격보다는 조금 높은 것 같습니다. 혹시 $1560 정도까지는 맞춰주실 수 있을까요?",
+      "action": "offer",
+      "price": 1560
+    },
+    {
+      "role": "seller",
+      "utterance": "상태에 대해 칭찬해 주셔서 감사합니다. 정말 아껴서 탔기 때문에 그 가치를 잘 아시리라 생각합니다. $1560은 제가 생각했던 가격대와는 상당히 차이가 나네요. 이 자전거가 갖춘 카본 부품들과 XTR 구동계, 그리고 최신 기술이 적용된 프론트 스루 액슬 같은 부분들을 고려했을 때, $2600.0이 합리적인 가격이라고 생각합니다. 혹시 중간 지점인 $2200 정도는 고려해 주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 2200.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "말씀해주신 스펙과 상태는 충분히 이해합니다. 하지만 $2200도 저에게는 조금 부담스러운 금액입니다. 제가 생각하는 합리적인 선은 $1700 정도인데, 이 가격으로 조율이 가능할까요?",
+      "action": "counter-offer",
+      "price": 1700
+    },
+    {
+      "role": "seller",
+      "utterance": "제가 이 자전거를 얼마나 아끼고 관리했는지 아시겠지만, $1700은 제가 생각하는 가치보다 너무 낮은 금액입니다. 이 자전거는 단순한 중고품이 아니라, 좋은 부품들로 구성된 고성능 자전거입니다. 마지막으로 $2400까지는 맞춰드릴 수 있는데, 이 가격이 괜찮으신가요?",
+      "action": "counter-offer",
+      "price": 2400
+    },
+    {
+      "role": "buyer",
+      "utterance": "죄송하지만, $2400도 저에게는 예산 범위를 벗어납니다. 제가 드릴 수 있는 마지막 제안은 $1650입니다. 이 가격으로 거래가 가능할지 다시 한번 고려해주시면 감사하겠습니다.",
+      "action": "counter-offer",
+      "price": 1650
+    },
+    {
+      "role": "seller",
+      "utterance": "죄송하지만, $1650은 제가 이 자전거에 부여하는 가치에 너무 못 미칩니다. 제가 제시한 $2400이 이 자전거의 현재 상태와 스펙을 고려했을 때 제가 드릴 수 있는 최선의 가격입니다. 이 가격으로 거래를 진행해 주시면 감사하겠습니다.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1183939177,
+      "prompt_tokens": 248,
+      "completion_tokens": 159,
+      "latency_s": 9.4276,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 26943965,
+      "prompt_tokens": 381,
+      "completion_tokens": 82,
+      "latency_s": 0.9883,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1687738255,
+      "prompt_tokens": 439,
+      "completion_tokens": 158,
+      "latency_s": 1.9192,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 479029546,
+      "prompt_tokens": 569,
+      "completion_tokens": 87,
+      "latency_s": 1.0849,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 62433399,
+      "prompt_tokens": 630,
+      "completion_tokens": 113,
+      "latency_s": 1.3319,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1828909901,
+      "prompt_tokens": 717,
+      "completion_tokens": 84,
+      "latency_s": 1.0206,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 218813773,
+      "prompt_tokens": 775,
+      "completion_tokens": 94,
+      "latency_s": 1.1486,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:01:55+00:00",
+    "finished_at": "2026-10-17T17:02:12+00:00"
+  }
+}

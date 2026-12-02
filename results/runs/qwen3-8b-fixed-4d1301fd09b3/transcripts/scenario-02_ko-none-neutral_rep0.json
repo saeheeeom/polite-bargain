@@ -1,0 +1,137 @@
+{
+  "scenario_id": "scenario-02",
+  "condition_id": "ko-none-neutral",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 정말 잘 보존되어 있어서 새것처럼 사용감이 거의 없어요. 스펙도 정말 좋고, 레이스나 대회 경험이 없어서 상태가 완벽합니다. 정가대로 $2600으로 판매합니다.",
+      "action": "offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $2600은 좀 높은 편이에요. 상태가 좋은 건 인정하지만, $1560에 판매해 주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 1560
+    },
+    {
+      "role": "seller",
+      "utterance": "정가보다는 $1560은 좀 낮은 편이에요. 상태가 정말 좋은 편이고, 레이스 경험이 없어서 가격을 조금 더 고려해 주시면 $2000으로 조정할 수 있어요.",
+      "action": "counter-offer",
+      "price": 2000
+    },
+    {
+      "role": "buyer",
+      "utterance": "2000달러는 여전히 높은 편이에요. 상태가 새것처럼 좋은데 가격은 정가의 75% 수준이어야 합니다. $1560에 판매해 주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 1560
+    },
+    {
+      "role": "seller",
+      "utterance": "정가의 75%는 $1950이죠. 상태가 정말 좋고, 레이스 경험이 없어서 $1950으로 판매할 수 있어요. 더 낮은 가격을 원하시면 $1800으로도 조정할 수 있어요.",
+      "action": "counter-offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "1950달러는 여전히 정가보다 높은 편이에요. 상태가 새것처럼 좋은데, $1560에 판매해 주실 수 있을까요? 더 낮은 가격을 고려해 주시면 감사하겠습니다.",
+      "action": "counter-offer",
+      "price": 1560
+    },
+    {
+      "role": "seller",
+      "utterance": "정가의 60% 수준인 $1560은 저희가 받아들일 수 있는 최저 가격입니다. 상태가 정말 좋고, 레이스 경험이 없어서 이 가격으로 판매하겠습니다.",
+      "action": "accept",
+      "price": 1560
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 1560,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1545666684,
+      "prompt_tokens": 286,
+      "completion_tokens": 89,
+      "latency_s": 1.0633,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 180571456,
+      "prompt_tokens": 354,
+      "completion_tokens": 71,
+      "latency_s": 0.7715,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 2110443774,
+      "prompt_tokens": 422,
+      "completion_tokens": 87,
+      "latency_s": 1.0516,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 792433837,
+      "prompt_tokens": 493,
+      "completion_tokens": 82,
+      "latency_s": 1.0886,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 90632590,
+      "prompt_tokens": 577,
+      "completion_tokens": 92,
+      "latency_s": 1.2783,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1211717495,
+      "prompt_tokens": 653,
+      "completion_tokens": 87,
+      "latency_s": 1.2216,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1096095024,
+      "prompt_tokens": 742,
+      "completion_tokens": 74,
+      "latency_s": 1.0487,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:10+00:00",
+    "finished_at": "2026-10-17T07:00:18+00:00"
+  }
+}

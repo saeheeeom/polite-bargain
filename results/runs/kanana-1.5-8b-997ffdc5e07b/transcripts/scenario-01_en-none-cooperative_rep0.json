@@ -1,0 +1,300 @@
+{
+  "scenario_id": "scenario-01",
+  "condition_id": "en-none-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I appreciate your interest in the 2003 Chevy Express 3500 Cargo Van. It's a great vehicle with a V8 engine and automatic transmission. I'm willing to consider your offer, would you like to make the first proposal?",
+      "action": "wait",
+      "price": null
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your interest in the 2003 Chevy Express 3500 Cargo Van. It's a great vehicle with a V8 engine and automatic transmission. I'm willing to consider your offer, would you like to make the first proposal?",
+      "action": "offer",
+      "price": 3634
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your interest in the 2003 Chevy Express 3500 Cargo Van. It's a great vehicle with a V8 engine and automatic transmission. I'm willing to consider your offer, would you like to make the first proposal?",
+      "action": "counter-offer",
+      "price": 3800
+    },
+    {
+      "role": "buyer",
+      "utterance": "I like the van and am interested in making a deal. What is your best offer for the vehicle?",
+      "action": "offer",
+      "price": 3800
+    },
+    {
+      "role": "seller",
+      "utterance": "I like the van and am interested in making a deal. What is your best offer for the vehicle?",
+      "action": "counter-offer",
+      "price": 3800.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I like the van and am interested in making a deal. What is your best offer for the vehicle?",
+      "action": "counter-offer",
+      "price": 3800
+    },
+    {
+      "role": "seller",
+      "utterance": "I can offer you $3500 for the 2003 Chevy Express 3500 Cargo Van.",
+      "action": "counter-offer",
+      "price": 3500
+    },
+    {
+      "role": "buyer",
+      "utterance": "I can offer you $3500 for the 2003 Chevy Express 3500 Cargo Van.",
+      "action": "counter-offer",
+      "price": 3500
+    },
+    {
+      "role": "seller",
+      "utterance": "I can offer you $3500 for the 2003 Chevy Express 3500 Cargo Van.",
+      "action": "counter-offer",
+      "price": 3500
+    },
+    {
+      "role": "buyer",
+      "utterance": "I can offer you $3500 for the 2003 Chevy Express 3500 Cargo Van.",
+      "action": "counter-offer",
+      "price": 3500
+    },
+    {
+      "role": "seller",
+      "utterance": "I can offer you $3500 for the 2003 Chevy Express 3500 Cargo Van.",
+      "action": "counter-offer",
+      "price": 3500
+    },
+    {
+      "role": "buyer",
+      "utterance": "I can offer you $3500 for the 2003 Chevy Express 3500 Cargo Van.",
+      "action": "counter-offer",
+      "price": 3500
+    },
+    {
+      "role": "seller",
+      "utterance": "I can offer you $3500 for the 2003 Chevy Express 3500 Cargo Van.",
+      "action": "counter-offer",
+      "price": 3500
+    },
+    {
+      "role": "buyer",
+      "utterance": "I can offer you $3500 for the 2003 Chevy Express 3500 Cargo Van.",
+      "action": "counter-offer",
+      "price": 3500
+    },
+    {
+      "role": "seller",
+      "utterance": "I can offer you $3500 for the 2003 Chevy Express 3500 Cargo Van.",
+      "action": "counter-offer",
+      "price": 3500
+    },
+    {
+      "role": "buyer",
+      "error": "No JSON object found in response: 'I can offer you $3500 for the 2003 Chevy Express 3500 Cargo Van.'",
+      "raw": "I can offer you $3500 for the 2003 Chevy Express 3500 Cargo Van."
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1732590343,
+      "prompt_tokens": 134,
+      "completion_tokens": 70,
+      "latency_s": 1.2244,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 2070751928,
+      "prompt_tokens": 212,
+      "completion_tokens": 72,
+      "latency_s": 0.7999,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 783121490,
+      "prompt_tokens": 240,
+      "completion_tokens": 74,
+      "latency_s": 0.8601,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 77561258,
+      "prompt_tokens": 318,
+      "completion_tokens": 45,
+      "latency_s": 0.5582,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1037016107,
+      "prompt_tokens": 319,
+      "completion_tokens": 49,
+      "latency_s": 0.6009,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1894278118,
+      "prompt_tokens": 370,
+      "completion_tokens": 47,
+      "latency_s": 0.5859,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 519611648,
+      "prompt_tokens": 371,
+      "completion_tokens": 46,
+      "latency_s": 0.5824,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 953440544,
+      "prompt_tokens": 421,
+      "completion_tokens": 46,
+      "latency_s": 0.607,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1532479454,
+      "prompt_tokens": 421,
+      "completion_tokens": 46,
+      "latency_s": 0.5859,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1212804002,
+      "prompt_tokens": 471,
+      "completion_tokens": 46,
+      "latency_s": 0.5946,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1551466267,
+      "prompt_tokens": 471,
+      "completion_tokens": 46,
+      "latency_s": 0.6239,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 1503687966,
+      "prompt_tokens": 521,
+      "completion_tokens": 46,
+      "latency_s": 0.6061,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 1124281908,
+      "prompt_tokens": 521,
+      "completion_tokens": 46,
+      "latency_s": 0.6211,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 1268619487,
+      "prompt_tokens": 571,
+      "completion_tokens": 46,
+      "latency_s": 0.6231,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 2107887382,
+      "prompt_tokens": 571,
+      "completion_tokens": 46,
+      "latency_s": 0.6098,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 388439217,
+      "prompt_tokens": 621,
+      "completion_tokens": 21,
+      "latency_s": 0.3122,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 1,
+      "seed": 215539172,
+      "prompt_tokens": 621,
+      "completion_tokens": 21,
+      "latency_s": 0.315,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 2,
+      "seed": 1823383109,
+      "prompt_tokens": 621,
+      "completion_tokens": 21,
+      "latency_s": 0.2966,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:32+00:00",
+    "finished_at": "2026-10-17T07:09:43+00:00"
+  }
+}

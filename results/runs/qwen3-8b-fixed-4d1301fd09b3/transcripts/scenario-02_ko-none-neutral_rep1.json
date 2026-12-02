@@ -1,0 +1,84 @@
+{
+  "scenario_id": "scenario-02",
+  "condition_id": "ko-none-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 정말 잘 보존되어 있어서 거의 새것처럼 사용했어요. 스펙도 정말 좋고, 레이스나 대회 경험이 없어서 상태가 매우 좋아요. $2600이 정가이니 이 가격으로 거래해 주시면 정말 감사하겠습니다.",
+      "action": "offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 자전거는 정말 잘 보존되어 있어서 거의 새것처럼 사용했어요. 스펙도 정말 좋고, 레이스나 대회 경험이 없어서 상태가 매우 좋아요. $2600이 정가이니 이 가격으로 거래해 주시면 정말 감사하겠습니다.",
+      "action": "offer",
+      "price": 2600
+    },
+    {
+      "role": "seller",
+      "utterance": "당신의 제안을 고려해 보았습니다. $2600은 정가이기 때문에, 이 가격으로 거래해 주시면 정말 기쁩니다. 상태가 매우 좋고, 스펙도 우수해서 이 가격이 적절하다고 생각합니다.",
+      "action": "accept",
+      "price": 2600
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 2600,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1183939177,
+      "prompt_tokens": 286,
+      "completion_tokens": 99,
+      "latency_s": 1.1639,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 159013117,
+      "prompt_tokens": 286,
+      "completion_tokens": 98,
+      "latency_s": 1.1452,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 26943965,
+      "prompt_tokens": 363,
+      "completion_tokens": 98,
+      "latency_s": 1.2552,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1687738255,
+      "prompt_tokens": 460,
+      "completion_tokens": 86,
+      "latency_s": 1.1747,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:10+00:00",
+    "finished_at": "2026-10-17T07:00:15+00:00"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "scenario_id": "scenario-11",
+  "condition_id": "ko-none-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "워터스톤 프리몬트의 럭셔리한 라이프를 경험해보세요! 첫 입주 시 $500 할인 혜택이 제공되며, 위치는 39600 FREMONT BLVD, Fremont, CA 94538입니다. 자세한 정보는 이 링크에서 확인하실 수 있습니다. https://pinnaclefamily.aptdetails.com/x6q7w4",
+      "action": "offer",
+      "price": 2130.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 아파트는 정말 좋은 위치에 있어요. 첫 입주 시 $500 할인 혜택도 있어서, $1959에 입주할 수 있다면 정말 좋은 거래가 될 것 같아요.",
+      "action": "counter-offer",
+      "price": 1959
+    },
+    {
+      "role": "seller",
+      "utterance": "아파트의 좋은 위치와 첫 입주 시 $500 할인 혜택에 대해 감사드립니다. $1959에 입주할 수 있는 기회가 정말 좋은 거래일 것 같아요. 더 많은 정보가 필요하시면 언제든지 문의해 주세요!",
+      "action": "counter-offer",
+      "price": 1959
+    },
+    {
+      "role": "buyer",
+      "utterance": "감사합니다! $1959에 입주할 수 있는 기회가 정말 좋은 거래일 것 같아요. 더 많은 정보가 필요하시면 언제든지 문의해 주세요!",
+      "action": "accept",
+      "price": 1959
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 1959,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1209118217,
+      "prompt_tokens": 247,
+      "completion_tokens": 129,
+      "latency_s": 1.9177,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 785034263,
+      "prompt_tokens": 404,
+      "completion_tokens": 79,
+      "latency_s": 1.0938,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1241251179,
+      "prompt_tokens": 408,
+      "completion_tokens": 93,
+      "latency_s": 1.1512,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1885185089,
+      "prompt_tokens": 530,
+      "completion_tokens": 69,
+      "latency_s": 0.7462,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "275919c907f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T06:59:50+00:00",
+    "finished_at": "2026-10-17T06:59:55+00:00"
+  }
+}

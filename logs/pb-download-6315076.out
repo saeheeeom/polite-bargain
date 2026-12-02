@@ -1,0 +1,25 @@
+---------------------------------------
+Begin Slurm Prolog: Oct-17-2026 03:16:28
+Job ID:    6315076
+User ID:   seom35
+Account:   coc
+Job name:  pb-download
+Partition: coc-cpu
+QOS:       coc-ice
+---------------------------------------
+warning: `VIRTUAL_ENV=/home/hice1/seom35/.conda/envs/hf` does not match the project environment path `/home/hice1/seom35/scratch/polite-bargain/venv` and will be ignored; use `--active` to target the active environment instead
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+/storage/ice1/5/4/seom35/polite-bargain/hf/hub/models--google--gemma-4-E4B-it/snapshots/ee0ef6023621cff504d758262d4e04895a5af4a2
+15G	/home/hice1/seom35/scratch/polite-bargain/hf/hub/models--google--gemma-4-E4B-it
+---------------------------------------
+Begin Slurm Epilog: Oct-17-2026 03:17:58
+Job ID:        6315076
+User ID:       seom35
+Account:       coc
+Job name:      pb-download
+Resources:     cpu=4,mem=16G,node=1
+Rsrc Used:     cput=00:06:00,vmem=0,walltime=00:01:30,mem=15803372K,energy_used=0
+Partition:     coc-cpu
+QOS:           coc-ice
+Nodes:         atl1-1-02-003-19-1
+---------------------------------------

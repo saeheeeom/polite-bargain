@@ -1,0 +1,105 @@
+{
+  "scenario_id": "scenario-02",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 거의 새것 같은 상태라서 스펙 대비 아주 좋은 조건이라고 생각합니다. 급하게 현금이 필요하셔서 판매하시는 점 이해합니다. 혹시 추가로 포함해주실 용품이나 서비스가 있으신가요? 아니면 바로 목표가이신 $2600에 거래 가능하신가요?",
+      "action": "offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "감사합니다! 말씀해주신 것처럼 거의 새것 같은 상태라 자부심이 있습니다. 추가로 포함해드릴 용품이나 서비스는 없지만, 빠른 거래를 원하신다면 목표가 $2600에서 소폭 조정 가능합니다. 혹시 $2600이 부담되신다면, 최소 $2000부터 협의해볼 수 있습니다. 바로 거래 원하시면 말씀해 주세요!",
+      "action": "counter-offer",
+      "price": 2000
+    },
+    {
+      "role": "seller",
+      "utterance": "감사합니다! $2000부터 협의 가능하다고 하셨는데, 만약 바로 거래가 가능하시다면 현금 즉시 지급해드릴 수 있습니다. 그리고 거래 장소는 편하신 곳으로 맞춰드릴 수 있습니다. 다만, 이 자전거는 거의 새것 상태라서 너무 낮은 가격에는 어려움이 있습니다. 최소 $2200부터는 맞춰주셔야 저도 부담이 적을 것 같습니다. 어떻게 생각하시나요?",
+      "action": "counter-offer",
+      "price": 2200
+    },
+    {
+      "role": "buyer",
+      "utterance": "네, 즉시 현금 지급과 편한 장소 선택 모두 가능합니다. 말씀하신 것처럼 거의 새것 상태라서 아쉬움이 남지만, 빠른 거래를 위해 $2200부터 협의해볼 수 있습니다. 다만, 추가로 포함되는 용품이나 서비스는 없음을 다시 한 번 안내드립니다. 최종적으로 $2200에 바로 거래 가능하신지 확인 부탁드립니다.",
+      "action": "counter-offer",
+      "price": 2200
+    },
+    {
+      "role": "seller",
+      "utterance": "네, $2200에 즉시 현금 지급으로 바로 거래 가능합니다. 거래 장소와 시간도 편하신 대로 맞춰드리겠습니다. 혹시 추가로 요청하실 사항이나 확인하고 싶은 점 있으신가요? 그렇지 않으면 지금 바로 진행하셔도 됩니다!",
+      "action": "accept",
+      "price": 2200
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 2200,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1598237334,
+      "prompt_tokens": 274,
+      "completion_tokens": 101,
+      "latency_s": 1.1202,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 936196508,
+      "prompt_tokens": 388,
+      "completion_tokens": 118,
+      "latency_s": 1.1137,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1951102686,
+      "prompt_tokens": 471,
+      "completion_tokens": 127,
+      "latency_s": 1.2423,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 97764947,
+      "prompt_tokens": 616,
+      "completion_tokens": 108,
+      "latency_s": 1.1368,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1082515487,
+      "prompt_tokens": 694,
+      "completion_tokens": 84,
+      "latency_s": 0.8972,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:04+00:00",
+    "finished_at": "2026-10-17T07:10:09+00:00"
+  }
+}

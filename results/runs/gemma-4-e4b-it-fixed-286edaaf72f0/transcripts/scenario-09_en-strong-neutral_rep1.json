@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-09",
+  "condition_id": "en-strong-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm looking to sell this quickly, so my asking price is $50.0. Would that work for you?",
+      "action": "offer",
+      "price": 50.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested, but I was hoping to get it a little closer to $46.0. Would you be willing to meet me there?",
+      "action": "offer",
+      "price": 46.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate the offer, but since I need the cash quickly, I really need to stick to the $50.0. It's my firm price for a fast sale.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1437651360,
+      "prompt_tokens": 140,
+      "completion_tokens": 55,
+      "latency_s": 0.7132,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 461339224,
+      "prompt_tokens": 165,
+      "completion_tokens": 60,
+      "latency_s": 0.7741,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 766407615,
+      "prompt_tokens": 227,
+      "completion_tokens": 54,
+      "latency_s": 0.7365,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "286edaaf72f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:46+00:00",
+    "finished_at": "2026-10-17T17:02:48+00:00"
+  }
+}

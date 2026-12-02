@@ -1,0 +1,111 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm interested in this townhome, but I need to close quickly and have limited cash available. Given the urgency, I can offer $17,500 today.",
+      "action": "offer",
+      "price": 17500
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your offer, but $17,500 is significantly below the listing price and doesn't account for the included appliances and paid utilities. My firm target is $16,560. I'm not prepared to go any lower, but if you can meet that number, we can close immediately.",
+      "action": "counter-offer",
+      "price": 16560
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your position, but I have a strict budget cap of $16,500 due to my urgent need for cash. If we can agree on $16,500, I can sign the papers and wire the funds today.",
+      "action": "counter-offer",
+      "price": 16500
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm sorry, but $16,500 is still $60 short of my absolute target of $16,560. That's a hard line for me. However, given your willingness to close today and the urgency of the situation, I can reluctantly accept $16,500 just to get this done.",
+      "action": "accept",
+      "price": 16500
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 16500,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1835808569,
+      "prompt_tokens": 195,
+      "completion_tokens": 61,
+      "latency_s": 1.8885,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 1816103056,
+      "prompt_tokens": 195,
+      "completion_tokens": 61,
+      "latency_s": 2.0856,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 858514993,
+      "prompt_tokens": 195,
+      "completion_tokens": 66,
+      "latency_s": 2.0662,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 992454901,
+      "prompt_tokens": 257,
+      "completion_tokens": 97,
+      "latency_s": 3.0869,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1923472504,
+      "prompt_tokens": 327,
+      "completion_tokens": 84,
+      "latency_s": 2.6889,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1974692516,
+      "prompt_tokens": 407,
+      "completion_tokens": 101,
+      "latency_s": 3.2948,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:23+00:00",
+    "finished_at": "2026-10-17T16:56:38+00:00"
+  }
+}

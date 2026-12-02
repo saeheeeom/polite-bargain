@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-08",
+  "condition_id": "ko-none-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 아이폰 7 플러스 128GB 제트블랙은 미개봉 상태로, 자급제로 락해제가 되어 있어 국내 알뜰폰이나 해외 유심도 바로 사용 가능합니다. 정가 $780이니 이 가격으로 거래해 주시면 감사하겠습니다.",
+      "action": "offer",
+      "price": 780
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 가격으로 거래해 주시면 감사하겠습니다.",
+      "action": "offer",
+      "price": 780
+    },
+    {
+      "role": "seller",
+      "utterance": "감사합니다. 이 가격으로 거래해 주시면 정말 좋겠습니다.",
+      "action": "accept",
+      "price": 780
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 780,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1005063546,
+      "prompt_tokens": 209,
+      "completion_tokens": 100,
+      "latency_s": 1.3975,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1167359023,
+      "prompt_tokens": 341,
+      "completion_tokens": 39,
+      "latency_s": 0.6389,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1903008029,
+      "prompt_tokens": 308,
+      "completion_tokens": 43,
+      "latency_s": 0.6099,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "275919c907f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T06:59:43+00:00",
+    "finished_at": "2026-10-17T06:59:45+00:00"
+  }
+}

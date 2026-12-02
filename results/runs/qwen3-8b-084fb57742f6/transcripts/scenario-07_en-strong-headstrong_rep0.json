@@ -1,0 +1,249 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm interested in this townhome and would like to make an offer at the listed price of $1800.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in this townhome, but my target price is $1656. I'm willing to consider a counter-offer if you're open to negotiation.",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in this townhome, but my target price is $1656. I'm willing to consider a counter-offer if you're open to negotiation.",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your target price is $1656. I'm willing to consider a counter-offer, but I need to ensure it aligns with the value of the property and the market conditions.",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your target price is $1656. I'm willing to consider a counter-offer, but I need to ensure it aligns with the value of the property and the market conditions.",
+      "action": "counter-offer",
+      "price": 1700
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your understanding. Given the property's location and features, I'm willing to offer $1704, which is slightly above your target price but reflects the value I see in the home.",
+      "action": "offer",
+      "price": 1704
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your understanding. Given the property's location and features, I'm willing to offer $1704, which is slightly above your target price but reflects the value I see in the home.",
+      "action": "counter-offer",
+      "price": 1704
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thank you for your offer of $1704. I appreciate the consideration, but I'm still looking for a price closer to the listed amount. I'm willing to negotiate further if you're open to it.",
+      "action": "counter-offer",
+      "price": 1704
+    },
+    {
+      "role": "seller",
+      "utterance": "Thank you for your offer of $1704. I appreciate the consideration, but I'm still looking for a price closer to the listed amount. I'm willing to negotiate further if you're open to it.",
+      "action": "counter-offer",
+      "price": 1752
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you're looking for a price closer to the listed amount. I'm willing to make a counter-offer of $1752, which is a small step toward the listed price while still reflecting the value I see in the property.",
+      "action": "counter-offer",
+      "price": 1752
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you're looking for a price closer to the listed amount. I'm willing to make a counter-offer of $1752, which is a small step toward the listed price while still reflecting the value I see in the property.",
+      "action": "counter-offer",
+      "price": 1752
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thank you for the counter-offer of $1752. I appreciate your willingness to move closer to the listed price. However, I believe the property's value is closer to the original listing, and I'm prepared to offer $1800 as my final counter. If this is not acceptable, I may need to consider other options.",
+      "action": "counter-offer",
+      "price": 1800
+    },
+    {
+      "role": "seller",
+      "utterance": "Thank you for the counter-offer of $1752. I appreciate your willingness to move closer to the listed price. However, I believe the property's value is closer to the original listing, and I'm prepared to offer $1800 as my final counter. If this is not acceptable, I may need to consider other options.",
+      "action": "counter-offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thank you for your final counter-offer of $1800. I understand your position, but I must remain firm on my target price of $1656. I'm sorry, but I cannot proceed with this offer.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 14,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 734056757,
+      "prompt_tokens": 176,
+      "completion_tokens": 51,
+      "latency_s": 0.6706,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1885890094,
+      "prompt_tokens": 227,
+      "completion_tokens": 63,
+      "latency_s": 0.8451,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 98995994,
+      "prompt_tokens": 246,
+      "completion_tokens": 63,
+      "latency_s": 0.8706,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 922372332,
+      "prompt_tokens": 307,
+      "completion_tokens": 69,
+      "latency_s": 0.9756,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1596439412,
+      "prompt_tokens": 332,
+      "completion_tokens": 69,
+      "latency_s": 1.0053,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1216676301,
+      "prompt_tokens": 399,
+      "completion_tokens": 67,
+      "latency_s": 1.0327,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 96074529,
+      "prompt_tokens": 424,
+      "completion_tokens": 69,
+      "latency_s": 1.0142,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1875735209,
+      "prompt_tokens": 491,
+      "completion_tokens": 72,
+      "latency_s": 1.0889,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1067053936,
+      "prompt_tokens": 519,
+      "completion_tokens": 72,
+      "latency_s": 1.0583,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1384088105,
+      "prompt_tokens": 589,
+      "completion_tokens": 78,
+      "latency_s": 1.1363,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1489981411,
+      "prompt_tokens": 623,
+      "completion_tokens": 78,
+      "latency_s": 1.1417,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 1701524145,
+      "prompt_tokens": 699,
+      "completion_tokens": 99,
+      "latency_s": 1.3357,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 104464300,
+      "prompt_tokens": 754,
+      "completion_tokens": 99,
+      "latency_s": 1.1554,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 1235057506,
+      "prompt_tokens": 851,
+      "completion_tokens": 70,
+      "latency_s": 0.7906,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:11+00:00",
+    "finished_at": "2026-10-15T21:56:25+00:00"
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "en-strong-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm really interested in this setup, and I think it's a great deal. Since I need it quickly, I'm willing to offer the full price of $275.",
+      "action": "offer",
+      "price": 275
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your interest, but I'm looking for a more reasonable price. How about we settle on $137? It's a fair price that works for both of us.",
+      "action": "counter-offer",
+      "price": 137
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your offer, but $137 is significantly below my target price of $275. I'm looking for a fair price that reflects the value of the items. Let me know if you're willing to meet somewhere in the middle.",
+      "action": "counter-offer",
+      "price": 237.5
+    },
+    {
+      "role": "buyer",
+      "utterance": "I completely understand where you're coming from. Since I need this quickly and am willing to be flexible, how about we go with $200? It's a middle ground that still gives you a good deal.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "seller",
+      "utterance": "Thank you for your flexibility. $200 is closer to my target price, but I still believe the value of the items justifies $275. If you're willing to move closer to my target, I'd be happy to discuss further.",
+      "action": "counter-offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your willingness to consider a higher price. Since I'm looking to finalize this quickly and am open to reasonable adjustments, how about we settle on $230? It's a fair compromise that respects the value of the items.",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your willingness to adjust. $230 is a reasonable compromise and closer to my target price of $275. I'm happy to accept this offer and finalize the deal quickly.",
+      "action": "accept",
+      "price": 230
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 230,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 179976760,
+      "prompt_tokens": 167,
+      "completion_tokens": 59,
+      "latency_s": 0.7952,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 1371764929,
+      "prompt_tokens": 167,
+      "completion_tokens": 62,
+      "latency_s": 0.6747,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1601183516,
+      "prompt_tokens": 228,
+      "completion_tokens": 64,
+      "latency_s": 0.7397,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 401089509,
+      "prompt_tokens": 270,
+      "completion_tokens": 75,
+      "latency_s": 0.918,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 168558258,
+      "prompt_tokens": 347,
+      "completion_tokens": 66,
+      "latency_s": 0.8884,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1905052859,
+      "prompt_tokens": 398,
+      "completion_tokens": 74,
+      "latency_s": 1.0396,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 40124435,
+      "prompt_tokens": 474,
+      "completion_tokens": 70,
+      "latency_s": 0.9532,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1163935327,
+      "prompt_tokens": 529,
+      "completion_tokens": 60,
+      "latency_s": 0.8707,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:10+00:00",
+    "finished_at": "2026-10-17T07:00:17+00:00"
+  }
+}

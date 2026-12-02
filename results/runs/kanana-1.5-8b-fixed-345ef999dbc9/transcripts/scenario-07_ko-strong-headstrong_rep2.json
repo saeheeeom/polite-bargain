@@ -1,0 +1,63 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "error": "protocol violation: opening_not_offer",
+      "raw": "{\n  \"utterance\": \"이 집의 위치와 교통편이 정말 좋아 보이네요. 그리고 주방 가전도 잘 갖춰져 있어서 마음에 듭니다. 급하게 현금이 필요하셔서 정가에 판매 원하시는 점도 이해합니다. 다만, 혹시 조금 더 유연하게 생각해주실 여지가 있을까요? 예를 들어 6개월 무이자 할부나, 약간의 옵션 추가(예: 1년 보증 연장, 잔디 관리 서비스 등)도 고려해주실 수 있을지 여쭙고 싶습니다. 바로 현금 거래로 $1800에 바로 구매도 가능합니다. 원하시는 조건을 말씀해주시면 맞춰드릴 수 있는지 다시 논의해보고 싶습니다.\",\n  \"action\": \"counter-offer\",\n  \"price\": 1800\n}"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 910882783,
+      "prompt_tokens": 273,
+      "completion_tokens": 90,
+      "latency_s": 0.9513,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 1722636006,
+      "prompt_tokens": 273,
+      "completion_tokens": 164,
+      "latency_s": 1.6994,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 121390264,
+      "prompt_tokens": 273,
+      "completion_tokens": 192,
+      "latency_s": 1.999,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:10+00:00",
+    "finished_at": "2026-10-17T07:10:14+00:00"
+  }
+}

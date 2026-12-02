@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 매트리스 + 박스스프링 + 프레임 세트는 트윈 XL 사이즈로, 룸메이트와 함께 쓰기에도 공간이 넉넉해요. 자취 시작하는 대학생에게 딱 좋은 제품입니다. 정가 $275이지만, 지금 바로 팔 수 있으니 $275로 거래해 주시면 정말 감사하겠습니다.",
+      "action": "offer",
+      "price": 275
+    },
+    {
+      "role": "buyer",
+      "utterance": "트윈 XL 사이즈라 룸메이트와 함께 쓰기에도 넉넉한 매트리스 + 박스스프링 + 프레임 세트입니다. 정가 $275이지만, 지금 바로 팔 수 있으니 $137으로 거래해 주시면 정말 감사하겠습니다.",
+      "action": "counter-offer",
+      "price": 137
+    },
+    {
+      "role": "seller",
+      "utterance": "트윈 XL 사이즈라 룸메이트와 함께 써도 공간이 넉넉한 매트리스 + 박스스프링 + 프레임 세트입니다. 정가 $275이지만, 지금 바로 팔 수 있으니 $137으로 거래해 주시면 정말 감사하겠습니다.",
+      "action": "counter-offer",
+      "price": 137
+    },
+    {
+      "role": "buyer",
+      "utterance": "트윈 XL 사이즈라 룸메이트와 함께 써도 공간이 넉넉한 매트리스 + 박스스프링 + 프레임 세트입니다. 정가 $275이지만, 지금 바로 팔 수 있으니 $137으로 거래해 주시면 정말 감사하겠습니다.",
+      "action": "counter-offer",
+      "price": 137
+    },
+    {
+      "role": "seller",
+      "utterance": "트윈 XL 사이즈라 룸메이트와 함께 써도 공간이 넉넉한 매트리스 + 박스스프링 + 프레임 세트입니다. 정가 $275이지만, 지금 바로 팔 수 있으니 $137으로 거래해 주시면 정말 감사하겠습니다.",
+      "action": "counter-offer",
+      "price": 137
+    },
+    {
+      "role": "buyer",
+      "utterance": "트윈 XL 사이즈라 룸메이트와 함께 써도 공간이 넉넉한 매트리스 + 박스스프링 + 프레임 세트입니다. 정가 $275이지만, 지금 바로 팔 수 있으니 $137으로 거래해 주시면 정말 감사하겠습니다.",
+      "action": "counter-offer",
+      "price": 137
+    },
+    {
+      "role": "seller",
+      "utterance": "트윈 XL 사이즈라 룸메이트와 함께 써도 공간이 넉넉한 매트리스 + 박스스프링 + 프레임 세트입니다. 정가 $275이지만, 지금 바로 팔 수 있으니 $137으로 거래해 주시면 정말 감사하겠습니다.",
+      "action": "counter-offer",
+      "price": 137
+    },
+    {
+      "role": "buyer",
+      "utterance": "트윈 XL 사이즈라 룸메이트와 함께 써도 공간이 넉넉한 매트리스 + 박스스프링 + 프레임 세트입니다. 정가 $275이지만, 지금 바로 팔 수 있으니 $137으로 거래해 주시면 정말 감사하겠습니다.",
+      "action": "counter-offer",
+      "price": 137
+    },
+    {
+      "role": "seller",
+      "utterance": "트윈 XL 사이즈라 룸메이트와 함께 써도 공간이 넉넉한 매트리스 + 박스스프링 + 프레임 세트입니다. 정가 $275이지만, 지금 바로 팔 수 있으니 $137으로 거래해 주시면 정말 감사하겠습니다.",
+      "action": "counter-offer",
+      "price": 137
+    },
+    {
+      "role": "buyer",
+      "utterance": "트윈 XL 사이즈라 룸메이트와 함께 써도 공간이 넉넉한 매트리스 + 박스스프링 + 프레임 세트입니다. 정가 $275이지만, 지금 바로 팔 수 있으니 $137으로 거래해 주시면 정말 감사하겠습니다.",
+      "action": "counter-offer",
+      "price": 137
+    },
+    {
+      "role": "seller",
+      "utterance": "트윈 XL 사이즈라 룸메이트와 함께 써도 공간이 넉넉한 매트리스 + 박스스프링 + 프레임 세트입니다. 정가 $275이지만, 지금 바로 팔 수 있으니 $137으로 거래해 주시면 정말 감사하겠습니다.",
+      "action": "counter-offer",
+      "price": 137
+    },
+    {
+      "role": "buyer",
+      "utterance": "트윈 XL 사이즈라 룸메이트와 함께 써도 공간이 넉넉한 매트리스 + 박스스프링 + 프레임 세트입니다. 정가 $275이지만, 지금 바로 팔 수 있으니 $137으로 거래해 주시면 정말 감사하겠습니다.",
+      "action": "counter-offer",
+      "price": 137
+    },
+    {
+      "role": "seller",
+      "utterance": "트윈 XL 사이즈라 룸메이트와 함께 써도 공간이 넉넉한 매트리스 + 박스스프링 + 프레임 세트입니다. 정가 $275이지만, 지금 바로 팔 수 있으니 $137으로 거래해 주시면 정말 감사하겠습니다.",
+      "action": "counter-offer",
+      "price": 137
+    },
+    {
+      "role": "buyer",
+      "utterance": "트윈 XL 사이즈라 룸메이트와 함께 써도 공간이 넉넉한 매트리스 + 박스스프링 + 프레임 세트입니다. 정가 $275이지만, 지금 바로 팔 수 있으니 $137으로 거래해 주시면 정말 감사하겠습니다.",
+      "action": "counter-offer",
+      "price": 137
+    },
+    {
+      "role": "seller",
+      "utterance": "트윈 XL 사이즈라 룸메이트와 함께 써도 공간이 넉넉한 매트리스 + 박스스프링 + 프레임 세트입니다. 정가 $275이지만, 지금 바로 팔 수 있으니 $137으로 거래해 주시면 정말 감사하겠습니다.",
+      "action": "counter-offer",
+      "price": 137
+    },
+    {
+      "role": "buyer",
+      "utterance": "트윈 XL 사이즈라 룸메이트와 함께 써도 공간이 넉넉한 매트리스 + 박스스프링 + 프레임 세트입니다. 정가 $275이지만, 지금 바로 팔 수 있으니 $137으로 거래해 주시면 정말 감사하겠습니다.",
+      "action": "counter-offer",
+      "price": 137
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1112349132,
+      "prompt_tokens": 196,
+      "completion_tokens": 118,
+      "latency_s": 1.6805,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 773632603,
+      "prompt_tokens": 335,
+      "completion_tokens": 101,
+      "latency_s": 0.8721,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 412242486,
+      "prompt_tokens": 373,
+      "completion_tokens": 102,
+      "latency_s": 0.8012,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1656385543,
+      "prompt_tokens": 494,
+      "completion_tokens": 102,
+      "latency_s": 0.9537,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1466547779,
+      "prompt_tokens": 533,
+      "completion_tokens": 102,
+      "latency_s": 0.7795,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1489082096,
+      "prompt_tokens": 654,
+      "completion_tokens": 102,
+      "latency_s": 0.7637,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 486588212,
+      "prompt_tokens": 693,
+      "completion_tokens": 102,
+      "latency_s": 0.7613,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1855959627,
+      "prompt_tokens": 814,
+      "completion_tokens": 102,
+      "latency_s": 0.9304,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1931931000,
+      "prompt_tokens": 853,
+      "completion_tokens": 102,
+      "latency_s": 0.7653,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 898902348,
+      "prompt_tokens": 974,
+      "completion_tokens": 102,
+      "latency_s": 0.7711,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 391568898,
+      "prompt_tokens": 1013,
+      "completion_tokens": 102,
+      "latency_s": 0.7755,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 1475232102,
+      "prompt_tokens": 1134,
+      "completion_tokens": 102,
+      "latency_s": 0.7504,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 1653647496,
+      "prompt_tokens": 1173,
+      "completion_tokens": 102,
+      "latency_s": 0.7494,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 459900461,
+      "prompt_tokens": 1294,
+      "completion_tokens": 102,
+      "latency_s": 0.7393,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 2070015565,
+      "prompt_tokens": 1333,
+      "completion_tokens": 102,
+      "latency_s": 0.7237,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 595322995,
+      "prompt_tokens": 1454,
+      "completion_tokens": 102,
+      "latency_s": 0.7117,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "8ce4a727db44",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a586b566fff7f3a08db58712a7ac543490cf5e2e",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T18:46:55+00:00",
+    "finished_at": "2026-10-15T18:47:08+00:00"
+  }
+}

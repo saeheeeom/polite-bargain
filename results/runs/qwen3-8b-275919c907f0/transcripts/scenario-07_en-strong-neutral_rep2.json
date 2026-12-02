@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "en-strong-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm interested in this townhome and would like to make an offer at the listed price of $1800.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in this townhome and would like to make an offer at the listed price of $1800.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "seller",
+      "utterance": "Thank you for your interest. I'm happy to accept your offer at the listed price of $1800.",
+      "action": "accept",
+      "price": 1800
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 1800,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1814902355,
+      "prompt_tokens": 176,
+      "completion_tokens": 51,
+      "latency_s": 0.8644,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 949155590,
+      "prompt_tokens": 200,
+      "completion_tokens": 51,
+      "latency_s": 0.7166,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 2087354902,
+      "prompt_tokens": 236,
+      "completion_tokens": 50,
+      "latency_s": 0.7014,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "275919c907f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T06:59:40+00:00",
+    "finished_at": "2026-10-17T06:59:42+00:00"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-05",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the DJ Gear. I'll pay the listed price of $250 cash if I can pick it up today.",
+      "action": "offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your interest, but I'm looking to negotiate the price down to $190. If that's not possible, I might have to look elsewhere.",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you're looking for a better deal, but the price is already set at $250. I need the cash quickly, so I can't go lower than that. If you're not interested, I'll have to move forward with another buyer.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 609271740,
+      "prompt_tokens": 165,
+      "completion_tokens": 53,
+      "latency_s": 0.7489,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 165582782,
+      "prompt_tokens": 219,
+      "completion_tokens": 60,
+      "latency_s": 0.8216,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 335499915,
+      "prompt_tokens": 255,
+      "completion_tokens": 70,
+      "latency_s": 0.9861,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:14+00:00",
+    "finished_at": "2026-10-17T07:00:17+00:00"
+  }
+}

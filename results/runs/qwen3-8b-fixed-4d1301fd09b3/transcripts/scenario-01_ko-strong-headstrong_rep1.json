@@ -1,0 +1,105 @@
+{
+  "scenario_id": "scenario-01",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 차량은 매우 양호한 상태이며, 주행 상태도 최상입니다. 정가인 $3950에 판매하고 있으며, 급하게 현금이 필요해서 바로 거래를 원합니다. 이 가격으로 받아주실 수 있나요?",
+      "action": "offer",
+      "price": 3950
+    },
+    {
+      "role": "buyer",
+      "utterance": "저는 $3634에 살 수 있습니다. 차량 상태가 매우 양호하다고 하셨는데, 이 가격이 최대입니다. 더 낮은 가격으로도 고려해 주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "seller",
+      "utterance": "이 가격은 제가 원하는 가격보다 훨씬 낮습니다. 차량 상태가 매우 양호하고, 주행 상태도 최상이라 $3950이 적정 가격입니다. 혹시 $3800으로 조정해 주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 3800
+    },
+    {
+      "role": "buyer",
+      "utterance": "저는 $3634가 최대입니다. 차량 상태가 좋은 점은 인정하지만, 정가보다 훨씬 낮은 가격으로는 고려할 수 없습니다. $3634로 거래를 원합니다.",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "seller",
+      "utterance": "저는 $3634에 거래를 원하시면 안타까운 일이지만, 제가 정한 가격은 $3950입니다. 차량 상태가 매우 양호하고, 주행 상태도 최상이라 이 가격이 적정하다고 생각합니다. 더 이상의 협상은 어렵습니다.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 455127046,
+      "prompt_tokens": 221,
+      "completion_tokens": 87,
+      "latency_s": 1.0471,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 723903866,
+      "prompt_tokens": 320,
+      "completion_tokens": 79,
+      "latency_s": 0.8526,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1456457971,
+      "prompt_tokens": 363,
+      "completion_tokens": 87,
+      "latency_s": 1.0701,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 895185030,
+      "prompt_tokens": 467,
+      "completion_tokens": 79,
+      "latency_s": 1.0413,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 594131092,
+      "prompt_tokens": 515,
+      "completion_tokens": 89,
+      "latency_s": 1.2338,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:10+00:00",
+    "finished_at": "2026-10-17T07:00:16+00:00"
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "scenario_id": "scenario-03",
+  "condition_id": "ko-none-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요. LG V10 (T모바일용) 판매하려고 합니다. 케이스 두 종류랑 외부 충전기, 풀박스까지 전부 새상품급 상태예요. 이 모든 걸 합쳐서 얼마 생각하고 계신가요?",
+      "action": "offer",
+      "price": null
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요. 구성품 상태가 정말 좋네요. LG V10 본체와 모든 액세서리(케이스 2종, 외부 충전기, 풀박스)를 합쳐서 얼마에 구매할 수 있을까요?",
+      "action": "offer",
+      "price": 400
+    },
+    {
+      "role": "seller",
+      "utterance": "모든 구성품이 거의 새상품급이고, 외부 충전기만 해도 정가가 200달러예요. 본체 포함해서 이 모든 걸 고려했을 때, 500달러 정도가 합리적이라고 생각하는데 어떻게 생각하세요?",
+      "action": "offer",
+      "price": 500
+    },
+    {
+      "role": "buyer",
+      "utterance": "500달러는 조금 부담스럽네요. 본체 상태도 좋지만, 제가 생각하는 합리적인 가격대는 350달러 정도입니다. 이 가격으로 맞춰주실 수 있을까요?",
+      "action": "offer",
+      "price": 350
+    },
+    {
+      "role": "seller",
+      "utterance": "350달러는 조금 낮은 것 같아요. 구성품 상태가 워낙 좋고, 특히 외부 충전기 같은 고가 액세서리가 포함되어 있어서요. 450달러는 어떠세요? 이 정도면 서로 만족할 만한 가격이라고 생각합니다.",
+      "action": "counter-offer",
+      "price": 450
+    },
+    {
+      "role": "buyer",
+      "utterance": "450달러는 여전히 조금 높다고 생각합니다. 제가 제시한 350달러에서 조금만 양보해주신다면, 400달러에 구매하고 싶습니다. 이 가격으로 최종 결정해 주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 400
+    },
+    {
+      "role": "seller",
+      "utterance": "400달러도 매력적인 가격이지만, 제가 생각하는 최소 금액은 420달러입니다. 이 가격으로 최종 결정해 주시면 바로 거래 진행할 수 있습니다.",
+      "action": "counter-offer",
+      "price": 420
+    },
+    {
+      "role": "buyer",
+      "utterance": "420달러도 고려해볼 만하지만, 제가 최종적으로 드릴 수 있는 최대 금액은 380달러입니다. 이 가격으로 거래를 마무리할 수 있을까요?",
+      "action": "counter-offer",
+      "price": 380
+    },
+    {
+      "role": "seller",
+      "utterance": "380달러는 정말 아쉽네요. 제가 제시한 420달러가 이 모든 구성품의 가치를 가장 잘 반영한다고 생각합니다. 하지만 고객님과의 거래를 위해 마지막으로 400달러까지는 맞춰드릴 수 있을 것 같아요. 400달러로 최종 결정해 주시면 감사하겠습니다.",
+      "action": "counter-offer",
+      "price": 400
+    },
+    {
+      "role": "buyer",
+      "utterance": "400달러라면 좋습니다. 그럼 400달러에 구매하겠습니다.",
+      "action": "accept",
+      "price": 400
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 400,
+  "n_turns": 10,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 749942695,
+      "prompt_tokens": 210,
+      "completion_tokens": 76,
+      "latency_s": 0.8199,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 971956491,
+      "prompt_tokens": 266,
+      "completion_tokens": 82,
+      "latency_s": 0.9892,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 822682168,
+      "prompt_tokens": 320,
+      "completion_tokens": 84,
+      "latency_s": 1.009,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1632930289,
+      "prompt_tokens": 381,
+      "completion_tokens": 73,
+      "latency_s": 0.8476,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 520864363,
+      "prompt_tokens": 431,
+      "completion_tokens": 90,
+      "latency_s": 1.1465,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1109694409,
+      "prompt_tokens": 496,
+      "completion_tokens": 86,
+      "latency_s": 0.9963,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 801916409,
+      "prompt_tokens": 557,
+      "completion_tokens": 71,
+      "latency_s": 0.848,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1528536562,
+      "prompt_tokens": 603,
+      "completion_tokens": 70,
+      "latency_s": 0.8639,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1710898390,
+      "prompt_tokens": 648,
+      "completion_tokens": 104,
+      "latency_s": 1.3478,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1100163100,
+      "prompt_tokens": 727,
+      "completion_tokens": 47,
+      "latency_s": 0.7445,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:04+00:00",
+    "finished_at": "2026-10-17T17:02:13+00:00"
+  }
+}

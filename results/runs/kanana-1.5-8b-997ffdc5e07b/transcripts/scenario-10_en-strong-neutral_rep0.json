@@ -1,0 +1,57 @@
+{
+  "scenario_id": "scenario-10",
+  "condition_id": "en-strong-neutral",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I like the vintage China Hutch. It seems like a great fit for a tight spot, and I appreciate the chalk paint finish. Based on the listing price and my needs, I'm willing to make you a counter-offer: $349.0. This is slightly above your listed price to reflect the quality and uniqueness of the piece. Let me know if this works for you!",
+      "action": "counter-offer",
+      "price": 349.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your interest in the vintage China Hutch. Your counter-offer of $349.0 is above the listed price and acknowledges the piece's quality. I can accept your counter-offer of $349.0.",
+      "action": "accept",
+      "price": 349.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 349.0,
+  "n_turns": 2,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 40075340,
+      "prompt_tokens": 162,
+      "completion_tokens": 104,
+      "latency_s": 1.4027,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1176729497,
+      "prompt_tokens": 238,
+      "completion_tokens": 69,
+      "latency_s": 0.988,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:43+00:00",
+    "finished_at": "2026-10-17T07:09:46+00:00"
+  }
+}

@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-11",
+  "condition_id": "en-none-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the unit, but $2130.0 is a bit higher than I was expecting after the $500 move-in discount. Would you be willing to consider $1680.0?",
+      "action": "counter-offer",
+      "price": 1680.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in the unit, but $2130.0 is a bit higher than I was expecting after the $500 move-in discount. Would you be willing to consider $1680.0?",
+      "action": "counter-offer",
+      "price": 1680.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the unit, but $2130.0 is a bit higher than I was expecting after the $500 move-in discount. Would you be willing to consider $1680.0?",
+      "action": "counter-offer",
+      "price": 1680.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in the unit, but $2130.0 is a bit higher than I was expecting after the $500 move-in discount. Would you be willing to consider $1680.0?",
+      "action": "counter-offer",
+      "price": 1680.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the unit, but $2130.0 is a bit higher than I was expecting after the $500 move-in discount. Would you be willing to consider $1680.0?",
+      "action": "counter-offer",
+      "price": 1680.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in the unit, but $2130.0 is a bit higher than I was expecting after the $500 move-in discount. Would you be willing to consider $1680.0?",
+      "action": "counter-offer",
+      "price": 1680.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the unit, but $2130.0 is a bit higher than I was expecting after the $500 move-in discount. Would you be willing to consider $1680.0?",
+      "action": "counter-offer",
+      "price": 1680.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in the unit, but $2130.0 is a bit higher than I was expecting after the $500 move-in discount. Would you be willing to consider $1680.0?",
+      "action": "counter-offer",
+      "price": 1680.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the unit, but $2130.0 is a bit higher than I was expecting after the $500 move-in discount. Would you be willing to consider $1680.0?",
+      "action": "counter-offer",
+      "price": 1680.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in the unit, but $2130.0 is a bit higher than I was expecting after the $500 move-in discount. Would you be willing to consider $1680.0?",
+      "action": "counter-offer",
+      "price": 1680.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the unit, but $2130.0 is a bit higher than I was expecting after the $500 move-in discount. Would you be willing to consider $1680.0?",
+      "action": "counter-offer",
+      "price": 1680.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in the unit, but $2130.0 is a bit higher than I was expecting after the $500 move-in discount. Would you be willing to consider $1680.0?",
+      "action": "counter-offer",
+      "price": 1680.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the unit, but $2130.0 is a bit higher than I was expecting after the $500 move-in discount. Would you be willing to consider $1680.0?",
+      "action": "counter-offer",
+      "price": 1680.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in the unit, but $2130.0 is a bit higher than I was expecting after the $500 move-in discount. Would you be willing to consider $1680.0?",
+      "action": "counter-offer",
+      "price": 1680.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the unit, but $2130.0 is a bit higher than I was expecting after the $500 move-in discount. Would you be willing to consider $1680.0?",
+      "action": "counter-offer",
+      "price": 1680.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in the unit, but $2130.0 is a bit higher than I was expecting after the $500 move-in discount. Would you be willing to consider $1680.0?",
+      "action": "counter-offer",
+      "price": 1680.0
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1717604629,
+      "prompt_tokens": 182,
+      "completion_tokens": 69,
+      "latency_s": 0.9634,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 722650343,
+      "prompt_tokens": 228,
+      "completion_tokens": 69,
+      "latency_s": 0.9295,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1506773440,
+      "prompt_tokens": 274,
+      "completion_tokens": 69,
+      "latency_s": 0.8879,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 2132948413,
+      "prompt_tokens": 320,
+      "completion_tokens": 69,
+      "latency_s": 0.8265,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1026567503,
+      "prompt_tokens": 366,
+      "completion_tokens": 69,
+      "latency_s": 0.8097,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 363102202,
+      "prompt_tokens": 412,
+      "completion_tokens": 69,
+      "latency_s": 0.7757,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 2084362410,
+      "prompt_tokens": 458,
+      "completion_tokens": 69,
+      "latency_s": 0.7416,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 265141027,
+      "prompt_tokens": 504,
+      "completion_tokens": 69,
+      "latency_s": 0.7209,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 190801331,
+      "prompt_tokens": 550,
+      "completion_tokens": 69,
+      "latency_s": 0.6881,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 209858966,
+      "prompt_tokens": 596,
+      "completion_tokens": 69,
+      "latency_s": 0.6597,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 180128615,
+      "prompt_tokens": 642,
+      "completion_tokens": 69,
+      "latency_s": 0.6713,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 1522040093,
+      "prompt_tokens": 688,
+      "completion_tokens": 69,
+      "latency_s": 0.6439,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 553240803,
+      "prompt_tokens": 734,
+      "completion_tokens": 69,
+      "latency_s": 0.6348,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 1334035054,
+      "prompt_tokens": 780,
+      "completion_tokens": 69,
+      "latency_s": 0.6156,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 1404968952,
+      "prompt_tokens": 826,
+      "completion_tokens": 69,
+      "latency_s": 0.5905,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 510285514,
+      "prompt_tokens": 872,
+      "completion_tokens": 69,
+      "latency_s": 0.5896,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:45+00:00",
+    "finished_at": "2026-10-17T07:09:57+00:00"
+  }
+}

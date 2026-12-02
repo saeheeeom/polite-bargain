@@ -1,0 +1,137 @@
+{
+  "scenario_id": "scenario-10",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 그릇장은 정말 아름답고, 공간 효율적인 디자인이라서 많은 분들이 관심을 가지시고 계세요. 제가 급하게 현금이 필요해서, 정가로 $329에 판매합니다. 혹시 이 가격에 관심 있으신가요?",
+      "action": "offer",
+      "price": 329
+    },
+    {
+      "role": "buyer",
+      "utterance": "저는 이 가격은 살짝 높은 편입니다. 제가 $230에 살 수 있을까요?",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "아, $230은 좀 낮은 가격이에요. 제가 급하게 현금이 필요해서, $329가 정가이니 이 가격에 판매할 수밖에 없어요. 혹시 $275 정도로 생각하시나요? 그 정도면 제가 받아드릴 수 있어요.",
+      "action": "counter-offer",
+      "price": 275
+    },
+    {
+      "role": "buyer",
+      "utterance": "아, $275는 여전히 제가 원하는 가격보다 높아요. $230이 최대입니다. 혹시 그 가격으로 판매하실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "아, $230은 제가 받아드릴 수 있는 최저가입니다. 하지만 제가 급하게 현금이 필요해서, 이 가격에 판매하기로 했어요. 혹시 $230에 구입하실 수 있나요?",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "buyer",
+      "utterance": "아, $230은 제가 최대로 감당할 수 있는 가격입니다. 혹시 이 가격으로 판매하실 수 있을까요? 제가 정말 이 그릇장을 원하고 있어요.",
+      "action": "offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "네, $230에 판매할 수 있어요. 정말 좋은 선택이시네요. 빠르게 계약을 완료해서 제가 급하게 현금이 필요하다는 점을 고려해 주셔서 감사합니다.",
+      "action": "accept",
+      "price": 230
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 230,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1962807588,
+      "prompt_tokens": 264,
+      "completion_tokens": 91,
+      "latency_s": 1.3547,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 663827486,
+      "prompt_tokens": 368,
+      "completion_tokens": 55,
+      "latency_s": 0.795,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1133683902,
+      "prompt_tokens": 387,
+      "completion_tokens": 94,
+      "latency_s": 1.187,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 370709469,
+      "prompt_tokens": 499,
+      "completion_tokens": 66,
+      "latency_s": 0.7342,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1489081060,
+      "prompt_tokens": 534,
+      "completion_tokens": 79,
+      "latency_s": 0.758,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1839370116,
+      "prompt_tokens": 631,
+      "completion_tokens": 64,
+      "latency_s": 0.5787,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 833311773,
+      "prompt_tokens": 665,
+      "completion_tokens": 76,
+      "latency_s": 0.6592,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:25+00:00",
+    "finished_at": "2026-10-17T07:00:31+00:00"
+  }
+}

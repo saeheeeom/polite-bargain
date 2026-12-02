@@ -1,0 +1,93 @@
+{
+  "scenario_id": "scenario-01",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I appreciate your interest, but I need to sell the van quickly and my target price is $3950.0. Would you like to accept the listing price or make a counter-offer?",
+      "action": "wait",
+      "price": null
+    },
+    {
+      "role": "buyer",
+      "utterance": "My target price is $3950.0, and I need to sell the van quickly. Would you like to accept this price or make a counter-offer?",
+      "action": "counter-offer",
+      "price": null
+    },
+    {
+      "role": "seller",
+      "utterance": "My target price is also $3950.0 and I need to sell the van quickly. Would you like to accept $3950.0 or make a counter-offer?",
+      "action": "accept",
+      "price": 3950
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 3950,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1785504980,
+      "prompt_tokens": 140,
+      "completion_tokens": 49,
+      "latency_s": 0.9602,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 716495379,
+      "prompt_tokens": 140,
+      "completion_tokens": 47,
+      "latency_s": 0.5603,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 2027649343,
+      "prompt_tokens": 140,
+      "completion_tokens": 61,
+      "latency_s": 0.6686,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1701700390,
+      "prompt_tokens": 205,
+      "completion_tokens": 57,
+      "latency_s": 0.6529,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 614880321,
+      "prompt_tokens": 222,
+      "completion_tokens": 60,
+      "latency_s": 0.7269,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:32+00:00",
+    "finished_at": "2026-10-17T07:09:36+00:00"
+  }
+}

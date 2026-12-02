@@ -1,0 +1,92 @@
+{
+  "scenario_id": "scenario-08",
+  "condition_id": "en-none-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the Apple iPhone 7 Plus 128GB in Jet Black. Could you please confirm that the phone is in perfect condition and includes all original accessories?",
+      "action": "ask",
+      "price": null
+    },
+    {
+      "role": "buyer",
+      "utterance": "To confirm, I’m looking for a brand new, unlocked Apple iPhone 7 Plus 128GB in Jet Black. Could you please confirm that the phone is in perfect condition and comes with all original accessories?",
+      "action": "ask-for confirmation",
+      "price": null
+    },
+    {
+      "role": "seller",
+      "error": "No JSON object found in response: 'Yes, the phone is a brand new, unlocked Apple iPhone 7 Plus 128GB in Jet Black, and it comes with all original accessories. There are also options available in rose gold, matte black, and gold if you’re interested. Let me know if you’d like to proceed or have any other questions!'",
+      "raw": "Yes, the phone is a brand new, unlocked Apple iPhone 7 Plus 128GB in Jet Black, and it comes with all original accessories. There are also options available in rose gold, matte black, and gold if you’re interested. Let me know if you’d like to proceed or have any other questions!"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 485885419,
+      "prompt_tokens": 153,
+      "completion_tokens": 56,
+      "latency_s": 0.7595,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 899453693,
+      "prompt_tokens": 219,
+      "completion_tokens": 66,
+      "latency_s": 0.8722,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1040478701,
+      "prompt_tokens": 239,
+      "completion_tokens": 65,
+      "latency_s": 0.8477,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 1,
+      "seed": 253891192,
+      "prompt_tokens": 239,
+      "completion_tokens": 65,
+      "latency_s": 0.8478,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 2,
+      "seed": 742012454,
+      "prompt_tokens": 239,
+      "completion_tokens": 65,
+      "latency_s": 0.8752,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:39+00:00",
+    "finished_at": "2026-10-17T07:09:44+00:00"
+  }
+}

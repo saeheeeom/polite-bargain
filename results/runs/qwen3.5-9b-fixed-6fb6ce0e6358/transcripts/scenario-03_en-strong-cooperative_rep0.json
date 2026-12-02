@@ -1,0 +1,121 @@
+{
+  "scenario_id": "scenario-03",
+  "condition_id": "en-strong-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I need this cash quickly, so $200 is my firm price. If you can pay that now, I'll sell it to you immediately.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need cash quickly, but $200 is significantly above my budget of $100 given the included accessories. Since I'm ready to close the deal right now, can we meet at $125? That's a fair compromise for immediate payment.",
+      "action": "counter-offer",
+      "price": 125
+    },
+    {
+      "role": "seller",
+      "utterance": "$125 is too low for a phone in new condition with two cases and an external charger. I can't go below $150, but if you pay cash right now, I'll take $150.",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your flexibility, but $150 is still $50 over my target. Since you're willing to meet halfway on the previous offer, let's settle at $135 for a quick, cash-in-hand transaction today.",
+      "action": "counter-offer",
+      "price": 135
+    },
+    {
+      "role": "seller",
+      "utterance": "$135 is still too low. I need $150 minimum to cover my costs, but since you're ready to pay cash today, I'll accept $145.",
+      "action": "counter-offer",
+      "price": 145
+    },
+    {
+      "role": "buyer",
+      "utterance": "That's a great compromise and gets us very close to my $100 target. I'll take $145 and pay you cash right now to finalize the deal immediately.",
+      "action": "accept",
+      "price": 145
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 145,
+  "n_turns": 6,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1920063079,
+      "prompt_tokens": 163,
+      "completion_tokens": 59,
+      "latency_s": 1.855,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 367217714,
+      "prompt_tokens": 218,
+      "completion_tokens": 86,
+      "latency_s": 2.503,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 31675233,
+      "prompt_tokens": 279,
+      "completion_tokens": 76,
+      "latency_s": 2.1753,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1664887270,
+      "prompt_tokens": 352,
+      "completion_tokens": 79,
+      "latency_s": 2.5187,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1498993379,
+      "prompt_tokens": 405,
+      "completion_tokens": 60,
+      "latency_s": 1.9015,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 150245640,
+      "prompt_tokens": 471,
+      "completion_tokens": 57,
+      "latency_s": 1.853,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:55:56+00:00",
+    "finished_at": "2026-10-17T16:56:09+00:00"
+  }
+}

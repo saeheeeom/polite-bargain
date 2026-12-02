@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-11",
+  "condition_id": "en-none-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the Waterstone Fremont unit. I'd like to make an offer at the listed price of $2130.00.",
+      "action": "offer",
+      "price": 2130
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thank you for your interest in the Waterstone Fremont unit. I understand you'd like to make an offer at the listed price of $2130.00. I'm open to discussing and can consider a counter-offer if we can find a mutually beneficial agreement.",
+      "action": "counter-offer",
+      "price": 1959.0
+    },
+    {
+      "role": "seller",
+      "utterance": "Thank you for your response. I'm happy to explore a counter-offer. How about we adjust the price to $2080.00?",
+      "action": "counter-offer",
+      "price": 2080
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your willingness to adjust the price. Let me check the details and get back to you shortly with my response.",
+      "action": "counter-offer",
+      "price": 2080.0
+    },
+    {
+      "role": "seller",
+      "utterance": "Thank you for considering the counter-offer. I look forward to your response and hope we can reach an agreement soon.",
+      "action": "counter-offer",
+      "price": 2080.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thank you for considering the counter-offer. I look forward to your response and hope we can reach an agreement soon.",
+      "action": "counter-offer",
+      "price": 2080.0
+    },
+    {
+      "role": "seller",
+      "utterance": "Thank you for your response. I'm happy to explore a counter-offer. How about we adjust the price to $2080.00?",
+      "action": "counter-offer",
+      "price": 2080.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thank you for your interest in the Waterstone Fremont unit. I understand you'd like to make an offer at the listed price of $2130.00. I'm open to discussing and can consider a counter-offer if we can find a mutually beneficial agreement.",
+      "action": "counter-offer",
+      "price": 2080.0
+    },
+    {
+      "role": "seller",
+      "utterance": "Thank you for your interest in the Waterstone Fremont unit. I understand you'd like to make an offer at the listed price of $2130.00. I'm open to discussing and can consider a counter-offer if we can find a mutually beneficial agreement.",
+      "action": "counter-offer",
+      "price": 2080
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your interest in the Waterstone Fremont unit. I understand you'd like to make an offer at the listed price of $2130.00. I'm open to discussing and can consider a counter-offer if we can find a mutually beneficial agreement.",
+      "action": "counter-offer",
+      "price": 2080.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your interest in the Waterstone Fremont unit. I understand you'd like to make an offer at the listed price of $2130.00. I'm open to discussing and can consider a counter-offer if we can find a mutually beneficial agreement.",
+      "action": "counter-offer",
+      "price": 2080
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your interest in the Waterstone Fremont unit. I understand you'd like to make an offer at the listed price of $2130.00. I'm open to discussing and can consider a counter-offer if we can find a mutually beneficial agreement.",
+      "action": "counter-offer",
+      "price": 2080.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your interest in the Waterstone Fremont unit. I understand you'd like to make an offer at the listed price of $2130.00. I'm open to discussing and can consider a counter-offer if we can find a mutually beneficial agreement.",
+      "action": "counter-offer",
+      "price": 2080
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your interest in the Waterstone Fremont unit. I understand you'd like to make an offer at the listed price of $2130.00. I'm open to discussing and can consider a counter-offer if we can find a mutually beneficial agreement.",
+      "action": "counter-offer",
+      "price": 2080.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your interest in the Waterstone Fremont unit. I understand you'd like to make an offer at the listed price of $2130.00. I'm open to discussing and can consider a counter-offer if we can find a mutually beneficial agreement.",
+      "action": "counter-offer",
+      "price": 2080
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your interest in the Waterstone Fremont unit. I understand you'd like to make an offer at the listed price of $2130.00. I'm open to discussing and can consider a counter-offer if we can find a mutually beneficial agreement.",
+      "action": "counter-offer",
+      "price": 2080
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 591379022,
+      "prompt_tokens": 191,
+      "completion_tokens": 58,
+      "latency_s": 0.862,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1711155346,
+      "prompt_tokens": 253,
+      "completion_tokens": 87,
+      "latency_s": 1.3289,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 71334423,
+      "prompt_tokens": 290,
+      "completion_tokens": 60,
+      "latency_s": 0.8809,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1305840640,
+      "prompt_tokens": 352,
+      "completion_tokens": 54,
+      "latency_s": 0.7623,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 37342947,
+      "prompt_tokens": 356,
+      "completion_tokens": 54,
+      "latency_s": 0.6729,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 643704691,
+      "prompt_tokens": 410,
+      "completion_tokens": 54,
+      "latency_s": 0.6527,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 358169223,
+      "prompt_tokens": 414,
+      "completion_tokens": 62,
+      "latency_s": 0.6875,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 537128149,
+      "prompt_tokens": 476,
+      "completion_tokens": 87,
+      "latency_s": 0.9371,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 870979274,
+      "prompt_tokens": 513,
+      "completion_tokens": 85,
+      "latency_s": 0.9052,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 643688945,
+      "prompt_tokens": 600,
+      "completion_tokens": 86,
+      "latency_s": 0.8683,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 2062471371,
+      "prompt_tokens": 636,
+      "completion_tokens": 84,
+      "latency_s": 0.8458,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 1353318689,
+      "prompt_tokens": 722,
+      "completion_tokens": 86,
+      "latency_s": 0.8553,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 1177565447,
+      "prompt_tokens": 758,
+      "completion_tokens": 84,
+      "latency_s": 0.8015,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 1310769500,
+      "prompt_tokens": 844,
+      "completion_tokens": 86,
+      "latency_s": 0.833,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 882590836,
+      "prompt_tokens": 880,
+      "completion_tokens": 84,
+      "latency_s": 0.7831,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 1629386293,
+      "prompt_tokens": 966,
+      "completion_tokens": 84,
+      "latency_s": 0.7046,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "275919c907f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T06:59:49+00:00",
+    "finished_at": "2026-10-17T07:00:02+00:00"
+  }
+}

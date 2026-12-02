@@ -1,0 +1,100 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I need to sell this quickly for cash. Since the rear accident was already repaired and the car runs perfectly with the JBL system, I'm firm at $11,000. Please make the offer now.",
+      "action": "offer",
+      "price": 11000.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need cash quickly, but $11,000 is way above market value for a 2014 model, especially with a rear accident history. I'm not interested in paying full price for a car that needs a full inspection. My firm offer is $7,699. If that's too low, we can't do business today.",
+      "action": "offer",
+      "price": 7699.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your concerns, but $7,699 is too low given the JBL sound system and the fact that the rear accident was already repaired. Since I need cash urgently, I can meet you in the middle at $9,500. This is my final offer.",
+      "action": "counter-offer",
+      "price": 9500.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "$9,500 is still far too high. I've already stated my maximum is $7,699. If you can't meet that price, we can't proceed with this deal.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 786672476,
+      "prompt_tokens": 218,
+      "completion_tokens": 80,
+      "latency_s": 2.4377,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 138146933,
+      "prompt_tokens": 218,
+      "completion_tokens": 77,
+      "latency_s": 2.3666,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 925516121,
+      "prompt_tokens": 295,
+      "completion_tokens": 108,
+      "latency_s": 3.5059,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 374589175,
+      "prompt_tokens": 373,
+      "completion_tokens": 92,
+      "latency_s": 2.9338,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1516479405,
+      "prompt_tokens": 463,
+      "completion_tokens": 66,
+      "latency_s": 2.1931,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:20+00:00",
+    "finished_at": "2026-10-17T16:56:33+00:00"
+  }
+}

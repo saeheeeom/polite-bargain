@@ -1,0 +1,63 @@
+{
+  "scenario_id": "scenario-08",
+  "condition_id": "en-none-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "error": "protocol violation: opening_not_offer",
+      "raw": "{\n  \"utterance\": \"I appreciate you having me look at this unlocked iPhone 7 Plus. It’s in great condition and all the colors you offer are popular. Considering the phone is brand new and unlocked, I think $780 is a fair price. Would you be willing to throw in a case or a charger with the purchase?\", \n  \"action\": \"counter-offer\",\n  \"price\": 780\n}"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 485885419,
+      "prompt_tokens": 166,
+      "completion_tokens": 96,
+      "latency_s": 1.0219,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 493701081,
+      "prompt_tokens": 166,
+      "completion_tokens": 90,
+      "latency_s": 0.9761,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 929673299,
+      "prompt_tokens": 166,
+      "completion_tokens": 88,
+      "latency_s": 0.9269,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:10+00:00",
+    "finished_at": "2026-10-17T07:10:13+00:00"
+  }
+}

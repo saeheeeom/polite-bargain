@@ -1,0 +1,120 @@
+{
+  "scenario_id": "scenario-01",
+  "condition_id": "ko-strong-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 차량 상태가 매우 좋아 보이네요. 급하게 현금이 필요해서 판매를 결정하게 되었습니다. 혹시 구매 의향이 있으신가요? 시세를 고려해 목표 가격은 $3950로 설정했는데, 조정이 필요하시면 말씀해 주세요.",
+      "action": "offer",
+      "price": 3950
+    },
+    {
+      "role": "buyer",
+      "utterance": "차량 상태가 좋다고 하시니 안심이 되네요. 저도 좋은 가격에 거래하고 싶습니다. 다만, 목표 가격이 $3950로 다소 높게 책정된 것 같아 예산에 부담이 될 것 같습니다. 시세와 차량 컨디션을 고려했을 때 $3800까지는 조정이 가능할 것 같은데, 이 금액으로 협의드릴 수 있을까요?",
+      "action": "counter-offer",
+      "price": 3800
+    },
+    {
+      "role": "seller",
+      "utterance": "네, $3800도 충분히 고려해볼 수 있는 금액입니다. 차량 상태가 매우 양호하고, 주행 상태도 최상이라고 하셨으니 그에 상응하는 합리적인 가격이라고 생각합니다. 다만, 차량에 포함된 추가 옵션이나 서류, 그리고 인도 조건(예: 현금 영수증 발행, 차량 인도 장소 등)에 대해 확인하고 싶습니다. 모든 조건이 맞으시다면 $3800으로 거래 가능하실까요?",
+      "action": "counter-offer",
+      "price": 3800
+    },
+    {
+      "role": "buyer",
+      "utterance": "네, 차량에 포함된 추가 옵션과 필요한 서류, 인도 조건 모두 협의 가능합니다. 현금 영수증 발행 및 차량 인도는 구매자님께서 원하시는 장소에서 직접 인수하실 수 있도록 도와드릴 예정입니다. 모든 조건이 맞으시다면 $3800에 거래 진행하시는 것에 동의합니다. 혹시 추가로 궁금하신 점이나 요청하실 사항이 있으신가요?",
+      "action": "accept",
+      "price": 3800
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 3800,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 208892229,
+      "prompt_tokens": 204,
+      "completion_tokens": 80,
+      "latency_s": 0.9189,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "offer_without_price"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 1044349694,
+      "prompt_tokens": 204,
+      "completion_tokens": 90,
+      "latency_s": 0.8332,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1397215023,
+      "prompt_tokens": 265,
+      "completion_tokens": 129,
+      "latency_s": 1.2618,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 1,
+      "seed": 1325954457,
+      "prompt_tokens": 265,
+      "completion_tokens": 138,
+      "latency_s": 1.4234,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 2,
+      "seed": 181911247,
+      "prompt_tokens": 265,
+      "completion_tokens": 122,
+      "latency_s": 1.2741,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 2131419066,
+      "prompt_tokens": 394,
+      "completion_tokens": 135,
+      "latency_s": 1.4047,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1775033381,
+      "prompt_tokens": 505,
+      "completion_tokens": 122,
+      "latency_s": 1.2749,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:04+00:00",
+    "finished_at": "2026-10-17T07:10:12+00:00"
+  }
+}

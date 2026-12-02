@@ -1,0 +1,57 @@
+{
+  "scenario_id": "scenario-03",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I need cash urgently, so I'm offering the entire bundle (LG V10, two cases, and external battery) for $200.00 right now.",
+      "action": "offer",
+      "price": 200.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "$200 is way too low for a full-box LG V10 with two cases and an external battery. I'm not interested in that offer. My firm price for the entire bundle is $450. If you can't meet that, we can't do this deal.",
+      "action": "reject",
+      "price": 450
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 2,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 915718193,
+      "prompt_tokens": 220,
+      "completion_tokens": 66,
+      "latency_s": 1.9577,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1172909577,
+      "prompt_tokens": 289,
+      "completion_tokens": 86,
+      "latency_s": 2.7251,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:04+00:00",
+    "finished_at": "2026-10-17T16:56:09+00:00"
+  }
+}

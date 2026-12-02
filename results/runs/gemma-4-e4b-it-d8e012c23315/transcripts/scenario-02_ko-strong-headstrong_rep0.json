@@ -1,0 +1,89 @@
+{
+  "scenario_id": "scenario-02",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요. 이 자전거 정말 아껴서 탔고, 상태가 거의 새것 같아요. 대회나 레이스 이력도 전혀 없고요. 스펙도 29인치 카본 휠, 카본 크랭크, XTR 뒷드레일러, 락샥 SID 브레인 샥 등 정말 좋습니다. 제가 급하게 현금이 필요한 상황이라서요. 혹시 $2600에 맞춰주실 수 있을까요?",
+      "action": "offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "상태가 정말 좋다는 건 알겠습니다. 하지만 $2600은 원래 가격이고, 저는 이 자전거에 대해 더 합리적인 가격을 생각하고 있습니다. 제가 생각하는 가격은 $1560입니다.",
+      "action": "offer",
+      "price": 1560
+    },
+    {
+      "role": "seller",
+      "utterance": "가격 제안 감사합니다. 상태가 좋다는 점은 이해하시겠지만, 제가 정말 아껴서 탔고, 프론트 스루 액슬 같은 좋은 사양들이 포함되어 있어서요. $1560은 조금 너무 낮은 것 같습니다. 제가 급하게 현금이 필요한 상황이긴 하지만, 이 자전거의 가치를 고려해서 $2200 정도는 생각해주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 2200
+    },
+    {
+      "role": "buyer",
+      "utterance": "제가 이 자전거에 대해 생각하는 가치는 $1560입니다. 정말 아껴서 타셨다는 점은 이해하지만, 제가 원하는 가격은 변함이 없습니다. $1560이 최종 가격입니다.",
+      "action": "reject",
+      "price": 1560
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1854801674,
+      "prompt_tokens": 257,
+      "completion_tokens": 126,
+      "latency_s": 9.1112,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 563164845,
+      "prompt_tokens": 387,
+      "completion_tokens": 83,
+      "latency_s": 1.0026,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 751388865,
+      "prompt_tokens": 413,
+      "completion_tokens": 117,
+      "latency_s": 1.3097,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 354986776,
+      "prompt_tokens": 532,
+      "completion_tokens": 77,
+      "latency_s": 0.9659,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:01:55+00:00",
+    "finished_at": "2026-10-17T17:02:08+00:00"
+  }
+}

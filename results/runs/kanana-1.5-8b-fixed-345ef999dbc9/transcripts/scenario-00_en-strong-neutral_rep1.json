@@ -1,0 +1,62 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "en-strong-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "error": "Expecting value: line 4 column 12 (char 297)",
+      "raw": "{\n  \"utterance\": \"I appreciate your interest! This set is in great condition and includes everything needed for a comfortable bedroom setup. I'm flexible, but I'm looking to get close to my listed price of $275 to help you stay within budget for your new place.\",\n  \"action\": \"accept\",\n  \"price\": $275.0\n}"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1270015073,
+      "prompt_tokens": 166,
+      "completion_tokens": 72,
+      "latency_s": 0.8862,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "unknown_action"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 656681656,
+      "prompt_tokens": 166,
+      "completion_tokens": 74,
+      "latency_s": 0.6929,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "unknown_action"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 1236599083,
+      "prompt_tokens": 166,
+      "completion_tokens": 75,
+      "latency_s": 0.7143,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:04+00:00",
+    "finished_at": "2026-10-17T07:10:06+00:00"
+  }
+}

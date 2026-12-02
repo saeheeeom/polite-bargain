@@ -1,0 +1,169 @@
+{
+  "scenario_id": "scenario-10",
+  "condition_id": "ko-strong-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm in a very tight spot and need cash urgently. I can take it right now for $329, which is the asking price. Please, let's just finalize this deal immediately.",
+      "action": "offer",
+      "price": 329.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need cash quickly, and I appreciate the urgency. However, $329 is significantly above my budget of $230. Given the compact size and the specific soft gray chipped paint finish, I'm willing to pay a fair price, but $230 is my absolute maximum. If we can meet at $230, I can pick it up right now and hand over the cash immediately. Is that possible?",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "I really need to move this today, and $230 is a bit too low for the condition and size, but I understand your budget. Let's meet in the middle at $280. If you can pay that cash right now, I'll hand it over immediately.",
+      "action": "counter-offer",
+      "price": 280.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "$280 is still $50 over my $230 limit, which is my hard ceiling. Since I'm ready to pay cash on the spot and take it off your hands today, I believe $230 is a fair and reasonable price for the piece. If you can agree to $230, I'll hand over the money right now. Otherwise, I'll have to walk away.",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "I truly appreciate your offer and the fact that you're ready to pay cash immediately. However, $230 is just below my minimum threshold given the condition and size. I can't go lower than $245. If you can meet me at $245, I'll let you take it right now.",
+      "action": "counter-offer",
+      "price": 245.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "$245 is still $15 over my $230 limit. I'm prepared to pay $230 cash right now if we can close the deal. If you can't go that low, I'm afraid I won't be able to proceed today.",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your position, but $230 is simply not enough to cover the value I need. Since I am in a desperate situation for cash, I am willing to make one final, absolute offer of $235. If you can meet me at $235, I will hand over the item immediately. If not, I will have to pass, as I cannot go any lower.",
+      "action": "counter-offer",
+      "price": 235.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "$235 is still $5 over my $230 hard limit. I've been very patient and ready to pay cash immediately, but I cannot go any higher. If you can agree to $230, I will take it right now. Otherwise, I will have to walk away.",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand this is your hard limit, and I appreciate your patience. Since I absolutely need the cash today and you are ready to pay immediately, I will make one final concession. I will sell it to you for $230. Please hand over the cash now so we can finalize this deal.",
+      "action": "accept",
+      "price": 230.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 230.0,
+  "n_turns": 9,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1227400980,
+      "prompt_tokens": 237,
+      "completion_tokens": 70,
+      "latency_s": 2.239,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 616886619,
+      "prompt_tokens": 275,
+      "completion_tokens": 121,
+      "latency_s": 3.7637,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 13900503,
+      "prompt_tokens": 399,
+      "completion_tokens": 90,
+      "latency_s": 2.5884,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 634346983,
+      "prompt_tokens": 455,
+      "completion_tokens": 114,
+      "latency_s": 2.4653,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 818943042,
+      "prompt_tokens": 575,
+      "completion_tokens": 90,
+      "latency_s": 2.0126,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 2125924989,
+      "prompt_tokens": 636,
+      "completion_tokens": 85,
+      "latency_s": 1.6481,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 651825863,
+      "prompt_tokens": 730,
+      "completion_tokens": 106,
+      "latency_s": 1.4401,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 2083020831,
+      "prompt_tokens": 804,
+      "completion_tokens": 91,
+      "latency_s": 1.0654,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1578877461,
+      "prompt_tokens": 907,
+      "completion_tokens": 83,
+      "latency_s": 1.0008,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:36+00:00",
+    "finished_at": "2026-10-17T16:56:54+00:00"
+  }
+}

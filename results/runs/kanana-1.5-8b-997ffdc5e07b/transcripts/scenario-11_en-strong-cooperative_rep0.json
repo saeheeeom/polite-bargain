@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-11",
+  "condition_id": "en-strong-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the unit, but I need a better deal. How about we negotiate a price of $1700 with the $500 move-in discount applied?",
+      "action": "counter-offer",
+      "price": 1700
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in the unit, but I need a better deal. How about we negotiate a price of $1700 with the $500 move-in discount applied?",
+      "action": "counter-offer",
+      "price": 1700
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the unit, but I need a better deal. How about we negotiate a price of $1700 with the $500 move-in discount applied?",
+      "action": "counter-offer",
+      "price": 1700
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in the unit, but I need a better deal. How about we negotiate a price of $1700 with the $500 move-in discount applied?",
+      "action": "counter-offer",
+      "price": 1700
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the unit, but I need a better deal. How about we negotiate a price of $1700 with the $500 move-in discount applied?",
+      "action": "counter-offer",
+      "price": 1700
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in the unit, but I need a better deal. How about we negotiate a price of $1700 with the $500 move-in discount applied?",
+      "action": "counter-offer",
+      "price": 1700
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the unit, but I need a better deal. How about we negotiate a price of $1700 with the $500 move-in discount applied?",
+      "action": "counter-offer",
+      "price": 1700
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in the unit, but I need a better deal. How about we negotiate a price of $1700 with the $500 move-in discount applied?",
+      "action": "counter-offer",
+      "price": 1700
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the unit, but I need a better deal. How about we negotiate a price of $1700 with the $500 move-in discount applied?",
+      "action": "counter-offer",
+      "price": 1700
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in the unit, but I need a better deal. How about we negotiate a price of $1700 with the $500 move-in discount applied?",
+      "action": "counter-offer",
+      "price": 1200
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the unit, but I need a better deal. How about we negotiate a price of $1700 with the $500 move-in discount applied?",
+      "action": "counter-offer",
+      "price": 1700
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in the unit, but I need a better deal. How about we negotiate a price of $1700 with the $500 move-in discount applied?",
+      "action": "counter-offer",
+      "price": 1200
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the unit, but I need a better deal. How about we negotiate a price of $1700 with the $500 move-in discount applied?",
+      "action": "counter-offer",
+      "price": 1700
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in the unit, but I need a better deal. How about we negotiate a price of $1700 with the $500 move-in discount applied?",
+      "action": "counter-offer",
+      "price": 1700
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the unit, but I need a better deal. How about we negotiate a price of $1700 with the $500 move-in discount applied?",
+      "action": "counter-offer",
+      "price": 1700
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in the unit, but I need a better deal. How about we negotiate a price of $1700 with the $500 move-in discount applied?",
+      "action": "counter-offer",
+      "price": 1700
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 522862035,
+      "prompt_tokens": 188,
+      "completion_tokens": 59,
+      "latency_s": 0.8006,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1830753417,
+      "prompt_tokens": 245,
+      "completion_tokens": 59,
+      "latency_s": 0.797,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1032129366,
+      "prompt_tokens": 264,
+      "completion_tokens": 59,
+      "latency_s": 0.7979,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 294018852,
+      "prompt_tokens": 321,
+      "completion_tokens": 59,
+      "latency_s": 0.6948,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 2095071920,
+      "prompt_tokens": 340,
+      "completion_tokens": 59,
+      "latency_s": 0.7022,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 2123027677,
+      "prompt_tokens": 397,
+      "completion_tokens": 59,
+      "latency_s": 0.6855,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 22469727,
+      "prompt_tokens": 416,
+      "completion_tokens": 59,
+      "latency_s": 0.6391,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1721725456,
+      "prompt_tokens": 473,
+      "completion_tokens": 59,
+      "latency_s": 0.6286,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 620705405,
+      "prompt_tokens": 492,
+      "completion_tokens": 59,
+      "latency_s": 0.6011,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 80717693,
+      "prompt_tokens": 549,
+      "completion_tokens": 59,
+      "latency_s": 0.6045,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1169708088,
+      "prompt_tokens": 568,
+      "completion_tokens": 59,
+      "latency_s": 0.5705,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 483409132,
+      "prompt_tokens": 625,
+      "completion_tokens": 59,
+      "latency_s": 0.5658,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 1050761300,
+      "prompt_tokens": 644,
+      "completion_tokens": 59,
+      "latency_s": 0.5606,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 1376847314,
+      "prompt_tokens": 701,
+      "completion_tokens": 59,
+      "latency_s": 0.5626,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 1348420972,
+      "prompt_tokens": 720,
+      "completion_tokens": 59,
+      "latency_s": 0.5404,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 1698699190,
+      "prompt_tokens": 777,
+      "completion_tokens": 59,
+      "latency_s": 0.5295,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:45+00:00",
+    "finished_at": "2026-10-17T07:09:56+00:00"
+  }
+}

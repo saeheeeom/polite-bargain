@@ -1,0 +1,89 @@
+{
+  "scenario_id": "scenario-03",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I need cash urgently, so I'm offering the entire bundle (LG V10, two cases, and external battery) for $200.00 right now.",
+      "action": "offer",
+      "price": 200.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need cash urgently, but $200 is too low for the phone alone, let alone with two cases and a charger. I'm willing to meet you halfway on the charger to close this deal quickly. How about $150 for the entire bundle?",
+      "action": "counter-offer",
+      "price": 150.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your offer, but $150 is still too low given the phone's condition and the included accessories. Since I need cash urgently, I can accept $175 for the entire bundle right now to close the deal immediately.",
+      "action": "counter-offer",
+      "price": 175.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "$175 is a fair compromise considering the urgency and the included accessories. I'll accept that price for the entire bundle right now.",
+      "action": "accept",
+      "price": 175.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 175.0,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 873520848,
+      "prompt_tokens": 220,
+      "completion_tokens": 66,
+      "latency_s": 2.1206,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1596300684,
+      "prompt_tokens": 286,
+      "completion_tokens": 88,
+      "latency_s": 2.7192,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1280048920,
+      "prompt_tokens": 343,
+      "completion_tokens": 81,
+      "latency_s": 2.7697,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1903228003,
+      "prompt_tokens": 424,
+      "completion_tokens": 57,
+      "latency_s": 1.8954,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:03+00:00",
+    "finished_at": "2026-10-17T16:56:13+00:00"
+  }
+}

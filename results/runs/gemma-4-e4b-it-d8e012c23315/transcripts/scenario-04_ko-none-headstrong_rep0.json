@@ -1,0 +1,121 @@
+{
+  "scenario_id": "scenario-04",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요! 이 블랙 라레이 3단 빈티지 자전거에 관심 가져주셔서 감사합니다. 이 자전거는 60~70년대 클래식한 매력과 함께, 타이어와 브레이크는 새 제품으로 교체했고 3단 변속기까지 완벽하게 정비해서 상태가 정말 좋습니다. 편안한 더치 바이크 스타일의 승차감도 장점이죠. 정가 $125.0에 판매하고 있는데, 이 가격이 합리적이라고 생각합니다.",
+      "action": "offer",
+      "price": 125.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "자전거 상태가 정말 좋아 보이네요. 부품 교체도 잘 되어 있고, 클래식한 디자인도 마음에 듭니다. 하지만 $125는 저에게는 조금 부담스러운 가격입니다. 제가 생각하는 합리적인 가격은 $62입니다.",
+      "action": "offer",
+      "price": 62.0
+    },
+    {
+      "role": "seller",
+      "utterance": "가격 제안 감사합니다. 이 자전거가 얼마나 잘 관리되었고, 새 부품으로 업그레이드되었는지 고려해 주시면 좋겠습니다. $62는 저희가 생각하는 가치보다 상당히 낮은 금액인 것 같습니다. 혹시 $100 정도는 고려해 주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 100
+    },
+    {
+      "role": "buyer",
+      "utterance": "솔직히 말씀드리면, $100도 저에게는 여전히 너무 높은 가격입니다. 이 자전거를 정말 갖고 싶지만, 제가 생각하는 가치는 $62에서 크게 벗어나지 않아요. $62가 제가 드릴 수 있는 마지막 제안입니다.",
+      "action": "counter-offer",
+      "price": 62
+    },
+    {
+      "role": "seller",
+      "utterance": "제가 이 자전거에 들인 정비 비용과 클래식 빈티지 자전거의 가치를 고려했을 때, $125가 가장 적절한 가격이라고 생각합니다. 하지만 고객님께서 정말 원하신다면, 마지막으로 $110까지는 맞춰드릴 수 있습니다. 이 가격이 괜찮으신가요?",
+      "action": "counter-offer",
+      "price": 110
+    },
+    {
+      "role": "buyer",
+      "utterance": "죄송하지만, $110도 제가 생각하는 가격보다 너무 높습니다. 저는 $62를 고수하고 싶습니다. 이 가격이 안 되시면, 아쉽지만 다른 자전거를 찾아봐야 할 것 같습니다.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 6,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1761135632,
+      "prompt_tokens": 197,
+      "completion_tokens": 141,
+      "latency_s": 1.7519,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1579566911,
+      "prompt_tokens": 349,
+      "completion_tokens": 86,
+      "latency_s": 1.0624,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1090309876,
+      "prompt_tokens": 375,
+      "completion_tokens": 96,
+      "latency_s": 1.1233,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1723503148,
+      "prompt_tokens": 482,
+      "completion_tokens": 89,
+      "latency_s": 1.087,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 672895646,
+      "prompt_tokens": 511,
+      "completion_tokens": 100,
+      "latency_s": 1.2019,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 881487371,
+      "prompt_tokens": 622,
+      "completion_tokens": 75,
+      "latency_s": 0.8707,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:06+00:00",
+    "finished_at": "2026-10-17T17:02:13+00:00"
+  }
+}

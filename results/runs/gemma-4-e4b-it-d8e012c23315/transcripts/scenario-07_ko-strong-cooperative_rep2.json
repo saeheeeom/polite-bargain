@@ -1,0 +1,153 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 타운하우스 정말 마음에 들어요. 하지만 제가 지금 급하게 자금이 필요한 상황이라서요. 혹시 월세를 $1650로 조정해 주실 수 있을까요?",
+      "action": "offer",
+      "price": 1650
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 타운하우스 정말 마음에 들어요. 하지만 제가 지금 급하게 자금이 필요한 상황이라서요. 혹시 월세를 $1650로 조정해 주실 수 있을까요?",
+      "action": "offer",
+      "price": 1650
+    },
+    {
+      "role": "seller",
+      "utterance": "저는 $1650는 조금 어렵습니다. 제가 제시할 수 있는 최선은 $1750입니다. 이 가격이라면 어떠신가요?",
+      "action": "counter-offer",
+      "price": 1750
+    },
+    {
+      "role": "buyer",
+      "utterance": "제안해주신 $1750도 매력적이지만, 제가 목표로 했던 $1656에 조금 더 가까워지면 정말 좋겠어요. 혹시 $1700 정도는 가능하실까요? 이 정도면 서로 만족할 만한 합의가 될 것 같은데요.",
+      "action": "counter-offer",
+      "price": 1700
+    },
+    {
+      "role": "seller",
+      "utterance": "음... $1700도 고려해 볼 수는 있지만, 제가 이 집을 정말 빨리 임대하고 싶어서요. 제가 제시할 수 있는 마지막 가격은 $1750입니다. 이 가격으로 바로 계약 진행할 수 있을까요?",
+      "action": "counter-offer",
+      "price": 1750
+    },
+    {
+      "role": "buyer",
+      "utterance": "알겠습니다. $1750도 괜찮지만, 저희가 서로 빠르게 합의하고 싶으니, 혹시 $1680 정도는 어떠실까요? 이 정도면 제가 최대한 양보하는 선이라고 생각합니다.",
+      "action": "counter-offer",
+      "price": 1680
+    },
+    {
+      "role": "seller",
+      "utterance": "죄송하지만, $1680는 제가 받아들이기 어렵습니다. 제가 제시한 $1750가 이 집의 현재 가치를 반영하는 최저선이라고 생각합니다. 이 가격으로 결정해 주시면 바로 계약서 작성 도와드리겠습니다.",
+      "action": "counter-offer",
+      "price": 1750
+    },
+    {
+      "role": "buyer",
+      "utterance": "알겠습니다. $1750으로 결정하는 것에 동의합니다. 바로 계약 진행해 주시면 감사하겠습니다.",
+      "action": "accept",
+      "price": 1750
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 1750,
+  "n_turns": 8,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1815966643,
+      "prompt_tokens": 257,
+      "completion_tokens": 76,
+      "latency_s": 0.8745,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1026732311,
+      "prompt_tokens": 330,
+      "completion_tokens": 71,
+      "latency_s": 0.8006,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 763092449,
+      "prompt_tokens": 351,
+      "completion_tokens": 71,
+      "latency_s": 0.8875,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 625018449,
+      "prompt_tokens": 417,
+      "completion_tokens": 96,
+      "latency_s": 1.1539,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 33911916,
+      "prompt_tokens": 461,
+      "completion_tokens": 84,
+      "latency_s": 1.0008,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1555309652,
+      "prompt_tokens": 545,
+      "completion_tokens": 80,
+      "latency_s": 0.9838,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 751876883,
+      "prompt_tokens": 573,
+      "completion_tokens": 87,
+      "latency_s": 1.051,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 267303429,
+      "prompt_tokens": 660,
+      "completion_tokens": 54,
+      "latency_s": 0.6817,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:12+00:00",
+    "finished_at": "2026-10-17T17:02:20+00:00"
+  }
+}

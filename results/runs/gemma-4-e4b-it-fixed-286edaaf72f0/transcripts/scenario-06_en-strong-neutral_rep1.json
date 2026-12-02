@@ -1,0 +1,169 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "en-strong-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "Hi, I'm interested in the 2014 Rogue. Is the $11,000 firm, or is there any flexibility on the price?",
+      "action": "offer",
+      "price": 11000
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm very interested, but $11,000 is a bit outside my budget. Would you be willing to consider an offer closer to $7,700?",
+      "action": "offer",
+      "price": 7700
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your interest, but $7,700 is significantly lower than what I need for this car. Given that it drives perfectly and has the JBL system, I really need to stick close to my asking price. How about we meet in the middle at $10,200?",
+      "action": "counter-offer",
+      "price": 10200
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you want to get a fair price, and I agree it's a solid car. However, considering it's a 2014 model with a rear hit, $10,200 is still too high for me. Could we meet closer to $8,500?",
+      "action": "counter-offer",
+      "price": 8500
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your hesitation regarding the age and the rear damage, but I've already factored those into my pricing, and the car runs flawlessly. Since I need to sell this quickly for cash, I can come down a little further, but I can't go as low as $8,500. How about we settle at $9,500? That's a significant drop from my original price.",
+      "action": "counter-offer",
+      "price": 9500
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate you lowering the price, and I do want to buy the Rogue. $9,500 is still more than I was hoping to spend. If we could meet at $8,200, I think we could make a deal right now.",
+      "action": "counter-offer",
+      "price": 8200
+    },
+    {
+      "role": "seller",
+      "utterance": "I really want to make this work for both of us, but $8,200 is simply not feasible for me right now. I need to get close to my target price since I need the cash quickly. If you can meet me at $9,000, I can finalize the sale today.",
+      "action": "counter-offer",
+      "price": 9000
+    },
+    {
+      "role": "buyer",
+      "utterance": "Okay, $9,000 is still a stretch for me, but I'm getting closer. How about we meet in the middle at $8,750? That feels like a fair compromise for both of us.",
+      "action": "counter-offer",
+      "price": 8750
+    },
+    {
+      "role": "seller",
+      "utterance": "I've already made a significant concession coming down from $11,000 to $9,000, and I really need to hit my target price since I need the cash quickly. I can't go lower than $9,000. If you can meet me there, we can close the deal right now.",
+      "action": "reject",
+      "price": 9000
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 9,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 877242180,
+      "prompt_tokens": 186,
+      "completion_tokens": 65,
+      "latency_s": 0.8503,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 96335399,
+      "prompt_tokens": 219,
+      "completion_tokens": 67,
+      "latency_s": 0.8902,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 385346246,
+      "prompt_tokens": 290,
+      "completion_tokens": 85,
+      "latency_s": 1.2013,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 880709281,
+      "prompt_tokens": 348,
+      "completion_tokens": 87,
+      "latency_s": 1.284,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1855845760,
+      "prompt_tokens": 448,
+      "completion_tokens": 109,
+      "latency_s": 1.3924,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 747409802,
+      "prompt_tokens": 530,
+      "completion_tokens": 77,
+      "latency_s": 0.9903,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 2078826903,
+      "prompt_tokens": 620,
+      "completion_tokens": 87,
+      "latency_s": 1.1132,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 347510826,
+      "prompt_tokens": 680,
+      "completion_tokens": 71,
+      "latency_s": 0.9176,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1770314833,
+      "prompt_tokens": 764,
+      "completion_tokens": 92,
+      "latency_s": 1.205,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "286edaaf72f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:39+00:00",
+    "finished_at": "2026-10-17T17:02:49+00:00"
+  }
+}

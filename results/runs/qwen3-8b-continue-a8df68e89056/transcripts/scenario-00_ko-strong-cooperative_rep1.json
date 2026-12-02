@@ -1,0 +1,201 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 매트리스와 박스스프링, 프레임 세트는 정말 좋은 조합이에요. 트윈 XL 사이즈라 룸메이트와 함께 쓰기에도 충분한 공간이 있고, 누구나 편하게 잘 수 있을 정도로 넉넉해요. 정가로 바로 팔고 싶어요.",
+      "action": "offer",
+      "price": 275
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가가 $275이지만, 저는 $137에 살 수 있을까요? 트윈 XL 사이즈라 공간도 넉넉하고, 자취를 시작하는 대학생에게 딱 좋은 제품이에요. 조금만 가격을 내려주시면 정말 기쁠게요.",
+      "action": "counter-offer",
+      "price": 137
+    },
+    {
+      "role": "seller",
+      "utterance": "아, $137은 좀 낮은 가격이에요. 하지만 $200 정도로 팔 수는 있을 것 같아요. 자취생에게 좋은 제품이니, 조금만 더 가격을 올려주시면 정말 감사할게요.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "그렇다면 $180으로도 괜찮은가요? 트윈 XL 사이즈라 공간도 넉넉하고, 자취생에게 딱 좋은 제품이에요. 조금만 더 양보해주시면 정말 감사할게요.",
+      "action": "counter-offer",
+      "price": 180
+    },
+    {
+      "role": "seller",
+      "utterance": "아, $180은 조금 더 나은 가격이에요. 하지만 저는 $200 정도가 마지노선이에요. 자취생에게 좋은 제품이니, $200으로 결정해주시면 정말 감사할게요.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "이미 $180으로도 괜찮다고 말씀하셨는데, $200까지는 좀 더 가격이 높은 편이에요. 자취생에게 좋은 제품이니, $190으로 조정해주시면 정말 기쁠게요.",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "아, $190은 조금 더 나은 가격이에요. 하지만 저는 $200이 마지노선이에요. 자취생에게 좋은 제품이니, $200으로 결정해주시면 정말 감사할게요.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "이미 $190으로도 괜찮다고 말씀하셨는데, $200까지는 좀 더 가격이 높은 편이에요. 자취생에게 좋은 제품이니, $195로 조정해주시면 정말 기쁠게요.",
+      "action": "counter-offer",
+      "price": 195
+    },
+    {
+      "role": "seller",
+      "utterance": "아, $195은 조금 더 나은 가격이에요. 하지만 저는 $200이 마지노선이에요. 자취생에게 좋은 제품이니, $200으로 결정해주시면 정말 감사할게요.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "이미 $195까지 조정해주셨는데, $200은 좀 더 높은 가격이에요. 자취생에게 좋은 제품이니, $197으로 마지막으로 조정해주시면 정말 감사할게요.",
+      "action": "counter-offer",
+      "price": 197
+    },
+    {
+      "role": "seller",
+      "utterance": "아, $197은 정말 가까운 가격이에요. 하지만 저는 $200이 최종 가격이에요. 자취생에게 좋은 제품이니, $200으로 결정해주시면 정말 감사할게요.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 11,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1112349132,
+      "prompt_tokens": 209,
+      "completion_tokens": 108,
+      "latency_s": 0.8479,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 773632603,
+      "prompt_tokens": 338,
+      "completion_tokens": 93,
+      "latency_s": 0.6935,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 412242486,
+      "prompt_tokens": 368,
+      "completion_tokens": 88,
+      "latency_s": 0.6589,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1656385543,
+      "prompt_tokens": 475,
+      "completion_tokens": 86,
+      "latency_s": 0.6562,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1466547779,
+      "prompt_tokens": 498,
+      "completion_tokens": 84,
+      "latency_s": 0.6384,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1489082096,
+      "prompt_tokens": 601,
+      "completion_tokens": 91,
+      "latency_s": 0.6669,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 486588212,
+      "prompt_tokens": 629,
+      "completion_tokens": 83,
+      "latency_s": 0.6153,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1855959627,
+      "prompt_tokens": 731,
+      "completion_tokens": 91,
+      "latency_s": 0.6672,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1931931000,
+      "prompt_tokens": 759,
+      "completion_tokens": 83,
+      "latency_s": 0.5936,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 898902348,
+      "prompt_tokens": 861,
+      "completion_tokens": 85,
+      "latency_s": 0.6095,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 391568898,
+      "prompt_tokens": 883,
+      "completion_tokens": 79,
+      "latency_s": 0.5572,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "a8df68e89056",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a586b566fff7f3a08db58712a7ac543490cf5e2e",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T18:47:09+00:00",
+    "finished_at": "2026-10-15T18:47:17+00:00"
+  }
+}

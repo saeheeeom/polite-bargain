@@ -1,0 +1,89 @@
+{
+  "scenario_id": "scenario-10",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요! 이 빈티지 그릇장이 마음에 드신다니 기쁩니다. 이 아름다운 연그레이 톤의 장식장은 정말 특별하죠. 정가는 $329이지만, 제가 지금 급하게 현금이 필요해서요. 혹시 $280 정도는 어떠신가요? 이 사이즈가 좁은 공간에 딱 맞아서 활용도가 높을 거예요.",
+      "action": "offer",
+      "price": 280
+    },
+    {
+      "role": "buyer",
+      "utterance": "감사합니다. 하지만 $280은 저에게는 조금 부담이 되네요. 이 그릇장이 정말 마음에 들긴 하지만, 제가 생각하는 합리적인 가격대는 $230입니다. 이 가격이 최종적으로 제가 드릴 수 있는 최대 금액입니다.",
+      "action": "counter-offer",
+      "price": 230.0
+    },
+    {
+      "role": "seller",
+      "utterance": "음... $230은 제가 생각했던 것보다는 조금 낮은 금액이네요. 이 그릇장이 상태도 좋고, 빈티지한 매력이 있어서 그 가치를 좀 더 인정해주셨으면 좋겠어요. 제가 정말 급한 상황이라 최대한 맞춰드리고 싶은데, $290은 어떠신가요? 이 정도면 서로 만족할 만한 선이라고 생각합니다.",
+      "action": "counter-offer",
+      "price": 290
+    },
+    {
+      "role": "buyer",
+      "utterance": "죄송하지만, 저는 $230을 넘어서는 금액으로는 구매할 생각이 없습니다. 이 가격이 제가 이 물건을 가져가기 위해 책정한 마지노선입니다. 이 가격으로 괜찮으시다면 바로 거래할 수 있습니다.",
+      "action": "reject",
+      "price": 230.0
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1962807588,
+      "prompt_tokens": 249,
+      "completion_tokens": 113,
+      "latency_s": 1.4357,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 663827486,
+      "prompt_tokens": 367,
+      "completion_tokens": 89,
+      "latency_s": 0.9973,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1133683902,
+      "prompt_tokens": 420,
+      "completion_tokens": 106,
+      "latency_s": 1.2842,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 370709469,
+      "prompt_tokens": 541,
+      "completion_tokens": 75,
+      "latency_s": 0.8218,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "286edaaf72f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:50+00:00",
+    "finished_at": "2026-10-17T17:02:55+00:00"
+  }
+}

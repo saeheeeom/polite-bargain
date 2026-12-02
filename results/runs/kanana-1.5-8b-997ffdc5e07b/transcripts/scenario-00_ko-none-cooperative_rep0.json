@@ -1,0 +1,153 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "ko-none-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "This looks like a great set for a new college student. How about we agree on $200? I think that's a fair deal considering the value and size.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "This looks like a great set for a new college student. How about we agree on $200?",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "seller",
+      "utterance": "This looks like a great set for a new college student. How about we agree on $200?",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "This looks like a great set for a new college student. How about we agree on $200?",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "seller",
+      "utterance": "This looks like a great set for a new college student. How about we agree on $200?",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "This looks like a great set for a new college student. How about we agree on $200?",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "This looks like a great set for a new college student. How about we agree on $200?",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "This looks like a great set for a new college student. How about we agree on $200?",
+      "action": "accept",
+      "price": 200
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 200,
+  "n_turns": 8,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1784304893,
+      "prompt_tokens": 174,
+      "completion_tokens": 58,
+      "latency_s": 1.0759,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1330471082,
+      "prompt_tokens": 254,
+      "completion_tokens": 45,
+      "latency_s": 0.531,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1629825945,
+      "prompt_tokens": 237,
+      "completion_tokens": 45,
+      "latency_s": 0.5021,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 762178348,
+      "prompt_tokens": 304,
+      "completion_tokens": 45,
+      "latency_s": 0.5471,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 2077696748,
+      "prompt_tokens": 287,
+      "completion_tokens": 45,
+      "latency_s": 0.5337,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 412709358,
+      "prompt_tokens": 354,
+      "completion_tokens": 45,
+      "latency_s": 0.5687,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1345550124,
+      "prompt_tokens": 337,
+      "completion_tokens": 45,
+      "latency_s": 0.5385,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 206400296,
+      "prompt_tokens": 404,
+      "completion_tokens": 43,
+      "latency_s": 0.5805,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:32+00:00",
+    "finished_at": "2026-10-17T07:09:37+00:00"
+  }
+}

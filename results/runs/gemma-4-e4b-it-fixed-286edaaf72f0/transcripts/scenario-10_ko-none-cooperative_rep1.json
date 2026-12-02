@@ -1,0 +1,201 @@
+{
+  "scenario_id": "scenario-10",
+  "condition_id": "ko-none-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요! 이 빈티지 그릇장은 정말 매력적이죠. 부드러운 연그레이 톤이 인테리어에 포인트를 줄 것 같아요. 혹시 가격 조정이 가능할까요? 제가 $280 정도 생각하고 있었는데, 어떻게 생각하시나요?",
+      "action": "offer",
+      "price": 280
+    },
+    {
+      "role": "buyer",
+      "utterance": "감사합니다. 정말 마음에 드는 제품이네요. 하지만 제가 생각했던 목표 가격이 조금 더 낮아서요. 혹시 $230 정도까지는 고려해 주실 수 있을까요? 이 제품을 빨리 가져가고 싶어서요.",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "제안해주셔서 감사합니다. $230은 제가 생각했던 범위보다 조금 낮은 것 같아서요. 이 그릇장이 상태도 좋고, 빈티지한 매력이 있어서요. 혹시 $300 정도는 어떠신가요? 이 가격이면 서로 만족할 수 있을 것 같은데.",
+      "action": "counter-offer",
+      "price": 300
+    },
+    {
+      "role": "buyer",
+      "utterance": "음... $300은 조금 부담스럽네요. 하지만 이 제품을 정말 원하고 있고, 빨리 거래를 마무리하고 싶습니다. 저희가 중간 지점을 찾는 게 어떨까요? $250 정도는 어떠신가요? 이 정도면 서로 만족할 만한 합의가 될 것 같습니다.",
+      "action": "counter-offer",
+      "price": 250
+    },
+    {
+      "role": "seller",
+      "utterance": "음... $250도 매력적인 제안이긴 합니다. 하지만 제가 이 그릇장에 투자한 시간과 노력, 그리고 이 제품의 가치를 고려했을 때, $285 정도가 마지막 제안이 될 것 같습니다. 이 가격에 바로 가져가실 수 있다면 좋겠네요.",
+      "action": "counter-offer",
+      "price": 285
+    },
+    {
+      "role": "buyer",
+      "utterance": "알겠습니다. $285도 좋은 가격이지만, 저는 정말 이 제품을 합리적인 가격에 가져가고 싶습니다. 저희가 $230에서 시작해서 $250까지 갔으니, 마지막으로 $240은 어떠실까요? 이 정도면 양쪽 모두에게 괜찮은 합의가 될 것 같습니다.",
+      "action": "counter-offer",
+      "price": 240
+    },
+    {
+      "role": "seller",
+      "utterance": "음... $240도 고려해 볼 만한 금액이긴 합니다. 하지만 제가 처음에 생각했던 목표 가격이 $329였고, 이 제품의 상태와 희소성을 감안하면 그보다는 조금 더 높은 가격을 생각하고 있습니다. 마지막으로 $290에 맞춰주시면 감사하겠습니다. 이 가격이 제가 드릴 수 있는 최대치입니다.",
+      "action": "counter-offer",
+      "price": 290
+    },
+    {
+      "role": "buyer",
+      "utterance": "저는 정말 이 그릇장을 갖고 싶습니다. $290은 저에게는 조금 버거운 금액입니다. 저희가 $240에서 합의를 보려고 노력했는데, 혹시 $255 정도는 가능하실까요? 이 정도면 제가 기꺼이 양보할 수 있는 최대치입니다.",
+      "action": "counter-offer",
+      "price": 255
+    },
+    {
+      "role": "seller",
+      "utterance": "솔직히 말씀드리면, $255는 제가 받아들이기에는 조금 아쉽습니다. 하지만 당신이 이 제품에 정말 관심이 있다는 점을 이해합니다. 제가 마지막으로 한 번 더 양보해 드릴 수 있는 금액은 $275입니다. 이 가격이 최종 가격이 될 것 같습니다.",
+      "action": "counter-offer",
+      "price": 275
+    },
+    {
+      "role": "buyer",
+      "utterance": "음... $275도 정말 고민되네요. 하지만 저는 이 제품을 꼭 가져가고 싶습니다. $275는 저에게는 조금 부담이 되지만, 이 제품의 가치를 인정하고 싶습니다. 마지막으로 $250에 맞춰주시면 정말 감사하겠습니다. 이 가격에 바로 픽업할게요.",
+      "action": "counter-offer",
+      "price": 250
+    },
+    {
+      "role": "seller",
+      "utterance": "정말 고민되네요. 하지만 당신이 이 제품을 정말 원하고, 이 정도까지 협상해 주신 점을 고려해서, 제가 마지막으로 한 번 더 양보해 드리겠습니다. $275에 거래하시죠. 이 가격이 최종입니다.",
+      "action": "accept",
+      "price": 275
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 275,
+  "n_turns": 11,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1440991028,
+      "prompt_tokens": 240,
+      "completion_tokens": 89,
+      "latency_s": 1.135,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 879528929,
+      "prompt_tokens": 341,
+      "completion_tokens": 84,
+      "latency_s": 1.0504,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1551222765,
+      "prompt_tokens": 384,
+      "completion_tokens": 89,
+      "latency_s": 1.2374,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 16342014,
+      "prompt_tokens": 493,
+      "completion_tokens": 89,
+      "latency_s": 1.2028,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1229013072,
+      "prompt_tokens": 549,
+      "completion_tokens": 87,
+      "latency_s": 0.9594,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 503228284,
+      "prompt_tokens": 656,
+      "completion_tokens": 95,
+      "latency_s": 0.9859,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1151590520,
+      "prompt_tokens": 718,
+      "completion_tokens": 101,
+      "latency_s": 0.956,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1202994092,
+      "prompt_tokens": 839,
+      "completion_tokens": 89,
+      "latency_s": 0.7665,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 552868012,
+      "prompt_tokens": 895,
+      "completion_tokens": 89,
+      "latency_s": 0.733,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 2086000327,
+      "prompt_tokens": 1004,
+      "completion_tokens": 94,
+      "latency_s": 0.7306,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 429101046,
+      "prompt_tokens": 1065,
+      "completion_tokens": 76,
+      "latency_s": 0.569,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "286edaaf72f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:49+00:00",
+    "finished_at": "2026-10-17T17:02:59+00:00"
+  }
+}

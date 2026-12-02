@@ -1,0 +1,95 @@
+{
+  "scenario_id": "scenario-01",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 차량 상태가 매우 좋아 보이네요. 급하게 현금이 필요해서 판매를 결정하게 되었습니다. 혹시 원하시는 가격대가 있으신가요? 저는 정가 $3950에 맞춰드릴 수 있습니다.",
+      "action": "offer",
+      "price": 3950
+    },
+    {
+      "role": "buyer",
+      "utterance": "감사합니다. 차량 상태가 좋은 만큼 적정 가격을 고려해주셔서 기쁩니다. 하지만 목표로 하는 구매 가격은 $3634입니다. 이 금액으로 거래가 가능하다면 바로 진행하고 싶습니다.",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "seller",
+      "utterance": "알겠습니다. $3634도 좋은 조건이라고 생각합니다. 차량 상태나 연식 등을 고려했을 때 합리적인 가격이라고 판단됩니다. 다만, 차량에 추가로 포함시킬 수 있는 옵션이나 서류, 혹은 추가 서비스가 있을지 고민해보겠습니다. 바로 $3634로 거래 가능합니다.",
+      "action": "accept",
+      "price": 3634
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 3634,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 771373534,
+      "prompt_tokens": 204,
+      "completion_tokens": 82,
+      "latency_s": 0.9444,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "offer_without_price"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 534643644,
+      "prompt_tokens": 204,
+      "completion_tokens": 69,
+      "latency_s": 0.6538,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 1789514342,
+      "prompt_tokens": 204,
+      "completion_tokens": 81,
+      "latency_s": 0.7915,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1285185090,
+      "prompt_tokens": 295,
+      "completion_tokens": 77,
+      "latency_s": 0.7702,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1386488935,
+      "prompt_tokens": 340,
+      "completion_tokens": 98,
+      "latency_s": 1.0147,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:04+00:00",
+    "finished_at": "2026-10-17T07:10:08+00:00"
+  }
+}

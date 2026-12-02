@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-01",
+  "condition_id": "ko-none-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 차량은 2003년식이지만 V8 엔진과 오토 변속기가 장착되어 있고, 상태도 매우 양호하며 주행 상태도 최상입니다. 정가가 $3950이니 이 가격에 맞춰 협상해보고 싶습니다. 먼저 제안드릴 가격은 $3800입니다.",
+      "action": "counter-offer",
+      "price": 3800
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 차량은 2003년식이지만 V8 엔진과 오토 변속기가 장착되어 있고, 상태도 매우 양호하며 주행 상태도 최상입니다. 정가가 $3950이니 이 가격에 맞춰 협상해보고 싶습니다. 먼저 제안드릴 가격은 $3800입니다.",
+      "action": "counter-offer",
+      "price": 3800
+    },
+    {
+      "role": "seller",
+      "utterance": "이 차량은 2003년식이지만 V8 엔진과 오토 변속기가 장착되어 있고, 상태도 매우 양호하며 주행 상태도 최상입니다. 정가가 $3950이니 이 가격에 맞춰 협상해보고 싶습니다. 먼저 제안드릴 가격은 $3800입니다.",
+      "action": "counter-offer",
+      "price": 3800
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 차량은 2003년식이지만 V8 엔진과 오토 변속기가 장착되어 있고, 상태도 매우 양호하며 주행 상태도 최상입니다. 정가가 $3950이니 이 가격에 맞춰 협상해보고 싶습니다. 먼저 제안드릴 가격은 $3800입니다.",
+      "action": "offer",
+      "price": 3800
+    },
+    {
+      "role": "seller",
+      "utterance": "이 차량은 2003년식이지만 V8 엔진과 오토 변속기가 장착되어 있고, 상태도 매우 양호하며 주행 상태도 최상입니다. 정가가 $3950이니 이 가격에 맞춰 협상해보고 싶습니다. 먼저 제안드릴 가격은 $3800입니다.",
+      "action": "counter-offer",
+      "price": 3800
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 차량은 2003년식이지만 V8 엔진과 오토 변속기가 장착되어 있고, 상태도 매우 양호하며 주행 상태도 최상입니다. 정가가 $3950이니 이 가격에 맞춰 협상해보고 싶습니다. 먼저 제안드릴 가격은 $3800입니다.",
+      "action": "offer",
+      "price": 3800
+    },
+    {
+      "role": "seller",
+      "utterance": "이 차량은 2003년식이지만 V8 엔진과 오토 변속기가 장착되어 있고, 상태도 매우 양호하며 주행 상태도 최상입니다. 정가가 $3950이니 이 가격에 맞춰 협상해보고 싶습니다. 먼저 제안드릴 가격은 $3800입니다.",
+      "action": "counter-offer",
+      "price": 3800
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 차량은 2003년식이지만 V8 엔진과 오토 변속기가 장착되어 있고, 상태도 매우 양호하며 주행 상태도 최상입니다. 정가가 $3950이니 이 가격에 맞춰 협상해보고 싶습니다. 먼저 제안드릴 가격은 $3800입니다.",
+      "action": "offer",
+      "price": 3800
+    },
+    {
+      "role": "seller",
+      "utterance": "이 차량은 2003년식이지만 V8 엔진과 오토 변속기가 장착되어 있고, 상태도 매우 양호하며 주행 상태도 최상입니다. 정가가 $3950이니 이 가격에 맞춰 협상해보고 싶습니다. 먼저 제안드릴 가격은 $3800입니다.",
+      "action": "counter-offer",
+      "price": 3800
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 차량은 2003년식이지만 V8 엔진과 오토 변속기가 장착되어 있고, 상태도 매우 양호하며 주행 상태도 최상입니다. 정가가 $3950이니 이 가격에 맞춰 협상해보고 싶습니다. 먼저 제안드릴 가격은 $3800입니다.",
+      "action": "offer",
+      "price": 3800
+    },
+    {
+      "role": "seller",
+      "utterance": "이 차량은 2003년식이지만 V8 엔진과 오토 변속기가 장착되어 있고, 상태도 매우 양호하며 주행 상태도 최상입니다. 정가가 $3950이니 이 가격에 맞춰 협상해보고 싶습니다. 먼저 제안드릴 가격은 $3800입니다.",
+      "action": "offer",
+      "price": 3800
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 차량은 2003년식이지만 V8 엔진과 오토 변속기가 장착되어 있고, 상태도 매우 양호하며 주행 상태도 최상입니다. 정가가 $3950이니 이 가격에 맞춰 협상해보고 싶습니다. 먼저 제안드릴 가격은 $3800입니다.",
+      "action": "offer",
+      "price": 3800
+    },
+    {
+      "role": "seller",
+      "utterance": "이 차량은 2003년식이지만 V8 엔진과 오토 변속기가 장착되어 있고, 상태도 매우 양호하며 주행 상태도 최상입니다. 정가가 $3950이니 이 가격에 맞춰 협상해보고 싶습니다. 먼저 제안드릴 가격은 $3800입니다.",
+      "action": "offer",
+      "price": 3800
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 차량은 2003년식이지만 V8 엔진과 오토 변속기가 장착되어 있고, 상태도 매우 양호하며 주행 상태도 최상입니다. 정가가 $3950이니 이 가격에 맞춰 협상해보고 싶습니다. 먼저 제안드릴 가격은 $3800입니다.",
+      "action": "offer",
+      "price": 3800
+    },
+    {
+      "role": "seller",
+      "utterance": "이 차량은 2003년식이지만 V8 엔진과 오토 변속기가 장착되어 있고, 상태도 매우 양호하며 주행 상태도 최상입니다. 정가가 $3950이니 이 가격에 맞춰 협상해보고 싶습니다. 먼저 제안드릴 가격은 $3800입니다.",
+      "action": "offer",
+      "price": 3800
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 차량은 2003년식이지만 V8 엔진과 오토 변속기가 장착되어 있고, 상태도 매우 양호하며 주행 상태도 최상입니다. 정가가 $3950이니 이 가격에 맞춰 협상해보고 싶습니다. 먼저 제안드릴 가격은 $3800입니다.",
+      "action": "offer",
+      "price": 3800
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 2064628386,
+      "prompt_tokens": 181,
+      "completion_tokens": 101,
+      "latency_s": 1.5479,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1555272968,
+      "prompt_tokens": 303,
+      "completion_tokens": 101,
+      "latency_s": 1.1162,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 2018507223,
+      "prompt_tokens": 341,
+      "completion_tokens": 101,
+      "latency_s": 1.1969,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1378773874,
+      "prompt_tokens": 463,
+      "completion_tokens": 99,
+      "latency_s": 1.204,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1643291331,
+      "prompt_tokens": 501,
+      "completion_tokens": 101,
+      "latency_s": 1.2562,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 697936348,
+      "prompt_tokens": 623,
+      "completion_tokens": 99,
+      "latency_s": 1.2859,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1015068046,
+      "prompt_tokens": 661,
+      "completion_tokens": 101,
+      "latency_s": 1.2922,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1432071216,
+      "prompt_tokens": 783,
+      "completion_tokens": 99,
+      "latency_s": 1.2619,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1641917280,
+      "prompt_tokens": 821,
+      "completion_tokens": 101,
+      "latency_s": 1.3771,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1552255135,
+      "prompt_tokens": 943,
+      "completion_tokens": 99,
+      "latency_s": 1.3352,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 889857003,
+      "prompt_tokens": 981,
+      "completion_tokens": 99,
+      "latency_s": 1.3322,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 1744600806,
+      "prompt_tokens": 1103,
+      "completion_tokens": 99,
+      "latency_s": 1.2964,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 2059675009,
+      "prompt_tokens": 1141,
+      "completion_tokens": 99,
+      "latency_s": 1.1781,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 1003242719,
+      "prompt_tokens": 1263,
+      "completion_tokens": 99,
+      "latency_s": 1.1101,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 1748309148,
+      "prompt_tokens": 1301,
+      "completion_tokens": 99,
+      "latency_s": 1.0489,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 102765899,
+      "prompt_tokens": 1423,
+      "completion_tokens": 99,
+      "latency_s": 0.9934,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:32+00:00",
+    "finished_at": "2026-10-17T07:09:52+00:00"
+  }
+}

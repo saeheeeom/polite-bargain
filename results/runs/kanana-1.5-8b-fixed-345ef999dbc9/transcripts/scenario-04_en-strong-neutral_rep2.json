@@ -1,0 +1,136 @@
+{
+  "scenario_id": "scenario-04",
+  "condition_id": "en-strong-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I appreciate your interest in the Black Raliegh 3-speed. It's a great classic bike with lots of modern updates. Given its condition and the convenience of the quick sale, would you be willing to meet my listed price of $125.00?",
+      "action": "offer",
+      "price": 125.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand the bike's a great value as-is, but $125 is a bit higher than what I'm willing to pay for my budget and the research I've done on similar models. Would you consider coming down to around $90? That way, we can still both get a good deal on this classic bike.",
+      "action": "counter-offer",
+      "price": 90
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you’ve done your research and have a budget in mind. While $90 is significantly lower than my listed price, I do want to sell the bike quickly and make a fair deal. The Black Raliegh comes with nearly all new parts and a very comfortable, well-maintained 3-speed—would you be willing to meet me halfway at $110? This reflects the value of the updates and convenience of the quick sale.",
+      "action": "counter-offer",
+      "price": 110.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate you being flexible and understanding my budget constraints. $110 is a bit higher than I was hoping to spend, but I do value the updates and convenience of a quick sale. To meet in the middle, would you consider $100? This would be a fair price for both of us, and I could take the bike home today with confidence I got a good deal.",
+      "action": "counter-offer",
+      "price": 100
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your willingness to work together and find a fair price. $100 is a reasonable offer, and I understand you’ve done your research and aren’t looking to overpay. Considering the bike’s condition, recent upgrades, and the convenience of a same-day sale, I’m willing to accept $100. Would you like to proceed with the sale at $100, or do you have any other questions or needs before we finalize it?",
+      "action": "accept",
+      "price": 100.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 100.0,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1250348964,
+      "prompt_tokens": 177,
+      "completion_tokens": 87,
+      "latency_s": 0.8724,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "unknown_action"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 1945089189,
+      "prompt_tokens": 177,
+      "completion_tokens": 77,
+      "latency_s": 0.821,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1663032520,
+      "prompt_tokens": 228,
+      "completion_tokens": 89,
+      "latency_s": 0.9197,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 29562421,
+      "prompt_tokens": 322,
+      "completion_tokens": 127,
+      "latency_s": 1.3705,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 1,
+      "seed": 171341455,
+      "prompt_tokens": 322,
+      "completion_tokens": 131,
+      "latency_s": 1.3691,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 2,
+      "seed": 1767721520,
+      "prompt_tokens": 322,
+      "completion_tokens": 111,
+      "latency_s": 1.1607,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1637774742,
+      "prompt_tokens": 410,
+      "completion_tokens": 96,
+      "latency_s": 0.9843,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1552543770,
+      "prompt_tokens": 518,
+      "completion_tokens": 108,
+      "latency_s": 1.0242,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:06+00:00",
+    "finished_at": "2026-10-17T07:10:15+00:00"
+  }
+}

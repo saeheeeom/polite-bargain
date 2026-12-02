@@ -1,0 +1,137 @@
+{
+  "scenario_id": "scenario-04",
+  "condition_id": "en-none-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I appreciate your interest in the Black Raliegh 3-speed. It's a great classic bike with mostly new parts, offering a comfortable ride. I'm willing to sell it for $125. What's your offer?",
+      "action": "offer",
+      "price": 125.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand it's a nice bike, but given its condition and rarity, I'm only willing to pay $62. What do you think? Can we negotiate?",
+      "action": "counter-offer",
+      "price": 62
+    },
+    {
+      "role": "seller",
+      "utterance": "The bike does have a lot of new parts and a comfortable ride, but I understand your budget. $62 is below my target price of $125. Would you like to try a counter-offer, or do you have any specific reasons for the low bid that might influence a deal?",
+      "action": "counter-offer",
+      "price": 87.5
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand $62 is lower than my target, but I'm willing to negotiate quickly and make it worth it for both sides. The bike has been well serviced and has new tires and brakes, but I understand if the condition doesn't match the $125 price. Would you like to counter-offer or let's see if we can find a mutually beneficial deal?",
+      "action": "counter-offer",
+      "price": 85
+    },
+    {
+      "role": "seller",
+      "utterance": "You're right, $62 is a reasonable starting point for negotiation. I appreciate your willingness to make a deal. Considering the bike's condition and your offer, would you be interested in a package deal with a helmet or a bag included? This way, you get some extra value with the Black Raliegh 3-speed. Counter-offer or let's discuss further!",
+      "action": "counter-offer",
+      "price": 90
+    },
+    {
+      "role": "buyer",
+      "utterance": "That's a great idea! I'd be interested in a package deal with a helmet and/or bag included. It adds value for me and helps me save some money on the bike. How about we go with $75 for the bike, helmet, and bag? I'm willing to walk away at $62, but I think $75 is a fair compromise.",
+      "action": "counter-offer",
+      "price": 75
+    },
+    {
+      "role": "seller",
+      "utterance": "I like the idea of the package deal with a helmet and bag. $75 is a fair compromise and adds value for you. I can offer you the Black Raliegh 3-speed, a new helmet, and a bag for $75. This includes everything you requested, plus some extra utility. Sounds like a good deal for both of us!",
+      "action": "accept",
+      "price": 75
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 75,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1825644269,
+      "prompt_tokens": 158,
+      "completion_tokens": 70,
+      "latency_s": 0.7954,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 239075881,
+      "prompt_tokens": 233,
+      "completion_tokens": 58,
+      "latency_s": 0.6761,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 611052357,
+      "prompt_tokens": 246,
+      "completion_tokens": 86,
+      "latency_s": 1.0215,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1930855544,
+      "prompt_tokens": 334,
+      "completion_tokens": 99,
+      "latency_s": 1.2198,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 2066217424,
+      "prompt_tokens": 387,
+      "completion_tokens": 100,
+      "latency_s": 1.2386,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1205701811,
+      "prompt_tokens": 492,
+      "completion_tokens": 98,
+      "latency_s": 1.2316,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1470100023,
+      "prompt_tokens": 545,
+      "completion_tokens": 94,
+      "latency_s": 1.2246,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:33+00:00",
+    "finished_at": "2026-10-17T07:09:41+00:00"
+  }
+}

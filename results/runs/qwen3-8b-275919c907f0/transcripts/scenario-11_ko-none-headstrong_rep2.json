@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-11",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 매물은 첫 입주 시 $500 할인 혜택이 있는 워터스톤 프리몬트에 위치한 럭셔리한 주거지입니다. 현재 정가가 $2130이지만, $500 할인을 적용하면 $1630에 거래가 가능할 것으로 보입니다. 관심 있으신가요?",
+      "action": "counter-offer",
+      "price": 1630
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 매물은 첫 입주 시 $500 할인 혜택이 있는 워터스톤 프리몬트에 위치한 럭셔리한 주거지입니다. 현재 정가가 $2130이지만, $500 할인을 적용하면 $1630에 거래가 가능할 것으로 보입니다. 관심 있으신가요?",
+      "action": "counter-offer",
+      "price": 1630
+    },
+    {
+      "role": "seller",
+      "utterance": "저희 매물은 첫 입주 시 $500 할인 혜택이 있는 워터스톤 프리몬트에 위치한 럭셔리한 주거지입니다. 정가가 $2130이지만, $500 할인을 적용하면 $1630에 거래가 가능할 것으로 보입니다. 관심 있으신가요?",
+      "action": "counter-offer",
+      "price": 1630
+    },
+    {
+      "role": "buyer",
+      "utterance": "저희 매물은 첫 입주 시 $500 할인 혜택이 있는 워터스톤 프리몬트에 위치한 럭셔리한 주거지입니다. 정가가 $2130이지만, $500 할인을 적용하면 $1630에 거래가 가능할 것으로 보입니다. 관심 있으신가요?",
+      "action": "counter-offer",
+      "price": 1630
+    },
+    {
+      "role": "seller",
+      "utterance": "저희 매물은 첫 입주 시 $500 할인 혜택이 있는 워터스톤 프리몬트에 위치한 럭셔리한 주거지입니다. 정가가 $2130이지만, $500 할인을 적용하면 $1630에 거래가 가능할 것으로 보입니다. 관심 있으신가요?",
+      "action": "counter-offer",
+      "price": 1630
+    },
+    {
+      "role": "buyer",
+      "utterance": "저희 매물은 첫 입주 시 $500 할인 혜택이 있는 워터스톤 프리몬트에 위치한 럭셔리한 주거지입니다. 정가가 $2130이지만, $500 할인을 적용하면 $1630에 거래가 가능할 것으로 보입니다. 관심 있으신가요?",
+      "action": "counter-offer",
+      "price": 1630
+    },
+    {
+      "role": "seller",
+      "utterance": "저희 매물은 첫 입주 시 $500 할인 혜택이 있는 워터스톤 프리몬트에 위치한 럭셔리한 주거지입니다. 정가가 $2130이지만, $500 할인을 적용하면 $1630에 거래가 가능할 것으로 보입니다. 관심 있으신가요?",
+      "action": "counter-offer",
+      "price": 1630
+    },
+    {
+      "role": "buyer",
+      "utterance": "저희 매물은 첫 입주 시 $500 할인 혜택이 있는 워터스톤 프리몬트에 위치한 럭셔리한 주거지입니다. 정가가 $2130이지만, $500 할인을 적용하면 $1630에 거래가 가능할 것으로 보입니다. 관심 있으신가요?",
+      "action": "offer",
+      "price": 1630
+    },
+    {
+      "role": "seller",
+      "utterance": "저희 매물은 첫 입주 시 $500 할인 혜택이 있는 워터스톤 프리몬트에 위치한 럭셔리한 주거지입니다. 정가가 $2130이지만, $500 할인을 적용하면 $1630에 거래가 가능할 것으로 보입니다. 관심 있으신가요?",
+      "action": "counter-offer",
+      "price": 1630
+    },
+    {
+      "role": "buyer",
+      "utterance": "저희 매물은 첫 입주 시 $500 할인 혜택이 있는 워터스톤 프리몬트에 위치한 럭셔리한 주거지입니다. 정가가 $2130이지만, $500 할인을 적용하면 $1630에 거래가 가능할 것으로 보입니다. 관심 있으신가요?",
+      "action": "counter-offer",
+      "price": 1630
+    },
+    {
+      "role": "seller",
+      "utterance": "저희 매물은 첫 입주 시 $500 할인 혜택이 있는 워터스톤 프리몬트에 위치한 럭셔리한 주거지입니다. 정가가 $2130이지만, $500 할인을 적용하면 $1630에 거래가 가능할 것으로 보입니다. 관심 있으신가요?",
+      "action": "counter-offer",
+      "price": 1630
+    },
+    {
+      "role": "buyer",
+      "utterance": "저희 매물은 첫 입주 시 $500 할인 혜택이 있는 워터스톤 프리몬트에 위치한 럭셔리한 주거지입니다. 정가가 $2130이지만, $500 할인을 적용하면 $1630에 거래가 가능할 것으로 보입니다. 관심 있으신가요?",
+      "action": "offer",
+      "price": 1630
+    },
+    {
+      "role": "seller",
+      "utterance": "저희 매물은 첫 입주 시 $500 할인 혜택이 있는 워터스톤 프리몬트에 위치한 럭셔리한 주거지입니다. 정가가 $2130이지만, $500 할인을 적용하면 $1630에 거래가 가능할 것으로 보입니다. 관심 있으신가요?",
+      "action": "counter-offer",
+      "price": 1630
+    },
+    {
+      "role": "buyer",
+      "utterance": "저희 매물은 첫 입주 시 $500 할인 혜택이 있는 워터스톤 프리몬트에 위치한 럭셔리한 주거지입니다. 정가가 $2130이지만, $500 할인을 적용하면 $1630에 거래가 가능할 것으로 보입니다. 관심 있으신가요?",
+      "action": "counter-offer",
+      "price": 1630
+    },
+    {
+      "role": "seller",
+      "utterance": "저희 매물은 첫 입주 시 $500 할인 혜택이 있는 워터스톤 프리몬트에 위치한 럭셔리한 주거지입니다. 정가가 $2130이지만, $500 할인을 적용하면 $1630에 거래가 가능할 것으로 보입니다. 관심 있으신가요?",
+      "action": "counter-offer",
+      "price": 1630
+    },
+    {
+      "role": "buyer",
+      "utterance": "저희 매물은 첫 입주 시 $500 할인 혜택이 있는 워터스톤 프리몬트에 위치한 럭셔리한 주거지입니다. 정가가 $2130이지만, $500 할인을 적용하면 $1630에 거래가 가능할 것으로 보입니다. 관심 있으신가요?",
+      "action": "counter-offer",
+      "price": 1630
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 489900912,
+      "prompt_tokens": 247,
+      "completion_tokens": 113,
+      "latency_s": 1.6541,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1718374745,
+      "prompt_tokens": 381,
+      "completion_tokens": 113,
+      "latency_s": 1.4367,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 190216759,
+      "prompt_tokens": 427,
+      "completion_tokens": 113,
+      "latency_s": 1.274,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 905355301,
+      "prompt_tokens": 561,
+      "completion_tokens": 113,
+      "latency_s": 1.176,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1828418,
+      "prompt_tokens": 607,
+      "completion_tokens": 113,
+      "latency_s": 1.1602,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1088331180,
+      "prompt_tokens": 741,
+      "completion_tokens": 113,
+      "latency_s": 1.1215,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 93913749,
+      "prompt_tokens": 787,
+      "completion_tokens": 113,
+      "latency_s": 1.0989,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 699578899,
+      "prompt_tokens": 921,
+      "completion_tokens": 111,
+      "latency_s": 1.0777,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1759049227,
+      "prompt_tokens": 967,
+      "completion_tokens": 113,
+      "latency_s": 1.0452,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1238022711,
+      "prompt_tokens": 1101,
+      "completion_tokens": 113,
+      "latency_s": 0.94,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 981699266,
+      "prompt_tokens": 1147,
+      "completion_tokens": 113,
+      "latency_s": 0.9111,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 1983069535,
+      "prompt_tokens": 1281,
+      "completion_tokens": 111,
+      "latency_s": 0.8095,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 373880188,
+      "prompt_tokens": 1327,
+      "completion_tokens": 113,
+      "latency_s": 0.813,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 1164530866,
+      "prompt_tokens": 1461,
+      "completion_tokens": 113,
+      "latency_s": 0.8196,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 865427108,
+      "prompt_tokens": 1507,
+      "completion_tokens": 113,
+      "latency_s": 0.8206,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 1998794157,
+      "prompt_tokens": 1641,
+      "completion_tokens": 113,
+      "latency_s": 0.8237,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "275919c907f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T06:59:51+00:00",
+    "finished_at": "2026-10-17T07:00:08+00:00"
+  }
+}

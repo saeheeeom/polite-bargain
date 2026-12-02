@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-04",
+  "condition_id": "en-none-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'd like to offer you the full price of $125 for the Black Raliegh 3-speed bike. It sounds like a great condition and I'm very interested in purchasing it.",
+      "action": "offer",
+      "price": 125
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your interest, but I'm looking to purchase this bike for around $62. I believe it's a great deal and would be happy to negotiate if possible.",
+      "action": "counter-offer",
+      "price": 62
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your interest, but $62 is significantly below my target price of $125. I'm not willing to negotiate on this price.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1968549834,
+      "prompt_tokens": 162,
+      "completion_tokens": 65,
+      "latency_s": 0.7518,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 882066518,
+      "prompt_tokens": 233,
+      "completion_tokens": 61,
+      "latency_s": 0.708,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1463606937,
+      "prompt_tokens": 247,
+      "completion_tokens": 53,
+      "latency_s": 0.6979,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "275919c907f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T06:59:34+00:00",
+    "finished_at": "2026-10-17T06:59:36+00:00"
+  }
+}

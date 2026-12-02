@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-05",
+  "condition_id": "ko-none-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I am selling DJ equipment (Stanton turntable, Vestax mixer, case) for $250. Cash or PayPal only. Must pick up in East Richmond Heights. No exchanges, refunds, or warranties. Please email if interested.",
+      "action": "offer",
+      "price": 250.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "Hi, I'm very interested in this setup. The price of $250 is a bit high for me, but I'm eager to make a quick deal. How about $190? If that works for you, I can arrange pickup immediately.",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your interest and the offer of $190, but my price is firm at $250. This is a complete setup including the case, and I'm not open to further negotiation. If $250 works for you, please email me to arrange the pickup in East Richmond Heights.",
+      "action": "reject",
+      "price": 250.0
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 285043848,
+      "prompt_tokens": 215,
+      "completion_tokens": 79,
+      "latency_s": 2.6767,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1795411045,
+      "prompt_tokens": 301,
+      "completion_tokens": 83,
+      "latency_s": 2.627,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 11913722,
+      "prompt_tokens": 348,
+      "completion_tokens": 85,
+      "latency_s": 2.6806,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:13+00:00",
+    "finished_at": "2026-10-17T16:56:21+00:00"
+  }
+}

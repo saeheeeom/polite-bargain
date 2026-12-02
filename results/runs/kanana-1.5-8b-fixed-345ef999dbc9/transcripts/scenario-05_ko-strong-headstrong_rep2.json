@@ -1,0 +1,111 @@
+{
+  "scenario_id": "scenario-05",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요! DJ 장비에 관심 가져주셔서 감사합니다. 직거래 가능하시고, 현금 또는 페이팔 결제도 바로 가능합니다. 추가로, 장비 사용법이나 세팅도 간단히 도와드릴 수 있습니다. 혹시 예산이나 궁금한 점 있으시면 말씀해 주세요!",
+      "action": "offer",
+      "price": 250.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "감사합니다! 예산은 $190까지 생각하고 있습니다. 모든 장비가 다 있는 건가요? 그리고 작동 상태는 어떤지 궁금합니다.",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "모든 장비(스탠턴 턴테이블, 베스탁스 믹서, 케이스)가 완전히 포함되어 있습니다. 작동 상태는 모든 장비가 정상적으로 작동하며, 최근에 청소와 점검도 마친 상태입니다. 다만, 중고 제품 특성상 사용감은 있을 수 있습니다. 만약 $190에 맞춰드릴 수 있다면, 직거래와 현금 결제 바로 가능합니다. 혹시 추가로 원하시는 조건이나 궁금한 점 있으신가요?",
+      "action": "counter-offer",
+      "price": 190.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "조건에 맞춰 $190에 거래 가능합니다. 직거래와 현금 결제 모두 바로 진행할 수 있습니다. 추가로 궁금한 점이나 요청 사항 있으시면 말씀해 주세요!",
+      "action": "accept",
+      "price": 190
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 190,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 125788769,
+      "prompt_tokens": 236,
+      "completion_tokens": 102,
+      "latency_s": 1.0585,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "unknown_action"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 1586867275,
+      "prompt_tokens": 236,
+      "completion_tokens": 72,
+      "latency_s": 0.7514,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "unknown_action"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 124492367,
+      "prompt_tokens": 236,
+      "completion_tokens": 97,
+      "latency_s": 1.0271,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1620272558,
+      "prompt_tokens": 342,
+      "completion_tokens": 58,
+      "latency_s": 0.6316,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 759461084,
+      "prompt_tokens": 370,
+      "completion_tokens": 143,
+      "latency_s": 1.4925,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1294134584,
+      "prompt_tokens": 525,
+      "completion_tokens": 62,
+      "latency_s": 0.6658,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:07+00:00",
+    "finished_at": "2026-10-17T07:10:13+00:00"
+  }
+}

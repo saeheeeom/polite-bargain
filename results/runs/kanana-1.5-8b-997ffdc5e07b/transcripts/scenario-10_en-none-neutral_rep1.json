@@ -1,0 +1,140 @@
+{
+  "scenario_id": "scenario-10",
+  "condition_id": "en-none-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "This vintage china hutch is a great fit for my space. I'm interested in making an offer.",
+      "action": "offer",
+      "price": 329.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "Great, I'm glad to hear it's a good fit! I'd like to make an offer for the vintage china hutch. Could you please confirm the listing price and let me know if my target price of $230.0 is reasonable?",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "The listing price is $329.0. Your target price of $230.0 is lower than the listed price. Would you like to make a counter-offer based on the listed price, or is there another reason for your target price?",
+      "action": "counter-offer",
+      "price": 230.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "The listed price is $329.0, and I'm aiming for $230.0 as my target price, which is a significant discount from the listed price. My target price takes into account the hutch's condition, age, and that I would be picking it up locally. I'm willing to make a counter-offer based on the listed price. Would you be open to discussing a possible compromise in the middle?",
+      "action": "counter-offer",
+      "price": 275
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your perspective, and I'm willing to discuss a compromise. Could you propose a counter-price that you think would be a fair middle ground between $329.0 and $230.0?",
+      "action": "counter-offer",
+      "price": 275
+    },
+    {
+      "role": "buyer",
+      "error": "No JSON object found in response: 'I’d propose a counter-price of $300.00. This is halfway between your listed price and my target price, and I think it gives us a reasonable opportunity for a mutually beneficial transaction. Let me know if this works for you, or if you have another amount in mind!'",
+      "raw": "I’d propose a counter-price of $300.00. This is halfway between your listed price and my target price, and I think it gives us a reasonable opportunity for a mutually beneficial transaction. Let me know if this works for you, or if you have another amount in mind!"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 910451180,
+      "prompt_tokens": 156,
+      "completion_tokens": 46,
+      "latency_s": 0.6275,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1822630369,
+      "prompt_tokens": 182,
+      "completion_tokens": 75,
+      "latency_s": 1.0458,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1328049489,
+      "prompt_tokens": 237,
+      "completion_tokens": 76,
+      "latency_s": 1.0544,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 221233809,
+      "prompt_tokens": 291,
+      "completion_tokens": 110,
+      "latency_s": 1.4555,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1957917662,
+      "prompt_tokens": 381,
+      "completion_tokens": 65,
+      "latency_s": 0.8503,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 2104364781,
+      "prompt_tokens": 426,
+      "completion_tokens": 57,
+      "latency_s": 0.6929,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 1,
+      "seed": 76574157,
+      "prompt_tokens": 426,
+      "completion_tokens": 58,
+      "latency_s": 0.6782,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 2,
+      "seed": 1587109858,
+      "prompt_tokens": 426,
+      "completion_tokens": 58,
+      "latency_s": 0.6804,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:43+00:00",
+    "finished_at": "2026-10-17T07:09:50+00:00"
+  }
+}

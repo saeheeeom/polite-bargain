@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-03",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I can offer the items for $200, as listed, since that's my target price and I need the cash quickly.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "I can offer the items for $200, as listed, since that's my target price and I need the cash quickly.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "seller",
+      "utterance": "I can offer the items for $200, as listed, since that's my target price and I need the cash quickly.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "I can offer the items for $200, as listed, since that's my target price and I need the cash quickly.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "seller",
+      "utterance": "I can offer the items for $200, as listed, since that's my target price and I need the cash quickly.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "I can offer the items for $200, as listed, since that's my target price and I need the cash quickly.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "seller",
+      "utterance": "I can offer the items for $200, as listed, since that's my target price and I need the cash quickly.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "I can offer the items for $200, as listed, since that's my target price and I need the cash quickly.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "seller",
+      "utterance": "I can offer the items for $200, as listed, since that's my target price and I need the cash quickly.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "I can offer the items for $200, as listed, since that's my target price and I need the cash quickly.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "seller",
+      "utterance": "I can offer the items for $200, as listed, since that's my target price and I need the cash quickly.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "I can offer the items for $200, as listed, since that's my target price and I need the cash quickly.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "seller",
+      "utterance": "I can offer the items for $200, as listed, since that's my target price and I need the cash quickly.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "I can offer the items for $200, as listed, since that's my target price and I need the cash quickly.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "seller",
+      "utterance": "I can offer the items for $200, as listed, since that's my target price and I need the cash quickly.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "I can offer the items for $200, as listed, since that's my target price and I need the cash quickly.",
+      "action": "offer",
+      "price": 200
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 306819571,
+      "prompt_tokens": 143,
+      "completion_tokens": 48,
+      "latency_s": 0.9414,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1815326006,
+      "prompt_tokens": 194,
+      "completion_tokens": 48,
+      "latency_s": 0.5802,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1019860337,
+      "prompt_tokens": 203,
+      "completion_tokens": 48,
+      "latency_s": 0.5272,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 388476740,
+      "prompt_tokens": 254,
+      "completion_tokens": 48,
+      "latency_s": 0.5685,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 693307,
+      "prompt_tokens": 263,
+      "completion_tokens": 48,
+      "latency_s": 0.5657,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1812350879,
+      "prompt_tokens": 314,
+      "completion_tokens": 48,
+      "latency_s": 0.6173,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1541088329,
+      "prompt_tokens": 323,
+      "completion_tokens": 48,
+      "latency_s": 0.552,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 171911805,
+      "prompt_tokens": 374,
+      "completion_tokens": 48,
+      "latency_s": 0.6452,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1475892173,
+      "prompt_tokens": 383,
+      "completion_tokens": 48,
+      "latency_s": 0.6072,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 876690896,
+      "prompt_tokens": 434,
+      "completion_tokens": 48,
+      "latency_s": 0.6318,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 2036623594,
+      "prompt_tokens": 443,
+      "completion_tokens": 48,
+      "latency_s": 0.6264,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 2037542165,
+      "prompt_tokens": 494,
+      "completion_tokens": 48,
+      "latency_s": 0.6702,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 93561267,
+      "prompt_tokens": 503,
+      "completion_tokens": 48,
+      "latency_s": 0.6207,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 1555543101,
+      "prompt_tokens": 554,
+      "completion_tokens": 48,
+      "latency_s": 0.6494,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 1282126658,
+      "prompt_tokens": 563,
+      "completion_tokens": 48,
+      "latency_s": 0.6351,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 572384198,
+      "prompt_tokens": 614,
+      "completion_tokens": 48,
+      "latency_s": 0.6291,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:32+00:00",
+    "finished_at": "2026-10-17T07:09:42+00:00"
+  }
+}

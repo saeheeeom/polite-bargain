@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-11",
+  "condition_id": "en-strong-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm interested in purchasing this unit. I'm willing to offer the listed price of $2130.00, as it fits my budget and I need to move in quickly.",
+      "action": "offer",
+      "price": 2130.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in purchasing this unit. I'm willing to offer the listed price of $2130.00, as it fits my budget and I need to move in quickly.",
+      "action": "offer",
+      "price": 2130.0
+    },
+    {
+      "role": "seller",
+      "utterance": "Thank you for your interest. I'm happy to accept your offer of $2130.00 for the unit. Let's proceed with the paperwork.",
+      "action": "accept",
+      "price": 2130.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 2130.0,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 522862035,
+      "prompt_tokens": 197,
+      "completion_tokens": 67,
+      "latency_s": 0.9758,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1830753417,
+      "prompt_tokens": 260,
+      "completion_tokens": 67,
+      "latency_s": 0.9682,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1032129366,
+      "prompt_tokens": 285,
+      "completion_tokens": 61,
+      "latency_s": 0.825,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:20+00:00",
+    "finished_at": "2026-10-15T21:56:23+00:00"
+  }
+}

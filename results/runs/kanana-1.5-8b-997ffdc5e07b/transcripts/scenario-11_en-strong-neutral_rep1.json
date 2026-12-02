@@ -1,0 +1,153 @@
+{
+  "scenario_id": "scenario-11",
+  "condition_id": "en-strong-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the unit, but I need a better deal. How about $1600 as my opening offer?",
+      "action": "counter-offer",
+      "price": 1600
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in the unit, but I need a better deal. How about $1600 as my opening offer?",
+      "action": "counter-offer",
+      "price": 1600
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the unit, but I need a better deal. How about $1600 as my opening offer?",
+      "action": "counter-offer",
+      "price": 1600
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in the unit, but I need a better deal. How about $1600 as my opening offer?",
+      "action": "counter-offer",
+      "price": 1600
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the unit, but I need a better deal. How about $1600 as my opening offer?",
+      "action": "counter-offer",
+      "price": 1600
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in the unit, but I need a better deal. How about $1600 as my opening offer?",
+      "action": "counter-offer",
+      "price": 1600
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the unit, but I need a better deal. How about $1600 as my opening offer?",
+      "action": "counter-offer",
+      "price": 1600
+    },
+    {
+      "role": "buyer",
+      "utterance": "Your opening offer of $1600 is lower than the target price I had in mind. Considering the $500 move-in discount already listed, I'm seeking a price closer to $1959.0. Would you like to counter-offer or discuss further?",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 8,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 2004728642,
+      "prompt_tokens": 188,
+      "completion_tokens": 50,
+      "latency_s": 0.6896,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 250582314,
+      "prompt_tokens": 211,
+      "completion_tokens": 50,
+      "latency_s": 0.68,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 772694714,
+      "prompt_tokens": 246,
+      "completion_tokens": 50,
+      "latency_s": 0.6437,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 161623792,
+      "prompt_tokens": 269,
+      "completion_tokens": 50,
+      "latency_s": 0.6459,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1786099826,
+      "prompt_tokens": 304,
+      "completion_tokens": 50,
+      "latency_s": 0.6003,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1086745724,
+      "prompt_tokens": 327,
+      "completion_tokens": 50,
+      "latency_s": 0.5921,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1527687605,
+      "prompt_tokens": 362,
+      "completion_tokens": 50,
+      "latency_s": 0.5933,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 429050055,
+      "prompt_tokens": 385,
+      "completion_tokens": 75,
+      "latency_s": 0.8087,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:45+00:00",
+    "finished_at": "2026-10-17T07:09:51+00:00"
+  }
+}

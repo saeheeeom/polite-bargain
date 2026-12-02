@@ -1,0 +1,89 @@
+{
+  "scenario_id": "scenario-10",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 빈티지 소형 그릇장은 연그레이 톤 초크 페인트 마감으로 고급스럽고, 애매한 자투리 공간에 딱 어울리는 컴팩트한 사이즈입니다. 크기는 가로 약 96.5cm x 깊이 38cm x 높이 190.5cm로, 정가 $329입니다. 급하게 현금이 필요해서 바로 판매하고 싶습니다.",
+      "action": "offer",
+      "price": 329
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 그릇장 정말 마음에 드는데, 정가 $329이지만, 제가 $230으로 살 수 있을까요? 급하게 필요해서 빠르게 결정하고 싶어요.",
+      "action": "offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "그릇장 정말 마음에 드시다니 기쁩니다. 하지만 정가 $329이기 때문에 $230은 조금 낮은 가격입니다. 혹시 $275 정도로 생각하시나요?",
+      "action": "counter-offer",
+      "price": 275
+    },
+    {
+      "role": "buyer",
+      "utterance": "네, $275은 괜찮습니다. 제가 그 가격으로 살 수 있겠어요. 감사합니다!",
+      "action": "accept",
+      "price": 275
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 275,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1765918207,
+      "prompt_tokens": 251,
+      "completion_tokens": 139,
+      "latency_s": 2.0586,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 844745,
+      "prompt_tokens": 411,
+      "completion_tokens": 72,
+      "latency_s": 1.0939,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 752750310,
+      "prompt_tokens": 422,
+      "completion_tokens": 78,
+      "latency_s": 1.0805,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 2087144116,
+      "prompt_tokens": 519,
+      "completion_tokens": 53,
+      "latency_s": 0.6595,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "275919c907f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T06:59:49+00:00",
+    "finished_at": "2026-10-17T06:59:54+00:00"
+  }
+}

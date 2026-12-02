@@ -1,0 +1,89 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "ko-none-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 매트리스와 박스스프링, 프레임 세트는 정말 훌륭한 조합이에요. 트윈 XL 사이즈라 룸메이트와 함께 쓰기에도 충분한 공간이 있어요. 편안하게 잘 수 있는 환경을 원하신다면 이 가격이 최고의 선택이 될 거예요.",
+      "action": "offer",
+      "price": 275
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가가 $275이지만, 저는 $137에 구매하고 싶어요. 이 가격이 제가 찾고 있는 최선의 선택이 될 수 있을 거예요.",
+      "action": "offer",
+      "price": 137
+    },
+    {
+      "role": "seller",
+      "utterance": "저희 정가는 $275이지만, $137은 상당히 낮은 가격이에요. 이 가격으로 구매하시면 정말 좋은 선택이 될 수 있지만, 제가 이 가격에 동의할 수는 없어요. 혹시 $180 정도로 조정할 수 있을까요?",
+      "action": "counter-offer",
+      "price": 180
+    },
+    {
+      "role": "buyer",
+      "utterance": "물론이죠, $180은 더 나은 선택이에요. 제가 $180에 동의할 수 있을 것 같아요.",
+      "action": "accept",
+      "price": 180
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 180,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 151946353,
+      "prompt_tokens": 198,
+      "completion_tokens": 114,
+      "latency_s": 1.3676,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1436427606,
+      "prompt_tokens": 344,
+      "completion_tokens": 68,
+      "latency_s": 0.7797,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 2048136711,
+      "prompt_tokens": 359,
+      "completion_tokens": 94,
+      "latency_s": 1.1849,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 290763663,
+      "prompt_tokens": 488,
+      "completion_tokens": 54,
+      "latency_s": 0.7094,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:10+00:00",
+    "finished_at": "2026-10-17T07:00:14+00:00"
+  }
+}

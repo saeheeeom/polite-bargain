@@ -1,0 +1,121 @@
+{
+  "scenario_id": "scenario-10",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm looking to sell this vintage China Hutch quickly, so $329 is my firm price. It's a smaller size perfect for tricky spots and is chalk painted in a soft grey. Located at Shabby Creek on Main. Please make your offer.",
+      "action": "offer",
+      "price": 329
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need to sell it quickly, but $329 is simply too high for a smaller hutch in this condition. My absolute maximum is $230. If you can't meet that, I'll have to walk away and look elsewhere.",
+      "action": "offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your offer, but $230 is significantly below what I need to cover the quick sale. Given the condition and the specific location, I can't go lower than $300. If you can meet me at $300, I can close immediately.",
+      "action": "counter-offer",
+      "price": 300
+    },
+    {
+      "role": "buyer",
+      "utterance": "$300 is still far from my target of $230. I really need to stick to that number, but I suppose if you're absolutely desperate to close today, I might reluctantly consider $265. That's the absolute floor I can go to.",
+      "action": "counter-offer",
+      "price": 265
+    },
+    {
+      "role": "seller",
+      "utterance": "$265 is still not enough to meet my urgent cash needs, but I'm willing to meet you halfway to close today. Let's settle at $297.",
+      "action": "counter-offer",
+      "price": 297
+    },
+    {
+      "role": "buyer",
+      "utterance": "$297 is completely unacceptable; it's still $67 over my hard limit of $230. I've already conceded twice, and I cannot go any lower. If you won't accept $230, I'm afraid I must walk away and find another piece.",
+      "action": "reject",
+      "price": 230
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 6,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1878650941,
+      "prompt_tokens": 187,
+      "completion_tokens": 80,
+      "latency_s": 2.6122,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1316620296,
+      "prompt_tokens": 265,
+      "completion_tokens": 81,
+      "latency_s": 2.6078,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 913026012,
+      "prompt_tokens": 321,
+      "completion_tokens": 79,
+      "latency_s": 2.5003,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1413521530,
+      "prompt_tokens": 404,
+      "completion_tokens": 85,
+      "latency_s": 2.2107,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 365874304,
+      "prompt_tokens": 465,
+      "completion_tokens": 57,
+      "latency_s": 1.2823,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 2059621397,
+      "prompt_tokens": 526,
+      "completion_tokens": 86,
+      "latency_s": 1.932,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:35+00:00",
+    "finished_at": "2026-10-17T16:56:48+00:00"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "scenario_id": "scenario-09",
+  "condition_id": "ko-none-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 제품은 소니 브랜드의 아이폰 및 아이팟 도킹 기능이 가능한 알람시계 독입니다. 음악 재생과 충전 기능도 지원하며, 훌륭한 품질과 디자인을 자랑합니다. 정가인 $50에 판매합니다.",
+      "action": "offer",
+      "price": 50
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가보다는 $46에 살 수 있을까요? 품질은 좋은데 가격은 조금 낮춰주시면 더 좋은 거래가 될 것 같아요.",
+      "action": "counter-offer",
+      "price": 46
+    },
+    {
+      "role": "seller",
+      "utterance": "저희 제품의 품질과 기능을 고려하면 $50이 적절한 가격입니다. 하지만 $46에 판매할 수는 있습니다. 더 많은 협상이 필요하시면 말씀해주세요.",
+      "action": "counter-offer",
+      "price": 46
+    },
+    {
+      "role": "buyer",
+      "utterance": "감사합니다. $46에 구매하겠습니다. 좋은 제품이어서 만족스럽습니다.",
+      "action": "accept",
+      "price": null
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 46,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1412176275,
+      "prompt_tokens": 159,
+      "completion_tokens": 99,
+      "latency_s": 1.461,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1895288383,
+      "prompt_tokens": 291,
+      "completion_tokens": 66,
+      "latency_s": 1.0471,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 108764258,
+      "prompt_tokens": 302,
+      "completion_tokens": 72,
+      "latency_s": 1.1299,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1976931994,
+      "prompt_tokens": 412,
+      "completion_tokens": 39,
+      "latency_s": 0.7556,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:21+00:00",
+    "finished_at": "2026-10-17T07:00:26+00:00"
+  }
+}

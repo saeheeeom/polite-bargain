@@ -1,0 +1,95 @@
+{
+  "scenario_id": "scenario-08",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요! 급하게 현금이 필요해서 판매를 원하시는 건 잘 이해했습니다. 혹시 색상에 대한 선호가 있으신가요? 또는 바로 구매하실 수 있는 분이신가요? 빠른 거래를 원하시면 원하는 색상이나 조건을 말씀해 주세요.",
+      "action": "offer",
+      "price": 780
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요! 색상은 크게 상관없으시면 제트블랙 미개봉 아이폰 7 플러스 128GB 자급제폰을 목표 가격에 맞춰 $717.00에 바로 거래 가능합니다. 혹시 추가로 원하시는 조건이나 서비스가 있으신가요?",
+      "action": "offer",
+      "price": 717.0
+    },
+    {
+      "role": "seller",
+      "utterance": "감사합니다! 제트블랙 색상도 마음에 들고, 바로 사용할 수 있는 자급제폰이라 편리할 것 같아요. 목표 가격에 맞춰 $717.00에 거래하시는 조건이라면 저도 빠르게 현금 마련할 수 있어 좋습니다. 혹시 박스나 구성품도 모두 완벽하게 포함된 상태인가요?",
+      "action": "accept",
+      "price": 717
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 717,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 248843625,
+      "prompt_tokens": 220,
+      "completion_tokens": 196,
+      "latency_s": 2.0466,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 545956852,
+      "prompt_tokens": 220,
+      "completion_tokens": 89,
+      "latency_s": 0.9155,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 2083825502,
+      "prompt_tokens": 323,
+      "completion_tokens": 76,
+      "latency_s": 0.7817,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "offer_without_price"
+    },
+    {
+      "turn": 1,
+      "attempt": 1,
+      "seed": 1757801245,
+      "prompt_tokens": 323,
+      "completion_tokens": 94,
+      "latency_s": 0.8204,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 2101757065,
+      "prompt_tokens": 382,
+      "completion_tokens": 102,
+      "latency_s": 0.7809,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:11+00:00",
+    "finished_at": "2026-10-17T07:10:16+00:00"
+  }
+}

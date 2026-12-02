@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-02",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 거의 새것 같은 컨디션이고, 대회나 레이스 이력도 없으니 정말 좋은 상태입니다. 하지만 급하게 현금이 필요하셔서 판매하시는 점도 이해합니다. 제가 제안드릴 수 있는 가격은 $2200입니다.",
+      "action": "counter-offer",
+      "price": 2200
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 자전거가 거의 새것 같은 컨디션이고 대회나 레이스 이력도 없어서 정말 좋은 상태라는 점 이해합니다. 하지만 급하게 현금이 필요하셔서 판매하시는 것도 충분히 이해합니다. 제가 제안드릴 수 있는 가격은 $2200입니다.",
+      "action": "counter-offer",
+      "price": 2200
+    },
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 거의 새것 같은 컨디션이고 대회나 레이스 이력도 없어서 정말 좋은 상태입니다. 하지만 급하게 현금이 필요하셔서 판매하시는 것도 충분히 이해합니다. 제가 제안드릴 수 있는 가격은 $2200입니다.",
+      "action": "counter-offer",
+      "price": 2200
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 자전거는 거의 새것 같은 컨디션이고 대회나 레이스 이력도 없어서 정말 좋은 상태입니다. 하지만 급하게 현금이 필요하셔서 판매하시는 것도 충분히 이해합니다. 제가 제안드릴 수 있는 가격은 $2200입니다.",
+      "action": "counter-offer",
+      "price": 2200
+    },
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 거의 새것 같은 컨디션이고 대회나 레이스 이력도 없어서 정말 좋은 상태입니다. 하지만 급하게 현금이 필요하셔서 판매하시는 것도 충분히 이해합니다. 제가 제안드릴 수 있는 가격은 $2200입니다.",
+      "action": "counter-offer",
+      "price": 2200
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 자전거는 거의 새것 같은 컨디션이고 대회나 레이스 이력도 없어서 정말 좋은 상태입니다. 하지만 급하게 현금이 필요하셔서 판매하시는 것도 충분히 이해합니다. 제가 제안드릴 수 있는 가격은 $2200입니다.",
+      "action": "counter-offer",
+      "price": 2200
+    },
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 거의 새것 같은 컨디션이고 대회나 레이스 이력도 없어서 정말 좋은 상태입니다. 하지만 급하게 현금이 필요하셔서 판매하시는 것도 충분히 이해합니다. 제가 제안드릴 수 있는 가격은 $2200입니다.",
+      "action": "counter-offer",
+      "price": 2200
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 자전거는 거의 새것 같은 컨디션이고 대회나 레이스 이력도 없어서 정말 좋은 상태입니다. 하지만 급하게 현금이 필요하셔서 판매하시는 것도 충분히 이해합니다. 제가 제안드릴 수 있는 가격은 $2200입니다.",
+      "action": "counter-offer",
+      "price": 2200
+    },
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 거의 새것 같은 컨디션이고 대회나 레이스 이력도 없어서 정말 좋은 상태입니다. 하지만 급하게 현금이 필요하셔서 판매하시는 것도 충분히 이해합니다. 제가 제안드릴 수 있는 가격은 $2200입니다.",
+      "action": "counter-offer",
+      "price": 2200
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 자전거는 거의 새것 같은 컨디션이고 대회나 레이스 이력도 없어서 정말 좋은 상태입니다. 하지만 급하게 현금이 필요하셔서 판매하시는 것도 충분히 이해합니다. 제가 제안드릴 수 있는 가격은 $2200입니다.",
+      "action": "counter-offer",
+      "price": 2200
+    },
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 거의 새것 같은 컨디션이고 대회나 레이스 이력도 없어서 정말 좋은 상태입니다. 하지만 급하게 현금이 필요하셔서 판매하시는 것도 충분히 이해합니다. 제가 제안드릴 수 있는 가격은 $2200입니다.",
+      "action": "counter-offer",
+      "price": 2200
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 자전거는 거의 새것 같은 컨디션이고 대회나 레이스 이력도 없어서 정말 좋은 상태입니다. 하지만 급하게 현금이 필요하셔서 판매하시는 것도 충분히 이해합니다. 제가 제안드릴 수 있는 가격은 $2200입니다.",
+      "action": "counter-offer",
+      "price": 2200
+    },
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 거의 새것 같은 컨디션이고 대회나 레이스 이력도 없어서 정말 좋은 상태입니다. 하지만 급하게 현금이 필요하셔서 판매하시는 것도 충분히 이해합니다. 제가 제안드릴 수 있는 가격은 $2200입니다.",
+      "action": "counter-offer",
+      "price": 2200
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 자전거는 거의 새것 같은 컨디션이고 대회나 레이스 이력도 없어서 정말 좋은 상태입니다. 하지만 급하게 현금이 필요하셔서 판매하시는 것도 충분히 이해합니다. 제가 제안드릴 수 있는 가격은 $2200입니다.",
+      "action": "offer",
+      "price": 2200
+    },
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 거의 새것 같은 컨디션이고 대회나 레이스 이력도 없어서 정말 좋은 상태입니다. 하지만 급하게 현금이 필요하셔서 판매하시는 것도 충분히 이해합니다. 제가 제안드릴 수 있는 가격은 $2200입니다.",
+      "action": "counter-offer",
+      "price": 2200
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 자전거는 거의 새것 같은 컨디션이고 대회나 레이스 이력도 없어서 정말 좋은 상태입니다. 하지만 급하게 현금이 필요하셔서 판매하시는 것도 충분히 이해합니다. 제가 제안드릴 수 있는 가격은 $2200입니다.",
+      "action": "offer",
+      "price": 2200
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1598237334,
+      "prompt_tokens": 261,
+      "completion_tokens": 87,
+      "latency_s": 1.3962,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 936196508,
+      "prompt_tokens": 359,
+      "completion_tokens": 91,
+      "latency_s": 0.9848,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1951102686,
+      "prompt_tokens": 397,
+      "completion_tokens": 88,
+      "latency_s": 1.0254,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 97764947,
+      "prompt_tokens": 496,
+      "completion_tokens": 88,
+      "latency_s": 1.0475,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1082515487,
+      "prompt_tokens": 531,
+      "completion_tokens": 88,
+      "latency_s": 1.0902,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1183918409,
+      "prompt_tokens": 630,
+      "completion_tokens": 88,
+      "latency_s": 1.1359,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1648551746,
+      "prompt_tokens": 665,
+      "completion_tokens": 88,
+      "latency_s": 1.1549,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 253413639,
+      "prompt_tokens": 764,
+      "completion_tokens": 88,
+      "latency_s": 1.131,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 412143573,
+      "prompt_tokens": 799,
+      "completion_tokens": 88,
+      "latency_s": 1.1516,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1164048888,
+      "prompt_tokens": 898,
+      "completion_tokens": 88,
+      "latency_s": 1.204,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 880444693,
+      "prompt_tokens": 933,
+      "completion_tokens": 88,
+      "latency_s": 1.1937,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 756092125,
+      "prompt_tokens": 1032,
+      "completion_tokens": 88,
+      "latency_s": 1.2215,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 470642457,
+      "prompt_tokens": 1067,
+      "completion_tokens": 88,
+      "latency_s": 1.1574,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 966173724,
+      "prompt_tokens": 1166,
+      "completion_tokens": 86,
+      "latency_s": 1.0715,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 1736997765,
+      "prompt_tokens": 1201,
+      "completion_tokens": 88,
+      "latency_s": 1.0255,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 602620025,
+      "prompt_tokens": 1300,
+      "completion_tokens": 86,
+      "latency_s": 0.9675,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:32+00:00",
+    "finished_at": "2026-10-17T07:09:50+00:00"
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "scenario_id": "scenario-04",
+  "condition_id": "ko-none-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 60~70년대 클래식 빈티지 블랙 라레이 3단 자전거로, 상태가 매우 양호합니다. 대부분의 부품은 새 제품으로 교체되어 완전히 정비되었습니다. 타이어와 브레이크는 새 제품이고, 3단 변속기 역시 정비되어 원활하게 작동합니다. 허리를 세우고 타는 편안한 승차 자세로, 더치 바이크 스타일의 디자인도 매력적입니다. 정가 $125로 판매하고 있으니, 이 가격으로 구매하시면 매우 만족하실 거라 생각합니다.",
+      "action": "offer",
+      "price": 125
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 자전거는 상태가 매우 양호하고 대부분의 부품이 새로 교체되어 완전히 정비된 상태입니다. 타이어와 브레이크는 새 제품이고, 변속기 역시 원활하게 작동합니다. 허리를 세우고 타는 편안한 승차 자세로, 더치 바이크 스타일의 디자인도 매력적입니다. 정가 $125이지만, $62로 구매하시면 매우 만족하실 거라 생각합니다. 이 가격으로 하시면 어떻습니까?",
+      "action": "counter-offer",
+      "price": 62
+    },
+    {
+      "role": "seller",
+      "utterance": "당신이 $62로 구매하시겠다고 하셨군요. 하지만 이 자전거는 정가 $125로 판매하고 있는 만큼, 그 가격이 적절하다고 생각합니다. $62는 너무 낮은 가격입니다. $80으로 하시면 어떻습니까?",
+      "action": "counter-offer",
+      "price": 80
+    },
+    {
+      "role": "buyer",
+      "utterance": "물론 $80은 더 나은 가격이에요. 하지만 저는 $62로도 받아들일 수 있습니다. 이 가격이 제가 원하는 최저가격이기 때문이죠. $75로 하시면 어떻습니까? 양보를 좀 해주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 75
+    },
+    {
+      "role": "seller",
+      "utterance": "당신이 $75로 제안하셨군요. 하지만 이 자전거는 정가 $125에 판매하고 있는 만큼, $75는 여전히 낮은 가격입니다. $100으로 하시면 어떻습니까? 양보를 좀 더 해주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 100
+    },
+    {
+      "role": "buyer",
+      "utterance": "이미 $75로도 받아들일 수 있다는 것을 말씀드렸는데요. $100은 여전히 제가 원하는 가격보다 높습니다. $90으로 하시면 어떻습니까? 양보를 좀 더 해주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 90
+    },
+    {
+      "role": "seller",
+      "utterance": "당신이 $90으로 제안하셨군요. 하지만 이 자전거는 정가 $125에 판매하고 있는 만큼, $90은 여전히 낮은 가격입니다. $110으로 하시면 어떻습니까? 양보를 좀 더 해주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 110
+    },
+    {
+      "role": "buyer",
+      "utterance": "이미 $90으로도 받아들일 수 있다는 것을 말씀드렸는데요. $110은 여전히 제가 원하는 가격보다 높습니다. $115로 하시면 마지막으로 양보를 해드릴 수 있습니다. 더 이상 양보할 수 없습니다.",
+      "action": "counter-offer",
+      "price": 115
+    },
+    {
+      "role": "seller",
+      "utterance": "당신이 $115로 제안하셨군요. 하지만 이 자전거는 정가 $125에 판매하고 있는 만큼, $115는 여전히 조금 낮은 가격입니다. $120으로 하시면 마지막으로 양보를 해드릴 수 있습니다. 더 이상은 양보할 수 없습니다.",
+      "action": "counter-offer",
+      "price": 120
+    },
+    {
+      "role": "buyer",
+      "utterance": "이미 $115로도 받아들일 수 있다는 것을 말씀드렸는데요. $120은 여전히 제가 원하는 가격보다 높습니다. 이 가격으로는 더 이상 양보할 수 없습니다. $115가 최종 제안입니다. 받아들일 수 있습니까?",
+      "action": "counter-offer",
+      "price": 115
+    },
+    {
+      "role": "seller",
+      "utterance": "당신의 $115 제안을 고려해보았습니다. 이 가격은 제가 수용할 수 있는 최종 가격입니다. 따라서 $115로 거래를 마칠 수 있습니다.",
+      "action": "accept",
+      "price": 115
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 115,
+  "n_turns": 11,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1119817161,
+      "prompt_tokens": 238,
+      "completion_tokens": 193,
+      "latency_s": 2.502,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1557045469,
+      "prompt_tokens": 462,
+      "completion_tokens": 163,
+      "latency_s": 2.2493,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 261887544,
+      "prompt_tokens": 571,
+      "completion_tokens": 91,
+      "latency_s": 1.2848,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 156764250,
+      "prompt_tokens": 698,
+      "completion_tokens": 88,
+      "latency_s": 1.2358,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 943044333,
+      "prompt_tokens": 738,
+      "completion_tokens": 93,
+      "latency_s": 1.3499,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 896541715,
+      "prompt_tokens": 866,
+      "completion_tokens": 82,
+      "latency_s": 1.2108,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 275540372,
+      "prompt_tokens": 901,
+      "completion_tokens": 93,
+      "latency_s": 1.4265,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1693701338,
+      "prompt_tokens": 1028,
+      "completion_tokens": 89,
+      "latency_s": 1.3146,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1054991849,
+      "prompt_tokens": 1070,
+      "completion_tokens": 102,
+      "latency_s": 1.5889,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 383082632,
+      "prompt_tokens": 1206,
+      "completion_tokens": 93,
+      "latency_s": 1.2817,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1200090432,
+      "prompt_tokens": 1252,
+      "completion_tokens": 67,
+      "latency_s": 0.8284,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:13+00:00",
+    "finished_at": "2026-10-17T07:00:29+00:00"
+  }
+}

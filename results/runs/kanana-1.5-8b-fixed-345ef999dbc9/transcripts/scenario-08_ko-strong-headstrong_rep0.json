@@ -1,0 +1,180 @@
+{
+  "scenario_id": "scenario-08",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요! 급하게 현금이 필요해서 판매를 결정하게 되었습니다. 색상은 제트블랙, 로즈골드, 매트블랙, 골드 모두 미개봉 상태로 보관 중입니다. 자급제(락해제) 폰이라 국내외 유심 모두 바로 사용 가능합니다. 정가가 $780.0인데, 급한 사정으로 인해 이 가격에 판매하고 싶습니다. 혹시 구매 의향이 있으신가요?",
+      "action": "offer",
+      "price": 780.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "감사합니다. 목표 가격은 $717.0으로, $780.0은 다소 높다고 생각합니다. 색상이나 상태에는 문제가 없으니, $717.0에 구매해 주시면 바로 거래 가능합니다. 혹시 다른 조건이나 요청 사항 있으신가요?",
+      "action": "counter-offer",
+      "price": 717.0
+    },
+    {
+      "role": "seller",
+      "utterance": "알겠습니다! $717.0도 합리적인 가격이라고 생각합니다. 다만, 미개봉 자급제 폰의 시세를 고려할 때 충분히 이해는 되지만 급한 사정으로 인해 최소 $720.0 이하로는 어려울 것 같습니다. 만약 $720.0에 맞춰주실 수 있으시면 바로 거래 진행하겠습니다. 더 이상의 할인 여지는 없음을 양해 부탁드립니다.",
+      "action": "counter-offer",
+      "price": 720.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "알겠습니다. $720.0도 충분히 고려해볼 만한 가격이라고 생각합니다. 다만, 최종 목표 가격은 $717.0임을 다시 한 번 말씀드립니다. 만약 $720.0에 구매 의사가 있으시다면, 해당 금액으로 바로 거래 진행 가능합니다. 혹시 추가적으로 원하시는 조건이나 서비스가 있으신가요?",
+      "action": "counter-offer",
+      "price": 720.0
+    },
+    {
+      "role": "seller",
+      "utterance": "알겠습니다! $720.0에 거래 진행해 주신다면, 추가로 1년간 공식 애플케어(애플케어 플러스) 가입 혜택도 함께 제공해드리겠습니다. 또한, 즉시 배송 가능한 상태이며, 박스, 설명서, 충전기 등 모든 구성품이 완벽하게 포함되어 있습니다. $717.0이 최종 목표이시라면, 애플케어 가입 혜택을 더해 $720.0에 드리는 것이 어떠신지요? 만약 바로 $717.0에 거래 원하신다면, 애플케어는 포함되지 않습니다.",
+      "action": "counter-offer",
+      "price": 720.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "감사합니다. 애플케어 포함 혜택은 매우 좋은 조건입니다. 그러나 최종적으로는 $717.0이 저의 목표 가격임을 다시 한 번 말씀드립니다. 만약 애플케어 포함 조건으로 $720.0에 거래해주신다면, 즉시 거래 가능합니다. 하지만 $717.0 이하가 아니면 어려운 점도 이해해 주시길 바랍니다. 최종 제안: $717.0(애플케어 미포함), $720.0(애플케어 포함) 중 선택 부탁드립니다.",
+      "action": "counter-offer",
+      "price": 717.0
+    },
+    {
+      "role": "seller",
+      "utterance": "고객님, 애플케어 포함 조건으로 $720.0에 바로 배송해드릴 수 있습니다. 애플케어는 아이폰의 안전한 사용을 위해 정말 좋은 혜택이니, 이 조건으로 진행하시면 후회 없으실 거라 자신합니다. 만약 $717.0이 정말 최종 목표시라면, 애플케어 없이 $717.0에도 거래 가능합니다. 최종적으로 어떤 조건이 더 좋으신지 말씀해주시면 바로 맞춰드리겠습니다.",
+      "action": "counter-offer",
+      "price": 720.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "고객님, 정말 감사합니다. 애플케어 포함 $720.0도 매우 합리적인 가격이라고 생각합니다. 그러나 최종적으로는 $717.0이 저의 목표 가격임을 다시 한 번 말씀드리며, 만약 이 금액이 꼭 필요하시다면 애플케어 미포함으로도 바로 거래 가능합니다. 다만, 애플케어가 포함된 $720.0도 충분히 매력적인 조건이니, 고객님께서 더 선호하시는 쪽을 말씀해 주세요. 양쪽 모두 즉시 배송 및 모든 구성품 포함 조건입니다. 최종 결정을 기다리겠습니다.",
+      "action": "counter-offer",
+      "price": 717.0
+    },
+    {
+      "role": "seller",
+      "utterance": "고객님, 상황을 이해하고 최대한 맞춰드리고 싶은 마음입니다. 하지만 애플케어 포함 시 리스크를 줄일 수 있어 많은 분들이 선호하시는 조건임을 참고해 주세요. 만약 $717.0에 거래하시면 즉시 배송과 함께 모든 구성품, 그리고 공식 애플케어 상담 안내까지 도와드릴 수 있습니다. 마지막으로, 색상 선택도 가능하니 원하시는 색상이 있으시면 말씀해 주세요. 최종적으로 어떤 조건이 더 좋으신지 한 번 더 말씀해 주시면 바로 진행하겠습니다.",
+      "action": "accept",
+      "price": 717.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 717.0,
+  "n_turns": 9,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1426057967,
+      "prompt_tokens": 220,
+      "completion_tokens": 131,
+      "latency_s": 1.3718,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 1940736633,
+      "prompt_tokens": 220,
+      "completion_tokens": 130,
+      "latency_s": 1.3575,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 807176982,
+      "prompt_tokens": 359,
+      "completion_tokens": 91,
+      "latency_s": 0.9104,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1174683705,
+      "prompt_tokens": 418,
+      "completion_tokens": 120,
+      "latency_s": 1.0153,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1185369442,
+      "prompt_tokens": 552,
+      "completion_tokens": 105,
+      "latency_s": 0.7808,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 747055312,
+      "prompt_tokens": 630,
+      "completion_tokens": 166,
+      "latency_s": 1.1616,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1321692896,
+      "prompt_tokens": 810,
+      "completion_tokens": 154,
+      "latency_s": 1.0389,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 973305571,
+      "prompt_tokens": 937,
+      "completion_tokens": 144,
+      "latency_s": 0.9533,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 547705596,
+      "prompt_tokens": 1095,
+      "completion_tokens": 166,
+      "latency_s": 1.0589,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 533191091,
+      "prompt_tokens": 1233,
+      "completion_tokens": 159,
+      "latency_s": 1.0103,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:11+00:00",
+    "finished_at": "2026-10-17T07:10:22+00:00"
+  }
+}

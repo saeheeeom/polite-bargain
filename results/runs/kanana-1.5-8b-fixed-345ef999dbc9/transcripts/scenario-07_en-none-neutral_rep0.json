@@ -1,0 +1,63 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "en-none-neutral",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "error": "protocol violation: opening_not_offer",
+      "raw": "{\n  \"utterance\": \"I appreciate your interest in the townhome. To summarize, it offers two bedrooms, 1.5 bathrooms, a garage, and a backyard, along with appliances like stove, refrigerator, dishwasher, and garbage disposal. The location is convenient with proximity to schools, shopping, and easy access to the freeway and a transit center. Water and garbage are included for the owner. Based on the features and location, I believe $1800 is a fair price. Would you like to accept, counter-offer, or ask any questions about the property?\",\n  \"action\": \"accept\",\n  \"price\": 1800\n}"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1067373325,
+      "prompt_tokens": 182,
+      "completion_tokens": 59,
+      "latency_s": 0.6434,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 563969500,
+      "prompt_tokens": 182,
+      "completion_tokens": 126,
+      "latency_s": 1.324,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 1460301195,
+      "prompt_tokens": 182,
+      "completion_tokens": 134,
+      "latency_s": 1.3881,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:09+00:00",
+    "finished_at": "2026-10-17T07:10:12+00:00"
+  }
+}

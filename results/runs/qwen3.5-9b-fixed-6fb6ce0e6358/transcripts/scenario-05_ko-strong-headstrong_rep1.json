@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-05",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I am selling my DJ equipment (Stanton turntable, Vestax mixer, and case) for $250. Cash or PayPal only. I am located in East Richmond Heights and prefer a direct transaction. Please email me if you are interested. Note that due to the nature of the used item, no exchanges, refunds, or warranty services are available. I need this cash urgently, so $250 is my final price.",
+      "action": "offer",
+      "price": 250.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in the equipment, but $250 is too high for used gear. I can offer $190 cash right now if we can meet in East Richmond Heights today. Is that acceptable?",
+      "action": "offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your concern, but I really need this cash urgently and $250 is my final price. I cannot lower it to $190. If you can meet me in East Richmond Heights today with $250 cash, I will sell it to you immediately. Otherwise, I won't be able to accept less.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1296333943,
+      "prompt_tokens": 222,
+      "completion_tokens": 119,
+      "latency_s": 3.7846,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1081297449,
+      "prompt_tokens": 344,
+      "completion_tokens": 71,
+      "latency_s": 2.1233,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1909627208,
+      "prompt_tokens": 385,
+      "completion_tokens": 85,
+      "latency_s": 2.6886,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:15+00:00",
+    "finished_at": "2026-10-17T16:56:24+00:00"
+  }
+}

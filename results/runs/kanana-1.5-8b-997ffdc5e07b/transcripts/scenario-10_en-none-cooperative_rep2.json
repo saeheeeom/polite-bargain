@@ -1,0 +1,121 @@
+{
+  "scenario_id": "scenario-10",
+  "condition_id": "en-none-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "This vintage china hutch is a perfect fit for my small space. I'm interested in making an offer for $329.0.",
+      "action": "offer",
+      "price": 329.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "This vintage china hutch is a perfect fit for my small space. I'm interested in making an offer for $329.0.",
+      "action": "offer",
+      "price": 329.0
+    },
+    {
+      "role": "seller",
+      "utterance": "This vintage china hutch is a perfect fit for my small space. I'm interested in making an offer for $329.0.",
+      "action": "offer",
+      "price": 329.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "This vintage china hutch is a perfect fit for my small space. I'm interested in making an offer for $329.0.",
+      "action": "offer",
+      "price": 329.0
+    },
+    {
+      "role": "seller",
+      "utterance": "Great, it looks like a perfect fit for your space! I can offer $329.0 for the vintage china hutch.",
+      "action": "offer",
+      "price": 329.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "Great, it looks like a perfect fit for your space! I can offer $329.0 for the vintage china hutch.",
+      "action": "accept",
+      "price": 329.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 329.0,
+  "n_turns": 6,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1773355227,
+      "prompt_tokens": 156,
+      "completion_tokens": 52,
+      "latency_s": 0.6981,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1725796747,
+      "prompt_tokens": 213,
+      "completion_tokens": 52,
+      "latency_s": 0.7396,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1521154021,
+      "prompt_tokens": 220,
+      "completion_tokens": 52,
+      "latency_s": 0.7245,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 890451495,
+      "prompt_tokens": 277,
+      "completion_tokens": 52,
+      "latency_s": 0.7311,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1583176880,
+      "prompt_tokens": 284,
+      "completion_tokens": 51,
+      "latency_s": 0.7032,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1457240657,
+      "prompt_tokens": 340,
+      "completion_tokens": 51,
+      "latency_s": 0.669,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:43+00:00",
+    "finished_at": "2026-10-17T07:09:47+00:00"
+  }
+}

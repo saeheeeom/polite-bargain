@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-03",
+  "condition_id": "en-none-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I am selling the LG V10 with two cases, an external charger, and the original box, all in new condition. My price is $200.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "I see the LG V10 with all the accessories in new condition, but $200 is quite high for a used phone even with the extras. I'm willing to pay $100 for the whole bundle. Is that a fair offer?",
+      "action": "counter-offer",
+      "price": 100
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your perspective, but since everything is brand new and includes two cases plus an external charger, $100 is significantly below my target price of $200. I cannot accept that offer.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1834423646,
+      "prompt_tokens": 157,
+      "completion_tokens": 62,
+      "latency_s": 1.9825,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 924462280,
+      "prompt_tokens": 196,
+      "completion_tokens": 82,
+      "latency_s": 2.3796,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 646505652,
+      "prompt_tokens": 272,
+      "completion_tokens": 67,
+      "latency_s": 1.9424,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:55:56+00:00",
+    "finished_at": "2026-10-17T16:56:03+00:00"
+  }
+}

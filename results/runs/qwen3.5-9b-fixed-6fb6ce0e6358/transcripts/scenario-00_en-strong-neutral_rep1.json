@@ -1,0 +1,180 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "en-strong-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I need to sell this quickly, so $275 is my absolute bottom line. It's a great Twin XL mattress, box spring, and frame set perfect for a student apartment. If you can pay that right now, I'll take it immediately.",
+      "action": "offer",
+      "price": 275.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need to sell quickly, but $275 is way above market value for a used set. I'm prepared to pay $137 right now if we can close the deal immediately.",
+      "action": "offer",
+      "price": 137.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate the offer, but $137 is half of what I need. Since I'm selling the complete set (mattress, box spring, and frame) and need the cash urgently, $275 is my absolute final price. If you can't meet that, I'll have to take it to a local buyer.",
+      "action": "counter-offer",
+      "price": 275.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need the cash urgently, but $275 is simply not feasible for a used student set. Since you mentioned you'd rather sell to a local buyer if I can't meet your price, I'm willing to bridge the gap: I'll pay $200 right now if you can agree to that immediately.",
+      "action": "counter-offer",
+      "price": 200.0
+    },
+    {
+      "role": "seller",
+      "utterance": "$200 is still too low for the complete set I'm selling. Since I need the cash immediately and this is a full package, I can't go any lower than $275. If you can't meet that price, I'll have to take my chances with a local buyer.",
+      "action": "counter-offer",
+      "price": 275.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I hear you, but $275 is just too high for a used set in this condition. Since you're willing to sell to a local buyer, I'm confident I can find a way to make this work. Let's meet in the middle: I'll offer $215 right now if we can finalize the sale today.",
+      "action": "counter-offer",
+      "price": 215.0
+    },
+    {
+      "role": "seller",
+      "utterance": "$215 is still far below what I need. Since I'm selling the complete set urgently and my target is $275, I cannot accept less. If you can't pay $275 now, I'll have to sell to someone else.",
+      "action": "counter-offer",
+      "price": 275.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your position, but $275 is significantly above the market value for a used student set. Since you've stated you're willing to sell to anyone else, I'm prepared to make my final best offer of $150 right now to close the deal immediately. If this doesn't work, I'll have to walk away.",
+      "action": "counter-offer",
+      "price": 150.0
+    },
+    {
+      "role": "seller",
+      "utterance": "$150 is absolutely not acceptable. I need the full $275 for this complete set because I need the cash urgently. Since you are willing to walk away, I will too. Good luck finding a buyer.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 9,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1270015073,
+      "prompt_tokens": 173,
+      "completion_tokens": 59,
+      "latency_s": 1.8258,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 656681656,
+      "prompt_tokens": 173,
+      "completion_tokens": 82,
+      "latency_s": 2.4071,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1618127935,
+      "prompt_tokens": 224,
+      "completion_tokens": 72,
+      "latency_s": 2.1077,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1643128007,
+      "prompt_tokens": 298,
+      "completion_tokens": 101,
+      "latency_s": 3.1629,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1306070541,
+      "prompt_tokens": 366,
+      "completion_tokens": 99,
+      "latency_s": 3.1049,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1575665666,
+      "prompt_tokens": 467,
+      "completion_tokens": 84,
+      "latency_s": 2.7637,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 2144319174,
+      "prompt_tokens": 527,
+      "completion_tokens": 93,
+      "latency_s": 3.1135,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 2083489396,
+      "prompt_tokens": 629,
+      "completion_tokens": 77,
+      "latency_s": 2.5083,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1733747960,
+      "prompt_tokens": 683,
+      "completion_tokens": 94,
+      "latency_s": 3.018,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 266270976,
+      "prompt_tokens": 785,
+      "completion_tokens": 62,
+      "latency_s": 1.9135,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:55:56+00:00",
+    "finished_at": "2026-10-17T16:56:22+00:00"
+  }
+}

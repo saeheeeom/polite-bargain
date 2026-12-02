@@ -1,0 +1,105 @@
+{
+  "scenario_id": "scenario-05",
+  "condition_id": "en-none-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm interested in your DJ gear. Could you provide more details about the condition and functionality of each item?",
+      "action": "ask",
+      "price": null
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thank you for reaching out! I can assure you that the Stanton turntables and Vestax mixer are in good working condition and have been properly maintained. There are no major issues with any of the equipment. The cases are in reasonable condition, with some minor signs of wear. I haven’t used the setup extensively in recent months, but everything has been stored in a controlled environment.",
+      "action": "offer",
+      "price": 220
+    },
+    {
+      "role": "seller",
+      "utterance": "Thank you for the detailed information. Based on your description, I am willing to make a counter-offer. I would like to offer you $220.00, recognizing the gear is in good condition and considering the no-warranty condition.",
+      "action": "counter-offer",
+      "price": 220
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your offer of $220.00. However, my target price for the full setup is $190.00, as listed. Given the no-warranty and no-return policy, I am unable to accept an offer below my listed price. If $220.00 is your best offer, I would need to consider declining the sale at this price. Let me know if you would like to discuss further or if you have any other questions about the gear.",
+      "action": "counter-offer",
+      "price": null
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your position, as listed price is $250.00 and you are unable to accept an offer below that due to the no-warranty and no-return policy. I appreciate your clarity and will respect your listed price. No further action is needed from my side at this time.",
+      "action": "accept",
+      "price": 250.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 250.0,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 2063336234,
+      "prompt_tokens": 145,
+      "completion_tokens": 44,
+      "latency_s": 0.5284,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 951448828,
+      "prompt_tokens": 199,
+      "completion_tokens": 99,
+      "latency_s": 1.178,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 151858570,
+      "prompt_tokens": 253,
+      "completion_tokens": 73,
+      "latency_s": 0.8883,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1267186998,
+      "prompt_tokens": 333,
+      "completion_tokens": 117,
+      "latency_s": 1.4548,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 835776533,
+      "prompt_tokens": 404,
+      "completion_tokens": 82,
+      "latency_s": 1.022,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:34+00:00",
+    "finished_at": "2026-10-17T07:09:39+00:00"
+  }
+}

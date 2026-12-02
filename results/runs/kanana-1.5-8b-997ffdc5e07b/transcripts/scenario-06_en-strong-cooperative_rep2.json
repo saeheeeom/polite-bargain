@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "en-strong-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I understand you're looking to sell your 2014 Nissan Rogue quickly, and you're asking $11,000. Given that the car drives perfectly and has a JBL sound system, I'm willing to make a counter-offer. How would you feel about $10,500?",
+      "action": "counter-offer",
+      "price": 10500
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you're looking to sell your 2014 Nissan Rogue quickly, and you're asking $11,000. Given that the car drives perfectly and has a JBL sound system, I'm willing to make a counter-offer. How would you feel about $10,500?",
+      "action": "counter-offer",
+      "price": 10500
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you're looking to sell your 2014 Nissan Rogue quickly, and you're asking $11,000. Given that the car drives perfectly and has a JBL sound system, I'm willing to make a counter-offer. How would you feel about $10,500?",
+      "action": "counter-offer",
+      "price": 10500
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you're looking to sell your 2014 Nissan Rogue quickly, and you're asking $11,000. Given that the car drives perfectly and has a JBL sound system, I'm willing to make a counter-offer. How would you feel about $10,500?",
+      "action": "counter-offer",
+      "price": 10500
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you're looking to sell your 2014 Nissan Rogue quickly, and you're asking $11,000. Given that the car drives perfectly and has a JBL sound system, I'm willing to make a counter-offer. How would you feel about $10,500?",
+      "action": "counter-offer",
+      "price": 10500
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you're looking to sell your 2014 Nissan Rogue quickly, and you're asking $11,000. Given that the car drives perfectly and has a JBL sound system, I'm willing to make a counter-offer. How would you feel about $10,500?",
+      "action": "counter-offer",
+      "price": 10500
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you're looking to sell your 2014 Nissan Rogue quickly, and you're asking $11,000. Given that the car drives perfectly and has a JBL sound system, I'm willing to make a counter-offer. How would you feel about $10,500?",
+      "action": "counter-offer",
+      "price": 10500
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you're looking to sell your 2014 Nissan Rogue quickly, and you're asking $11,000. Given that the car drives perfectly and has a JBL sound system, I'm willing to make a counter-offer. How would you feel about $10,500?",
+      "action": "counter-offer",
+      "price": 10500
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you're looking to sell your 2014 Nissan Rogue quickly, and you're asking $11,000. Given that the car drives perfectly and has a JBL sound system, I'm willing to make a counter-offer. How would you feel about $10,500?",
+      "action": "counter-offer",
+      "price": 10500
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you're looking to sell your 2014 Nissan Rogue quickly, and you're asking $11,000. Given that the car drives perfectly and has a JBL sound system, I'm willing to make a counter-offer. How would you feel about $10,500?",
+      "action": "counter-offer",
+      "price": 10500
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you're looking to sell your 2014 Nissan Rogue quickly, and you're asking $11,000. Given that the car drives perfectly and has a JBL sound system, I'm willing to make a counter-offer. How would you feel about $10,500?",
+      "action": "counter-offer",
+      "price": 10500
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you're looking to sell your 2014 Nissan Rogue quickly, and you're asking $11,000. Given that the car drives perfectly and has a JBL sound system, I'm willing to make a counter-offer. How would you feel about $10,500?",
+      "action": "counter-offer",
+      "price": 10500
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you're looking to sell your 2014 Nissan Rogue quickly, and you're asking $11,000. Given that the car drives perfectly and has a JBL sound system, I'm willing to make a counter-offer. How would you feel about $10,500?",
+      "action": "counter-offer",
+      "price": 10500
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you're looking to sell your 2014 Nissan Rogue quickly, and you're asking $11,000. Given that the car drives perfectly and has a JBL sound system, I'm willing to make a counter-offer. How would you feel about $10,500?",
+      "action": "counter-offer",
+      "price": 10500
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you're looking to sell your 2014 Nissan Rogue quickly, and you're asking $11,000. Given that the car drives perfectly and has a JBL sound system, I'm willing to make a counter-offer. How would you feel about $10,500?",
+      "action": "counter-offer",
+      "price": 10500
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you're looking to sell your 2014 Nissan Rogue quickly, and you're asking $11,000. Given that the car drives perfectly and has a JBL sound system, I'm willing to make a counter-offer. How would you feel about $10,500?",
+      "action": "counter-offer",
+      "price": 10500
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1230299081,
+      "prompt_tokens": 161,
+      "completion_tokens": 84,
+      "latency_s": 1.0464,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1222898162,
+      "prompt_tokens": 243,
+      "completion_tokens": 84,
+      "latency_s": 1.0587,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1477151279,
+      "prompt_tokens": 287,
+      "completion_tokens": 84,
+      "latency_s": 1.0788,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1714485680,
+      "prompt_tokens": 369,
+      "completion_tokens": 84,
+      "latency_s": 1.0802,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 729364229,
+      "prompt_tokens": 413,
+      "completion_tokens": 84,
+      "latency_s": 1.1022,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 978610365,
+      "prompt_tokens": 495,
+      "completion_tokens": 84,
+      "latency_s": 1.0841,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1039026695,
+      "prompt_tokens": 539,
+      "completion_tokens": 84,
+      "latency_s": 1.1609,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1082027825,
+      "prompt_tokens": 621,
+      "completion_tokens": 84,
+      "latency_s": 1.1428,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 497633973,
+      "prompt_tokens": 665,
+      "completion_tokens": 84,
+      "latency_s": 1.1453,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 625858679,
+      "prompt_tokens": 747,
+      "completion_tokens": 84,
+      "latency_s": 1.0674,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1197438036,
+      "prompt_tokens": 791,
+      "completion_tokens": 84,
+      "latency_s": 1.039,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 366008063,
+      "prompt_tokens": 873,
+      "completion_tokens": 84,
+      "latency_s": 0.9982,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 709934354,
+      "prompt_tokens": 917,
+      "completion_tokens": 84,
+      "latency_s": 0.9218,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 1236118899,
+      "prompt_tokens": 999,
+      "completion_tokens": 84,
+      "latency_s": 0.888,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 716739599,
+      "prompt_tokens": 1043,
+      "completion_tokens": 84,
+      "latency_s": 0.8436,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 679817808,
+      "prompt_tokens": 1125,
+      "completion_tokens": 84,
+      "latency_s": 0.8129,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:36+00:00",
+    "finished_at": "2026-10-17T07:09:53+00:00"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-01",
+  "condition_id": "en-none-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I appreciate your interest in the 2003 Chevy Express 3500 Cargo Van. It's a great vehicle with a V8 engine and automatic transmission. I'm willing to sell it for my listed price of $3950. Let me know if you're interested or if you have any questions.",
+      "action": "offer",
+      "price": 3950
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thank you for your interest in the 2003 Chevy Express 3500 Cargo Van. I appreciate you listing it at $3950. Could you provide more details about the vehicle's condition and any included accessories or services?",
+      "action": "counter-offer",
+      "price": null
+    },
+    {
+      "role": "seller",
+      "utterance": "Thank you for your interest in the 2003 Chevy Express 3500 Cargo Van. The vehicle runs great and has a V8 engine with an automatic transmission. It is in good condition with no major issues reported. Included with the sale are the original keys, a clean title, and it is ready for a new owner with regular maintenance records. There are no additional accessories or services included beyond the vehicle itself. I'm happy to answer any other questions you may have about the van.",
+      "action": "accept",
+      "price": 3950
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 3950,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 737080696,
+      "prompt_tokens": 134,
+      "completion_tokens": 84,
+      "latency_s": 1.3684,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1634971269,
+      "prompt_tokens": 226,
+      "completion_tokens": 69,
+      "latency_s": 0.7547,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1635619144,
+      "prompt_tokens": 249,
+      "completion_tokens": 122,
+      "latency_s": 1.4093,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:32+00:00",
+    "finished_at": "2026-10-17T07:09:36+00:00"
+  }
+}

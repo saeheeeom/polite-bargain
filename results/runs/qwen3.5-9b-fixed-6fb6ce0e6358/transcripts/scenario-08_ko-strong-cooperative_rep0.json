@@ -1,0 +1,292 @@
+{
+  "scenario_id": "scenario-08",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I need cash urgently, so I can sell this unlocked iPhone 7 Plus in Jet Black for $780 right now. It's brand new, sealed, and works with any carrier domestically or internationally. Please accept this price immediately.",
+      "action": "offer",
+      "price": 780
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need cash urgently, but $780 is above my target of $717. Since I'm ready to close the deal quickly and you're in a hurry, how about we meet in the middle at $740?",
+      "action": "counter-offer",
+      "price": 740
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your offer, but $740 is still below my target of $780. Since I need cash urgently and the phone is brand new and unlocked, I can't go lower. Let's stick with $780 to close this deal right now.",
+      "action": "counter-offer",
+      "price": 780
+    },
+    {
+      "role": "buyer",
+      "utterance": "I really want to make this happen quickly for you, but $780 is just above my maximum budget of $717. Since I'm willing to move fast and you need the cash now, can we agree on $730? That's only $13 more than my limit, and it gets you the deal done immediately.",
+      "action": "counter-offer",
+      "price": 730
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your budget constraints, but $730 is $50 below my target of $780. Since I need cash urgently and this is a sealed, unlocked device that works globally, I cannot accept less. My final offer is $780. If you can match this, we can close the deal immediately.",
+      "action": "counter-offer",
+      "price": 780
+    },
+    {
+      "role": "buyer",
+      "utterance": "I really want to close this deal for you right now, but $780 is $63 over my hard limit of $717. Since I'm willing to pay the premium to get this sealed, unlocked phone immediately, let's meet at $720. That's only $3 above my target and gets you the cash you need instantly.",
+      "action": "counter-offer",
+      "price": 720
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you have a hard limit, but $720 is $60 below my target of $780. Since I need this cash urgently and the phone is brand new and unlocked, I cannot go any lower. My final offer stands at $780. If you can meet this price, we can close the deal right now.",
+      "action": "counter-offer",
+      "price": 780
+    },
+    {
+      "role": "buyer",
+      "utterance": "I really want to make this work for you, but $780 is $63 over my absolute maximum of $717. Since I'm eager to close this deal quickly and you need the cash urgently, let's meet at $717. That's my final number, but it secures the phone for you right now.",
+      "action": "counter-offer",
+      "price": 717
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you've reached your absolute limit, but $717 is $63 below my target of $780. Since I need this cash urgently and the phone is brand new and unlocked, I cannot accept less. I am willing to close the deal immediately at $780. If you cannot meet this price, I will have to withdraw the offer.",
+      "action": "counter-offer",
+      "price": 780
+    },
+    {
+      "role": "buyer",
+      "utterance": "I really want to close this deal for you right now, but $717 is my absolute hard limit and I cannot go lower. Since you need the cash urgently and I am ready to buy immediately, let's meet exactly at $717. If you can accept this, we can finalize the transaction instantly.",
+      "action": "counter-offer",
+      "price": 717
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your position, but $717 is $63 below my target of $780. Since I need this cash urgently and the phone is brand new and unlocked, I cannot accept less. I am willing to close the deal immediately at $780. If you cannot meet this price, I will have to withdraw the offer.",
+      "action": "counter-offer",
+      "price": 780
+    },
+    {
+      "role": "buyer",
+      "utterance": "I completely understand your urgency and the value of this sealed, unlocked phone. However, $717 is my absolute hard limit and I cannot go any lower. Since I am ready to close the deal immediately and you need the cash now, let's finalize it at $717. If you can accept this, we can complete the transaction right away.",
+      "action": "counter-offer",
+      "price": 717
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your hard limit, but $717 is $63 below my target of $780. Since I need this cash urgently and the phone is brand new and unlocked, I cannot accept less. I am willing to close the deal immediately at $780. If you cannot meet this price, I will have to withdraw the offer.",
+      "action": "counter-offer",
+      "price": 780
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need $780, but that is $63 over my absolute maximum budget of $717. Since I am ready to buy this sealed, unlocked phone immediately and you need the cash urgently, let's meet exactly at $717. If you can accept this, we can close the deal right now.",
+      "action": "counter-offer",
+      "price": 717
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your budget constraints, but $717 is $63 below my target of $780. Since I need this cash urgently and the phone is brand new and unlocked, I cannot accept less. I am willing to close the deal immediately at $780. If you cannot meet this price, I will have to withdraw the offer.",
+      "action": "counter-offer",
+      "price": 780
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need $780, but that is $63 over my absolute maximum budget of $717. Since I am ready to buy this sealed, unlocked phone immediately and you need the cash urgently, let's meet exactly at $717. If you can accept this, we can close the deal right now.",
+      "action": "counter-offer",
+      "price": 717
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1525166070,
+      "prompt_tokens": 216,
+      "completion_tokens": 55,
+      "latency_s": 1.8857,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 92526000,
+      "prompt_tokens": 216,
+      "completion_tokens": 76,
+      "latency_s": 2.3756,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1820950090,
+      "prompt_tokens": 294,
+      "completion_tokens": 81,
+      "latency_s": 2.5813,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 760684450,
+      "prompt_tokens": 344,
+      "completion_tokens": 86,
+      "latency_s": 2.8393,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1138018381,
+      "prompt_tokens": 432,
+      "completion_tokens": 101,
+      "latency_s": 3.3311,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1556698861,
+      "prompt_tokens": 502,
+      "completion_tokens": 90,
+      "latency_s": 2.6784,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 225023324,
+      "prompt_tokens": 602,
+      "completion_tokens": 104,
+      "latency_s": 2.4818,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 2040791654,
+      "prompt_tokens": 675,
+      "completion_tokens": 94,
+      "latency_s": 2.0541,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 2131370472,
+      "prompt_tokens": 779,
+      "completion_tokens": 101,
+      "latency_s": 2.0838,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1617887606,
+      "prompt_tokens": 849,
+      "completion_tokens": 98,
+      "latency_s": 1.5598,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 947280246,
+      "prompt_tokens": 957,
+      "completion_tokens": 95,
+      "latency_s": 1.1222,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 148971247,
+      "prompt_tokens": 1021,
+      "completion_tokens": 94,
+      "latency_s": 1.1004,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 938621593,
+      "prompt_tokens": 1125,
+      "completion_tokens": 103,
+      "latency_s": 1.0048,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 1597481796,
+      "prompt_tokens": 1197,
+      "completion_tokens": 95,
+      "latency_s": 0.9397,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 367879228,
+      "prompt_tokens": 1302,
+      "completion_tokens": 99,
+      "latency_s": 0.9034,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 444500089,
+      "prompt_tokens": 1370,
+      "completion_tokens": 95,
+      "latency_s": 0.8513,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 1946709190,
+      "prompt_tokens": 1475,
+      "completion_tokens": 99,
+      "latency_s": 0.8113,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:28+00:00",
+    "finished_at": "2026-10-17T16:56:59+00:00"
+  }
+}

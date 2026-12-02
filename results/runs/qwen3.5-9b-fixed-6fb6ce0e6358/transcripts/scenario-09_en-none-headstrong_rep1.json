@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-09",
+  "condition_id": "en-none-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I am selling the Sony iPhone Alarm Clock Dock for $50.00. This price includes the dock, playback functionality, and charging capabilities for your iPhone or iPod. Please confirm if you would like to purchase it at this price.",
+      "action": "offer",
+      "price": 50.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "That price is a bit high for a used dock. I'm willing to go up to $46.00, but that's my absolute limit. If you can't come close to that, I'm afraid I'll have to walk away.",
+      "action": "counter-offer",
+      "price": 46.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your concern, but $46.00 is below my target price of $50.00. The dock is in excellent working condition and includes full playback and charging features. I can't go lower than $50.00, so I'm afraid we won't be able to reach an agreement at $46.00.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1036725371,
+      "prompt_tokens": 135,
+      "completion_tokens": 77,
+      "latency_s": 2.5816,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1313890788,
+      "prompt_tokens": 215,
+      "completion_tokens": 82,
+      "latency_s": 2.5675,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1192188840,
+      "prompt_tokens": 264,
+      "completion_tokens": 91,
+      "latency_s": 2.9925,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:30+00:00",
+    "finished_at": "2026-10-17T16:56:38+00:00"
+  }
+}

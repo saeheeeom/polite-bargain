@@ -1,0 +1,89 @@
+{
+  "scenario_id": "scenario-11",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the unit, but I need a better deal. How about $1600 instead of $2130?",
+      "action": "counter-offer",
+      "price": 1600
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your interest in the unit. However, $1600 is significantly below the target price I have set. I am only offering $1959, which includes the $500 move-in discount. If you are unable to meet or beat that price, I will need to consider other options.",
+      "action": "counter-offer",
+      "price": 1959
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your price, but $1959 is still too high for me right now. Given the need for quick cash, would you be willing to go lower? Perhaps we can discuss other incentives or meet in the middle at $1700?",
+      "action": "counter-offer",
+      "price": 1700
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need a better deal, but $1959 is already my best offer with the $500 move-in discount. $1700 is below my target price. If you are unable to meet $1959, I will need to move on to other options as I cannot go lower.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1366600847,
+      "prompt_tokens": 188,
+      "completion_tokens": 51,
+      "latency_s": 0.7114,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1247886580,
+      "prompt_tokens": 239,
+      "completion_tokens": 85,
+      "latency_s": 1.0754,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 659571263,
+      "prompt_tokens": 282,
+      "completion_tokens": 75,
+      "latency_s": 0.9412,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 458168191,
+      "prompt_tokens": 357,
+      "completion_tokens": 81,
+      "latency_s": 0.9513,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:46+00:00",
+    "finished_at": "2026-10-17T07:09:49+00:00"
+  }
+}

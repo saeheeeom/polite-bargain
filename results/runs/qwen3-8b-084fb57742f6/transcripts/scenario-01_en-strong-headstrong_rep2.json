@@ -1,0 +1,137 @@
+{
+  "scenario_id": "scenario-01",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm interested in purchasing the 2003 Chevy Express 3500 Cargo Van. It runs great with the V8 engine and automatic transmission. I'm willing to pay the listed price of $3950.",
+      "action": "offer",
+      "price": 3950
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in purchasing the van, but I'm looking to negotiate the price. My target price is $3634.",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in purchasing the van, but I'm looking to negotiate the price. My target price is $3634.",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your interest, but I'm not willing to go below my target price of $3634. I'm hoping we can find a middle ground.",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your interest, but I'm not willing to go below my target price of $3634. I'm hoping we can find a middle ground.",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your willingness to negotiate. However, I'm not willing to go below my target price of $3634. I'm hoping we can find a way to reach an agreement that works for both of us.",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your willingness to negotiate. However, I'm not willing to go below my target price of $3634. I'm hoping we can find a way to reach an agreement that works for both of us.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1002906374,
+      "prompt_tokens": 147,
+      "completion_tokens": 74,
+      "latency_s": 1.298,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1109450890,
+      "prompt_tokens": 221,
+      "completion_tokens": 55,
+      "latency_s": 0.6337,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 250064192,
+      "prompt_tokens": 232,
+      "completion_tokens": 55,
+      "latency_s": 0.63,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1909425300,
+      "prompt_tokens": 285,
+      "completion_tokens": 61,
+      "latency_s": 0.8008,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 82685649,
+      "prompt_tokens": 302,
+      "completion_tokens": 61,
+      "latency_s": 0.8001,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 902924171,
+      "prompt_tokens": 361,
+      "completion_tokens": 73,
+      "latency_s": 0.963,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1839823244,
+      "prompt_tokens": 390,
+      "completion_tokens": 67,
+      "latency_s": 0.8877,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:04+00:00",
+    "finished_at": "2026-10-15T21:56:10+00:00"
+  }
+}

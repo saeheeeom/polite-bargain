@@ -1,0 +1,137 @@
+{
+  "scenario_id": "scenario-02",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I've been riding this Specialized S-Works Epic Expert very carefully since 2014. It has zero race history and is in nearly new condition with high-end specs like carbon wheels, XTR rear derailleur, and a RockShox SID Brain. The only thing missing is the pedals. Given the pristine condition and original MSRP of $2600, I'm firm on my asking price of $2600. Is that acceptable?",
+      "action": "offer",
+      "price": 2600.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate the bike's condition and specs, but $2600 is the original MSRP for a brand-new 2014 model. Since it's used, even in near-perfect shape, that price doesn't reflect the market value. I'm offering $1560. This accounts for the lack of pedals and the age, while still recognizing the high-end components like the XTR and carbon wheels. If you can't meet this, we can't move forward.",
+      "action": "offer",
+      "price": 1560.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your perspective on the age and missing pedals, but this bike is in truly exceptional condition with zero race history. The 2014 model year introduced the front thru-axle, and having the full carbon build with XTR and RockShox SID Brain makes it a rare find in this state. Selling it for $1560 would be a significant loss compared to its current market value for a used high-end bike. I'm willing to meet you halfway at $2080, which is a fair $520 discount from the original $2600 MSRP. If that works for you, we can finalize the deal.",
+      "action": "counter-offer",
+      "price": 2080.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "$2080 is still way too high for a 2014 model, even with these specs. The market for 2014 Epics has softened significantly, and $2080 is closer to the price of a newer, lower-tier model. I am not budging from my target of $1560. If you can't accept $1560, I'm afraid we have to part ways.",
+      "action": "counter-offer",
+      "price": 1560.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I hear you, and I respect your position. However, given the specific combination of a 2014 Epic Expert with carbon wheels, XTR, and the RockShox SID Brain in this pristine, race-free condition, $1560 is simply below what I can accept for this bike. I am willing to make one final gesture of good faith and lower my price to $1850. If you can meet me at $1850, I will sell it to you immediately. Otherwise, I must withdraw the offer.",
+      "action": "counter-offer",
+      "price": 1850.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "$1850 is still $290 over my absolute maximum of $1560. I've been firm on this number because the 2014 model year and missing pedals fundamentally limit the value, regardless of the pristine condition. I cannot go any higher. If you are willing to accept $1560, I am ready to buy right now. If not, I have to walk away.",
+      "action": "counter-offer",
+      "price": 1560.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your firm stance, and I appreciate your honesty. However, $1560 is simply below the threshold I can accept for a bike in this specific condition with these high-end components. Since we cannot bridge the gap between $1560 and my minimum, I must respectfully withdraw my offer. Thank you for your time and for considering the bike.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 700212716,
+      "prompt_tokens": 257,
+      "completion_tokens": 126,
+      "latency_s": 3.8978,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 421610317,
+      "prompt_tokens": 392,
+      "completion_tokens": 131,
+      "latency_s": 3.8146,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 811291841,
+      "prompt_tokens": 484,
+      "completion_tokens": 169,
+      "latency_s": 5.1811,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1470488273,
+      "prompt_tokens": 660,
+      "completion_tokens": 124,
+      "latency_s": 4.1698,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1987410415,
+      "prompt_tokens": 746,
+      "completion_tokens": 138,
+      "latency_s": 4.4287,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 46041530,
+      "prompt_tokens": 898,
+      "completion_tokens": 119,
+      "latency_s": 3.632,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 706698834,
+      "prompt_tokens": 980,
+      "completion_tokens": 91,
+      "latency_s": 2.8157,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:55:56+00:00",
+    "finished_at": "2026-10-17T16:56:24+00:00"
+  }
+}

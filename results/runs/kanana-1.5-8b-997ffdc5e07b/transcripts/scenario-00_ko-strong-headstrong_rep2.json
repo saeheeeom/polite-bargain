@@ -1,0 +1,105 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I need to sell this mattress set quickly and I'm flexible on the price. How about we go with $200? That's a good deal for a complete set, and it's perfect for a new college student.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your flexibility, but my budget is pretty tight as a college student. I'm still looking for $137, which is a great value for a complete and comfortable set. If you can't meet that, I may need to look elsewhere.",
+      "action": "counter-offer",
+      "price": 137
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your budget constraints, but $137 is significantly below the cost to manufacture and sell this set at a reasonable profit. I can't accept that, but I'm willing to negotiate. How about $180? It's a fair price for a high-quality, complete mattress set.",
+      "action": "counter-offer",
+      "price": 180
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand that $137 is below cost, but as a new college student, I'm on a very tight budget. $180 is still a bit higher than what I can really afford. Since I need the mattress set quickly, would you be willing to settle for $155? That would still be a good deal for a complete set, and it's very close to my goal.",
+      "action": "counter-offer",
+      "price": 155
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate you being understanding and I know how tight budgets can be, especially for new students. $155 is a good compromise and a fair price for everything included. I can accept $155.",
+      "action": "accept",
+      "price": 155.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 155.0,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 482427781,
+      "prompt_tokens": 184,
+      "completion_tokens": 69,
+      "latency_s": 1.2202,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 616833264,
+      "prompt_tokens": 262,
+      "completion_tokens": 75,
+      "latency_s": 0.8159,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1378938789,
+      "prompt_tokens": 288,
+      "completion_tokens": 82,
+      "latency_s": 0.9543,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1458355109,
+      "prompt_tokens": 379,
+      "completion_tokens": 102,
+      "latency_s": 1.2154,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 58646635,
+      "prompt_tokens": 432,
+      "completion_tokens": 64,
+      "latency_s": 0.8139,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:32+00:00",
+    "finished_at": "2026-10-17T07:09:37+00:00"
+  }
+}

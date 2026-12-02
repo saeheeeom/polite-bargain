@@ -1,0 +1,121 @@
+{
+  "scenario_id": "scenario-05",
+  "condition_id": "en-strong-neutral",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm selling my DJ gear including Stanton turntables, a Vestax mixer, and cases. Asking $250 cash or PayPal. Pickup in East Richmond Heights. Serious inquiries only, email with questions. All sales final.",
+      "action": "offer",
+      "price": 250.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in the gear, but $250 is a bit high for the current market. I'm willing to offer $190 cash if we can meet at East Richmond Heights for pickup.",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "$190 is too low. I need the cash quickly and the gear is in great condition. I can meet you at East Richmond Heights for pickup, but my lowest price is $220.",
+      "action": "counter-offer",
+      "price": 220.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need the cash quickly, but $220 is still above my target. Let's meet in the middle at $205 cash for a quick deal.",
+      "action": "counter-offer",
+      "price": 205
+    },
+    {
+      "role": "seller",
+      "utterance": "$205 is still too low for me. I really need this money quickly and the gear is in excellent condition. I can't go any lower than $215.",
+      "action": "counter-offer",
+      "price": 215.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "Okay, $215 is a fair compromise given the excellent condition and your need for quick cash. I'll pay $215 cash at East Richmond Heights for pickup.",
+      "action": "accept",
+      "price": 215
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 215,
+  "n_turns": 6,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 2105903454,
+      "prompt_tokens": 171,
+      "completion_tokens": 76,
+      "latency_s": 2.488,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 916446033,
+      "prompt_tokens": 216,
+      "completion_tokens": 72,
+      "latency_s": 2.407,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 712631512,
+      "prompt_tokens": 290,
+      "completion_tokens": 65,
+      "latency_s": 2.0953,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1607916785,
+      "prompt_tokens": 331,
+      "completion_tokens": 66,
+      "latency_s": 2.0593,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1394354339,
+      "prompt_tokens": 400,
+      "completion_tokens": 60,
+      "latency_s": 1.8562,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 2115508564,
+      "prompt_tokens": 435,
+      "completion_tokens": 64,
+      "latency_s": 2.0109,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:11+00:00",
+    "finished_at": "2026-10-17T16:56:24+00:00"
+  }
+}

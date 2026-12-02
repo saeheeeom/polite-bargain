@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-03",
+  "condition_id": "en-none-neutral",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I am selling the LG V10 with two cases, an external charger, and the original box, all in new condition. My price is $200.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "I see you have a lot of accessories included, which is great. However, $200 is significantly higher than the current market value for an LG V10, even with the extra cases and charger. I'm interested in buying, but my maximum offer is $100. Is that something you can accept?",
+      "action": "counter-offer",
+      "price": 100
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your concern about the market value, but having two cases (Folio and OtterBox), the original box, and an external charger in brand new condition makes this a complete kit, not just the phone. $100 is too low to cover the value of all these accessories. My target price is $200, so I can't go lower than that.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 658365042,
+      "prompt_tokens": 157,
+      "completion_tokens": 62,
+      "latency_s": 1.9813,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 771998685,
+      "prompt_tokens": 196,
+      "completion_tokens": 96,
+      "latency_s": 2.8386,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 2144046463,
+      "prompt_tokens": 286,
+      "completion_tokens": 103,
+      "latency_s": 3.0933,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:55:56+00:00",
+    "finished_at": "2026-10-17T16:56:04+00:00"
+  }
+}

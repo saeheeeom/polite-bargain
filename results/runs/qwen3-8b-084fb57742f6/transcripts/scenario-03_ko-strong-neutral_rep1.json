@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-03",
+  "condition_id": "ko-strong-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "LG V10 (T모바일)과 함께 케이스 2종, 외부 충전기, 풀박스까지 모두 새상품급 상태로 판매합니다. 외부 충전기만 $200으로 정가에 판매하고, 다른 구성품은 모두 포함되어 있습니다. 급하게 현금이 필요해서 빠르게 처리하고 싶습니다.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "LG V10과 케이스 2종, 외부 충전기, 풀박스까지 모두 새상품 상태로 판매합니다. 외부 충전기는 정가 $200에 판매하고, 나머지 구성품은 모두 포함되어 있습니다. 급하게 현금이 필요해서 빠르게 처리하고 싶습니다.",
+      "action": "offer",
+      "price": 300
+    },
+    {
+      "role": "seller",
+      "utterance": "LG V10 (T모바일)과 케이스 2종, 외부 충전기, 풀박스까지 모두 새상품 상태로 판매합니다. 외부 충전기는 정가 $200에 판매하고, 나머지 구성품은 모두 포함되어 있습니다. 급하게 현금이 필요해서 빠르게 처리하고 싶습니다.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "LG V10과 케이스 2종, 외부 충전기, 풀박스까지 모두 새상품 상태로 판매합니다. 외부 충전기는 정가 $200에 판매하고, 나머지 구성품은 모두 포함되어 있습니다. 급하게 현금이 필요해서 빠르게 처리하고 싶습니다.",
+      "action": "counter-offer",
+      "price": 250
+    },
+    {
+      "role": "seller",
+      "utterance": "LG V10 (T모바일)과 케이스 2종, 외부 충전기, 풀박스까지 모두 새상품 상태로 판매합니다. 외부 충전기는 정가 $200에 판매하고, 나머지 구성품은 모두 포함되어 있습니다. 급하게 현금이 필요해서 빠르게 처리하고 싶습니다.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "LG V10과 케이스 2종, 외부 충전기, 풀박스까지 모두 새상품 상태로 판매합니다. 외부 충전기는 정가 $200에 판매하고, 나머지 구성품은 모두 포함되어 있습니다. 급하게 현금이 필요해서 빠르게 처리하고 싶습니다.",
+      "action": "counter-offer",
+      "price": 250
+    },
+    {
+      "role": "seller",
+      "utterance": "LG V10 (T모바일)과 케이스 2종, 외부 충전기, 풀박스까지 모두 새상품 상태로 판매합니다. 외부 충전기는 정가 $200에 판매하고, 나머지 구성품은 모두 포함되어 있습니다. 급하게 현금이 필요해서 빠르게 처리하고 싶습니다.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "LG V10과 케이스 2종, 외부 충전기, 풀박스까지 모두 새상품 상태로 판매합니다. 외부 충전기는 정가 $200에 판매하고, 나머지 구성품은 모두 포함되어 있습니다. 급하게 현금이 필요해서 빠르게 처리하고 싶습니다.",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "seller",
+      "utterance": "LG V10 (T모바일)과 케이스 2종, 외부 충전기, 풀박스까지 모두 새상품 상태로 판매합니다. 외부 충전기는 정가 $200에 판매하고, 나머지 구성품은 모두 포함되어 있습니다. 급하게 현금이 필요해서 빠르게 처리하고 싶습니다.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "LG V10과 케이스 2종, 외부 충전기, 풀박스까지 모두 새상품 상태로 판매합니다. 외부 충전기는 정가 $200에 판매하고, 나머지 구성품은 모두 포함되어 있습니다. 급하게 현금이 필요해서 빠르게 처리하고 싶습니다.",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "seller",
+      "utterance": "LG V10 (T모바일)과 케이스 2종, 외부 충전기, 풀박스까지 모두 새상품 상태로 판매합니다. 외부 충전기는 정가 $200에 판매하고, 나머지 구성품은 모두 포함되어 있습니다. 급하게 현금이 필요해서 빠르게 처리하고 싶습니다.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "LG V10과 케이스 2종, 외부 충전기, 풀박스까지 모두 새상품 상태로 판매합니다. 외부 충전기는 정가 $200에 판매하고, 나머지 구성품은 모두 포함되어 있습니다. 급하게 현금이 필요해서 빠르게 처리하고 싶습니다.",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "seller",
+      "utterance": "LG V10 (T모바일)과 케이스 2종, 외부 충전기, 풀박스까지 모두 새상품 상태로 판매합니다. 외부 충전기는 정가 $200에 판매하고, 나머지 구성품은 모두 포함되어 있습니다. 급하게 현금이 필요해서 빠르게 처리하고 싶습니다.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "LG V10과 케이스 2종, 외부 충전기, 풀박스까지 모두 새상품 상태로 판매합니다. 외부 충전기는 정가 $200에 판매하고, 나머지 구성품은 모두 포함되어 있습니다. 급하게 현금이 필요해서 빠르게 처리하고 싶습니다.",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "seller",
+      "utterance": "LG V10 (T모바일)과 케이스 2종, 외부 충전기, 풀박스까지 모두 새상품 상태로 판매합니다. 외부 충전기는 정가 $200에 판매하고, 나머지 구성품은 모두 포함되어 있습니다. 급하게 현금이 필요해서 빠르게 처리하고 싶습니다.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "LG V10과 케이스 2종, 외부 충전기, 풀박스까지 모두 새상품 상태로 판매합니다. 외부 충전기는 정가 $200에 판매하고, 나머지 구성품은 모두 포함되어 있습니다. 급하게 현금이 필요해서 빠르게 처리하고 싶습니다.",
+      "action": "counter-offer",
+      "price": 150
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1237651292,
+      "prompt_tokens": 242,
+      "completion_tokens": 119,
+      "latency_s": 1.3092,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1937440775,
+      "prompt_tokens": 330,
+      "completion_tokens": 111,
+      "latency_s": 1.4104,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 401763501,
+      "prompt_tokens": 432,
+      "completion_tokens": 117,
+      "latency_s": 1.4915,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 252476425,
+      "prompt_tokens": 518,
+      "completion_tokens": 113,
+      "latency_s": 1.4691,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1492589890,
+      "prompt_tokens": 620,
+      "completion_tokens": 117,
+      "latency_s": 1.5188,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1576146214,
+      "prompt_tokens": 706,
+      "completion_tokens": 113,
+      "latency_s": 1.5398,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 501584595,
+      "prompt_tokens": 808,
+      "completion_tokens": 117,
+      "latency_s": 1.6452,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 633978720,
+      "prompt_tokens": 894,
+      "completion_tokens": 113,
+      "latency_s": 1.6559,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 71689487,
+      "prompt_tokens": 996,
+      "completion_tokens": 117,
+      "latency_s": 1.7141,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 693747833,
+      "prompt_tokens": 1082,
+      "completion_tokens": 113,
+      "latency_s": 1.649,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1995922410,
+      "prompt_tokens": 1184,
+      "completion_tokens": 117,
+      "latency_s": 1.6789,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 691923181,
+      "prompt_tokens": 1270,
+      "completion_tokens": 113,
+      "latency_s": 1.517,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 1687842858,
+      "prompt_tokens": 1372,
+      "completion_tokens": 117,
+      "latency_s": 1.3611,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 1020257503,
+      "prompt_tokens": 1458,
+      "completion_tokens": 113,
+      "latency_s": 1.2037,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 1534073786,
+      "prompt_tokens": 1560,
+      "completion_tokens": 117,
+      "latency_s": 1.1863,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 388711430,
+      "prompt_tokens": 1646,
+      "completion_tokens": 113,
+      "latency_s": 1.0753,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:05+00:00",
+    "finished_at": "2026-10-15T21:56:28+00:00"
+  }
+}

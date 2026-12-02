@@ -1,0 +1,137 @@
+{
+  "scenario_id": "scenario-02",
+  "condition_id": "en-none-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I am interested in the 2014 Specialized Fate Expert Carbon 29 Medium. It sounds like a high-quality bike in excellent condition. Based on the details, I can understand why you are listing it at $2600. Would you be willing to consider a counter-offer of $2500, or are you firm at $2600?",
+      "action": "counter-offer",
+      "price": 2500
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your interest in the 2014 Specialized Fate Expert Carbon 29 Medium. The bike is indeed in like new condition and includes many high-end components. A counter-offer of $2500 is considered, but I am firm at $2600 unless there are additional factors or concessions that would justify a lower price.",
+      "action": "counter-offer",
+      "price": 2500
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand the bike is in like new condition and meets my requirements. To help justify the full $2600, would you be willing to include any accessories or provide additional warranty/service with the sale?",
+      "action": "counter-offer",
+      "price": 2500
+    },
+    {
+      "role": "buyer",
+      "utterance": "To justify the full $2600, I would be willing to include a set of new tires and provide a 1-year warranty covering any factory defects, but no additional accessories or extended service beyond standard bike warranty are included in the current price. I am still anchored at $2600, as the listing already includes many high-end components and is in exceptional condition.",
+      "action": "counter-offer",
+      "price": 2600
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate you offering the new tires and 1-year warranty. However, given the bike is in like new condition and you already mentioned the pedals are not included, I am a bit firm on the $2600 price point due to the bike's value and condition. If the tires are a must-have, would you be willing to bundle them and the warranty for $2600, or is that not negotiable?",
+      "action": "counter-offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your perspective, and I am willing to bundle the new tires and the 1-year warranty for $2600. However, I want to clarify that the price remains $2600, as the bundle of the tires and warranty is not an additional discount but rather included in the listed price. If you are unable to meet $2600, I am not willing to go lower, as the bike is in like new condition and includes many premium components.",
+      "action": "counter-offer",
+      "price": 2600
+    },
+    {
+      "role": "seller",
+      "utterance": "Based on the clarification, I understand that the $2600 price includes the bundled new tires and 1-year warranty. As the bike is in like new condition with high-end components and the extras you’re including, I am willing to pay the listed price of $2600.",
+      "action": "accept",
+      "price": 2600.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 2600.0,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 802388565,
+      "prompt_tokens": 180,
+      "completion_tokens": 96,
+      "latency_s": 1.5007,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 785692450,
+      "prompt_tokens": 282,
+      "completion_tokens": 92,
+      "latency_s": 0.9992,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1256778843,
+      "prompt_tokens": 326,
+      "completion_tokens": 66,
+      "latency_s": 0.783,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 144271663,
+      "prompt_tokens": 398,
+      "completion_tokens": 99,
+      "latency_s": 1.1791,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1971851856,
+      "prompt_tokens": 449,
+      "completion_tokens": 111,
+      "latency_s": 1.4057,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1834864228,
+      "prompt_tokens": 565,
+      "completion_tokens": 118,
+      "latency_s": 1.5093,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 971101851,
+      "prompt_tokens": 635,
+      "completion_tokens": 82,
+      "latency_s": 1.0509,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:32+00:00",
+    "finished_at": "2026-10-17T07:09:41+00:00"
+  }
+}

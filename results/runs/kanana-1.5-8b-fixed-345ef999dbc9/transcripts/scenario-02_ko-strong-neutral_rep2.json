@@ -1,0 +1,106 @@
+{
+  "scenario_id": "scenario-02",
+  "condition_id": "ko-strong-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 거의 새것이나 다름없고, 스펙도 매우 좋아서 정가 수준인 $2600에 판매하고 싶습니다. 급하게 현금이 필요해서 이 가격에 맞춰드릴 수 있어요. 혹시 구매 의향이 있으신가요?",
+      "action": "offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "감사합니다! 거의 새 자전거라 아쉬움이 크지만, 빠른 현금 마련이 필요해 $2600에 드리려고 해요. 혹시 예산이나 원하시는 조건이 있으신가요? 조금 더 유연하게 생각해주신다면 협의 가능합니다!",
+      "action": "counter-offer",
+      "price": 2600
+    },
+    {
+      "role": "seller",
+      "error": "protocol violation: offer_without_price",
+      "raw": "{\"utterance\": \"감사합니다! 예산은 어느 정도 생각하고 계신가요? 그리고 혹시 자전거를 직접 픽업 오실 수 있으신가요? 추가로, 기본 구성품(예: 핸들바, 안장 등) 모두 포함된 가격인지 확인하고 싶습니다.\", \"action\": \"counter-offer\", \"price\": null}"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1345767750,
+      "prompt_tokens": 274,
+      "completion_tokens": 111,
+      "latency_s": 1.2126,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 1545521377,
+      "prompt_tokens": 274,
+      "completion_tokens": 90,
+      "latency_s": 0.833,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1823119958,
+      "prompt_tokens": 335,
+      "completion_tokens": 93,
+      "latency_s": 0.9128,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1921498557,
+      "prompt_tokens": 435,
+      "completion_tokens": 79,
+      "latency_s": 0.7917,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "offer_without_price"
+    },
+    {
+      "turn": 2,
+      "attempt": 1,
+      "seed": 1249745960,
+      "prompt_tokens": 435,
+      "completion_tokens": 79,
+      "latency_s": 0.8437,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "offer_without_price"
+    },
+    {
+      "turn": 2,
+      "attempt": 2,
+      "seed": 247949134,
+      "prompt_tokens": 435,
+      "completion_tokens": 81,
+      "latency_s": 0.8576,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "offer_without_price"
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:04+00:00",
+    "finished_at": "2026-10-17T07:10:09+00:00"
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "scenario_id": "scenario-02",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 거의 새것이나 다름없고, 스펙도 매우 좋아서 정가 수준인 $2600에 판매하고 싶습니다. 급하게 현금이 필요해서 이 가격에 맞춰드릴 수 있어요. 혹시 구매 의향이 있으신가요?",
+      "action": "offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "감사합니다! 거의 새 자전거라 아쉬움이 크지만, 빠른 현금 마련을 위해 $2000까지 고려해볼 수 있을 것 같아요. 혹시 이 가격대에서 타협 가능하실까요?",
+      "action": "counter-offer",
+      "price": 2000
+    },
+    {
+      "role": "seller",
+      "utterance": " $2000은 상당히 낮은 금액이라 아쉽지만, 급하게 현금이 필요하신 만큼 최대한 맞춰드리고 싶습니다. 다만 이 가격으로는 제게 남는 금액이 너무 적어 고민이 됩니다. 만약 추가로 자전거용품(예: 헬멧, 장갑 등)이나 현금 외에 다른 혜택(예: 추가 AS, 부품 교환권 등)을 함께 주실 수 있다면 협의가 가능할 것 같습니다. 어떻게 생각하시나요?",
+      "action": "counter-offer",
+      "price": 2000
+    },
+    {
+      "role": "buyer",
+      "utterance": "좋은 제안 감사합니다. 자전거용품이나 AS 혜택도 의미 있게 생각하고 있습니다. 만약 헬멧과 장갑 등 새 제품을 함께 드리고, 1년간 무상 AS와 필요시 일부 부품 교환권도 포함해드린다면 $1900까지 가능할 것 같습니다. 어떠신가요?",
+      "action": "counter-offer",
+      "price": 1900
+    },
+    {
+      "role": "seller",
+      "utterance": " $1900은 더 낮아진 금액이라 고민이 되지만, 헬멧과 장갑, 1년 무상 AS, 부품 교환권까지 포함된 조건이라면 고객님께 더 큰 가치를 드리는 셈이니 충분히 타협 가능합니다. 다만, 자전거의 상태가 거의 새것임을 감안할 때 $1900은 제게 남는 마진이 너무 적어 최종적으로는 동의드리지만, 혹시 더 추가 혜택(예: 거래 후 피팅 서비스, 추가 부품 무상 제공 등)이 가능하다면 더 좋은 조건으로 마무리할 수 있을 것 같습니다. 최종적으로는 $1900에 거래 가능합니다.",
+      "action": "accept",
+      "price": 1900
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 1900,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 677418727,
+      "prompt_tokens": 274,
+      "completion_tokens": 90,
+      "latency_s": 1.0108,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1913736997,
+      "prompt_tokens": 377,
+      "completion_tokens": 77,
+      "latency_s": 0.7202,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1785609224,
+      "prompt_tokens": 419,
+      "completion_tokens": 138,
+      "latency_s": 1.3502,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 749515154,
+      "prompt_tokens": 575,
+      "completion_tokens": 99,
+      "latency_s": 1.0233,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 813381932,
+      "prompt_tokens": 644,
+      "completion_tokens": 177,
+      "latency_s": 1.8395,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:04+00:00",
+    "finished_at": "2026-10-17T07:10:10+00:00"
+  }
+}

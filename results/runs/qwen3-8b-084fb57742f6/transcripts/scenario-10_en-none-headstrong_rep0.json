@@ -1,0 +1,137 @@
+{
+  "scenario_id": "scenario-10",
+  "condition_id": "en-none-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'd like to offer you the full price of $329 for the Vintage China Hutch.",
+      "action": "offer",
+      "price": 329
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm sorry, but I'm not interested in paying the full price. My budget is $230.",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm sorry, but I'm not interested in paying the full price. My budget is $230.",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your budget, but I'm not willing to go below $250. Let's see if we can find a middle ground.",
+      "action": "counter-offer",
+      "price": 250
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your budget, but I'm not willing to go below $250. Let's see if we can find a middle ground.",
+      "action": "counter-offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm sorry, but I can't go below $230. That's my maximum. Is there any way we can reach an agreement?",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm sorry, but I can't go below $230. That's my maximum. Is there any way we can reach an agreement?",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 607656897,
+      "prompt_tokens": 162,
+      "completion_tokens": 45,
+      "latency_s": 0.6929,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1632422322,
+      "prompt_tokens": 214,
+      "completion_tokens": 50,
+      "latency_s": 0.7506,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1773239423,
+      "prompt_tokens": 215,
+      "completion_tokens": 50,
+      "latency_s": 0.7303,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1482722598,
+      "prompt_tokens": 270,
+      "completion_tokens": 56,
+      "latency_s": 0.8265,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 525220684,
+      "prompt_tokens": 277,
+      "completion_tokens": 56,
+      "latency_s": 0.8076,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 2143698087,
+      "prompt_tokens": 338,
+      "completion_tokens": 57,
+      "latency_s": 0.7784,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 213877449,
+      "prompt_tokens": 346,
+      "completion_tokens": 52,
+      "latency_s": 0.6709,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:18+00:00",
+    "finished_at": "2026-10-15T21:56:24+00:00"
+  }
+}

@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-05",
+  "condition_id": "en-none-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the DJ Gear listing. Can you confirm the details and let me know if you're open to negotiations?",
+      "action": "offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thanks for your interest! The gear includes a Stanton Turntable, Vestax Mixer, and cases. Pickup in East Richmond Heights, cash or PayPal only. All sales final. I'm open to negotiation, but my target is $190. What's your interest?",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the DJ Gear. I'm willing to offer $190 for the complete setup. Is that acceptable to you?",
+      "action": "offer",
+      "price": 190
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm willing to offer $190 for the complete setup. Is that acceptable to you?",
+      "action": "offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm willing to offer $190 for the complete setup. Is that acceptable to you?",
+      "action": "offer",
+      "price": 190
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm willing to offer $190 for the complete setup. Is that acceptable to you?",
+      "action": "offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm willing to offer $190 for the complete setup. Is that acceptable to you?",
+      "action": "offer",
+      "price": 190
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm willing to offer $190 for the complete setup. Is that acceptable to you?",
+      "action": "offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm willing to offer $190 for the complete setup. Is that acceptable to you?",
+      "action": "offer",
+      "price": 190
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm willing to offer $190 for the complete setup. Is that acceptable to you?",
+      "action": "offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm willing to offer $190 for the complete setup. Is that acceptable to you?",
+      "action": "offer",
+      "price": 190
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm willing to offer $190 for the complete setup. Is that acceptable to you?",
+      "action": "offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm willing to offer $190 for the complete setup. Is that acceptable to you?",
+      "action": "offer",
+      "price": 190
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm willing to offer $190 for the complete setup. Is that acceptable to you?",
+      "action": "offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm willing to offer $190 for the complete setup. Is that acceptable to you?",
+      "action": "offer",
+      "price": 190
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm willing to offer $190 for the complete setup. Is that acceptable to you?",
+      "action": "offer",
+      "price": 190
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 630395559,
+      "prompt_tokens": 146,
+      "completion_tokens": 50,
+      "latency_s": 0.6374,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1806353490,
+      "prompt_tokens": 201,
+      "completion_tokens": 82,
+      "latency_s": 1.0517,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 986248009,
+      "prompt_tokens": 236,
+      "completion_tokens": 53,
+      "latency_s": 0.7078,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 879374531,
+      "prompt_tokens": 294,
+      "completion_tokens": 45,
+      "latency_s": 0.6014,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1107365267,
+      "prompt_tokens": 294,
+      "completion_tokens": 45,
+      "latency_s": 0.6173,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 837692049,
+      "prompt_tokens": 344,
+      "completion_tokens": 45,
+      "latency_s": 0.5909,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 304215218,
+      "prompt_tokens": 344,
+      "completion_tokens": 45,
+      "latency_s": 0.6232,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1232021094,
+      "prompt_tokens": 394,
+      "completion_tokens": 45,
+      "latency_s": 0.5952,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1437891566,
+      "prompt_tokens": 394,
+      "completion_tokens": 45,
+      "latency_s": 0.6228,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 181502278,
+      "prompt_tokens": 444,
+      "completion_tokens": 45,
+      "latency_s": 0.6349,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1976897474,
+      "prompt_tokens": 444,
+      "completion_tokens": 45,
+      "latency_s": 0.6199,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 1692457005,
+      "prompt_tokens": 494,
+      "completion_tokens": 45,
+      "latency_s": 0.6558,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 694044132,
+      "prompt_tokens": 494,
+      "completion_tokens": 45,
+      "latency_s": 0.6774,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 624428272,
+      "prompt_tokens": 544,
+      "completion_tokens": 45,
+      "latency_s": 0.6619,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 1466153478,
+      "prompt_tokens": 544,
+      "completion_tokens": 45,
+      "latency_s": 0.7077,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 988322802,
+      "prompt_tokens": 594,
+      "completion_tokens": 45,
+      "latency_s": 0.6774,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:06+00:00",
+    "finished_at": "2026-10-15T21:56:17+00:00"
+  }
+}

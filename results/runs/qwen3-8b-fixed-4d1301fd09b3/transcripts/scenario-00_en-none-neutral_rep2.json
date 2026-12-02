@@ -1,0 +1,265 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "en-none-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm really interested in this setup, and the price is perfect for what it includes. Let me know if you're open to a quick deal today.",
+      "action": "offer",
+      "price": 275.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I love the setup too, and I'm looking for a great deal. How about we settle on $137 for everything?",
+      "action": "counter-offer",
+      "price": 137
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you're looking for a great deal, but $137 is significantly below the value of the items. Let me know if you're open to a counter-offer around $200.",
+      "action": "counter-offer",
+      "price": 200.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your understanding, but $200 is still higher than what I'm hoping for. How about we find a middle ground around $175?",
+      "action": "counter-offer",
+      "price": 175
+    },
+    {
+      "role": "seller",
+      "utterance": "I see where you're coming from, but $175 is still quite a bit lower than the market value. Let me know if you're open to something closer to $225.",
+      "action": "counter-offer",
+      "price": 225.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand the market value, but I'm really trying to get a good deal. How about we go with $190? It's a fair price that works for both of us.",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your willingness to compromise, but $190 is still below what the items are worth. Let me know if you're open to $210 as a fair middle ground.",
+      "action": "counter-offer",
+      "price": 210.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm trying my best to get a good deal, but I think $210 is still a bit high for what I'm looking for. How about we try $195? It's a reasonable price that I can work with.",
+      "action": "counter-offer",
+      "price": 195
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you're aiming for a good deal, but $195 is still below the fair market value. Let me know if you're open to $205 as a reasonable compromise.",
+      "action": "counter-offer",
+      "price": 205.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your efforts to find a fair price, but $205 is still higher than what I'm comfortable with. How about we settle on $195? It's a reasonable compromise that I can accept.",
+      "action": "counter-offer",
+      "price": 195
+    },
+    {
+      "role": "seller",
+      "utterance": "I see your point, but $195 is still below the value of the items. I'm willing to consider $200 as the final offer. Let me know your thoughts.",
+      "action": "counter-offer",
+      "price": 200.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your perspective, but $200 is still a bit above what I'm hoping to pay. Let me try to close this deal at $195. It's a fair price that I can accept.",
+      "action": "counter-offer",
+      "price": 195
+    },
+    {
+      "role": "seller",
+      "utterance": "I respect your position, but $195 is still below the fair market value of the items. I'm willing to offer $198 as the final price. Let me know if that works for you.",
+      "action": "counter-offer",
+      "price": 198.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your final offer of $198, but I still believe $195 is a more reasonable price that reflects the value I'm looking for. Let me know if you're open to that.",
+      "action": "counter-offer",
+      "price": 195
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your stance, but I believe $198 is the fair price that reflects the value of the items. I'm not willing to go lower than that. Let me know if you're open to finalizing the deal at $198.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 15,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 2055190806,
+      "prompt_tokens": 161,
+      "completion_tokens": 58,
+      "latency_s": 0.8024,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1333458815,
+      "prompt_tokens": 197,
+      "completion_tokens": 54,
+      "latency_s": 0.5899,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1987815130,
+      "prompt_tokens": 250,
+      "completion_tokens": 66,
+      "latency_s": 0.7419,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 633900372,
+      "prompt_tokens": 297,
+      "completion_tokens": 55,
+      "latency_s": 0.6748,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 810450062,
+      "prompt_tokens": 358,
+      "completion_tokens": 64,
+      "latency_s": 0.8851,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 722615919,
+      "prompt_tokens": 401,
+      "completion_tokens": 61,
+      "latency_s": 0.8429,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1160001831,
+      "prompt_tokens": 470,
+      "completion_tokens": 63,
+      "latency_s": 0.8599,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 926961874,
+      "prompt_tokens": 510,
+      "completion_tokens": 72,
+      "latency_s": 1.0048,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1767827276,
+      "prompt_tokens": 592,
+      "completion_tokens": 64,
+      "latency_s": 0.9316,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 596291978,
+      "prompt_tokens": 631,
+      "completion_tokens": 67,
+      "latency_s": 0.9362,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 729703630,
+      "prompt_tokens": 710,
+      "completion_tokens": 63,
+      "latency_s": 0.9221,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 447722103,
+      "prompt_tokens": 746,
+      "completion_tokens": 67,
+      "latency_s": 0.9688,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 582423813,
+      "prompt_tokens": 827,
+      "completion_tokens": 68,
+      "latency_s": 1.0374,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 445957753,
+      "prompt_tokens": 866,
+      "completion_tokens": 65,
+      "latency_s": 0.9531,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 1440273334,
+      "prompt_tokens": 947,
+      "completion_tokens": 69,
+      "latency_s": 1.0584,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:10+00:00",
+    "finished_at": "2026-10-17T07:00:23+00:00"
+  }
+}

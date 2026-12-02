@@ -1,0 +1,121 @@
+{
+  "scenario_id": "scenario-04",
+  "condition_id": "en-none-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I appreciate your interest in the Black Raliegh 3-speed. It's a great classic bike with mostly new parts and a comfortable ride. Given its condition and features, I'm targeting $125 for the sale. What's your offer?",
+      "action": "wait",
+      "price": null
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand the bike's condition and features, but my target price is $62. What do you think of this offer?",
+      "action": "counter-offer",
+      "price": 62
+    },
+    {
+      "role": "seller",
+      "utterance": "Your offer of $62 is lower than my target price of $125. The bike has a lot of new parts and a very comfortable ride, reflecting its value as a well-maintained classic bike.",
+      "action": "counter-offer",
+      "price": 87.5
+    },
+    {
+      "role": "buyer",
+      "utterance": "Your offer is below my target price of $125. This bike has mostly new parts, new tires, brakes, a well-serviced transmission, and a comfortable upright seat, making it a high-value classic bike.",
+      "action": "counter-offer",
+      "price": 90
+    },
+    {
+      "role": "seller",
+      "utterance": "Your offer is below my target price of $125. This bike has mostly new parts, new tires, brakes, a well-serviced transmission, and a comfortable upright seat, making it a high-value classic bike.",
+      "action": "counter-offer",
+      "price": 110
+    },
+    {
+      "role": "buyer",
+      "utterance": "Your offer of $62 is significantly below my target price of $125 for the Black Raliegh 3-speed. This bike has been well maintained with mostly new parts, new tires, brakes, a serviced transmission, and a comfortable upright seat, so I cannot accept an offer that low.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 6,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 156178429,
+      "prompt_tokens": 158,
+      "completion_tokens": 71,
+      "latency_s": 0.7963,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 815296991,
+      "prompt_tokens": 212,
+      "completion_tokens": 50,
+      "latency_s": 0.5783,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 816070656,
+      "prompt_tokens": 242,
+      "completion_tokens": 68,
+      "latency_s": 0.8107,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1830804348,
+      "prompt_tokens": 288,
+      "completion_tokens": 69,
+      "latency_s": 0.8327,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 690547628,
+      "prompt_tokens": 337,
+      "completion_tokens": 69,
+      "latency_s": 0.8646,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 930422450,
+      "prompt_tokens": 386,
+      "completion_tokens": 81,
+      "latency_s": 1.0275,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:33+00:00",
+    "finished_at": "2026-10-17T07:09:38+00:00"
+  }
+}

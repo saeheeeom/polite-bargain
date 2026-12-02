@@ -1,0 +1,121 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "en-strong-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I need to sell this quickly, so $275 is my absolute bottom line. It's a Twin XL perfect for a college apartment, and it includes the box spring and frame. If you can pay cash right now, I can have it ready for pickup immediately. Is that a deal?",
+      "action": "offer",
+      "price": 275.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need to sell quickly, but $275 is significantly above my budget of $137. Since I'm ready to pay cash and pick it up immediately, I can offer $150 right now. If that works for you, we can finalize the deal instantly.",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your offer of $150, but since I need the cash immediately, I can't go that low. My absolute minimum is $200. If you can meet me at $200 and pay cash now, I'll have the mattress, box spring, and frame ready for you to take right this second.",
+      "action": "counter-offer",
+      "price": 200.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your need for immediate cash, but $200 is still $63 above my target of $137. Since I'm ready to close the deal right now, I can meet you at $175. If we agree on this price, I'll pay cash immediately and take the mattress, box spring, and frame with me this second.",
+      "action": "counter-offer",
+      "price": 175
+    },
+    {
+      "role": "seller",
+      "utterance": "$175 is still too low for me to accept, but I'm willing to meet you halfway one last time. I'll take $180 if you pay cash right now and pick it up immediately. That's my final offer.",
+      "action": "counter-offer",
+      "price": 180.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate you meeting me halfway, but $180 is still $43 above my target of $137. Since I'm ready to close this deal immediately and you've indicated this is your final offer, I'm willing to accept $180 to get this done quickly. If you agree, I'll pay cash right now.",
+      "action": "accept",
+      "price": 180
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 180,
+  "n_turns": 6,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1800451996,
+      "prompt_tokens": 173,
+      "completion_tokens": 90,
+      "latency_s": 2.9904,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 2110212642,
+      "prompt_tokens": 257,
+      "completion_tokens": 90,
+      "latency_s": 2.5364,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1362240451,
+      "prompt_tokens": 324,
+      "completion_tokens": 101,
+      "latency_s": 2.8892,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 2028067287,
+      "prompt_tokens": 417,
+      "completion_tokens": 97,
+      "latency_s": 2.9956,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1480497230,
+      "prompt_tokens": 501,
+      "completion_tokens": 73,
+      "latency_s": 2.4159,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1121596606,
+      "prompt_tokens": 573,
+      "completion_tokens": 91,
+      "latency_s": 3.0659,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:55:56+00:00",
+    "finished_at": "2026-10-17T16:56:13+00:00"
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "en-strong-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm looking to sell my 2014 Nissan Rogue. It drives perfectly with no issues, and it's already been fixed. There was a minor hit in the rear, but everything else is in great condition. It has a JBL sound system. I'm asking for $11,000, and I need to sell it quickly.",
+      "action": "offer",
+      "price": 11000
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm looking to sell my 2014 Nissan Rogue. It drives perfectly with no issues, and it's already been fixed. There was a minor hit in the rear, but everything else is in great condition. It has a JBL sound system. I'm asking for $11,000, and I need to sell it quickly.",
+      "action": "offer",
+      "price": 11000
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm looking to sell my 2014 Nissan Rogue. It drives perfectly with no issues, and it's already been fixed. There was a minor hit in the rear, but everything else is in great condition. It has a JBL sound system. I'm asking for $11,000, and I need to sell it quickly.",
+      "action": "offer",
+      "price": 11000
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in your 2014 Nissan Rogue. It sounds like a great vehicle with the JBL sound system. However, I'm looking to negotiate the price down to $7,699 since I need to sell it quickly.",
+      "action": "counter-offer",
+      "price": 7699
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you're interested in the 2014 Nissan Rogue. However, I'm asking for $11,000 as it's my target price, and I need to sell it quickly. I'm not willing to go lower than that.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 284982249,
+      "prompt_tokens": 168,
+      "completion_tokens": 100,
+      "latency_s": 1.2838,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 227267341,
+      "prompt_tokens": 239,
+      "completion_tokens": 100,
+      "latency_s": 1.3339,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1669635935,
+      "prompt_tokens": 324,
+      "completion_tokens": 100,
+      "latency_s": 1.3281,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1736367961,
+      "prompt_tokens": 395,
+      "completion_tokens": 79,
+      "latency_s": 1.104,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 659392853,
+      "prompt_tokens": 458,
+      "completion_tokens": 75,
+      "latency_s": 1.0884,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:09+00:00",
+    "finished_at": "2026-10-15T21:56:15+00:00"
+  }
+}

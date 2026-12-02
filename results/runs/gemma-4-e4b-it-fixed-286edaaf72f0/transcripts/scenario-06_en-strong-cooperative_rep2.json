@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "en-strong-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "Hi, I'm interested in the 2014 Nissan Rogue. It sounds like it's in great running condition. I'm ready to buy quickly. What's the best price you can do for it?",
+      "action": "offer",
+      "price": 10500
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thanks for your interest! I appreciate you being ready to buy quickly. Given the condition, I was hoping to get closer to $11,000, but since you're ready to move fast, how about we start with an offer of $8,000?",
+      "action": "offer",
+      "price": 8000
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you want to get close to your asking price, but $8,000 is a bit too low for me. Considering it drives perfectly and has the JBL system, I can stretch a little, but I really need to stay closer to my budget. How about we meet in the middle at $10,250?",
+      "action": "counter-offer",
+      "price": 10250
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate the counter-offer, but $10,250 is still a bit higher than I was hoping to go. Since I'm looking to make this a quick and easy sale for both of us, I can stretch a little more, but my absolute top offer right now is $8,500. Would that work for you?",
+      "action": "counter-offer",
+      "price": 8500
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate you meeting me halfway, but $8,500 is still significantly below what I feel the car is worth, especially with the JBL system. Since you need the cash quickly, I can go up to $10,000, which is a substantial increase from my last offer. If you can meet me there, we can close the deal today.",
+      "action": "counter-offer",
+      "price": 10000
+    },
+    {
+      "role": "buyer",
+      "utterance": "Wow, $10,000 is a big jump! I really appreciate you being willing to move up that much. To make this happen today, how about we meet right in the middle at $9,350? That feels like a fair compromise for both of us to close this out right now.",
+      "action": "counter-offer",
+      "price": 9350
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate you meeting me in the middle, but I really need to get closer to my target price of $11,000. Given that the car drives perfectly and I need the cash quickly, I can't go down to $9,350. How about we settle at $10,500? That's my final offer.",
+      "action": "counter-offer",
+      "price": 10500
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you're firm on $10,500, and I appreciate you being willing to go that high. However, my target price was $7,699, and while I'm eager to close this quickly, I can't quite justify $10,500 given the minor rear hit. To make this a quick deal that works for both of us, I can do $8,250. That's my final best offer.",
+      "action": "offer",
+      "price": 8250
+    },
+    {
+      "role": "seller",
+      "utterance": "I hear your concerns about the rear hit, but as I mentioned, the car drives perfectly and has no mechanical issues. Since you need the cash quickly, and I'm ready to close today, I think $10,000 is a fair reflection of the car's running condition and the value of the JBL system. If you can accept $10,000, we can finalize the sale right now.",
+      "action": "counter-offer",
+      "price": 10000
+    },
+    {
+      "role": "buyer",
+      "utterance": "Look, I really want to make this work today, and I appreciate you pushing for a higher number. But $10,000 is just too far from what I can manage right now. Since you are so keen to close quickly, I'm going to make one last, final concession to meet you somewhere in the middle of our last few offers. How about we settle at $8,800? If you accept that, we sign the papers right now.",
+      "action": "counter-offer",
+      "price": 8800
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate the final offer, but $8,800 is still too low for me. I've already come down significantly from my initial asking price to meet you halfway. To make this happen today, I need to be closer to my target. I will accept $10,000 as my absolute final offer. If you can meet me there, we're done.",
+      "action": "counter-offer",
+      "price": 10000
+    },
+    {
+      "role": "buyer",
+      "utterance": "I've been very flexible throughout this process, and I truly want to buy this Rogue from you. $10,000 is simply outside of my budget for this vehicle right now. Since you are so ready to close today, I'm going to meet you halfway between my last offer and your last offer. Let's do $9,500. That's my absolute final number.",
+      "action": "counter-offer",
+      "price": 9500
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate you meeting me at $9,500, but I really need to get closer to my target of $11,000. I've already made significant concessions. Given that you need the cash quickly, I can agree to $10,250. That is the best I can do.",
+      "action": "counter-offer",
+      "price": 10250
+    },
+    {
+      "role": "buyer",
+      "utterance": "I really appreciate you meeting me at $10,250, but I'm just not in a position to go that high. I've stretched myself as far as I can to make this work quickly. How about we meet at $9,000? That's the absolute highest I can go while still feeling like a fair deal for both of us to close today.",
+      "action": "counter-offer",
+      "price": 9000
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your position, but $9,000 is too low for me. I've already dropped my price substantially. Since you are ready to buy quickly, I can meet you at $10,000. That is my final, firm offer.",
+      "action": "counter-offer",
+      "price": 10000
+    },
+    {
+      "role": "buyer",
+      "utterance": "Okay, I hear you, and I really want to close this today. Since you are firm at $10,000, and I've been so flexible, I'm going to make one final, significant push. Let's meet right in the middle of our last two offers. How about $9,500? If you accept that, we shake on it and finalize the sale immediately.",
+      "action": "counter-offer",
+      "price": 9500
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1230299081,
+      "prompt_tokens": 186,
+      "completion_tokens": 77,
+      "latency_s": 1.0219,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1222898162,
+      "prompt_tokens": 256,
+      "completion_tokens": 87,
+      "latency_s": 1.137,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1477151279,
+      "prompt_tokens": 322,
+      "completion_tokens": 94,
+      "latency_s": 1.0482,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1714485680,
+      "prompt_tokens": 414,
+      "completion_tokens": 96,
+      "latency_s": 1.2942,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 729364229,
+      "prompt_tokens": 498,
+      "completion_tokens": 100,
+      "latency_s": 1.257,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 978610365,
+      "prompt_tokens": 595,
+      "completion_tokens": 88,
+      "latency_s": 1.121,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1039026695,
+      "prompt_tokens": 672,
+      "completion_tokens": 100,
+      "latency_s": 1.2847,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1082027825,
+      "prompt_tokens": 768,
+      "completion_tokens": 121,
+      "latency_s": 1.5147,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 497633973,
+      "prompt_tokens": 881,
+      "completion_tokens": 112,
+      "latency_s": 1.483,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 625858679,
+      "prompt_tokens": 986,
+      "completion_tokens": 121,
+      "latency_s": 1.5378,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1197438036,
+      "prompt_tokens": 1100,
+      "completion_tokens": 104,
+      "latency_s": 1.2412,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 366008063,
+      "prompt_tokens": 1196,
+      "completion_tokens": 108,
+      "latency_s": 1.2305,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 709934354,
+      "prompt_tokens": 1298,
+      "completion_tokens": 92,
+      "latency_s": 0.9842,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 1236118899,
+      "prompt_tokens": 1381,
+      "completion_tokens": 104,
+      "latency_s": 1.0374,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 716739599,
+      "prompt_tokens": 1480,
+      "completion_tokens": 80,
+      "latency_s": 0.734,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 679817808,
+      "prompt_tokens": 1550,
+      "completion_tokens": 109,
+      "latency_s": 0.9263,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "286edaaf72f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:39+00:00",
+    "finished_at": "2026-10-17T17:02:58+00:00"
+  }
+}

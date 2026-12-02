@@ -1,0 +1,41 @@
+{
+  "scenario_id": "scenario-10",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the Vintage China Hutch. It's exactly what I'm looking for, and I'm willing to pay the listed price of $329.",
+      "action": "accept",
+      "price": 329
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 329,
+  "n_turns": 1,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1621732390,
+      "prompt_tokens": 168,
+      "completion_tokens": 58,
+      "latency_s": 0.835,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:19+00:00",
+    "finished_at": "2026-10-15T21:56:20+00:00"
+  }
+}

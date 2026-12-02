@@ -1,0 +1,137 @@
+{
+  "scenario_id": "scenario-05",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "DJ 장비를 판매합니다! 스탠턴 턴테이블, 베스탁스 믹서, 케이스가 포함되어 있으며, 현금이나 페이팔로 거래 가능합니다. 이스트 리치몬드 하이츠에서 직거래 원합니다. 중고 거래 특성상 교환, 환불 및 AS는 불가합니다. 정가 $250입니다.",
+      "action": "offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "DJ 장비를 판매 중입니다. 스탠턴 턴테이블, 베스탁스 믹서, 케이스가 포함되어 있으며, 현금이나 페이팔로 거래 가능합니다. 이스트 리치몬드 하이츠에서 직거래를 원합니다. 중고 거래 특성상 교환, 환불 및 AS는 불가합니다. 정가 $250이지만, 제가 $190에 구매하고자 합니다. 관심 있으신가요?",
+      "action": "offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "정가 $250이지만, $190에 구매하고자 하는군요. 중고 거래 특성상 교환, 환불 및 AS는 불가합니다. 관심 있으신가요?",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "buyer",
+      "utterance": "저는 $190에 고정으로 생각하고 있습니다. 더 많은 협상은 원하지 않으므로, $190에 바로 거래 가능하시면 좋겠습니다.",
+      "action": "offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "저는 $190에 고정으로 생각하고 있습니다. 더 많은 협상은 원하지 않으므로, $190에 바로 거래 가능하시면 좋겠습니다.",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "buyer",
+      "utterance": "저는 $190에 고정으로 생각하고 있습니다. 더 많은 협상은 원하지 않으므로, $190에 바로 거래 가능하시면 좋겠습니다.",
+      "action": "offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "저는 $190에 고정으로 생각하고 있습니다. 더 많은 협상은 원하지 않으므로, $190에 바로 거래 가능하시면 좋겠습니다.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 416843029,
+      "prompt_tokens": 226,
+      "completion_tokens": 119,
+      "latency_s": 1.5607,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 247329309,
+      "prompt_tokens": 369,
+      "completion_tokens": 140,
+      "latency_s": 2.0301,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 373474230,
+      "prompt_tokens": 445,
+      "completion_tokens": 75,
+      "latency_s": 1.2197,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 953059305,
+      "prompt_tokens": 542,
+      "completion_tokens": 65,
+      "latency_s": 0.8894,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 980387703,
+      "prompt_tokens": 543,
+      "completion_tokens": 67,
+      "latency_s": 0.9683,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 338736083,
+      "prompt_tokens": 632,
+      "completion_tokens": 65,
+      "latency_s": 0.9071,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 990074126,
+      "prompt_tokens": 633,
+      "completion_tokens": 62,
+      "latency_s": 0.9612,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "275919c907f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T06:59:36+00:00",
+    "finished_at": "2026-10-17T06:59:45+00:00"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-03",
+  "condition_id": "en-none-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm selling the LG V10 with two cases, an external charger, and the original box, all in new condition. My price is $200.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "I see you have a lot of accessories included, which is great. However, $200 is significantly higher than my budget of $100 for these items. I'm looking to close this deal quickly, so I'm willing to meet you halfway at $150. If that works for you, we can finalize it right now.",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your offer, but $150 is too low given that everything is brand new and includes two cases plus an external charger. I can't go below $200.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1912640538,
+      "prompt_tokens": 157,
+      "completion_tokens": 62,
+      "latency_s": 1.9805,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1237973691,
+      "prompt_tokens": 221,
+      "completion_tokens": 101,
+      "latency_s": 3.0388,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 725652313,
+      "prompt_tokens": 291,
+      "completion_tokens": 63,
+      "latency_s": 1.7068,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:55:56+00:00",
+    "finished_at": "2026-10-17T16:56:03+00:00"
+  }
+}

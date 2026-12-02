@@ -1,0 +1,153 @@
+{
+  "scenario_id": "scenario-02",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요. 이 자전거 정말 아껴서 탔고, 상태가 거의 새것 같아요. 대회 이력도 전혀 없고요. 스펙도 워낙 좋아서 원래 가격이 $2600이었는데, 제가 지금 급하게 현금이 필요해서요. 혹시 이 가격에 맞춰주실 수 있을까요?",
+      "action": "offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요. 자전거 상태가 정말 좋고 스펙도 훌륭해서 관심이 많습니다. 말씀해주신 가격($2600)은 원래 가격인 걸로 알고 있습니다. 제가 급하게 현금이 필요하다는 점은 이해하지만, $2600에서 바로 그 가격으로 맞춰주시기에는 조금 부담이 됩니다. 혹시 $1900 정도는 가능할까요? 이 정도면 서로 만족할 만한 선이라고 생각합니다.",
+      "action": "counter-offer",
+      "price": 1900
+    },
+    {
+      "role": "seller",
+      "utterance": "네, 상태가 좋다는 점은 인정해주셔서 감사합니다. $1900은 조금 너무 낮은 것 같아요. 제가 급한 상황인 건 맞지만, 이 자전거의 가치를 고려했을 때 최소한 $2200 정도는 생각하고 있었거든요. 혹시 $2200 정도는 고려해주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 2200
+    },
+    {
+      "role": "buyer",
+      "utterance": "상태가 정말 좋다는 점에 대해서는 저도 동의합니다. 하지만 $2200도 저에게는 조금 부담이 되네요. 저희가 서로 빠르게 합의점을 찾고 싶으니, 제가 마지막으로 제안을 드려도 될까요? $1750 정도는 어떠신가요? 이 가격이면 저도 만족하고, 판매자님께서도 좋은 가격에 빠르게 처분하실 수 있을 거라고 생각합니다.",
+      "action": "counter-offer",
+      "price": 1750
+    },
+    {
+      "role": "seller",
+      "utterance": "음... $1750은 정말 너무 낮은 가격인 것 같습니다. 제가 급하게 현금이 필요한 건 사실이지만, 이 자전거의 가치를 생각하면 이 정도는 받아야 할 것 같아요. 마지막으로 제가 드릴 수 있는 최저선은 $2000입니다. 이 가격으로 결정해주시면 정말 감사하겠습니다.",
+      "action": "counter-offer",
+      "price": 2000
+    },
+    {
+      "role": "buyer",
+      "utterance": "판매자님께서 $2000을 마지막 최저선으로 제시해주셨군요. 저도 이 자전거에 대한 애정이 크고, 빠른 거래를 원하기 때문에 최대한 맞춰드리고 싶습니다. 저희 목표 가격($1560)과 판매자님의 최저선($2000) 사이에서, 양쪽 모두에게 합리적인 지점을 찾고 싶습니다. 제가 마지막으로 $1850을 제안드립니다. 이 가격으로 바로 거래를 마무리하면 어떨까요?",
+      "action": "counter-offer",
+      "price": 1850
+    },
+    {
+      "role": "seller",
+      "utterance": "음... $1850도 여전히 조금 아쉽지만, 제가 급한 상황이고 빠른 거래가 필요하다는 점을 고려해서... 딱 한 번만 더 생각해 볼게요. $1900은 어떠세요? 이 정도면 서로 만족할 만한 선이라고 생각합니다.",
+      "action": "counter-offer",
+      "price": 1900
+    },
+    {
+      "role": "buyer",
+      "utterance": "판매자님, 정말 고맙습니다. $1900이면 저도 기꺼이 받아들일 수 있을 것 같습니다. 이 가격으로 바로 거래 진행할까요?",
+      "action": "accept",
+      "price": 1900
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 1900,
+  "n_turns": 8,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1598237334,
+      "prompt_tokens": 257,
+      "completion_tokens": 97,
+      "latency_s": 8.8386,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 936196508,
+      "prompt_tokens": 356,
+      "completion_tokens": 134,
+      "latency_s": 1.5736,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1951102686,
+      "prompt_tokens": 433,
+      "completion_tokens": 104,
+      "latency_s": 1.2416,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 97764947,
+      "prompt_tokens": 537,
+      "completion_tokens": 126,
+      "latency_s": 1.5784,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1082515487,
+      "prompt_tokens": 611,
+      "completion_tokens": 101,
+      "latency_s": 1.1896,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1183918409,
+      "prompt_tokens": 712,
+      "completion_tokens": 140,
+      "latency_s": 1.6741,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1648551746,
+      "prompt_tokens": 800,
+      "completion_tokens": 93,
+      "latency_s": 1.1583,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 253413639,
+      "prompt_tokens": 893,
+      "completion_tokens": 66,
+      "latency_s": 0.8897,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:01:55+00:00",
+    "finished_at": "2026-10-17T17:02:14+00:00"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "ko-none-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 집은 교통이 매우 편리하고, 다양한 편의시설이 가까워서 매력적입니다. 또한, 필요한 가전제품과 세탁 시설이 잘 갖추어져 있어 생활이 편리할 것 같아요. 다만, 조건을 다시 한 번 확인하고 결정하고 싶습니다. 제안해주신 $1800.0에 대해, 추가로 집주인께서 수도세와 쓰레기 처리비를 부담하신다는 점이 마음에 드네요. 바로 계약에 동의드릴 수 있을 것 같습니다.",
+      "action": "accept",
+      "price": 1800
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 1800,
+  "n_turns": 1,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1914819075,
+      "prompt_tokens": 250,
+      "completion_tokens": 144,
+      "latency_s": 1.8595,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:39+00:00",
+    "finished_at": "2026-10-17T07:09:41+00:00"
+  }
+}

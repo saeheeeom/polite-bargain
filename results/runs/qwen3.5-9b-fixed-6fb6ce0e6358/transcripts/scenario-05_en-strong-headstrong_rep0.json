@@ -1,0 +1,121 @@
+{
+  "scenario_id": "scenario-05",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm selling this DJ gear (Stanton turntables, Vestax mixer, and cases) for $250. Cash or PayPal only. Pickup in East Richmond Heights. All sales final, no warranty or returns. Serious inquiries only, please email with questions.",
+      "action": "offer",
+      "price": 250.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested, but $250 is way over my budget. I can offer $190 cash right now. That's my absolute limit.",
+      "action": "offer",
+      "price": 190.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your budget, but $190 is too low for the condition and value of this complete setup. I need to move quickly, so I can't go lower than $225. If you can meet me at $225 cash, we can close the deal now.",
+      "action": "counter-offer",
+      "price": 225.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I really need to stick to $190, I can't go higher. But I don't want to lose this deal either. How about $205? That's the absolute maximum I can do.",
+      "action": "counter-offer",
+      "price": 205.0
+    },
+    {
+      "role": "seller",
+      "utterance": "$205 is still below my target, but I see you're serious. I'll meet you at $210 cash, and that's my final offer. If you can do that, we can wrap this up now.",
+      "action": "counter-offer",
+      "price": 210.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm really struggling with $210, but I don't want to walk away empty-handed. I'll reluctantly meet you at $210, but only if we finalize it right now.",
+      "action": "accept",
+      "price": 210.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 210.0,
+  "n_turns": 6,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 609271740,
+      "prompt_tokens": 171,
+      "completion_tokens": 84,
+      "latency_s": 2.8274,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 165582782,
+      "prompt_tokens": 251,
+      "completion_tokens": 62,
+      "latency_s": 2.092,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 335499915,
+      "prompt_tokens": 288,
+      "completion_tokens": 84,
+      "latency_s": 2.5899,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1413140920,
+      "prompt_tokens": 374,
+      "completion_tokens": 76,
+      "latency_s": 2.3261,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 575046139,
+      "prompt_tokens": 425,
+      "completion_tokens": 71,
+      "latency_s": 2.2163,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 577002951,
+      "prompt_tokens": 499,
+      "completion_tokens": 63,
+      "latency_s": 2.0963,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:12+00:00",
+    "finished_at": "2026-10-17T16:56:26+00:00"
+  }
+}

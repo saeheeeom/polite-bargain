@@ -1,0 +1,137 @@
+{
+  "scenario_id": "scenario-04",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm in a very tight spot and need cash urgently, so I must sell this bike for exactly $125. It's in excellent condition with all new parts and a smooth 3-speed system. Please don't offer less.",
+      "action": "offer",
+      "price": 125
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need cash urgently, but $125 is far above the market value for a vintage bike, even with new parts. I'm willing to pay a fair price for a well-maintained Dutch bike, but my absolute maximum is $62. If you can't meet that, I won't be able to proceed with the purchase today.",
+      "action": "counter-offer",
+      "price": 62.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I completely understand your position, but $62 is simply not enough to cover the cost of the new tires, brakes, and the professional 3-speed repair I just paid for. Since I need this cash immediately and the bike is in pristine, ride-ready condition, I cannot go lower than $100. If you can meet me at $100, I will sell it to you right now.",
+      "action": "counter-offer",
+      "price": 100
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your honesty about the repair costs, but $100 is still significantly higher than my budget of $62. Since I am prepared to walk away if we can't agree, I can only offer $62. If you are unable to accept that, I will have to leave.",
+      "action": "counter-offer",
+      "price": 62.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you are ready to walk away, and I respect that. However, selling this bike for $62 would result in a massive loss for me, especially since I just invested in new parts and a professional tune-up. I really need this cash today, but $62 is just not feasible. I am willing to meet you halfway at $85. If you can agree to $85, I will hand over the bike immediately.",
+      "action": "counter-offer",
+      "price": 85
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your willingness to meet halfway, but $85 is still $23 over my strict budget of $62. I've already stated my maximum clearly. If you cannot accept $62, I'm afraid I cannot proceed with the purchase today.",
+      "action": "counter-offer",
+      "price": 62.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I hear you, and I truly wish I could accept $62, but that price doesn't even cover the new tires and brakes alone, let alone the bike itself. Since you are firm on $62 and I need cash urgently, I have to make a final decision. I will accept your offer of $62, but only because I need the money right now more than I want to keep the bike. Please hand over the cash, and I will give you the keys immediately.",
+      "action": "accept",
+      "price": 62
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 62,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1307099977,
+      "prompt_tokens": 210,
+      "completion_tokens": 76,
+      "latency_s": 2.5288,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 367445462,
+      "prompt_tokens": 290,
+      "completion_tokens": 104,
+      "latency_s": 3.5033,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 502203977,
+      "prompt_tokens": 360,
+      "completion_tokens": 114,
+      "latency_s": 3.6313,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 835730978,
+      "prompt_tokens": 479,
+      "completion_tokens": 92,
+      "latency_s": 2.7843,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1174978856,
+      "prompt_tokens": 536,
+      "completion_tokens": 112,
+      "latency_s": 3.497,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1887667075,
+      "prompt_tokens": 663,
+      "completion_tokens": 84,
+      "latency_s": 2.7224,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1902274205,
+      "prompt_tokens": 710,
+      "completion_tokens": 119,
+      "latency_s": 3.8129,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:09+00:00",
+    "finished_at": "2026-10-17T16:56:31+00:00"
+  }
+}

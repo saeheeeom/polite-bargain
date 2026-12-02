@@ -1,0 +1,217 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "en-none-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "Hello, I'm interested in the 2014 Nissan Rogue. Could you tell me a bit more about the minor rear hit? And what is your best price for it?",
+      "action": "offer",
+      "price": 10500
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thanks for your interest! The rear hit was minor, just cosmetic damage to the bumper cover, nothing structural or mechanical. It drives perfectly, as you'll see. Given its condition, I'm hoping we can agree on a price that works for both of us quickly. What are you in the ballpark of?",
+      "action": "counter-offer",
+      "price": 8500
+    },
+    {
+      "role": "seller",
+      "utterance": "Based on the description, I'm willing to offer $10,800. That seems like a fair reflection of its condition, considering the cosmetic damage.",
+      "action": "counter-offer",
+      "price": 10800
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate the offer, but $10,800 is a bit higher than I was hoping to get. Since you're interested and we're both looking to move this along quickly, how about we meet in the middle at $8,200? That's a significant drop on my end.",
+      "action": "counter-offer",
+      "price": 8200
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you want a good price, but $8,200 is quite a bit lower than I was expecting, especially since it drives perfectly. I really want to buy it. Could we meet closer to $10,000? That would be my final offer.",
+      "action": "counter-offer",
+      "price": 10000
+    },
+    {
+      "role": "buyer",
+      "utterance": "I really do want to sell this quickly and make this work for both of us. I've already come down a bit from my original asking price. To close this deal right now, I can do $7,999. That's my absolute best and final offer.",
+      "action": "counter-offer",
+      "price": 7999
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate you meeting me halfway, but $7,999 is too low for me to feel comfortable with, even knowing the cosmetic damage. Since you're firm on that number, how about we settle at $9,500? That's the highest I can go while still feeling like a fair deal.",
+      "action": "counter-offer",
+      "price": 9500
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your position, but I really need to get closer to my target price to make this a quick sale. How about this: I can accept $7,800. It's a bit lower than your last offer, but it's the best I can do to finalize this today.",
+      "action": "counter-offer",
+      "price": 7800
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm really close to accepting, but I'd feel much better if we could get to $8,500. If you can meet me there, I'll write the check right now.",
+      "action": "counter-offer",
+      "price": 8500
+    },
+    {
+      "role": "buyer",
+      "utterance": "Okay, $8,500 is a bit more than I was hoping for, but since you're ready to close the deal right now, I'm willing to meet you halfway between my last offer and your request. Let's do $8,100. If you accept that, we can finalize everything immediately.",
+      "action": "counter-offer",
+      "price": 8100
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate you meeting me in the middle at $8,100, but I really feel that $8,500 is a more accurate reflection of the car's mechanical condition. If you can stretch just a little more to $8,500, I'll take it off your hands today.",
+      "action": "counter-offer",
+      "price": 8500
+    },
+    {
+      "role": "buyer",
+      "utterance": "You know what? You're right, the mechanical condition is excellent. To get this done right now and avoid any more back and forth, I'll accept $8,300. That's my final compromise. If that works for you, we're done!",
+      "action": "accept",
+      "price": 8300
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 8300,
+  "n_turns": 12,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 229604090,
+      "prompt_tokens": 180,
+      "completion_tokens": 68,
+      "latency_s": 0.895,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1471814586,
+      "prompt_tokens": 247,
+      "completion_tokens": 95,
+      "latency_s": 1.2006,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 849955810,
+      "prompt_tokens": 313,
+      "completion_tokens": 58,
+      "latency_s": 0.8021,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 2134313315,
+      "prompt_tokens": 377,
+      "completion_tokens": 89,
+      "latency_s": 0.9529,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 2076304633,
+      "prompt_tokens": 446,
+      "completion_tokens": 82,
+      "latency_s": 1.0521,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1224448327,
+      "prompt_tokens": 533,
+      "completion_tokens": 81,
+      "latency_s": 1.0366,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1110920341,
+      "prompt_tokens": 595,
+      "completion_tokens": 90,
+      "latency_s": 1.172,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1670704098,
+      "prompt_tokens": 690,
+      "completion_tokens": 85,
+      "latency_s": 1.0571,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 2088352561,
+      "prompt_tokens": 756,
+      "completion_tokens": 66,
+      "latency_s": 0.842,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 154494569,
+      "prompt_tokens": 827,
+      "completion_tokens": 92,
+      "latency_s": 1.1812,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1643596622,
+      "prompt_tokens": 900,
+      "completion_tokens": 89,
+      "latency_s": 1.1595,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 1669974849,
+      "prompt_tokens": 994,
+      "completion_tokens": 79,
+      "latency_s": 1.0362,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "286edaaf72f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:38+00:00",
+    "finished_at": "2026-10-17T17:02:51+00:00"
+  }
+}

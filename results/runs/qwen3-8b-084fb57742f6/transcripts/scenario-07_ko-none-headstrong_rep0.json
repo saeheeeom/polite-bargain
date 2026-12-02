@@ -1,0 +1,169 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 타운하우스는 방 2개, 욕실 1.5개로 구성되어 있으며, 전용 차고와 뒷마당이 있어요. 스토브, 냉장고, 식기세척기, 음식물 처리기 등 기본 가전이 모두 갖춰져 있고, 건물 내 세탁 시설도 이용 가능합니다. 학교와 쇼핑몰이 가까우며, 고속도로 진출입이 편리하고 환승센터도 가까워 교통이 매우 편리합니다. 수도세와 쓰레기 처리비는 집주인이 부담하므로, 이 가격인 $1800에 판매합니다.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 가격은 $1800이지만, 저는 $1656에 살 수 있을까요?",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "당신이 $1656에 살 수 있다는 점을 고려해보면, 이 가격은 조금 높은 편입니다. 하지만 이 타운하우스의 위치와 시설, 교통 접근성 등을 고려하면 $1800이 적절한 가격입니다. 혹시 $1700에 살 수 있을까요?",
+      "action": "counter-offer",
+      "price": 1700
+    },
+    {
+      "role": "buyer",
+      "utterance": "저는 $1656에 살 수 있는 것이 목표입니다. $1700은 여전히 높은 편이죠. 혹시 $1656에 협의할 수 있을까요?",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "당신의 $1656에 대한 요청을 고려해보았습니다. 이 가격은 저희 목표보다는 조금 낮은 편이지만, 저희가 $1800에 판매하고 있는 이유는 이 타운하우스의 위치, 시설, 교통 접근성 등이 모두 좋은 점이 있기 때문입니다. 혹시 $1700에 협의할 수 있을까요?",
+      "action": "counter-offer",
+      "price": 1700
+    },
+    {
+      "role": "buyer",
+      "utterance": "저는 $1656에 살 수 있는 것이 목표입니다. $1700은 여전히 높은 편이죠. 혹시 $1656에 협의할 수 있을까요?",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "당신의 $1656에 대한 요청을 고려해보았습니다. 이 가격은 저희 목표보다는 조금 낮은 편이지만, 저희가 $1800에 판매하고 있는 이유는 이 타운하우스의 위치, 시설, 교통 접근성 등이 모두 좋은 점이 있기 때문입니다. 혹시 $1700에 협의할 수 있을까요?",
+      "action": "counter-offer",
+      "price": 1700
+    },
+    {
+      "role": "buyer",
+      "utterance": "저는 $1656에 살 수 있는 것이 목표입니다. $1700은 여전히 높은 편이죠. 혹시 $1656에 협의할 수 있을까요?",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "당신의 $1656에 대한 요청을 고려해보았지만, 저희는 $1800에 판매하고 있으며, 이 가격은 타운하우스의 위치, 시설, 교통 접근성 등을 고려한 적절한 가격입니다. $1656은 저희의 목표보다 낮은 편이므로, 이에 대한 협의는 어렵습니다. 혹시 $1700에 협의할 수 있을까요?",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 9,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1349679996,
+      "prompt_tokens": 275,
+      "completion_tokens": 193,
+      "latency_s": 2.5831,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 882708822,
+      "prompt_tokens": 491,
+      "completion_tokens": 52,
+      "latency_s": 0.772,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 2015842676,
+      "prompt_tokens": 476,
+      "completion_tokens": 111,
+      "latency_s": 1.6166,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1161452947,
+      "prompt_tokens": 608,
+      "completion_tokens": 79,
+      "latency_s": 1.1789,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1853755703,
+      "prompt_tokens": 620,
+      "completion_tokens": 124,
+      "latency_s": 1.8197,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 2137045812,
+      "prompt_tokens": 765,
+      "completion_tokens": 79,
+      "latency_s": 1.1504,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 609458906,
+      "prompt_tokens": 777,
+      "completion_tokens": 124,
+      "latency_s": 1.7445,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1473656929,
+      "prompt_tokens": 922,
+      "completion_tokens": 79,
+      "latency_s": 1.0357,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 752097237,
+      "prompt_tokens": 934,
+      "completion_tokens": 131,
+      "latency_s": 1.4651,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:12+00:00",
+    "finished_at": "2026-10-15T21:56:25+00:00"
+  }
+}

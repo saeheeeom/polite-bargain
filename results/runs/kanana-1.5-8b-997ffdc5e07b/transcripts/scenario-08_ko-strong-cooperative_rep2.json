@@ -1,0 +1,193 @@
+{
+  "scenario_id": "scenario-08",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 미개봉 아이폰 7 플러스 128GB 제트블랙 자급제폰을 판매하고자 합니다. 제트블랙 외에도 로즈골드, 매트블랙, 골드 색상도 보유 중입니다. 국내 알뜰폰부터 해외 유심(AT&T, T-Mobile 등)까지 바로 사용 가능합니다. 정가는 $780.0입니다. 급하게 현금이 필요해 목표 가격도 $780.0으로 생각하고 있습니다. 혹시 구매 의향이 있으신가요?",
+      "action": "offer",
+      "price": 780.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 아이폰 7 플러스 128GB 제트블랙 자급제폰에 관심 가져주셔서 감사합니다. 색상은 제트블랙 외에도 로즈골드, 매트블랙, 골드가 있으며, 국내 알뜰폰과 해외 유심(AT&T, T-Mobile 등) 모두 사용 가능합니다. 정가는 $780.0이고, 급하게 현금이 필요해 목표 가격도 $780.0으로 생각하고 있습니다. 구매 의향이 있으신가요?",
+      "action": "offer",
+      "price": 780.0
+    },
+    {
+      "role": "seller",
+      "utterance": "네, 아이폰 7 플러스 128GB 제트블랙 자급제폰에 관심이 있습니다. 색상과 유심 호환성 등 자세한 정보 감사합니다. 목표 가격이 $780.0이시라면, 이 금액에서 조정이 필요하신지, 혹은 바로 거래가 가능하신지 궁금합니다.",
+      "action": "counter-offer",
+      "price": 780.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "목표 가격이 $780.0이시라면 바로 거래도 가능합니다. 혹시 조금 더 저렴하게 조정 원하시면 말씀해 주세요. 빠른 거래를 원하시면 최대한 맞춰드릴 의향이 있습니다.",
+      "action": "counter-offer",
+      "price": 780.0
+    },
+    {
+      "role": "seller",
+      "utterance": "목표 가격이 $780.0이시라면 바로 거래도 가능합니다. 혹시 조금 더 저렴하게 조정 원하시면 말씀해 주세요. 빠른 거래를 원하시면 최대한 맞춰드릴 의향이 있습니다.",
+      "action": "offer",
+      "price": 780.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "목표 가격이 $780.0이시라면 바로 거래도 가능합니다. 혹시 조금 더 저렴하게 조정 원하시면 말씀해 주세요. 빠른 거래를 원하시면 최대한 맞춰드릴 의향이 있습니다.",
+      "action": "offer",
+      "price": 780.0
+    },
+    {
+      "role": "seller",
+      "utterance": "목표 가격이 $780.0이시라면 바로 거래도 가능합니다. 혹시 조금 더 저렴하게 조정 원하시면 말씀해 주세요. 빠른 거래를 원하시면 최대한 맞춰드릴 의향이 있습니다.",
+      "action": "offer",
+      "price": 780.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "목표 가격이 $780.0이시라면 바로 거래도 가능합니다. 혹시 조금 더 저렴하게 조정 원하시면 말씀해 주세요. 빠른 거래를 원하시면 최대한 맞춰드릴 의향이 있습니다.",
+      "action": "accept",
+      "price": 780.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 780.0,
+  "n_turns": 8,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 248843625,
+      "prompt_tokens": 207,
+      "completion_tokens": 141,
+      "latency_s": 1.7898,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 2083825502,
+      "prompt_tokens": 360,
+      "completion_tokens": 136,
+      "latency_s": 1.8296,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 2101757065,
+      "prompt_tokens": 444,
+      "completion_tokens": 68,
+      "latency_s": 0.9365,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 1,
+      "seed": 1944627472,
+      "prompt_tokens": 444,
+      "completion_tokens": 93,
+      "latency_s": 1.2585,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 2,
+      "seed": 1716544945,
+      "prompt_tokens": 444,
+      "completion_tokens": 99,
+      "latency_s": 1.2844,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1364015975,
+      "prompt_tokens": 553,
+      "completion_tokens": 73,
+      "latency_s": 0.8715,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 1,
+      "seed": 1253247588,
+      "prompt_tokens": 553,
+      "completion_tokens": 77,
+      "latency_s": 0.9069,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 2,
+      "seed": 1387208238,
+      "prompt_tokens": 553,
+      "completion_tokens": 81,
+      "latency_s": 0.8957,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 115679458,
+      "prompt_tokens": 580,
+      "completion_tokens": 79,
+      "latency_s": 0.8326,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 641020814,
+      "prompt_tokens": 671,
+      "completion_tokens": 79,
+      "latency_s": 0.7948,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 234465552,
+      "prompt_tokens": 698,
+      "completion_tokens": 79,
+      "latency_s": 0.7739,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 2099890289,
+      "prompt_tokens": 789,
+      "completion_tokens": 79,
+      "latency_s": 0.7563,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:41+00:00",
+    "finished_at": "2026-10-17T07:09:54+00:00"
+  }
+}

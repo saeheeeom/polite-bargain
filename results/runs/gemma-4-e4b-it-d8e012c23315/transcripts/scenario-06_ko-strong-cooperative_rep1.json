@@ -1,0 +1,153 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요. 이 로그에 관심 가져주셔서 감사합니다. 차량 상태는 정말 좋아요. 후면 경미한 사고는 이미 완전히 수리된 부분이고요. JBL 사운드 시스템도 포함되어 있습니다. 원래 가격은 $11,000이지만, 제가 지금 급하게 현금이 필요해서요. 혹시 $9,500 정도는 어떠신가요?",
+      "action": "counter-offer",
+      "price": 9500
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요. 차량 상태가 좋다는 점과 JBL 시스템이 포함된 점은 마음에 듭니다. 하지만 $9,500은 조금 부담스럽네요. 제가 생각하는 합리적인 가격대는 $8,500 정도인데, 이 가격에서 어떻게 생각하시나요?",
+      "action": "counter-offer",
+      "price": 8500
+    },
+    {
+      "role": "seller",
+      "utterance": "음... $8,500은 조금 너무 낮은 것 같아요. 차량 상태가 좋고 JBL 시스템도 있는데 말이죠. 제가 정말 급한 상황이라 최대한 맞춰드리고 싶은데, $10,000은 어떠세요? 이 가격이면 제가 정말 큰 도움이 될 것 같습니다.",
+      "action": "counter-offer",
+      "price": 10000
+    },
+    {
+      "role": "buyer",
+      "utterance": "판매자님께서 급하시다는 점은 이해합니다. 하지만 $10,000은 저에게는 여전히 조금 높은 금액입니다. 저희가 서로 만족할 만한 빠른 합의를 원하니까, 제가 마지막으로 $8,000을 제안드리고 싶습니다. 이 정도면 서로에게 괜찮은 거래가 될 거라고 생각합니다.",
+      "action": "counter-offer",
+      "price": 8000
+    },
+    {
+      "role": "seller",
+      "utterance": "음... $8,000은 정말 어렵네요. 제가 정말 급한 상황이라 최대한 맞춰드리고 싶은데, $9,000은 어떠세요? 이 정도면 서로 만족할 만한 합의가 될 거라고 생각합니다.",
+      "action": "counter-offer",
+      "price": 9000
+    },
+    {
+      "role": "buyer",
+      "utterance": "판매자님, $9,000도 여전히 제 예산을 조금 초과합니다. 하지만 서로 합의점을 찾고 싶으니, 제가 $8,200을 최종적으로 제안드립니다. 이 가격으로 바로 거래를 마무리할 수 있을까요?",
+      "action": "counter-offer",
+      "price": 8200
+    },
+    {
+      "role": "seller",
+      "utterance": "음... $8,200도 쉽지 않네요. 하지만 정말 급한 상황이라서요. 마지막으로 $8,700에 거래하면 어떨까요? 이 가격이 제가 드릴 수 있는 최대치입니다.",
+      "action": "counter-offer",
+      "price": 8700
+    },
+    {
+      "role": "buyer",
+      "utterance": "판매자님, $8,700도 조금 부담되지만, 빠른 거래를 위해 이 정도면 괜찮을 것 같습니다. $8,700에 구매하겠습니다.",
+      "action": "accept",
+      "price": 8700
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 8700,
+  "n_turns": 8,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 282259334,
+      "prompt_tokens": 206,
+      "completion_tokens": 112,
+      "latency_s": 1.3305,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 95073277,
+      "prompt_tokens": 317,
+      "completion_tokens": 96,
+      "latency_s": 1.1164,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1120329658,
+      "prompt_tokens": 357,
+      "completion_tokens": 95,
+      "latency_s": 1.1362,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1905950393,
+      "prompt_tokens": 450,
+      "completion_tokens": 108,
+      "latency_s": 1.2732,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1411583220,
+      "prompt_tokens": 507,
+      "completion_tokens": 84,
+      "latency_s": 1.0052,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1317493970,
+      "prompt_tokens": 590,
+      "completion_tokens": 88,
+      "latency_s": 1.0435,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 903550751,
+      "prompt_tokens": 627,
+      "completion_tokens": 80,
+      "latency_s": 0.9966,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 41313100,
+      "prompt_tokens": 706,
+      "completion_tokens": 67,
+      "latency_s": 0.8291,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:11+00:00",
+    "finished_at": "2026-10-17T17:02:19+00:00"
+  }
+}

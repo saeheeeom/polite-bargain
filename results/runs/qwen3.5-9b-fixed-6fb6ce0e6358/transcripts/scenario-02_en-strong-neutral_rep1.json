@@ -1,0 +1,175 @@
+{
+  "scenario_id": "scenario-02",
+  "condition_id": "en-strong-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I understand you might be looking for a lower price, but this 2014 Specialized Fate Expert is in like-new condition with zero racing history and premium components like XTR and Magura brakes. Given the current market for high-end carbon bikes, $2600 is a fair price. I need to sell this quickly, so if you can meet that number, I'm ready to finalize the deal right now.",
+      "action": "offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate the bike's condition and specs, but $2600 is significantly above market value for a 2014 model, even with XTR and Magura components. Given that it's never been raced and is in like-new condition, I'm willing to make you a fair offer of $1560 to close the deal today.",
+      "action": "counter-offer",
+      "price": 1560
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your perspective on the market value, but $1560 is simply too low to cover the cost of a bike in this condition with these specific components. Since I need the cash quickly, I'm willing to meet you halfway. Let's settle at $2080, which is a fair compromise given the 'like new' state and the fact that it's a rare first-year through-axle model.",
+      "action": "counter-offer",
+      "price": 2080
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate you meeting halfway, but $2080 is still $520 over my target. Given the age of the bike and the depreciation of carbon components, I can't stretch my budget that far. My final offer stands at $1560. If you can accept that, I'm ready to transfer the funds immediately.",
+      "action": "counter-offer",
+      "price": 1560
+    },
+    {
+      "role": "seller",
+      "utterance": "I hear you, and I really want to close this deal today since I need the cash urgently. However, $1560 is just below my absolute floor for a bike with XTR and Magura brakes in this condition. I can't go lower than $1650. If you can meet me at $1650, I'll have the bike ready for pickup immediately and will include a fresh set of pedals as a bonus to sweeten the deal.",
+      "action": "counter-offer",
+      "price": 1650
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate the urgency and the offer to include pedals, but $1650 is still $90 above my maximum budget of $1560. Since you need the cash quickly, I'm prepared to pay my final offer of $1560 in cash right now if you can accept it. If not, I'll have to walk away.",
+      "action": "counter-offer",
+      "price": 1560
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your position, but $1560 is simply not enough to cover the cost of a bike with XTR and Magura components in like-new condition, even with the urgency of my situation. I cannot accept less than $1650. If you are willing to meet me at $1650, I will accept your offer immediately and we can finalize the sale right now. Otherwise, I will have to pass on this deal.",
+      "action": "counter-offer",
+      "price": 1650
+    },
+    {
+      "role": "buyer",
+      "utterance": "I respect your decision, but $1650 is $90 over my absolute limit. Since I cannot go higher, I must decline this counter-offer. I will have to walk away from this deal.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 8,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 6873653,
+      "prompt_tokens": 212,
+      "completion_tokens": 83,
+      "latency_s": 2.7232,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 2133832578,
+      "prompt_tokens": 212,
+      "completion_tokens": 124,
+      "latency_s": 3.4391,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 1692310067,
+      "prompt_tokens": 212,
+      "completion_tokens": 116,
+      "latency_s": 3.5081,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1123003398,
+      "prompt_tokens": 298,
+      "completion_tokens": 104,
+      "latency_s": 3.3101,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 2144280924,
+      "prompt_tokens": 402,
+      "completion_tokens": 118,
+      "latency_s": 3.9099,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 253473388,
+      "prompt_tokens": 490,
+      "completion_tokens": 101,
+      "latency_s": 3.3206,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 2017442660,
+      "prompt_tokens": 591,
+      "completion_tokens": 120,
+      "latency_s": 3.7648,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 733341158,
+      "prompt_tokens": 689,
+      "completion_tokens": 97,
+      "latency_s": 3.0526,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1176932579,
+      "prompt_tokens": 794,
+      "completion_tokens": 116,
+      "latency_s": 3.6566,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1539922584,
+      "prompt_tokens": 888,
+      "completion_tokens": 61,
+      "latency_s": 1.9137,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:55:56+00:00",
+    "finished_at": "2026-10-17T16:56:29+00:00"
+  }
+}

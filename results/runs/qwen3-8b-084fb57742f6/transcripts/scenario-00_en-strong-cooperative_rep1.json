@@ -1,0 +1,201 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "en-strong-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm looking to sell this Twin XL mattress, box spring, and frame set for $275. It's perfect for a college student's first apartment, compact enough to share with a roommate but still comfortable. I need to sell it quickly, so I'm open to a fair offer.",
+      "action": "offer",
+      "price": 275
+    },
+    {
+      "role": "buyer",
+      "utterance": "I really like the mattress and the set, but I was hoping we could find a price that works for both of us. How about we settle on $137?",
+      "action": "counter-offer",
+      "price": 137
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you're looking for a good deal, but $137 is significantly below my target price. I'm willing to consider a counter-offer if you're open to something closer to my target.",
+      "action": "counter-offer",
+      "price": 225
+    },
+    {
+      "role": "buyer",
+      "utterance": "I completely understand where you're coming from. Let me see... How about we try $200? It's a fair middle ground that still gives you some room to work with.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your willingness to compromise. $200 is a reasonable offer, but I'm still looking for a price closer to my target. Let me think about it.",
+      "action": "counter-offer",
+      "price": 225
+    },
+    {
+      "role": "buyer",
+      "utterance": "I completely understand. Let me try to make this easier for you. How about we go with $180? It's a bit higher than my initial offer, but I want to make sure we both feel good about the deal.",
+      "action": "counter-offer",
+      "price": 180
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your flexibility, but $180 is still below my target price. I'm willing to consider a counter-offer if you're open to something closer to my target.",
+      "action": "counter-offer",
+      "price": 225
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your target price, and I'm willing to move closer to it. How about we try $220? It's a fair price that respects your value while still allowing us to reach an agreement.",
+      "action": "counter-offer",
+      "price": 220
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your willingness to move closer to my target price. $220 is a good step in the right direction, but I'm still looking for a price closer to my target. Let me think about it.",
+      "action": "counter-offer",
+      "price": 220
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you're still looking for a price closer to your target. Let me try one more time—how about we settle on $240? It's a fair price that's closer to your target and still reasonable for me.",
+      "action": "counter-offer",
+      "price": 240
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your continued flexibility. $240 is closer to my target price, and I'm willing to accept it if that works for you.",
+      "action": "accept",
+      "price": 240
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 240,
+  "n_turns": 11,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 179976760,
+      "prompt_tokens": 154,
+      "completion_tokens": 85,
+      "latency_s": 1.4174,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1601183516,
+      "prompt_tokens": 238,
+      "completion_tokens": 62,
+      "latency_s": 0.7113,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 401089509,
+      "prompt_tokens": 259,
+      "completion_tokens": 69,
+      "latency_s": 0.8449,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 168558258,
+      "prompt_tokens": 325,
+      "completion_tokens": 65,
+      "latency_s": 0.8375,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1905052859,
+      "prompt_tokens": 349,
+      "completion_tokens": 62,
+      "latency_s": 0.796,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 40124435,
+      "prompt_tokens": 408,
+      "completion_tokens": 75,
+      "latency_s": 0.9927,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1163935327,
+      "prompt_tokens": 442,
+      "completion_tokens": 64,
+      "latency_s": 0.8243,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 438642398,
+      "prompt_tokens": 503,
+      "completion_tokens": 70,
+      "latency_s": 0.9518,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1260271380,
+      "prompt_tokens": 532,
+      "completion_tokens": 71,
+      "latency_s": 0.9245,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 693054079,
+      "prompt_tokens": 600,
+      "completion_tokens": 75,
+      "latency_s": 1.0418,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 260184821,
+      "prompt_tokens": 634,
+      "completion_tokens": 55,
+      "latency_s": 0.7581,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:04+00:00",
+    "finished_at": "2026-10-15T21:56:14+00:00"
+  }
+}

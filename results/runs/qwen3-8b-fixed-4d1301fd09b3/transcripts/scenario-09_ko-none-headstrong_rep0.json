@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-09",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 제품은 소니 브랜드의 아이폰 및 아이팟 도킹 기능이 있으며, 음악 재생과 충전 기능도 지원합니다. 정가대로 $50으로 판매합니다.",
+      "action": "offer",
+      "price": 50
+    },
+    {
+      "role": "buyer",
+      "utterance": "저는 $46에 살 수 있을까요? 정가보다는 조금 낮은 가격이지만, 이 가격에 구매하고 싶습니다.",
+      "action": "counter-offer",
+      "price": 46
+    },
+    {
+      "role": "seller",
+      "utterance": "정가보다는 약간 낮은 가격이지만, $46은 제가 허락하지 않습니다. $50으로만 거래 가능합니다.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1258963993,
+      "prompt_tokens": 159,
+      "completion_tokens": 73,
+      "latency_s": 1.0901,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1857402802,
+      "prompt_tokens": 257,
+      "completion_tokens": 61,
+      "latency_s": 0.9451,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 165683291,
+      "prompt_tokens": 271,
+      "completion_tokens": 54,
+      "latency_s": 0.8992,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:22+00:00",
+    "finished_at": "2026-10-17T07:00:25+00:00"
+  }
+}

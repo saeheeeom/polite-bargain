@@ -1,0 +1,105 @@
+{
+  "scenario_id": "scenario-03",
+  "condition_id": "en-none-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the LG V10 and all the accessories. The price seems fair, but I'd like to make sure I'm getting everything listed. Can you confirm the condition of the cases and the charger?",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your concern. The cases and charger are all in new condition, as listed. However, I'm still looking to negotiate the price down to my target of $100.",
+      "action": "counter-offer",
+      "price": 100
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your confirmation, but $100 is significantly below the market value for this setup. I'm willing to offer $150 as a fair compromise. Is that acceptable?",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thank you for your offer of $150. I understand your point about market value, but I'm still aiming for a price closer to my target. I'm willing to consider $175 as a compromise, but I'm not sure yet.",
+      "action": "counter-offer",
+      "price": 175
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm glad to hear you're open to a compromise. $175 is a reasonable price point. Let me check if I can adjust the price to meet your target. I'll accept $175 for the LG V10 and all the accessories.",
+      "action": "accept",
+      "price": 175
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 175,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 604285102,
+      "prompt_tokens": 152,
+      "completion_tokens": 69,
+      "latency_s": 0.8598,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1142853184,
+      "prompt_tokens": 228,
+      "completion_tokens": 65,
+      "latency_s": 0.7439,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 508887529,
+      "prompt_tokens": 263,
+      "completion_tokens": 60,
+      "latency_s": 0.7194,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 794263196,
+      "prompt_tokens": 335,
+      "completion_tokens": 74,
+      "latency_s": 0.915,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1965703179,
+      "prompt_tokens": 384,
+      "completion_tokens": 74,
+      "latency_s": 1.0016,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:10+00:00",
+    "finished_at": "2026-10-17T07:00:15+00:00"
+  }
+}

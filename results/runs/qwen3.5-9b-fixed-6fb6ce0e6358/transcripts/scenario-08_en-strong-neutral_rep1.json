@@ -1,0 +1,137 @@
+{
+  "scenario_id": "scenario-08",
+  "condition_id": "en-strong-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I can sell you this unlocked iPhone 7 Plus in Jet Black for $780. We also have it in rose gold, matte black, and gold. I need the cash quickly, so this is my best price.",
+      "action": "offer",
+      "price": 780
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need cash quickly, but $780 is significantly above my budget. Since this is an older model and you are motivated to sell, I'm willing to pay $717 right now if we can close the deal immediately.",
+      "action": "counter-offer",
+      "price": 717
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your offer of $717, but since I need the cash urgently and the phone is brand new and unlocked for all carriers, I cannot go lower than $780. If you can meet that price right now, I can hand over the phone immediately.",
+      "action": "counter-offer",
+      "price": 780
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your position, but $780 is still too high for a used unlocked phone. I can offer $750 if you agree to include the original box and charger, which would make the deal final right now.",
+      "action": "counter-offer",
+      "price": 750
+    },
+    {
+      "role": "seller",
+      "utterance": "I can include the original box and charger for you, but my price remains firm at $780 since I need the cash immediately and the phone is brand new and unlocked. If you can match that price now, we can close the deal right away.",
+      "action": "counter-offer",
+      "price": 780
+    },
+    {
+      "role": "buyer",
+      "utterance": "I really need to stay within my budget of $717, but I'm willing to go up to $745 if you can guarantee the battery health is over 85% and provide a 30-day warranty on the device.",
+      "action": "counter-offer",
+      "price": 745
+    },
+    {
+      "role": "seller",
+      "utterance": "I can't guarantee a 30-day warranty or verify specific battery health metrics for a brand new unlocked phone, but I can include the original box and charger. However, my price is still $780 because I need the cash immediately. If you can't meet that price, I won't be able to sell it to you.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 750011963,
+      "prompt_tokens": 181,
+      "completion_tokens": 74,
+      "latency_s": 2.3646,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 220683770,
+      "prompt_tokens": 226,
+      "completion_tokens": 80,
+      "latency_s": 2.531,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1715478030,
+      "prompt_tokens": 306,
+      "completion_tokens": 86,
+      "latency_s": 2.7334,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 823904635,
+      "prompt_tokens": 363,
+      "completion_tokens": 69,
+      "latency_s": 2.3755,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 876053688,
+      "prompt_tokens": 440,
+      "completion_tokens": 74,
+      "latency_s": 2.3487,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 333934415,
+      "prompt_tokens": 493,
+      "completion_tokens": 73,
+      "latency_s": 2.4285,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 218852846,
+      "prompt_tokens": 574,
+      "completion_tokens": 86,
+      "latency_s": 2.6281,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:27+00:00",
+    "finished_at": "2026-10-17T16:56:44+00:00"
+  }
+}

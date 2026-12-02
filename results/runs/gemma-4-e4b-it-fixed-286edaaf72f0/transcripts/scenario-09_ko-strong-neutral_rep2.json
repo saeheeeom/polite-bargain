@@ -1,0 +1,153 @@
+{
+  "scenario_id": "scenario-09",
+  "condition_id": "ko-strong-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "제가 급하게 현금이 필요해서 그러는데, 혹시 $40에 구매 가능하실까요?",
+      "action": "offer",
+      "price": 40.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "음, $40은 조금 어렵네요. 제가 목표로 하는 가격이 $46인데, 혹시 그 근처에서 조금 더 맞춰주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 46.0
+    },
+    {
+      "role": "seller",
+      "utterance": "음... $46도 조금 부담되긴 하네요. 제가 정말 급한 상황이라서요. 마지막으로 $45까지는 맞춰드릴 수 있을 것 같은데, 어떠세요?",
+      "action": "counter-offer",
+      "price": 45.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "음... $45도 여전히 조금 부담스럽네요. 제가 정말 이 제품을 원해서 그러는데, 혹시 $44.50 정도까지는 맞춰주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 44.5
+    },
+    {
+      "role": "seller",
+      "utterance": "솔직히 말씀드리면, $44.50은 제 마진을 너무 많이 줄이는 금액이라 어렵습니다. 하지만 고객님께서 정말 원하시는 것 같으니, 딱 중간 지점인 $47에 최종적으로 맞춰드리는 건 어떨까요? 이 가격이 제가 드릴 수 있는 최선입니다.",
+      "action": "counter-offer",
+      "price": 47.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "죄송하지만, $47은 제가 생각했던 예산을 조금 초과하는 것 같습니다. 저희가 처음에 목표했던 $46에 조금 더 가까워질 수 있을까요? $46.50 정도는 어떠신가요?",
+      "action": "counter-offer",
+      "price": 46.5
+    },
+    {
+      "role": "seller",
+      "utterance": "음... $46.50도 제가 생각했던 것보다는 높은 금액이네요. 하지만 고객님께서 계속 원하시니, 제가 정말 마지막으로 한 번만 더 양보해 드릴게요. $46에 바로 거래하시는 건 어떠세요? 이게 제가 드릴 수 있는 가장 좋은 조건입니다.",
+      "action": "counter-offer",
+      "price": 46.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "네, $46이면 제가 만족할 만한 가격인 것 같습니다. 그럼 $46에 구매하겠습니다.",
+      "action": "accept",
+      "price": 46.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 46.0,
+  "n_turns": 8,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 2040456221,
+      "prompt_tokens": 162,
+      "completion_tokens": 50,
+      "latency_s": 0.6923,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1709337750,
+      "prompt_tokens": 179,
+      "completion_tokens": 67,
+      "latency_s": 0.8488,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1231172182,
+      "prompt_tokens": 249,
+      "completion_tokens": 64,
+      "latency_s": 0.8236,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1382593705,
+      "prompt_tokens": 288,
+      "completion_tokens": 64,
+      "latency_s": 0.8691,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1797932757,
+      "prompt_tokens": 363,
+      "completion_tokens": 91,
+      "latency_s": 1.1393,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1102743756,
+      "prompt_tokens": 429,
+      "completion_tokens": 76,
+      "latency_s": 0.9365,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 652148939,
+      "prompt_tokens": 516,
+      "completion_tokens": 87,
+      "latency_s": 1.1604,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1271631875,
+      "prompt_tokens": 578,
+      "completion_tokens": 45,
+      "latency_s": 0.5275,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "286edaaf72f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:47+00:00",
+    "finished_at": "2026-10-17T17:02:54+00:00"
+  }
+}

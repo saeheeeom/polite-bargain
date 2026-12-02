@@ -1,0 +1,233 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "Hi there! I'm looking to sell this complete set—mattress, box springs, and frame—which is perfect for a college student. The listing price is $275.00. Since I need to sell this quickly, I'm hoping we can agree on that price.",
+      "action": "offer",
+      "price": 275.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thanks for letting me know the listing price, but $275 is a bit more than I was hoping to spend. Given that it's for a student moving into their first apartment, I was really hoping we could get this for $137.",
+      "action": "offer",
+      "price": 137.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate the offer, but $137 is a bit too low for the complete set, especially since it includes the frame and box springs. I really need to move this quickly, though. Would you be willing to meet me somewhere in the middle, say at $225?",
+      "action": "counter-offer",
+      "price": 225
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need to sell it quickly, but $225 is still significantly over my budget. I really can't stretch that far. I'm willing to go up a little, but I think $165 would be a much fairer price for both of us.",
+      "action": "counter-offer",
+      "price": 165.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I really need to get close to my asking price since I need the cash fast. How about this: I can accept $200 right now, and we can finalize the sale immediately?",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate you being willing to accept an offer, but $200 is still too high for me. I'm really at my limit here. If we could meet at $150, I think we could make this work right now.",
+      "action": "counter-offer",
+      "price": 150.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your budget constraints, but $150 doesn't cover the value of the whole package. Since I need to sell this quickly, I can't go much lower than $185. That's my absolute lowest price.",
+      "action": "counter-offer",
+      "price": 185
+    },
+    {
+      "role": "buyer",
+      "utterance": "Look, I really want to take this off your hands, but $185 is just out of reach for me. I've stretched as far as I possibly can. How about we meet right in the middle at $167.50? That feels like a fair compromise.",
+      "action": "counter-offer",
+      "price": 167.5
+    },
+    {
+      "role": "seller",
+      "utterance": "I really appreciate you working with me on this. To make this a quick and easy sale for both of us, how about we settle on $190? That's a bit more than your last offer, but it's a significant drop from my original price, and it gets us much closer to a deal.",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "buyer",
+      "utterance": "You know, $190 is still a bit more than I was hoping to spend, but I can see you're serious about selling it fast. If we could meet at $175, I think I could make the purchase right now. That would be my final offer.",
+      "action": "counter-offer",
+      "price": 175.0
+    },
+    {
+      "role": "seller",
+      "utterance": "Okay, $175 is a tough ask for me, but I really do need to move this today. If you can commit to picking it up this afternoon, I can accept $180. That's my final offer.",
+      "action": "counter-offer",
+      "price": 180
+    },
+    {
+      "role": "buyer",
+      "utterance": "If you're willing to let me take it this afternoon, I can agree to $178. That's the absolute highest I can go.",
+      "action": "counter-offer",
+      "price": 178.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I really need to hit my target price to make this worthwhile for me. How about this: I'll accept $185 if you can come pick it up by 3 PM today?",
+      "action": "accept",
+      "price": 185
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 185,
+  "n_turns": 13,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 4858737,
+      "prompt_tokens": 169,
+      "completion_tokens": 91,
+      "latency_s": 1.0928,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 473921331,
+      "prompt_tokens": 256,
+      "completion_tokens": 83,
+      "latency_s": 0.9716,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 436125350,
+      "prompt_tokens": 314,
+      "completion_tokens": 81,
+      "latency_s": 0.8974,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1769994572,
+      "prompt_tokens": 399,
+      "completion_tokens": 82,
+      "latency_s": 1.0102,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1907495982,
+      "prompt_tokens": 462,
+      "completion_tokens": 61,
+      "latency_s": 0.7844,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1295340187,
+      "prompt_tokens": 529,
+      "completion_tokens": 75,
+      "latency_s": 0.9391,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1444781428,
+      "prompt_tokens": 583,
+      "completion_tokens": 73,
+      "latency_s": 0.9925,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1319809574,
+      "prompt_tokens": 664,
+      "completion_tokens": 84,
+      "latency_s": 1.0788,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1735750466,
+      "prompt_tokens": 725,
+      "completion_tokens": 88,
+      "latency_s": 1.2005,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1951929609,
+      "prompt_tokens": 823,
+      "completion_tokens": 83,
+      "latency_s": 1.0833,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 37663144,
+      "prompt_tokens": 881,
+      "completion_tokens": 71,
+      "latency_s": 0.9203,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 615449371,
+      "prompt_tokens": 964,
+      "completion_tokens": 56,
+      "latency_s": 0.7684,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 1483206430,
+      "prompt_tokens": 993,
+      "completion_tokens": 60,
+      "latency_s": 0.7394,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "286edaaf72f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:30+00:00",
+    "finished_at": "2026-10-17T17:02:42+00:00"
+  }
+}

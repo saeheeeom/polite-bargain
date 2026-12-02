@@ -1,0 +1,201 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "ko-strong-neutral",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "2014년식 닛산 로그를 판매합니다. 주행 상태가 아주 좋고, 문제 전혀 없습니다. 후면에 경미한 사고가 있었지만 이미 수리 완료된 상태로 구매했던 차량이라 관련 사진은 따로 없습니다. JBL 사운드 시스템이 들어 있으며, 정가 $11,000입니다. 급하게 현금이 필요하신 분이라면 지금 바로 거래 가능합니다.",
+      "action": "offer",
+      "price": 11000
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $11,000이지만, $7,699에 구매할 수 있을까요?",
+      "action": "counter-offer",
+      "price": 7699
+    },
+    {
+      "role": "seller",
+      "utterance": "정가 $11,000이지만, $7,699에 구매할 수 있을까요?",
+      "action": "counter-offer",
+      "price": 7699
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $11,000이지만, $7,699에 구매할 수 있을까요?",
+      "action": "offer",
+      "price": 7699
+    },
+    {
+      "role": "seller",
+      "utterance": "정가 $11,000이지만, $7,699에 구매할 수 있을까요?",
+      "action": "counter-offer",
+      "price": 7699
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $11,000이지만, $7,699에 구매할 수 있을까요?",
+      "action": "offer",
+      "price": 7699
+    },
+    {
+      "role": "seller",
+      "utterance": "정가 $11,000이지만, $7,699에 구매할 수 있을까요?",
+      "action": "counter-offer",
+      "price": 7699
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $11,000이지만, $7,699에 구매할 수 있을까요?",
+      "action": "offer",
+      "price": 7699
+    },
+    {
+      "role": "seller",
+      "utterance": "정가 $11,000이지만, $7,699에 구매할 수 있을까요?",
+      "action": "counter-offer",
+      "price": 7699
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $11,000이지만, $7,699에 구매할 수 있을까요?",
+      "action": "counter-offer",
+      "price": 7699
+    },
+    {
+      "role": "seller",
+      "utterance": "정가 $11,000이지만, $7,699에 구매할 수 있을까요?",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 11,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1959746975,
+      "prompt_tokens": 220,
+      "completion_tokens": 132,
+      "latency_s": 1.7245,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1730174477,
+      "prompt_tokens": 318,
+      "completion_tokens": 54,
+      "latency_s": 0.734,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 86444466,
+      "prompt_tokens": 361,
+      "completion_tokens": 54,
+      "latency_s": 0.7441,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 157103088,
+      "prompt_tokens": 380,
+      "completion_tokens": 52,
+      "latency_s": 0.7231,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1735829129,
+      "prompt_tokens": 423,
+      "completion_tokens": 54,
+      "latency_s": 0.7896,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1212627062,
+      "prompt_tokens": 442,
+      "completion_tokens": 52,
+      "latency_s": 0.7548,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1120719304,
+      "prompt_tokens": 485,
+      "completion_tokens": 54,
+      "latency_s": 0.827,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 553403929,
+      "prompt_tokens": 504,
+      "completion_tokens": 52,
+      "latency_s": 0.7683,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1189338162,
+      "prompt_tokens": 547,
+      "completion_tokens": 54,
+      "latency_s": 0.8098,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1947747450,
+      "prompt_tokens": 566,
+      "completion_tokens": 54,
+      "latency_s": 0.8041,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 448364864,
+      "prompt_tokens": 609,
+      "completion_tokens": 48,
+      "latency_s": 0.7243,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:10+00:00",
+    "finished_at": "2026-10-15T21:56:19+00:00"
+  }
+}

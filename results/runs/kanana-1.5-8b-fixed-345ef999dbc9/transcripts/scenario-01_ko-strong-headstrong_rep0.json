@@ -1,0 +1,57 @@
+{
+  "scenario_id": "scenario-01",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 차량 상태가 매우 좋아 보이네요. 급하게 현금이 필요해서 판매를 결정하게 되었습니다. 혹시 원하시는 가격대가 있으신가요? 저는 정가인 $3950에 판매를 희망합니다.",
+      "action": "offer",
+      "price": 3950
+    },
+    {
+      "role": "buyer",
+      "utterance": "감사합니다. 차량 상태가 좋은 만큼 적정 가격이라고 생각합니다. 하지만 여러 사정을 고려해 조율이 필요하시다면 말씀해 주세요. 최종적으로는 $3950에 판매하길 희망합니다.",
+      "action": "accept",
+      "price": 3950
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 3950,
+  "n_turns": 2,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1455047563,
+      "prompt_tokens": 204,
+      "completion_tokens": 80,
+      "latency_s": 0.9212,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1694253033,
+      "prompt_tokens": 294,
+      "completion_tokens": 74,
+      "latency_s": 0.7012,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:04+00:00",
+    "finished_at": "2026-10-17T07:10:06+00:00"
+  }
+}

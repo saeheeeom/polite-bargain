@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-05",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요. DJ 장비 세트(스탠턴 턴테이블, 베스탁스 믹서, 케이스)에 관심 있으신가요? 정가는 $250입니다. 이스트 리치몬드 하이츠에서 직거래 가능하며, 현금이나 페이팔로만 거래 가능합니다. 꼭 구매하실 분만 이메일로 문의 부탁드립니다.",
+      "action": "offer",
+      "price": 250.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요. 장비에 관심이 있습니다. 혹시 가격을 조금 조정해 주실 수 있을까요? $190에 구매하고 싶습니다.",
+      "action": "offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요. 관심 가져주셔서 감사합니다. 현재 가격은 $250이며, 중고 거래 특성상 가격 조정이 어렵습니다. 하지만 정말 구매 의사가 있으시다면, $250에 직거래로 진행 가능합니다.",
+      "action": "reject",
+      "price": 250
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1126218195,
+      "prompt_tokens": 213,
+      "completion_tokens": 112,
+      "latency_s": 1.3418,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 277619877,
+      "prompt_tokens": 337,
+      "completion_tokens": 60,
+      "latency_s": 0.7444,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1559078592,
+      "prompt_tokens": 337,
+      "completion_tokens": 78,
+      "latency_s": 0.961,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:09+00:00",
+    "finished_at": "2026-10-17T17:02:12+00:00"
+  }
+}

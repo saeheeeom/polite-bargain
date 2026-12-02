@@ -1,0 +1,228 @@
+{
+  "scenario_id": "scenario-04",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm looking to sell this classic Black Raleigh 3-speed quickly, so my price is firm at $125. It has new tires, brakes, and a well-serviced transmission. If you're interested, let me know right away.",
+      "action": "offer",
+      "price": 125
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate the condition of the bike, but $125 is way out of my budget. I'm looking to pay $62.00 for it. That's my absolute limit, so I'd prefer to walk away if we can't get close to that number.",
+      "action": "offer",
+      "price": 62.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your budget constraints, but $62 is significantly below the cost of the new parts alone. Since I need this cash quickly, I can't go that low. However, I'm willing to meet you halfway at $93.50. If that doesn't work, I'll have to take it to a local shop.",
+      "action": "counter-offer",
+      "price": 93.5
+    },
+    {
+      "role": "buyer",
+      "utterance": "I really don't think $93.50 is fair, especially since you mentioned you need the cash quickly. I'm still holding firm at $62.00. If you can't come down to that, I'm afraid I'll have to pass and look elsewhere.",
+      "action": "counter-offer",
+      "price": 62.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I hear you, but $62 is just not possible given the new tires and brakes alone cost more than that. Since I need the cash urgently, I can't wait for a higher offer. Let's meet at $75. If you can't do that, I'll have to sell it to someone else immediately.",
+      "action": "counter-offer",
+      "price": 75
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your urgency, but $75 is still far too high for me. I am prepared to go up to $68.00, but that is my absolute maximum. If you cannot accept $68, I will have to walk away and let you sell it to someone else.",
+      "action": "counter-offer",
+      "price": 68.0
+    },
+    {
+      "role": "seller",
+      "utterance": "$68 is still below what I need to cover the new parts, but I understand you have a hard limit. Since I need the cash quickly and you're close to my target, I'll make one final offer of $70. If you can't meet me there, I'll have to let it go to the next buyer.",
+      "action": "counter-offer",
+      "price": 70
+    },
+    {
+      "role": "buyer",
+      "utterance": "$70 is still too high for me. I am prepared to go up to $65.00, but that is my absolute final limit. If you cannot accept $65, I will have to walk away immediately.",
+      "action": "counter-offer",
+      "price": 65.0
+    },
+    {
+      "role": "seller",
+      "utterance": "$65 is still below the cost of the new tires and brakes alone, but I understand you have a hard limit. Since I need the cash quickly and you're very close to my target, I'll make one final offer of $67. If you can't meet me there, I'll have to let it go to the next buyer.",
+      "action": "counter-offer",
+      "price": 67
+    },
+    {
+      "role": "buyer",
+      "utterance": "$67 is still too much for me. I am prepared to go up to $63.00, but that is my absolute final limit. If you cannot accept $63, I will have to walk away immediately.",
+      "action": "counter-offer",
+      "price": 63.0
+    },
+    {
+      "role": "seller",
+      "utterance": "$63 is just $2 away from your limit, and I'm desperate for this cash. I'll drop my price to $63 right now. If you can't accept that, I'll have to sell it to someone else immediately.",
+      "action": "counter-offer",
+      "price": 63
+    },
+    {
+      "role": "buyer",
+      "utterance": "Okay, I'll accept $63.00. That's the best I can do, but I'm glad we reached an agreement.",
+      "action": "accept",
+      "price": 63.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 63.0,
+  "n_turns": 12,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 816659524,
+      "prompt_tokens": 187,
+      "completion_tokens": 100,
+      "latency_s": 3.23,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 1049708146,
+      "prompt_tokens": 187,
+      "completion_tokens": 79,
+      "latency_s": 2.6407,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 518638478,
+      "prompt_tokens": 263,
+      "completion_tokens": 86,
+      "latency_s": 2.8561,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1823641367,
+      "prompt_tokens": 324,
+      "completion_tokens": 100,
+      "latency_s": 3.2176,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 2010976295,
+      "prompt_tokens": 419,
+      "completion_tokens": 89,
+      "latency_s": 2.7028,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 338278803,
+      "prompt_tokens": 483,
+      "completion_tokens": 87,
+      "latency_s": 2.7356,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 588572351,
+      "prompt_tokens": 575,
+      "completion_tokens": 92,
+      "latency_s": 2.9989,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 355616024,
+      "prompt_tokens": 640,
+      "completion_tokens": 89,
+      "latency_s": 2.9071,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 771173902,
+      "prompt_tokens": 737,
+      "completion_tokens": 78,
+      "latency_s": 2.4447,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 903521268,
+      "prompt_tokens": 786,
+      "completion_tokens": 91,
+      "latency_s": 2.9869,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1124438614,
+      "prompt_tokens": 887,
+      "completion_tokens": 78,
+      "latency_s": 2.5241,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 786400650,
+      "prompt_tokens": 934,
+      "completion_tokens": 70,
+      "latency_s": 2.2055,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 2127735333,
+      "prompt_tokens": 1016,
+      "completion_tokens": 58,
+      "latency_s": 1.9565,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:06+00:00",
+    "finished_at": "2026-10-17T16:56:42+00:00"
+  }
+}

@@ -1,0 +1,19 @@
+=== configs/qwen3-8b.yaml (Qwen/Qwen3-8B @ b968826d) 2026-10-15T17:01:26-04:00
+Submitted batch job 6285376
+job exit code: 0 2026-10-15T17:57:07-04:00
+=== configs/kanana-1.5-8b.yaml (kakaocorp/kanana-1.5-8b-instruct-2505 @ c963a5f4) 2026-10-15T17:57:16-04:00
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+scripts/run_models.sh: line 17: 71202 Killed                  HF_HUB_DISABLE_XET=1 HF_HUB_DISABLE_PROGRESS_BARS=1 "$PB_SCRATCH/vllm-venv/bin/python" -c "
+from huggingface_hub import snapshot_download
+snapshot_download('$MODEL', revision='$REVISION', max_workers=2)"
+download failed for kakaocorp/kanana-1.5-8b-instruct-2505; skipping
+=== configs/qwen3.5-9b.yaml (Qwen/Qwen3.5-9B @ c2022362) 2026-10-15T17:58:06-04:00
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+scripts/run_models.sh: line 17: 79890 Killed                  HF_HUB_DISABLE_XET=1 HF_HUB_DISABLE_PROGRESS_BARS=1 "$PB_SCRATCH/vllm-venv/bin/python" -c "
+from huggingface_hub import snapshot_download
+snapshot_download('$MODEL', revision='$REVISION', max_workers=2)"
+download failed for Qwen/Qwen3.5-9B; skipping
+=== configs/gemma-4-e4b-it.yaml (google/gemma-4-E4B-it @ ee0ef602) 2026-10-15T17:58:09-04:00
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Submitted batch job 6285838
+job exit code: 1 2026-10-15T18:41:26-04:00

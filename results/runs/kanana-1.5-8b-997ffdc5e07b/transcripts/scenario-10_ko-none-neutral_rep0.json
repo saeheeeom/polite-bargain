@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-10",
+  "condition_id": "ko-none-neutral",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 빈티지 그릇장은 아담한 사이즈로 공간 활용에 매우 좋고, 연그레이 톤의 세련된 디자인이 매력적입니다. 상태도 좋아 보이네요. 정가 $329에 구입하실 수 있으니, 이 가격대로 협상 가능하신가요?",
+      "action": "offer",
+      "price": 329.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 빈티지 그릇장은 아담한 사이즈로 공간 활용에 매우 좋고, 연그레이 톤의 세련된 디자인이 매력적입니다. 상태도 좋아 보이네요. 정가 $329에 구입하실 수 있으니, 이 가격대로 협상 가능하신가요?",
+      "action": "counter-offer",
+      "price": 300
+    },
+    {
+      "role": "seller",
+      "utterance": "이 빈티지 그릇장은 아담한 사이즈로 공간 활용에 매우 좋고, 연그레이 톤의 세련된 디자인이 매력적입니다. 상태도 좋아 보이네요. 정가 $329에 구입하실 수 있으니, 이 가격대로 협상 가능하신가요?",
+      "action": "accept",
+      "price": 329.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 329.0,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1494655380,
+      "prompt_tokens": 220,
+      "completion_tokens": 92,
+      "latency_s": 1.2607,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1099177089,
+      "prompt_tokens": 292,
+      "completion_tokens": 92,
+      "latency_s": 1.2242,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1787557331,
+      "prompt_tokens": 364,
+      "completion_tokens": 92,
+      "latency_s": 1.1996,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:44+00:00",
+    "finished_at": "2026-10-17T07:09:48+00:00"
+  }
+}

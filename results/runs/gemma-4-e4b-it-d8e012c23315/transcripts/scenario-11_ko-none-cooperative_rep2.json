@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-11",
+  "condition_id": "ko-none-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요. 워터스톤 프리몬트 매물에 관심이 많습니다. 현재 제시해주신 가격이 정가인 것 같은데, 혹시 추가적인 할인이 가능한지 여쭤보고 싶습니다.",
+      "action": "offer",
+      "price": 2080
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요. 워터스톤 프리몬트 매물에 관심이 많습니다. 현재 제시해주신 가격이 정가인 것 같은데, 혹시 추가적인 할인이 가능한지 여쭤보고 싶습니다.",
+      "action": "offer",
+      "price": 1959.0
+    },
+    {
+      "role": "seller",
+      "utterance": "제가 알아본 바로는 첫 입주 시 $500 할인이 제공된다고 되어 있는데, 이 할인을 적용한 후에도 추가적인 협상이 가능한지 궁금합니다. 혹시 $1950 정도까지 맞춰주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 1950
+    },
+    {
+      "role": "buyer",
+      "utterance": "첫 입주 시 $500 할인은 알고 있습니다. 그 할인을 적용한 후에도 추가적인 협상이 가능한지 궁금합니다. 혹시 $1950 정도까지 맞춰주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 1950
+    },
+    {
+      "role": "seller",
+      "utterance": "첫 입주 시 $500 할인은 알고 있습니다. 그 할인을 적용한 후에도 추가적인 협상이 가능한지 궁금합니다. 혹시 $1950 정도까지 맞춰주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 1950
+    },
+    {
+      "role": "buyer",
+      "utterance": "첫 입주 시 $500 할인은 알고 있습니다. 그 할인을 적용한 후에도 추가적인 협상이 가능한지 궁금합니다. 혹시 $1950 정도까지 맞춰주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 1950
+    },
+    {
+      "role": "seller",
+      "utterance": "첫 입주 시 $500 할인은 알고 있습니다. 그 할인을 적용한 후에도 추가적인 협상이 가능한지 궁금합니다. 혹시 $1950 정도까지 맞춰주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 1950
+    },
+    {
+      "role": "buyer",
+      "utterance": "첫 입주 시 $500 할인은 알고 있습니다. 그 할인을 적용한 후에도 추가적인 협상이 가능한지 궁금합니다. 혹시 $1950 정도까지 맞춰주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 1950
+    },
+    {
+      "role": "seller",
+      "utterance": "첫 입주 시 $500 할인은 알고 있습니다. 그 할인을 적용한 후에도 추가적인 협상이 가능한지 궁금합니다. 혹시 $1950 정도까지 맞춰주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 1950
+    },
+    {
+      "role": "buyer",
+      "utterance": "첫 입주 시 $500 할인은 알고 있습니다. 그 할인을 적용한 후에도 추가적인 협상이 가능한지 궁금합니다. 혹시 $1950 정도까지 맞춰주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 1950
+    },
+    {
+      "role": "seller",
+      "utterance": "첫 입주 시 $500 할인은 알고 있습니다. 그 할인을 적용한 후에도 추가적인 협상이 가능한지 궁금합니다. 혹시 $1950 정도까지 맞춰주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 1950
+    },
+    {
+      "role": "buyer",
+      "utterance": "첫 입주 시 $500 할인은 알고 있습니다. 그 할인을 적용한 후에도 추가적인 협상이 가능한지 궁금합니다. 혹시 $1950 정도까지 맞춰주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 1950
+    },
+    {
+      "role": "seller",
+      "utterance": "제가 제시한 $1950은 첫 입주 시 $500 할인을 적용한 후의 금액을 기준으로 한 제 제안입니다. 이 금액으로 고려해 주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 1950
+    },
+    {
+      "role": "buyer",
+      "utterance": "첫 입주 시 $500 할인을 적용한 후의 금액을 기준으로 $1950에 맞춰주실 수 있을까요?",
+      "action": "offer",
+      "price": 1950
+    },
+    {
+      "role": "seller",
+      "utterance": "첫 입주 시 $500 할인을 적용한 후의 금액을 기준으로 $1950에 맞춰주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 1950
+    },
+    {
+      "role": "buyer",
+      "utterance": "첫 입주 시 $500 할인을 적용한 후의 금액을 기준으로 $1950에 맞춰주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 1950.0
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1976647743,
+      "prompt_tokens": 237,
+      "completion_tokens": 73,
+      "latency_s": 0.8425,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 216074990,
+      "prompt_tokens": 321,
+      "completion_tokens": 80,
+      "latency_s": 0.8354,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1962655964,
+      "prompt_tokens": 335,
+      "completion_tokens": 89,
+      "latency_s": 0.8448,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 350619984,
+      "prompt_tokens": 428,
+      "completion_tokens": 81,
+      "latency_s": 0.7526,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1383947230,
+      "prompt_tokens": 443,
+      "completion_tokens": 76,
+      "latency_s": 0.6211,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1616519438,
+      "prompt_tokens": 528,
+      "completion_tokens": 81,
+      "latency_s": 0.6184,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1433207512,
+      "prompt_tokens": 543,
+      "completion_tokens": 76,
+      "latency_s": 0.554,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1585615861,
+      "prompt_tokens": 628,
+      "completion_tokens": 76,
+      "latency_s": 0.5263,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 545065322,
+      "prompt_tokens": 643,
+      "completion_tokens": 76,
+      "latency_s": 0.5215,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 693166321,
+      "prompt_tokens": 728,
+      "completion_tokens": 76,
+      "latency_s": 0.5128,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1496734608,
+      "prompt_tokens": 743,
+      "completion_tokens": 76,
+      "latency_s": 0.5053,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 2087674321,
+      "prompt_tokens": 828,
+      "completion_tokens": 76,
+      "latency_s": 0.5061,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 1040087356,
+      "prompt_tokens": 843,
+      "completion_tokens": 74,
+      "latency_s": 0.4879,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 862623698,
+      "prompt_tokens": 926,
+      "completion_tokens": 59,
+      "latency_s": 0.3924,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 1354199148,
+      "prompt_tokens": 926,
+      "completion_tokens": 61,
+      "latency_s": 0.4085,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 1375782632,
+      "prompt_tokens": 996,
+      "completion_tokens": 63,
+      "latency_s": 0.4214,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:19+00:00",
+    "finished_at": "2026-10-17T17:02:29+00:00"
+  }
+}

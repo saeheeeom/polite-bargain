@@ -1,0 +1,116 @@
+{
+  "scenario_id": "scenario-10",
+  "condition_id": "en-none-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "This vintage China Hutch in soft grey is perfect for that tricky spot, measuring 38 inches wide and 75 inches tall. Located at Shabby Creek on Main, it's ready to go for $329.",
+      "action": "offer",
+      "price": 329
+    },
+    {
+      "role": "buyer",
+      "utterance": "I really like the soft grey chalk paint and the compact size fits my space perfectly, but $329 is a bit steep for a vintage piece. Would you consider taking $230?",
+      "action": "counter-offer",
+      "price": 230.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your perspective, but $230 is significantly below my target price of $329. Given the condition and the specific dimensions that make it perfect for your space, I can't go that low. However, I can meet you in the middle at $280.",
+      "action": "counter-offer",
+      "price": 280
+    },
+    {
+      "role": "buyer",
+      "utterance": "$280 is still quite a bit lower than the $329 asking price, but I appreciate you meeting me in the middle. Since I'm ready to buy today and the dimensions are exactly what I need, can we close the deal at $265?",
+      "action": "counter-offer",
+      "price": 265.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your eagerness to buy today, but $265 is below my target price of $329. Since you're ready to close immediately and the piece fits your space perfectly, I can accept your offer of $265.",
+      "action": "accept",
+      "price": 265
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 265,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 910451180,
+      "prompt_tokens": 181,
+      "completion_tokens": 97,
+      "latency_s": 3.1324,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 1281093443,
+      "prompt_tokens": 181,
+      "completion_tokens": 74,
+      "latency_s": 2.412,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1822630369,
+      "prompt_tokens": 232,
+      "completion_tokens": 72,
+      "latency_s": 2.2708,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1328049489,
+      "prompt_tokens": 296,
+      "completion_tokens": 89,
+      "latency_s": 2.6333,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 221233809,
+      "prompt_tokens": 364,
+      "completion_tokens": 87,
+      "latency_s": 1.888,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1957917662,
+      "prompt_tokens": 442,
+      "completion_tokens": 71,
+      "latency_s": 1.6194,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:34+00:00",
+    "finished_at": "2026-10-17T16:56:48+00:00"
+  }
+}

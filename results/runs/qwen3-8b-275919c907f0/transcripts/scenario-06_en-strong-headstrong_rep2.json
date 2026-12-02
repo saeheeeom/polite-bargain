@@ -1,0 +1,57 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm interested in purchasing your 2014 Nissan Rogue. It sounds like a great deal with the JBL sound system and no issues. I'm willing to offer my target price of $11000.",
+      "action": "offer",
+      "price": 11000
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thank you for your interest. I understand your target price is $11000, but I'm afraid I can't go lower than that. The car is in excellent condition with the JBL sound system and no issues, so I believe $11000 is fair.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 2,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1778044114,
+      "prompt_tokens": 168,
+      "completion_tokens": 73,
+      "latency_s": 0.9479,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 240189746,
+      "prompt_tokens": 239,
+      "completion_tokens": 81,
+      "latency_s": 0.9075,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "275919c907f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T06:59:38+00:00",
+    "finished_at": "2026-10-17T06:59:40+00:00"
+  }
+}

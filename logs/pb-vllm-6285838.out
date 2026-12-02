@@ -1,0 +1,25 @@
+---------------------------------------
+Begin Slurm Prolog: Oct-15-2026 18:31:13
+Job ID:    6285838
+User ID:   seom35
+Account:   coc
+Job name:  pb-vllm
+Partition: ice-gpu
+QOS:       coc-ice
+---------------------------------------
+warning: `VIRTUAL_ENV=/home/hice1/seom35/.conda/envs/hf` does not match the project environment path `/home/hice1/seom35/scratch/polite-bargain/venv` and will be ignored; use `--active` to target the active environment instead
+name, memory.total [MiB], driver_version
+NVIDIA H100 80GB HBM3, 81559 MiB, 615.71.09
+vLLM not healthy after 10 min
+---------------------------------------
+Begin Slurm Epilog: Oct-15-2026 18:41:21
+Job ID:        6285838
+User ID:       seom35
+Account:       coc
+Job name:      pb-vllm
+Resources:     cpu=8,gres/gpu:h100=1,mem=64G,node=1
+Rsrc Used:     cput=01:21:12,vmem=0,walltime=00:10:09,mem=9728380K,energy_used=0
+Partition:     ice-gpu
+QOS:           coc-ice
+Nodes:         atl1-1-03-012-18-0
+---------------------------------------

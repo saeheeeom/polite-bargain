@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-02",
+  "condition_id": "ko-none-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 2014년식 스페셜라이즈드 페이트 엑스퍼트 카본 29인치 M사이즈입니다. 카본 휠, 카본 크랭크, XTR 뒷드레일러, 락샥 SID 브레인 샥, 마구라 디스크 브레이크, 프론트 스루 액슬 등 스펙이 정말 좋습니다. 거의 새것 같은 상태로, 대회나 레이스 이력이 전혀 없어서 정말 잘 보존되어 있습니다. 정가 $2600이지만, 지금 바로 $2600에 판매합니다.",
+      "action": "offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 자전거는 정말 좋은 스펙이면서도 거의 새 상태라서, $1560에 구매하고 싶습니다. 정가보다는 많이 낮은 가격이지만, 상태가 너무 좋고 레이스 이력이 없어서 이 가격에 받아주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 1560
+    },
+    {
+      "role": "seller",
+      "utterance": "정말 좋은 스펙이고 상태도 거의 새 것 같은데, $1560은 너무 낮은 가격입니다. 정가 $2600에 판매하고자 합니다.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1183939177,
+      "prompt_tokens": 273,
+      "completion_tokens": 184,
+      "latency_s": 2.4837,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 26943965,
+      "prompt_tokens": 436,
+      "completion_tokens": 100,
+      "latency_s": 1.2836,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1687738255,
+      "prompt_tokens": 513,
+      "completion_tokens": 66,
+      "latency_s": 0.8419,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:04+00:00",
+    "finished_at": "2026-10-15T21:56:08+00:00"
+  }
+}

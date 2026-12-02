@@ -1,0 +1,140 @@
+{
+  "scenario_id": "scenario-01",
+  "condition_id": "en-none-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I appreciate your interest in the 2003 Chevy Express 3500 Cargo Van. It's a great vehicle with a V8 engine and automatic transmission. I'm willing to sell it for my listed price of $3950. Let me know if you're interested or if you have any questions.",
+      "action": "offer",
+      "price": 3950
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thank you for sharing the details about the van. I'm interested in purchasing it, but I would like to discuss a possible discount as my target price is $3634.",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "seller",
+      "utterance": "Thank you for your interest and sharing your target price. The van is in good condition with a V8 engine and automatic transmission, but I'm open to discussing a discount on the $3950 listing price.",
+      "action": "counter-offer",
+      "price": 3880
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate the information about the van's condition. Considering its good condition, I'm willing to make a counter-offer for $3800, which is $266 below your listed price of $3950.",
+      "action": "counter-offer",
+      "price": 3800
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your counter-offer of $3800. The van has been well maintained and still runs great, but I am willing to consider your offer. Would you like to discuss or negotiate further?",
+      "action": "counter-offer",
+      "price": 3800
+    },
+    {
+      "role": "buyer",
+      "error": "No JSON object found in response: 'Thank you for considering my offer of $3800. After reviewing your target price of $3634, I am willing to lower the price further to meet your needs. As a final offer, I can sell the van to you for $3700. This is $266 below my original listed price and $172 below your target price. Let me know if you are willing to accept $3700 or if we need to discuss further.'",
+      "raw": "Thank you for considering my offer of $3800. After reviewing your target price of $3634, I am willing to lower the price further to meet your needs. As a final offer, I can sell the van to you for $3700. This is $266 below my original listed price and $172 below your target price. Let me know if you are willing to accept $3700 or if we need to discuss further."
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1607248328,
+      "prompt_tokens": 134,
+      "completion_tokens": 84,
+      "latency_s": 1.3649,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1675624212,
+      "prompt_tokens": 199,
+      "completion_tokens": 61,
+      "latency_s": 0.6724,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 34069853,
+      "prompt_tokens": 239,
+      "completion_tokens": 68,
+      "latency_s": 0.8014,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 775593063,
+      "prompt_tokens": 286,
+      "completion_tokens": 68,
+      "latency_s": 0.8224,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1194563963,
+      "prompt_tokens": 333,
+      "completion_tokens": 67,
+      "latency_s": 0.8018,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1866193177,
+      "prompt_tokens": 378,
+      "completion_tokens": 58,
+      "latency_s": 0.7492,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 1,
+      "seed": 2007976260,
+      "prompt_tokens": 378,
+      "completion_tokens": 89,
+      "latency_s": 1.1223,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 2,
+      "seed": 1658355168,
+      "prompt_tokens": 378,
+      "completion_tokens": 89,
+      "latency_s": 1.161,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:32+00:00",
+    "finished_at": "2026-10-17T07:09:40+00:00"
+  }
+}

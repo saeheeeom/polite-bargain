@@ -1,0 +1,191 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "ko-strong-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 집 정말 마음에 들어요. 하지만 제가 지금 당장 현금이 좀 필요해서요. 혹시 월세를 $1650로 조정해 주실 수 있을까요?",
+      "action": "offer",
+      "price": 1650
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 집 정말 마음에 들어요. 하지만 제가 지금 당장 현금이 좀 필요해서요. 혹시 월세를 $1650로 조정해 주실 수 있을까요?",
+      "action": "offer",
+      "price": 1650
+    },
+    {
+      "role": "seller",
+      "utterance": "제가 이 집을 정말 원하고 있고, 빨리 계약하고 싶어요. $1800이 원래 가격이시라면, 제가 $1750까지는 맞춰볼 수 있을 것 같은데, 이 가격으로 고려해 주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 1750
+    },
+    {
+      "role": "buyer",
+      "utterance": "저는 이 집을 정말 원하고 있고, 빨리 계약하고 싶어요. $1800이 원래 가격이시라면, 제가 $1750까지는 맞춰볼 수 있을 것 같은데, 이 가격으로 고려해 주실 수 있을까요?",
+      "action": "offer",
+      "price": 1750
+    },
+    {
+      "role": "seller",
+      "utterance": "솔직히 말씀드리면, 제가 지금 급하게 현금이 필요해서요. $1750도 부담이 되긴 합니다. 혹시 $1700은 어떠신가요? 이 가격이면 바로 계약할 준비가 되어 있습니다.",
+      "action": "offer",
+      "price": 1700
+    },
+    {
+      "role": "buyer",
+      "utterance": "제가 정말 이 집을 원하고 있고, 바로 계약할 준비가 되어 있습니다. $1700은 조금 어렵지만, 저희 목표 가격인 $1656에 최대한 가깝게 맞춰보고 싶습니다. $1680은 어떠신가요?",
+      "action": "counter-offer",
+      "price": 1680
+    },
+    {
+      "role": "seller",
+      "utterance": "음... $1680도 조금 어렵네요. 제가 정말 이 집을 원하고 있고, 빨리 계약하고 싶은 마음은 간절합니다. 마지막으로 한 번만 더 부탁드려도 될까요? $1700은 정말 마지막 제안입니다. 이 가격으로 결정해 주시면 바로 계약금 지불하겠습니다.",
+      "action": "offer",
+      "price": 1700
+    },
+    {
+      "role": "buyer",
+      "utterance": "저는 정말 이 집을 원하고 있고, 빨리 계약하고 싶은 마음은 간절합니다. $1700은 정말 마지막 제안입니다. 이 가격으로 결정해 주시면 바로 계약금 지불하겠습니다.",
+      "action": "offer",
+      "price": 1700
+    },
+    {
+      "role": "seller",
+      "utterance": "좋습니다. $1700에 합의하시죠. 이 가격으로 계약 진행하겠습니다. 정말 감사합니다!",
+      "action": "accept",
+      "price": 1700
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 1700,
+  "n_turns": 9,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1615388380,
+      "prompt_tokens": 270,
+      "completion_tokens": 79,
+      "latency_s": 1.0986,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 33594280,
+      "prompt_tokens": 270,
+      "completion_tokens": 71,
+      "latency_s": 0.9539,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 996910066,
+      "prompt_tokens": 270,
+      "completion_tokens": 67,
+      "latency_s": 0.8601,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1675240184,
+      "prompt_tokens": 304,
+      "completion_tokens": 67,
+      "latency_s": 0.8677,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 28439665,
+      "prompt_tokens": 376,
+      "completion_tokens": 77,
+      "latency_s": 1.0179,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 114154899,
+      "prompt_tokens": 426,
+      "completion_tokens": 75,
+      "latency_s": 0.9537,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 378692028,
+      "prompt_tokens": 516,
+      "completion_tokens": 75,
+      "latency_s": 0.9673,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 193701781,
+      "prompt_tokens": 564,
+      "completion_tokens": 81,
+      "latency_s": 1.0493,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 788555101,
+      "prompt_tokens": 658,
+      "completion_tokens": 91,
+      "latency_s": 1.1545,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 368289332,
+      "prompt_tokens": 724,
+      "completion_tokens": 66,
+      "latency_s": 0.8713,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 851314704,
+      "prompt_tokens": 803,
+      "completion_tokens": 45,
+      "latency_s": 0.6179,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "286edaaf72f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:42+00:00",
+    "finished_at": "2026-10-17T17:02:53+00:00"
+  }
+}

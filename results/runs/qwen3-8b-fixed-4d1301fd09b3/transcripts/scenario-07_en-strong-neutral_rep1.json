@@ -1,0 +1,127 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "en-strong-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm really interested in this townhome, and the price is exactly what I was hoping for. I'd like to make a strong offer at the listed price of $1800.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm really interested in this townhome, and the price is exactly what I was hoping for. I'd like to make a strong offer at the listed price of $1800.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your interest, but I need to make sure this is the right fit for me. I'm willing to move forward with the $1800 offer, but I'd like to confirm if there are any additional terms or conditions we can discuss.",
+      "action": "counter-offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your interest, but I need to make sure this is the right fit for me. I'm willing to move forward with the $1800 offer, but I'd like to confirm if there are any additional terms or conditions we can discuss.",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your concern. The terms are straightforward: the price is $1800, and there are no additional fees or conditions. I'm ready to proceed with the offer if you're comfortable with it.",
+      "action": "accept",
+      "price": 1800
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 1800,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1781181309,
+      "prompt_tokens": 189,
+      "completion_tokens": 62,
+      "latency_s": 0.873,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 893235619,
+      "prompt_tokens": 189,
+      "completion_tokens": 57,
+      "latency_s": 0.8132,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 728671450,
+      "prompt_tokens": 189,
+      "completion_tokens": 65,
+      "latency_s": 0.9591,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1536133023,
+      "prompt_tokens": 227,
+      "completion_tokens": 65,
+      "latency_s": 0.9407,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 71953361,
+      "prompt_tokens": 297,
+      "completion_tokens": 75,
+      "latency_s": 1.1038,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 101974006,
+      "prompt_tokens": 348,
+      "completion_tokens": 75,
+      "latency_s": 1.1517,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 417683120,
+      "prompt_tokens": 433,
+      "completion_tokens": 64,
+      "latency_s": 0.9996,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:17+00:00",
+    "finished_at": "2026-10-17T07:00:24+00:00"
+  }
+}

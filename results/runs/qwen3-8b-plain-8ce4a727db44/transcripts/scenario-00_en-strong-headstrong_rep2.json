@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm looking to sell this Twin XL mattress, box spring, and frame for $275. It's perfect for a college student or anyone needing a compact yet comfortable setup. I need to close the deal quickly, so I'm open to reasonable offers.",
+      "action": "offer",
+      "price": 275
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need to close the deal quickly, but I'm looking to purchase this Twin XL mattress, box spring, and frame for $137. It's a great deal for the condition and size, and I'm willing to negotiate if you're open to it.",
+      "action": "counter-offer",
+      "price": 137
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you're interested, but I'm not open to negotiating below $275. I need to close this deal quickly, so I'm sorry, but I can't go lower.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1986206266,
+      "prompt_tokens": 154,
+      "completion_tokens": 78,
+      "latency_s": 1.3733,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 608940144,
+      "prompt_tokens": 233,
+      "completion_tokens": 83,
+      "latency_s": 0.7317,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1460704696,
+      "prompt_tokens": 273,
+      "completion_tokens": 61,
+      "latency_s": 0.4921,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "8ce4a727db44",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a586b566fff7f3a08db58712a7ac543490cf5e2e",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T18:46:55+00:00",
+    "finished_at": "2026-10-15T18:46:57+00:00"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-08",
+  "condition_id": "ko-none-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "제트블랙 아이폰 7 플러스 128GB 자급제입니다. 해외 유심 바로 사용 가능하고 미개봉 상태라 완벽합니다. 정가 $780 에 바로 구매해 주세요.",
+      "action": "offer",
+      "price": 780
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가는 $780 이지만, 미개봉 상태이고 자급제라 해외 유심도 바로 꽂을 수 있는 매우 좋은 상품입니다. 하지만 제 목표 가격은 $717 입니다. 이 가격에 팔 수 있다면 바로 구매하겠습니다.",
+      "action": "counter-offer",
+      "price": 717
+    },
+    {
+      "role": "seller",
+      "utterance": "네, 미개봉 상태라 새 제품과 동일하며 자급제라 해외에서도 바로 사용 가능한 매우 좋은 상품입니다. 하지만 정가는 $780 이며, 이 가격에 판매하는 것이 정상적인 절차입니다. $780 에 구매해 주시면 바로 거래를 진행하겠습니다.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 839467602,
+      "prompt_tokens": 209,
+      "completion_tokens": 74,
+      "latency_s": 2.4741,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 722607438,
+      "prompt_tokens": 260,
+      "completion_tokens": 83,
+      "latency_s": 2.7152,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 807130804,
+      "prompt_tokens": 337,
+      "completion_tokens": 87,
+      "latency_s": 2.7536,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:28+00:00",
+    "finished_at": "2026-10-17T16:56:35+00:00"
+  }
+}

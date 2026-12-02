@@ -1,0 +1,148 @@
+{
+  "scenario_id": "scenario-04",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I appreciate your interest in the Black Raliegh 3-speed. It's a great classic bike with lots of modern updates. Given its condition and the convenience of the quick sale, would you be willing to meet my listed price of $125.00?",
+      "action": "offer",
+      "price": 125.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand the bike has been well-maintained and is a quality classic, but $125.00 is significantly above my target price for this item. I'm willing to discuss, but I must start by offering $62.00. This reflects the value I place on the condition and age of the bike, as well as the cost of replacing the parts myself.",
+      "action": "counter-offer",
+      "price": 62.0
+    },
+    {
+      "role": "seller",
+      "utterance": "Thank you for your offer. The bike has mostly new parts, including tires, brakes, and a freshly serviced transmission, which reflects the value above a purely vintage bike. Additionally, it's a reliable daily rider as well as a classic. Would you be open to meeting in the middle at $87.00? This is my final offer on this price point for the soonest sale.",
+      "action": "counter-offer",
+      "price": 87.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand the bike’s value with the new parts, and $87.00 is closer to my target than $125.00. However, it’s still a bit higher than what I’m willing to pay. I’d be willing to consider $75.00. This is my best and final offer for this bike, and I’m only willing to go that low to facilitate a quick sale.",
+      "action": "counter-offer",
+      "price": 75.0
+    },
+    {
+      "role": "seller",
+      "utterance": "Thank you for your reasonable offer of $75.00. The bike has been thoroughly maintained with all new critical parts, and it will be ready to ride right away. Given the convenience of a quick sale and the added value of the recent work, would you be willing to meet me halfway at $82.50?",
+      "action": "counter-offer",
+      "price": 82.5
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate you considering my offer and acknowledging the value added by the recent maintenance. However, $82.50 is still a bit higher than my firm target of $62.00. As my final offer in this range, I can go down to $70.00, but no lower. This takes into account the convenience of the quick sale and the new parts, but it must remain within the amount I have budgeted.",
+      "action": "counter-offer",
+      "price": 70.0
+    },
+    {
+      "role": "seller",
+      "utterance": "Thank you for your flexibility and for recognizing the value the new parts add to the bike. $70.00 is a fair price that accounts for both the condition and the convenience of a quick sale. Given that this is a classic bike with recent upgrades and that I need the cash quickly, I would like to propose a compromise: I will sell it to you for $70.00, but I will include an extra set of tubes and a water bottle cage to help offset the value you’ve assessed. Does that sound like a good deal to you?",
+      "action": "accept",
+      "price": 70.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 70.0,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 816659524,
+      "prompt_tokens": 177,
+      "completion_tokens": 73,
+      "latency_s": 0.7469,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "unknown_action"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 1049708146,
+      "prompt_tokens": 177,
+      "completion_tokens": 77,
+      "latency_s": 0.7832,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 518638478,
+      "prompt_tokens": 255,
+      "completion_tokens": 101,
+      "latency_s": 1.0727,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1823641367,
+      "prompt_tokens": 332,
+      "completion_tokens": 100,
+      "latency_s": 1.0597,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 2010976295,
+      "prompt_tokens": 438,
+      "completion_tokens": 102,
+      "latency_s": 1.0906,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 338278803,
+      "prompt_tokens": 521,
+      "completion_tokens": 86,
+      "latency_s": 0.9201,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 588572351,
+      "prompt_tokens": 613,
+      "completion_tokens": 108,
+      "latency_s": 1.1248,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 355616024,
+      "prompt_tokens": 702,
+      "completion_tokens": 131,
+      "latency_s": 1.322,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:06+00:00",
+    "finished_at": "2026-10-17T07:10:15+00:00"
+  }
+}

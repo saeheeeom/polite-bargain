@@ -1,0 +1,153 @@
+{
+  "scenario_id": "scenario-03",
+  "condition_id": "en-strong-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "Hi, I'm looking to sell this T-Mobile LG V10 bundle, which includes two cases, an external charger, and the original box, all in new condition. My asking price is $200. Since I need the cash quickly, I'm hoping we can agree on that price.",
+      "action": "offer",
+      "price": 200.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thanks for the detailed listing. I'm interested, but $200 is a bit high for what I'm looking to spend. Would you be willing to accept $100 for the whole bundle?",
+      "action": "offer",
+      "price": 100.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your interest, but $100 is significantly lower than what I need for this bundle. Given that everything is brand new, I really need to stick closer to my asking price. Would you be able to meet me in the middle at $175?",
+      "action": "counter-offer",
+      "price": 175
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need a good price, but $175 is still more than I was hoping to spend. How about we meet at $125?",
+      "action": "counter-offer",
+      "price": 125
+    },
+    {
+      "role": "seller",
+      "utterance": "I really need to get this sold quickly, but $125 is too low for the condition and what's included. Since I need the cash fast, how about we settle at $150? That's a better deal for you than my original price, and it helps me get this done today.",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate you meeting me in the middle, but I'm really trying to stay closer to my target. Would you consider $110?",
+      "action": "counter-offer",
+      "price": 110
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm sorry, but I can't go that low. $150 is my absolute lowest price right now, especially since I need the cash quickly. If you can do $150, we can make this deal happen right now.",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "buyer",
+      "utterance": "Okay, $150 works for me. Let's do it.",
+      "action": "accept",
+      "price": 150
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 150,
+  "n_turns": 8,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 406766584,
+      "prompt_tokens": 150,
+      "completion_tokens": 94,
+      "latency_s": 8.825,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1651734812,
+      "prompt_tokens": 213,
+      "completion_tokens": 74,
+      "latency_s": 0.8845,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1154060805,
+      "prompt_tokens": 268,
+      "completion_tokens": 85,
+      "latency_s": 1.0021,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 498834105,
+      "prompt_tokens": 322,
+      "completion_tokens": 63,
+      "latency_s": 0.7623,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 286165050,
+      "prompt_tokens": 366,
+      "completion_tokens": 95,
+      "latency_s": 1.1672,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 514697685,
+      "prompt_tokens": 430,
+      "completion_tokens": 60,
+      "latency_s": 0.8083,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 108949352,
+      "prompt_tokens": 471,
+      "completion_tokens": 82,
+      "latency_s": 0.9437,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 481939987,
+      "prompt_tokens": 522,
+      "completion_tokens": 44,
+      "latency_s": 0.5373,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:01:55+00:00",
+    "finished_at": "2026-10-17T17:02:10+00:00"
+  }
+}

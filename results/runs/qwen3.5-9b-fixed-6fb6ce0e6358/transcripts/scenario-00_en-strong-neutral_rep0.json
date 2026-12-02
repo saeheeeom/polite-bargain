@@ -1,0 +1,89 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "en-strong-neutral",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I need to sell this quickly for cash, so $275 is my absolute bottom line. If you can pay that now, I'll have it ready for you immediately.",
+      "action": "offer",
+      "price": 275
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need cash, but $275 is way above my budget. I'm a student on a tight budget, and $137 is my absolute maximum. If you can meet me there, I can pay you in cash right now.",
+      "action": "counter-offer",
+      "price": 137.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I really need the cash quickly, so $137 is way below what I need. I can't go that low, but I'm willing to meet you at $200 if you can pay in cash right now.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "$200 is still too high for me. I really need to stay at $137. If you can't go that low, I'm afraid I have to walk away and look for another option.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 951006550,
+      "prompt_tokens": 173,
+      "completion_tokens": 64,
+      "latency_s": 2.0107,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 268962700,
+      "prompt_tokens": 208,
+      "completion_tokens": 84,
+      "latency_s": 2.4267,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1673402225,
+      "prompt_tokens": 290,
+      "completion_tokens": 77,
+      "latency_s": 2.191,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 3083050,
+      "prompt_tokens": 340,
+      "completion_tokens": 68,
+      "latency_s": 2.1732,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:55:56+00:00",
+    "finished_at": "2026-10-17T16:56:05+00:00"
+  }
+}

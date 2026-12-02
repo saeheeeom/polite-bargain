@@ -1,0 +1,105 @@
+{
+  "scenario_id": "scenario-09",
+  "condition_id": "en-strong-neutral",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm looking to sell this quickly, so my asking price is $50.0. Can you meet that?",
+      "action": "offer",
+      "price": 50.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested, but $50 is a little high for me. Would you consider $46?",
+      "action": "offer",
+      "price": 46.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I really need to move this quickly, and $50 is my firm price for a fast sale. How about we meet in the middle at $48?",
+      "action": "counter-offer",
+      "price": 48.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate you meeting me halfway, but I'm hoping to get closer to my target. Could we do $47?",
+      "action": "counter-offer",
+      "price": 47.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you're looking for a deal, but $50 is what I need to make this quick sale happen. If you can do $50, we can wrap this up right now.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1947221223,
+      "prompt_tokens": 140,
+      "completion_tokens": 54,
+      "latency_s": 0.6804,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 710593563,
+      "prompt_tokens": 164,
+      "completion_tokens": 52,
+      "latency_s": 0.6939,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1472967913,
+      "prompt_tokens": 218,
+      "completion_tokens": 56,
+      "latency_s": 0.7504,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1435154584,
+      "prompt_tokens": 250,
+      "completion_tokens": 49,
+      "latency_s": 0.6218,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 580521265,
+      "prompt_tokens": 309,
+      "completion_tokens": 58,
+      "latency_s": 0.7939,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "286edaaf72f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:46+00:00",
+    "finished_at": "2026-10-17T17:02:49+00:00"
+  }
+}

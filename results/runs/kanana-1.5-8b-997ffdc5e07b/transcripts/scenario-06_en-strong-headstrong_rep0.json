@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I understand you're looking to sell your 2014 Nissan Rogue quickly, and you're targeting $11,000. Given that the car drives perfectly with a JBL sound system and only minor rear damage, I'm willing to make a counter-offer. I can offer you $11,200 for the vehicle, which is above your listed price, to help facilitate a speedy sale.",
+      "action": "counter-offer",
+      "price": 11200
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your enthusiasm and the above-listed price. However, my target price remains $7,699. I am only willing to negotiate slightly, so let's meet in the middle at $8,000 if you're unable to accept my target.",
+      "action": "counter-offer",
+      "price": 8000
+    },
+    {
+      "role": "seller",
+      "utterance": "Your target price is below my minimum, $7,699 is significantly lower than my listed price of $11,000. If we cannot meet at $8,000, I will need to reject the offer as it is below the listed price and does not allow for reasonable negotiation room.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1010618020,
+      "prompt_tokens": 161,
+      "completion_tokens": 104,
+      "latency_s": 1.3025,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 2021094019,
+      "prompt_tokens": 265,
+      "completion_tokens": 77,
+      "latency_s": 0.9736,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1255402358,
+      "prompt_tokens": 300,
+      "completion_tokens": 80,
+      "latency_s": 1.0527,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:37+00:00",
+    "finished_at": "2026-10-17T07:09:40+00:00"
+  }
+}

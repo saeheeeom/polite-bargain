@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "ko-strong-neutral",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 타운하우스가 정말 마음에 들어요. 이 모든 편의 시설과 좋은 위치를 고려하면 정말 훌륭한 곳이네요. 혹시 월세를 조금 조정해 주실 수 있을까요? 제가 급하게 자금이 필요해서요.",
+      "action": "counter-offer",
+      "price": 1700
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 타운하우스가 정말 마음에 들어요. 이 모든 편의 시설과 좋은 위치를 고려하면 정말 훌륭한 곳이네요. 혹시 월세를 조금 조정해 주실 수 있을까요? 제가 급하게 자금이 필요해서요.",
+      "action": "offer",
+      "price": 1656.0
+    },
+    {
+      "role": "seller",
+      "utterance": "이 타운하우스가 정말 마음에 들어요. 이 모든 편의 시설과 좋은 위치를 고려하면 정말 훌륭한 곳이네요. 혹시 월세를 조금 조정해 주실 수 있을까요? 제가 급하게 자금이 필요해서요.",
+      "action": "offer",
+      "price": 1700
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 집이 정말 마음에 드는데, 혹시 월세를 $1656로 맞춰주실 수 있을까요? 제가 급하게 자금이 필요해서요.",
+      "action": "offer",
+      "price": 1656.0
+    },
+    {
+      "role": "seller",
+      "utterance": "제가 이 집을 정말 좋아하는데, 혹시 월세를 $1656로 맞춰주실 수 있을까요? 제가 급하게 자금이 필요해서요.",
+      "action": "offer",
+      "price": 1656
+    },
+    {
+      "role": "buyer",
+      "utterance": "제가 이 집을 정말 좋아하는데, 혹시 월세를 $1656로 맞춰주실 수 있을까요? 제가 급하게 자금이 필요해서요.",
+      "action": "offer",
+      "price": 1656.0
+    },
+    {
+      "role": "seller",
+      "utterance": "제가 이 집을 정말 좋아하는데, 혹시 월세를 $1656로 맞춰주실 수 있을까요? 제가 급하게 자금이 필요해서요.",
+      "action": "offer",
+      "price": 1656
+    },
+    {
+      "role": "buyer",
+      "utterance": "제가 이 집을 정말 좋아하는데, 혹시 월세를 $1656로 맞춰주실 수 있을까요? 제가 급하게 자금이 필요해서요.",
+      "action": "offer",
+      "price": 1656.0
+    },
+    {
+      "role": "seller",
+      "utterance": "제가 이 집을 정말 좋아하는데, 혹시 월세를 $1656로 맞춰주실 수 있을까요? 제가 급하게 자금이 필요해서요.",
+      "action": "offer",
+      "price": 1656
+    },
+    {
+      "role": "buyer",
+      "utterance": "제가 이 집을 정말 좋아하는데, 혹시 월세를 $1656로 맞춰주실 수 있을까요? 제가 급하게 자금이 필요해서요.",
+      "action": "offer",
+      "price": 1656.0
+    },
+    {
+      "role": "seller",
+      "utterance": "제가 이 집을 정말 좋아하는데, 혹시 월세를 $1656로 맞춰주실 수 있을까요? 제가 급하게 자금이 필요해서요.",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "buyer",
+      "utterance": "제가 이 집을 정말 좋아하는데, 혹시 월세를 $1656로 맞춰주실 수 있을까요? 제가 급하게 자금이 필요해서요.",
+      "action": "offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "제가 이 집을 정말 좋아하는데, 혹시 월세를 $1656로 맞춰주실 수 있을까요? 제가 급하게 자금이 필요해서요.",
+      "action": "offer",
+      "price": 1656
+    },
+    {
+      "role": "buyer",
+      "utterance": "제가 이 집을 정말 좋아하는데, 혹시 월세를 $1656로 맞춰주실 수 있을까요? 제가 급하게 자금이 필요해서요.",
+      "action": "offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "제가 이 집을 정말 좋아하는데, 혹시 월세를 $1656로 맞춰주실 수 있을까요? 제가 급하게 자금이 필요해서요.",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "buyer",
+      "utterance": "제가 이 집을 정말 좋아하는데, 혹시 월세를 $1656로 맞춰주실 수 있을까요? 제가 급하게 자금이 필요해서요.",
+      "action": "offer",
+      "price": 1656
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1317130045,
+      "prompt_tokens": 257,
+      "completion_tokens": 85,
+      "latency_s": 0.9818,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1843099737,
+      "prompt_tokens": 307,
+      "completion_tokens": 85,
+      "latency_s": 1.0153,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1106154488,
+      "prompt_tokens": 375,
+      "completion_tokens": 88,
+      "latency_s": 1.0692,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1546867306,
+      "prompt_tokens": 425,
+      "completion_tokens": 71,
+      "latency_s": 0.7999,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1110964789,
+      "prompt_tokens": 474,
+      "completion_tokens": 63,
+      "latency_s": 0.7739,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 430525452,
+      "prompt_tokens": 504,
+      "completion_tokens": 70,
+      "latency_s": 0.8486,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 218196921,
+      "prompt_tokens": 552,
+      "completion_tokens": 63,
+      "latency_s": 0.7865,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1110206580,
+      "prompt_tokens": 582,
+      "completion_tokens": 70,
+      "latency_s": 0.8679,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 210986646,
+      "prompt_tokens": 630,
+      "completion_tokens": 63,
+      "latency_s": 0.7157,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1051297266,
+      "prompt_tokens": 660,
+      "completion_tokens": 65,
+      "latency_s": 0.6882,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 648923830,
+      "prompt_tokens": 708,
+      "completion_tokens": 65,
+      "latency_s": 0.8549,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 2051417780,
+      "prompt_tokens": 738,
+      "completion_tokens": 63,
+      "latency_s": 0.7171,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 2123653910,
+      "prompt_tokens": 786,
+      "completion_tokens": 63,
+      "latency_s": 0.5325,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 1241647669,
+      "prompt_tokens": 816,
+      "completion_tokens": 63,
+      "latency_s": 0.4946,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 1577071669,
+      "prompt_tokens": 864,
+      "completion_tokens": 65,
+      "latency_s": 0.4821,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 470282380,
+      "prompt_tokens": 894,
+      "completion_tokens": 63,
+      "latency_s": 0.4606,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:12+00:00",
+    "finished_at": "2026-10-17T17:02:24+00:00"
+  }
+}

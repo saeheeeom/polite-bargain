@@ -1,0 +1,105 @@
+{
+  "scenario_id": "scenario-08",
+  "condition_id": "en-strong-neutral",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I can offer the unlocked Apple iPhone 7 Plus 128GB in Jet Black for $780, as you listed. Would you like to accept, reject, or make a counter-offer?",
+      "action": "offer",
+      "price": 780
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your listing for the unlocked Apple iPhone 7 Plus 128GB in Jet Black at $780. Would you accept my price of $717, or would you like to make a counter-offer?",
+      "action": "counter-offer",
+      "price": 717
+    },
+    {
+      "role": "seller",
+      "utterance": "You’re offering $717, which is below my listed price of $780. Would you like me to counter-offer, or do you want to discuss further?",
+      "action": "counter-offer",
+      "price": 750
+    },
+    {
+      "role": "buyer",
+      "utterance": "Your offer of $717 is $63 below my listed price of $780. Would you like me to counter with my suggested price, or do you have a specific reason for the lower offer?",
+      "action": "counter-offer",
+      "price": 780
+    },
+    {
+      "role": "seller",
+      "utterance": "My listed price is $780, and $717 is $63 lower than listed. Since I need the cash quickly and the phone is in high demand, I won't accept below my listed price unless there's a special circumstance or additional value offered.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 73607465,
+      "prompt_tokens": 159,
+      "completion_tokens": 62,
+      "latency_s": 0.7873,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 135161215,
+      "prompt_tokens": 197,
+      "completion_tokens": 67,
+      "latency_s": 0.8896,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1816148503,
+      "prompt_tokens": 250,
+      "completion_tokens": 58,
+      "latency_s": 0.7534,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 671039572,
+      "prompt_tokens": 282,
+      "completion_tokens": 65,
+      "latency_s": 0.8812,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1550820966,
+      "prompt_tokens": 332,
+      "completion_tokens": 72,
+      "latency_s": 1.0288,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:40+00:00",
+    "finished_at": "2026-10-17T07:09:44+00:00"
+  }
+}

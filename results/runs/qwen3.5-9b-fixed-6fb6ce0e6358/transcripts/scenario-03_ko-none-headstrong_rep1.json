@@ -1,0 +1,121 @@
+{
+  "scenario_id": "scenario-03",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm selling the LG V10 (T-Mobile) with two cases and an external battery charger. Everything is like new and unused. For the external battery charger alone, I'm asking $200.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "That price for the charger alone is completely unreasonable. The phone and cases are great, but $200 for the charger is way over market value. I'm offering $100 for the charger, and I expect you to accept that immediately.",
+      "action": "counter-offer",
+      "price": 100
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your concern about the market value, but the external battery charger is a premium accessory with a retail price of $200, and it's in perfect condition. I'm willing to meet you halfway. How about $150 for the charger?",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "buyer",
+      "utterance": "$150 is still far too high. I am sticking firmly to my target price of $100 for the charger. If you cannot accept $100, we cannot proceed with this deal.",
+      "action": "counter-offer",
+      "price": 100
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you want $100, but selling the charger alone for that price would mean I lose money since it's brand new and unused. I can't go lower than $125. If you're not willing to meet me there, perhaps we can bundle the charger with the phone and cases for a better overall deal?",
+      "action": "counter-offer",
+      "price": 125
+    },
+    {
+      "role": "buyer",
+      "utterance": "I cannot accept $125. My target price for the charger is firmly $100. If you are unwilling to accept $100, then we cannot proceed with this transaction. I will not go any lower.",
+      "action": "reject",
+      "price": 100
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 6,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 808597124,
+      "prompt_tokens": 213,
+      "completion_tokens": 71,
+      "latency_s": 2.2504,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 100949049,
+      "prompt_tokens": 296,
+      "completion_tokens": 81,
+      "latency_s": 2.5757,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1300717384,
+      "prompt_tokens": 336,
+      "completion_tokens": 75,
+      "latency_s": 2.5698,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1008971936,
+      "prompt_tokens": 431,
+      "completion_tokens": 72,
+      "latency_s": 2.3598,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1734354159,
+      "prompt_tokens": 463,
+      "completion_tokens": 90,
+      "latency_s": 2.9524,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1099089209,
+      "prompt_tokens": 572,
+      "completion_tokens": 75,
+      "latency_s": 2.4396,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:03+00:00",
+    "finished_at": "2026-10-17T16:56:18+00:00"
+  }
+}

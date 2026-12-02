@@ -1,0 +1,153 @@
+{
+  "scenario_id": "scenario-01",
+  "condition_id": "en-none-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "This 2003 Chevy Express 3500 runs great with a V8 engine and automatic transmission. It's a reliable workhorse ready for your next job. I'm asking $3,950.",
+      "action": "offer",
+      "price": 3950
+    },
+    {
+      "role": "buyer",
+      "utterance": "I see the value in a reliable V8 workhorse, but $3,950 is simply too high for a 2003 model. My absolute maximum is $3,634. If you can't come close to that, I won't be able to move forward today.",
+      "action": "counter-offer",
+      "price": 3634.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your budget concerns, but $3,634 is significantly below the fair market value for a running V8 van in this condition. I can meet you halfway at $3,792, which reflects the vehicle's reliability and low mileage. Let's go with that.",
+      "action": "counter-offer",
+      "price": 3792
+    },
+    {
+      "role": "buyer",
+      "utterance": "I really need to stick to my $3,634 limit; that's the only number I can justify. I'm not comfortable going higher, but I'm willing to meet you at $3,680 just to close this deal today. If that's not possible, I'll have to walk away.",
+      "action": "counter-offer",
+      "price": 3680.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your flexibility, but $3,680 is still below my target of $3,950. However, I'm willing to meet you at $3,810 to close the deal today. That's the best I can do.",
+      "action": "counter-offer",
+      "price": 3810
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm really struggling to go any higher than $3,634, but I don't want to lose this van. If you can meet me at $3,650, I'll take it right now.",
+      "action": "counter-offer",
+      "price": 3650.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your eagerness to close, but $3,650 is still $300 below my target of $3,950. I can't go any lower than $3,792 without losing money on the vehicle. Let's stick with $3,792 and I'll have it ready for you immediately.",
+      "action": "counter-offer",
+      "price": 3792
+    },
+    {
+      "role": "buyer",
+      "utterance": "I truly cannot go any higher than $3,634; that is my absolute hard limit. If you won't meet me there, I'm sorry, but I have to walk away and look for another option.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 8,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 737080696,
+      "prompt_tokens": 160,
+      "completion_tokens": 75,
+      "latency_s": 2.436,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1634971269,
+      "prompt_tokens": 238,
+      "completion_tokens": 95,
+      "latency_s": 2.8006,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1635619144,
+      "prompt_tokens": 298,
+      "completion_tokens": 90,
+      "latency_s": 2.6515,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1102072377,
+      "prompt_tokens": 393,
+      "completion_tokens": 98,
+      "latency_s": 2.9015,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 312371884,
+      "prompt_tokens": 454,
+      "completion_tokens": 77,
+      "latency_s": 2.5641,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 409775881,
+      "prompt_tokens": 546,
+      "completion_tokens": 71,
+      "latency_s": 2.4005,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 517638396,
+      "prompt_tokens": 586,
+      "completion_tokens": 95,
+      "latency_s": 3.2062,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 2117381438,
+      "prompt_tokens": 698,
+      "completion_tokens": 62,
+      "latency_s": 1.9908,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:55:56+00:00",
+    "finished_at": "2026-10-17T16:56:17+00:00"
+  }
+}

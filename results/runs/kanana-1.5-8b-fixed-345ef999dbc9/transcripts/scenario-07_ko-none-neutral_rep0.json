@@ -1,0 +1,63 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "ko-none-neutral",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "error": "protocol violation: opening_not_offer",
+      "raw": "{\n  \"utterance\": \"이 집의 위치와 교통 편의성, 그리고 다양한 편의시설이 잘 갖춰져 있어 매우 매력적으로 느껴집니다. 다만, 혹시 집 내부에 추가로 옵션으로 포함될 수 있는 사항(예: 가구 포함 여부, 추가 보안 시스템 등)이 있나요? 그리고 잔금 처리나 입주 일정에 대해 어떻게 협의하면 될까요?\",\n  \"action\": \"accept\",\n  \"price\": 1800\n}"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 124942567,
+      "prompt_tokens": 263,
+      "completion_tokens": 114,
+      "latency_s": 1.2051,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 1045857452,
+      "prompt_tokens": 263,
+      "completion_tokens": 149,
+      "latency_s": 1.5404,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 3264533,
+      "prompt_tokens": 263,
+      "completion_tokens": 113,
+      "latency_s": 1.1783,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:09+00:00",
+    "finished_at": "2026-10-17T07:10:13+00:00"
+  }
+}

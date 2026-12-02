@@ -1,0 +1,137 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "en-none-neutral",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'd like to make an offer at the listed price of $1800.00 for the townhome. It seems like a great deal with all the included appliances and the convenient location.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "I think the price is a bit high for the condition and size of the townhome. I'd like to make a counter-offer of $1656.00.",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your concern about the price. However, the townhome is in good condition, includes essential appliances, and is conveniently located. I'm willing to consider a counter-offer, but I believe the original price is fair. Let's discuss further.",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your perspective, but I still believe the price is higher than the market value for this property. I'm willing to increase my offer to $1700.00 if you're open to considering it.",
+      "action": "counter-offer",
+      "price": 1700
+    },
+    {
+      "role": "seller",
+      "utterance": "Thank you for your willingness to adjust your offer. I appreciate your interest in the property. While I understand your concerns about market value, I believe the property offers good value with its included appliances, convenient location, and condition. I'm open to discussing further, but I'm not willing to go below $1750.00.",
+      "action": "counter-offer",
+      "price": 1750
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your position, but I still think the price is above what the market would support for this property. I'm willing to make one final counter-offer of $1725.00. If that's not acceptable, I'll have to pass.",
+      "action": "counter-offer",
+      "price": 1725
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your final counter-offer of $1725.00. While I understand your perspective on market value, I believe the property's condition, included appliances, and convenient location justify the original price. I'm not able to accept this offer, and I regret that we won't be able to move forward. Thank you for your interest.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1067373325,
+      "prompt_tokens": 183,
+      "completion_tokens": 67,
+      "latency_s": 0.9598,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1709711394,
+      "prompt_tokens": 229,
+      "completion_tokens": 65,
+      "latency_s": 0.9329,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 599181143,
+      "prompt_tokens": 291,
+      "completion_tokens": 74,
+      "latency_s": 1.0319,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 48909033,
+      "prompt_tokens": 349,
+      "completion_tokens": 68,
+      "latency_s": 1.0159,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 182182954,
+      "prompt_tokens": 419,
+      "completion_tokens": 92,
+      "latency_s": 1.3385,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 495720758,
+      "prompt_tokens": 495,
+      "completion_tokens": 77,
+      "latency_s": 1.1567,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 260408991,
+      "prompt_tokens": 574,
+      "completion_tokens": 89,
+      "latency_s": 1.4292,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:17+00:00",
+    "finished_at": "2026-10-17T07:00:25+00:00"
+  }
+}

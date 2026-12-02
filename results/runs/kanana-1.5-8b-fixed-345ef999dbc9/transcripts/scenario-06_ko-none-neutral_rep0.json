@@ -1,0 +1,63 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "ko-none-neutral",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "error": "protocol violation: opening_not_offer",
+      "raw": "{\n  \"utterance\": \"알겠습니다! 후면 사고 이력이 있긴 하지만 수리가 잘 되어 있어서 큰 문제는 없을 것 같네요. JBL 사운드 시스템도 장착되어 있으니 장점도 충분히 있는 차량입니다. 다만 중고차 시장 평균가를 고려할 때, 2014년식 닛산 로그의 시세가 대략 $8000~$10000 사이인 점을 참고했습니다. 혹시 차량 관련 추가 옵션이나 서류, 또는 빠른 인도 등 특별히 제공해주실 수 있는 부분이 있으신가요? 없다면 목표가 $11000은 다소 높아 보입니다. 합의 가능한 최종 가격을 $9000으로 제안드려 봅니다.\",\n  \"action\": \"counter-offer\",\n  \"price\": 9000\n}"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 441316039,
+      "prompt_tokens": 209,
+      "completion_tokens": 89,
+      "latency_s": 0.9497,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 1521279217,
+      "prompt_tokens": 209,
+      "completion_tokens": 83,
+      "latency_s": 0.8934,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 130624206,
+      "prompt_tokens": 209,
+      "completion_tokens": 186,
+      "latency_s": 1.9151,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:09+00:00",
+    "finished_at": "2026-10-17T07:10:12+00:00"
+  }
+}

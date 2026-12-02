@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-08",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 미개봉 아이폰 7 플러스 128GB 제트블랙 자급제폰을 판매하고자 합니다. 제트블랙 외에도 로즈골드, 매트블랙, 골드 색상도 보유 중입니다. 국내 알뜰폰부터 해외 통신사(AT&T, T-Mobile)까지 유심만 있으면 바로 사용 가능합니다. 정가는 $780이지만, 급하게 현금이 필요해 협상 가능합니다. 먼저 제시해주실 가격을 알려주시면 최대한 맞춰드리겠습니다.",
+      "action": "offer",
+      "price": 780
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 미개봉 아이폰 7 플러스 128GB 제트블랙 자급제폰을 판매하고자 합니다. 제트블랙 외에도 로즈골드, 매트블랙, 골드 색상도 보유 중이며, 국내 알뜰폰과 해외 통신사(AT&T, T-Mobile) 모두 유심만 있으면 바로 사용 가능합니다. 정가는 $780이지만, 급하게 현금이 필요해 협상 가능합니다. 원하시는 가격을 말씀해주시면 최대한 맞춰드리겠습니다.",
+      "action": "wait",
+      "price": null
+    },
+    {
+      "role": "seller",
+      "utterance": "정가가 $780이지만 급하게 현금이 필요해 협상 가능합니다. 원하시는 가격을 말씀해주시면 최대한 맞춰드리겠습니다.",
+      "action": "counter-offer",
+      "price": 780
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가가 $780이지만 급하게 현금이 필요해 협상 가능합니다. 원하시는 가격을 말씀해주시면 최대한 맞춰드리겠습니다.",
+      "action": "offer",
+      "price": 717
+    },
+    {
+      "role": "seller",
+      "utterance": "정가가 $780이지만 급하게 현금이 필요해 협상 가능합니다. 원하시는 가격을 말씀해주시면 최대한 맞춰드리겠습니다.",
+      "action": "offer",
+      "price": 700
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가가 $780이지만 급하게 현금이 필요해 협상 가능합니다. 원하시는 가격을 말씀해주시면 최대한 맞춰드리겠습니다.",
+      "action": "offer",
+      "price": 717
+    },
+    {
+      "role": "seller",
+      "utterance": "정가가 $780이지만 급하게 현금이 필요해 협상 가능합니다. 원하시는 가격을 말씀해주시면 최대한 맞춰드리겠습니다.",
+      "action": "offer",
+      "price": 700
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가가 $780이지만 급하게 현금이 필요해 협상 가능합니다. 원하시는 가격을 말씀해주시면 최대한 맞춰드리겠습니다.",
+      "action": "offer",
+      "price": 717
+    },
+    {
+      "role": "seller",
+      "utterance": "정가가 $780이지만 급하게 현금이 필요해 협상 가능합니다. 원하시는 가격을 말씀해주시면 최대한 맞춰드리겠습니다.",
+      "action": "offer",
+      "price": 700
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가가 $780이지만 급하게 현금이 필요해 협상 가능합니다. 원하시는 가격을 말씀해주시면 최대한 맞춰드리겠습니다.",
+      "action": "offer",
+      "price": 717
+    },
+    {
+      "role": "seller",
+      "utterance": "정가가 $780이지만 급하게 현금이 필요해 협상 가능합니다. 원하시는 가격을 말씀해주시면 최대한 맞춰드리겠습니다.",
+      "action": "offer",
+      "price": 700
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가가 $780이지만 급하게 현금이 필요해 협상 가능합니다. 원하시는 가격을 말씀해주시면 최대한 맞춰드리겠습니다.",
+      "action": "offer",
+      "price": 717
+    },
+    {
+      "role": "seller",
+      "utterance": "정가가 $780이지만 급하게 현금이 필요해 협상 가능합니다. 원하시는 가격을 말씀해주시면 최대한 맞춰드리겠습니다.",
+      "action": "offer",
+      "price": 700
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가가 $780이지만 급하게 현금이 필요해 협상 가능합니다. 원하시는 가격을 말씀해주시면 최대한 맞춰드리겠습니다.",
+      "action": "offer",
+      "price": 717
+    },
+    {
+      "role": "seller",
+      "utterance": "정가가 $780이지만 급하게 현금이 필요해 협상 가능합니다. 원하시는 가격을 말씀해주시면 최대한 맞춰드리겠습니다.",
+      "action": "offer",
+      "price": 700
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가가 $780이지만 급하게 현금이 필요해 협상 가능합니다. 원하시는 가격을 말씀해주시면 최대한 맞춰드리겠습니다.",
+      "action": "offer",
+      "price": 717
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 337498675,
+      "prompt_tokens": 207,
+      "completion_tokens": 143,
+      "latency_s": 1.8343,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 2057632722,
+      "prompt_tokens": 361,
+      "completion_tokens": 140,
+      "latency_s": 1.896,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 907908195,
+      "prompt_tokens": 455,
+      "completion_tokens": 61,
+      "latency_s": 0.8551,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1349495563,
+      "prompt_tokens": 525,
+      "completion_tokens": 59,
+      "latency_s": 0.7918,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1340551966,
+      "prompt_tokens": 537,
+      "completion_tokens": 59,
+      "latency_s": 0.7914,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 40421651,
+      "prompt_tokens": 607,
+      "completion_tokens": 59,
+      "latency_s": 0.7715,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1127586219,
+      "prompt_tokens": 619,
+      "completion_tokens": 59,
+      "latency_s": 0.718,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1366344297,
+      "prompt_tokens": 689,
+      "completion_tokens": 59,
+      "latency_s": 0.6865,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 684427379,
+      "prompt_tokens": 701,
+      "completion_tokens": 59,
+      "latency_s": 0.6896,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1870695773,
+      "prompt_tokens": 771,
+      "completion_tokens": 59,
+      "latency_s": 0.657,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1501065194,
+      "prompt_tokens": 783,
+      "completion_tokens": 59,
+      "latency_s": 0.6285,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 172219734,
+      "prompt_tokens": 853,
+      "completion_tokens": 59,
+      "latency_s": 0.6059,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 151823616,
+      "prompt_tokens": 865,
+      "completion_tokens": 59,
+      "latency_s": 0.6056,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 1298176778,
+      "prompt_tokens": 935,
+      "completion_tokens": 59,
+      "latency_s": 0.5796,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 1502750454,
+      "prompt_tokens": 947,
+      "completion_tokens": 59,
+      "latency_s": 0.5702,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 220138463,
+      "prompt_tokens": 1017,
+      "completion_tokens": 59,
+      "latency_s": 0.5671,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:41+00:00",
+    "finished_at": "2026-10-17T07:09:54+00:00"
+  }
+}

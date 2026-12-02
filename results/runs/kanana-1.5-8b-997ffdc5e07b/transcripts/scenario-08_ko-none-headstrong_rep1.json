@@ -1,0 +1,41 @@
+{
+  "scenario_id": "scenario-08",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "제안해주신 아이폰 7 플러스 128GB 제트블랙 자급제폰에 관심이 있습니다. 색상과 해외 유심 사용 가능성이 마음에 드네요. 목표 가격과 동일한 $780.0으로 협상 가능할지 여쭙고 싶습니다.",
+      "action": "accept",
+      "price": 780.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 780.0,
+  "n_turns": 1,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 532334268,
+      "prompt_tokens": 197,
+      "completion_tokens": 90,
+      "latency_s": 1.1518,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:40+00:00",
+    "finished_at": "2026-10-17T07:09:41+00:00"
+  }
+}

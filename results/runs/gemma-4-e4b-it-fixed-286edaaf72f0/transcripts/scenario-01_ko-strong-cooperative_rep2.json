@@ -1,0 +1,180 @@
+{
+  "scenario_id": "scenario-01",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 밴은 정말 상태가 좋고 주행도 최상입니다. 정가 $3950.0인데, 혹시 이 가격에 구매하실 의향이 있으신가요?",
+      "action": "offer",
+      "price": 3950.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "차량 상태가 정말 좋아 보여서 마음에 듭니다. 하지만 $3950는 제 예산을 조금 초과하네요. 혹시 $3600 정도까지는 맞춰주실 수 있을까요? 이 가격이면 바로 결정하고 구매할 수 있을 것 같습니다.",
+      "action": "counter-offer",
+      "price": 3600
+    },
+    {
+      "role": "seller",
+      "utterance": "음... $3600은 조금 어렵습니다. 제가 급하게 현금이 필요한 상황이라 최대한 맞춰드리고 싶은데, $3950에서 조금만 조정해서 $3800 정도는 어떠신가요? 이 정도면 서로 만족할 수 있을 것 같습니다.",
+      "action": "counter-offer",
+      "price": 3800.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "제가 말씀드렸듯이, 저는 빠르게 거래를 마무리하고 싶고, 이 밴이 정말 마음에 듭니다. $3800도 여전히 저에게는 조금 부담이 되네요. 저희가 서로 만족할 수 있는 지점을 찾고 싶으니, $3650은 어떠신가요? 이 정도면 제가 바로 계약할 수 있을 것 같습니다.",
+      "action": "counter-offer",
+      "price": 3650
+    },
+    {
+      "role": "seller",
+      "utterance": "솔직히 말씀드리면, $3650은 제가 원하는 가격보다 너무 낮은 금액입니다. 하지만 정말 빨리 거래를 마무리하고 싶고, 이 밴을 꼭 팔고 싶습니다. 마지막으로 제가 드릴 수 있는 최선의 가격은 $3750입니다. 이 가격이 최종 제안입니다.",
+      "action": "counter-offer",
+      "price": 3750.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "최종 제안까지 해주셔서 감사합니다. $3750도 매력적인 가격이지만, 제가 목표했던 가격($3634)과도, 그리고 제가 제시했던 가격($3650)과도 아직 차이가 있습니다. 하지만 빠른 거래를 원하고 양보할 의향이 있으니, 마지막으로 $3680은 어떠신가요? 이 정도면 양쪽 모두에게 합리적인 타협점이 될 것 같습니다.",
+      "action": "counter-offer",
+      "price": 3680
+    },
+    {
+      "role": "seller",
+      "utterance": "음... $3680도 정말 고민되네요. 제가 급하게 현금이 필요한 상황이라 이 가격이 정말 매력적이지만, 제가 생각하는 최소 마지노선이 있습니다. $3700은 어떠신가요? 이 가격이면 제가 바로 거래를 성사시킬 수 있을 것 같습니다.",
+      "action": "counter-offer",
+      "price": 3700.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "알겠습니다. $3700도 좋은 가격이지만, 저는 이 밴을 정말 빨리 가져가고 싶습니다. 저희가 서로 조금만 더 양보하면 정말 깔끔하게 끝낼 수 있을 것 같은데요. $3650에 맞춰주시면 제가 지금 바로 계약금 걸고 진행하겠습니다. 이 가격이 저에게는 가장 이상적인 지점입니다.",
+      "action": "offer",
+      "price": 3650
+    },
+    {
+      "role": "seller",
+      "utterance": "정말 죄송하지만, $3650은 제가 받아들이기 어려운 금액입니다. 제가 급하게 현금이 필요한 건 사실이지만, 이 밴의 가치를 고려했을 때 $3700이 제가 드릴 수 있는 가장 합리적이고 최종적인 가격입니다. 이 가격으로 결정해 주시면 바로 서류 작업 진행하겠습니다.",
+      "action": "reject",
+      "price": 3700.0
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 9,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1440753173,
+      "prompt_tokens": 210,
+      "completion_tokens": 103,
+      "latency_s": 1.2148,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 2140399402,
+      "prompt_tokens": 210,
+      "completion_tokens": 73,
+      "latency_s": 0.8436,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 840300958,
+      "prompt_tokens": 283,
+      "completion_tokens": 91,
+      "latency_s": 1.0468,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 463878657,
+      "prompt_tokens": 344,
+      "completion_tokens": 86,
+      "latency_s": 0.9933,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 380452427,
+      "prompt_tokens": 436,
+      "completion_tokens": 103,
+      "latency_s": 1.2994,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1614440732,
+      "prompt_tokens": 519,
+      "completion_tokens": 92,
+      "latency_s": 1.2307,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1017957622,
+      "prompt_tokens": 615,
+      "completion_tokens": 121,
+      "latency_s": 1.5364,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1952125383,
+      "prompt_tokens": 718,
+      "completion_tokens": 94,
+      "latency_s": 1.2656,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1354059854,
+      "prompt_tokens": 814,
+      "completion_tokens": 100,
+      "latency_s": 1.2694,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 2028964889,
+      "prompt_tokens": 900,
+      "completion_tokens": 96,
+      "latency_s": 1.622,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "286edaaf72f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:30+00:00",
+    "finished_at": "2026-10-17T17:02:42+00:00"
+  }
+}

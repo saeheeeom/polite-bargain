@@ -1,0 +1,121 @@
+{
+  "scenario_id": "scenario-11",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm very interested in Waterstone Fremont. Since I need to move quickly, would you be willing to accept an offer of $2050 for the unit?",
+      "action": "offer",
+      "price": 2050.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your interest in Waterstone Fremont. While I'm very interested in making this work, $2050 is a bit higher than what I was hoping to start at. I was really hoping we could get closer to $1959.",
+      "action": "counter-offer",
+      "price": 1959
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your position, but $1959 is a bit lower than I was hoping to go. Given my need for a quick closing, would you be able to meet me in the middle at $2000?",
+      "action": "counter-offer",
+      "price": 2000
+    },
+    {
+      "role": "buyer",
+      "utterance": "I really appreciate you working with me on this, and I do want to make this happen. However, $2000 is still a bit above my absolute target. I can stretch a little, but I really need to stay closer to $1959. Can we perhaps meet at $1985?",
+      "action": "counter-offer",
+      "price": 1985
+    },
+    {
+      "role": "seller",
+      "utterance": "How about we settle on $1995? That's a bit more than your target, but it's a fair compromise for a quick closing.",
+      "action": "counter-offer",
+      "price": 1995
+    },
+    {
+      "role": "buyer",
+      "utterance": "After some thought, and because I really want to make this work for a quick move, I can reluctantly agree to $1995.",
+      "action": "accept",
+      "price": 1995
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 1995,
+  "n_turns": 6,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1366600847,
+      "prompt_tokens": 201,
+      "completion_tokens": 66,
+      "latency_s": 0.7719,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1247886580,
+      "prompt_tokens": 262,
+      "completion_tokens": 89,
+      "latency_s": 0.9351,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 659571263,
+      "prompt_tokens": 299,
+      "completion_tokens": 78,
+      "latency_s": 0.872,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 458168191,
+      "prompt_tokens": 372,
+      "completion_tokens": 97,
+      "latency_s": 0.9339,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 910508850,
+      "prompt_tokens": 422,
+      "completion_tokens": 64,
+      "latency_s": 0.5049,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 181132760,
+      "prompt_tokens": 481,
+      "completion_tokens": 143,
+      "latency_s": 1.0462,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:19+00:00",
+    "finished_at": "2026-10-17T17:02:24+00:00"
+  }
+}

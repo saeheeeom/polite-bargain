@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I need to sell this 2014 Nissan Rogue quickly as it drives perfectly with zero issues and includes a JBL sound system. The listing price is $11,000, and that is my target. Please make me an offer.",
+      "action": "offer",
+      "price": 11000
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate you bringing this to my attention, but $11,000 is way out of my budget for a 2014 model. I'm looking to spend around $7,699. Given the rear hit and the fact that I can't verify the full service history without photos, that's simply not feasible for me right now. I'm sorry, but I can't go any higher than that.",
+      "action": "counter-offer",
+      "price": 7699
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your budget concerns, but I need to sell this car quickly and $11,000 is my target price. The car drives perfectly with zero mechanical issues and has a JBL sound system. I can't go lower than $11,000.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1005082843,
+      "prompt_tokens": 187,
+      "completion_tokens": 82,
+      "latency_s": 2.5913,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1999935670,
+      "prompt_tokens": 264,
+      "completion_tokens": 119,
+      "latency_s": 3.6215,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 661808074,
+      "prompt_tokens": 358,
+      "completion_tokens": 74,
+      "latency_s": 2.5177,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:18+00:00",
+    "finished_at": "2026-10-17T16:56:27+00:00"
+  }
+}

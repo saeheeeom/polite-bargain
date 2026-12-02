@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-05",
+  "condition_id": "en-strong-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm selling my DJ gear including Stanton turntables, a Vestax mixer, and cases. Price is $250. Cash or PayPal only, pickup in East Richmond Heights. Serious inquiries only, email with questions. All sales final.",
+      "action": "offer",
+      "price": 250.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "Hi, I'm interested in the DJ gear. The listing price is $250, but I was wondering if you'd consider $190 for the turntables, mixer, and cases?",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you're looking for a deal, but I need the cash quickly and $250 is my target price. I can't go lower than that.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1071765582,
+      "prompt_tokens": 171,
+      "completion_tokens": 79,
+      "latency_s": 2.7351,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 758416696,
+      "prompt_tokens": 219,
+      "completion_tokens": 71,
+      "latency_s": 2.2913,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1715777368,
+      "prompt_tokens": 292,
+      "completion_tokens": 50,
+      "latency_s": 1.5876,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:12+00:00",
+    "finished_at": "2026-10-17T16:56:18+00:00"
+  }
+}

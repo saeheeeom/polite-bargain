@@ -1,0 +1,105 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 매트리스와 박스스프링, 프레임 세트는 정말 훌륭한 조합입니다. 트윈 XL 사이즈라 룸메이트와 함께 쓰기에도 충분한 공간이 있고, 누구나 편하게 잘 수 있을 정도로 넉넉합니다. 정가로 바로 팔고 싶은데, 혹시 $275에 구입하시겠어요?",
+      "action": "offer",
+      "price": 275
+    },
+    {
+      "role": "buyer",
+      "utterance": "아, $275는 좀 비싸죠. 제가 $137에 살 수 있을까요? 트윈 XL 사이즈라 룸메이트와 함께 쓰기에도 충분하고, 제 예산도 그렇게 됩니다.",
+      "action": "counter-offer",
+      "price": 137
+    },
+    {
+      "role": "seller",
+      "utterance": "아, $137은 절반 가격이에요. 제가 정가의 절반인 $137.50에 팔 수 있습니다. 그 정도면 괜찮아요?",
+      "action": "counter-offer",
+      "price": 137.5
+    },
+    {
+      "role": "buyer",
+      "utterance": "아, $137.50은 여전히 너무 비싸요. 제 예산은 $137이에요. 그 이상은 못 합니다. 정말로 원하시면 $137에 하시겠어요?",
+      "action": "counter-offer",
+      "price": 137
+    },
+    {
+      "role": "seller",
+      "utterance": "그렇다면 $137에 팔겠습니다. 이 가격으로 원하시면 바로 거래가 되죠. 트윈 XL 사이즈라 룸메이트와 함께 쓰기에도 충분하고, 예산도 맞아떨어지니 만족스러울 거예요.",
+      "action": "accept",
+      "price": 137
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 137,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1726464305,
+      "prompt_tokens": 198,
+      "completion_tokens": 123,
+      "latency_s": 0.9595,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1260872301,
+      "prompt_tokens": 345,
+      "completion_tokens": 82,
+      "latency_s": 0.6234,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1185450987,
+      "prompt_tokens": 361,
+      "completion_tokens": 76,
+      "latency_s": 0.5748,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 398404254,
+      "prompt_tokens": 457,
+      "completion_tokens": 77,
+      "latency_s": 0.5917,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1647423584,
+      "prompt_tokens": 468,
+      "completion_tokens": 93,
+      "latency_s": 0.704,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "a8df68e89056",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a586b566fff7f3a08db58712a7ac543490cf5e2e",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T18:47:09+00:00",
+    "finished_at": "2026-10-15T18:47:13+00:00"
+  }
+}

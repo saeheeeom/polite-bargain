@@ -1,0 +1,89 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 집 정말 마음에 드는데, 제가 지금 급하게 현금이 필요해서요. 혹시 월세를 $1650로 맞춰주실 수 있을까요?",
+      "action": "offer",
+      "price": 1650
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 집 정말 마음에 들어요. 하지만 제가 생각하는 적정 가격은 $1656.00입니다. 이 가격으로 맞춰주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 1656.0
+    },
+    {
+      "role": "seller",
+      "utterance": "음... $1656도 조금 부담되네요. 제가 최대한 맞춰보고 싶은데, 혹시 $1700는 어떠세요? 이 가격이면 제가 바로 계약할 수 있을 것 같아요.",
+      "action": "counter-offer",
+      "price": 1700
+    },
+    {
+      "role": "buyer",
+      "utterance": "죄송하지만, 저는 $1656.00을 고수하고 싶습니다. 이 가격이 제가 이 집을 원하는 이유와 제가 생각하는 가치에 가장 부합하는 가격입니다.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1593728719,
+      "prompt_tokens": 257,
+      "completion_tokens": 64,
+      "latency_s": 0.7358,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1861318047,
+      "prompt_tokens": 325,
+      "completion_tokens": 74,
+      "latency_s": 0.843,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1466876286,
+      "prompt_tokens": 338,
+      "completion_tokens": 75,
+      "latency_s": 0.9427,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1146364631,
+      "prompt_tokens": 415,
+      "completion_tokens": 68,
+      "latency_s": 0.8188,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:12+00:00",
+    "finished_at": "2026-10-17T17:02:16+00:00"
+  }
+}

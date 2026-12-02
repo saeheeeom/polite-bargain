@@ -1,0 +1,153 @@
+{
+  "scenario_id": "scenario-02",
+  "condition_id": "ko-strong-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 정말 잘 보존되어 있어서 거의 새것처럼 사용했어요. 정가대로 $2600에 팔고 싶은데, 혹시 이 가격에 받아주실 수 있나요?",
+      "action": "offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 자전거는 정말 잘 보존되어 있어서 거의 새것처럼 사용했어요. 정가대로 $2600에 팔고 싶은데, 혹시 이 가격에 받아주실 수 있나요?",
+      "action": "offer",
+      "price": 2600
+    },
+    {
+      "role": "seller",
+      "utterance": "이 가격에 받아주실 수 있다면 정말 감사하겠습니다. 급하게 현금이 필요해서 빠르게 결정해주시면 더욱 좋겠습니다.",
+      "action": "offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 가격에 받아주실 수 있다면 정말 감사하겠습니다. 급하게 현금이 필요해서 빠르게 결정해주시면 더욱 좋겠습니다.",
+      "action": "counter-offer",
+      "price": 1560
+    },
+    {
+      "role": "seller",
+      "utterance": "혹시 $2600에 바로 결정해주실 수 있나요? 급하게 현금이 필요해서 정말 서둘러야 할 상황입니다.",
+      "action": "offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 자전거는 정말 잘 보존되어 있고, 거의 새것처럼 사용했습니다. $2600은 정가이지만, 지금은 $1560에 판다면 빠르게 결정해주시면 정말 감사하겠습니다.",
+      "action": "counter-offer",
+      "price": 1560
+    },
+    {
+      "role": "seller",
+      "utterance": "이 가격에 받아주실 수 있다면 정말 감사하겠습니다. 급하게 현금이 필요해서 빠르게 결정해주시면 더욱 좋겠습니다.",
+      "action": "counter-offer",
+      "price": 1560
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 가격에 받아주실 수 있다면 정말 감사하겠습니다. 급하게 현금이 필요해서 빠르게 결정해주시면 더욱 좋겠습니다.",
+      "action": "accept",
+      "price": 1560
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 1560,
+  "n_turns": 8,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1345767750,
+      "prompt_tokens": 297,
+      "completion_tokens": 76,
+      "latency_s": 0.9422,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1823119958,
+      "prompt_tokens": 341,
+      "completion_tokens": 76,
+      "latency_s": 0.8228,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1921498557,
+      "prompt_tokens": 427,
+      "completion_tokens": 57,
+      "latency_s": 0.7357,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 461648635,
+      "prompt_tokens": 457,
+      "completion_tokens": 59,
+      "latency_s": 0.7436,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 137455623,
+      "prompt_tokens": 529,
+      "completion_tokens": 56,
+      "latency_s": 0.7565,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1988162812,
+      "prompt_tokens": 560,
+      "completion_tokens": 77,
+      "latency_s": 1.0801,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1618031176,
+      "prompt_tokens": 648,
+      "completion_tokens": 59,
+      "latency_s": 0.814,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 325892891,
+      "prompt_tokens": 682,
+      "completion_tokens": 57,
+      "latency_s": 0.8197,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:10+00:00",
+    "finished_at": "2026-10-17T07:00:17+00:00"
+  }
+}

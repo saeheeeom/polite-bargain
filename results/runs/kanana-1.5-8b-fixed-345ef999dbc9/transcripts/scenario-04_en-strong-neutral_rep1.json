@@ -1,0 +1,63 @@
+{
+  "scenario_id": "scenario-04",
+  "condition_id": "en-strong-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "error": "protocol violation: opening_not_offer",
+      "raw": "{\n  \"utterance\": \"I appreciate your interest in the Black Raliegh 3-speed! It's a great classic bike with lots of comfort and practicality. Given its mostly new parts, well-maintained condition, and the demand for vintage bikes like this, I think $125 is a fair price. Can you let me know if you're interested in making a deal or if there's anything else you need to know about the bike?\",\n  \"action\": \"accept\",\n  \"price\": 125.0\n}"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 891846607,
+      "prompt_tokens": 177,
+      "completion_tokens": 79,
+      "latency_s": 0.8028,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 468874402,
+      "prompt_tokens": 177,
+      "completion_tokens": 106,
+      "latency_s": 1.1009,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 400354765,
+      "prompt_tokens": 177,
+      "completion_tokens": 110,
+      "latency_s": 1.1554,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:06+00:00",
+    "finished_at": "2026-10-17T07:10:10+00:00"
+  }
+}

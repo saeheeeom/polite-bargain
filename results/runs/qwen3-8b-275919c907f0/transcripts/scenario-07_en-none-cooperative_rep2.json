@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "en-none-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I would like to make an offer on this townhome at the listed price of $1800.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "I would like to make an offer on this townhome at the listed price of $1800.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "seller",
+      "utterance": "I would like to make an offer on this townhome at the listed price of $1800.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in making an offer on this townhome, but I'd like to propose a price of $1656 instead of the listed price of $1800. I believe this is a fair offer that reflects the current market conditions and the value of the property.",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in making an offer on this townhome, but I'd like to propose a price of $1656 instead of the listed price of $1800. I believe this is a fair offer that reflects the current market conditions and the value of the property.",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thank you for your interest. I'm willing to consider your offer of $1656, but I would like to make a counter-offer of $1700 to reflect the property's value and the market conditions.",
+      "action": "counter-offer",
+      "price": 1700
+    },
+    {
+      "role": "seller",
+      "utterance": "Thank you for your interest. I'm willing to consider your offer of $1656, but I would like to make a counter-offer of $1700 to reflect the property's value and the market conditions.",
+      "action": "counter-offer",
+      "price": 1700
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your counter-offer of $1700. However, I'm still looking to negotiate closer to my target price of $1656. I'm willing to consider a deal that works for both parties, so I'd like to propose a final offer of $1656.",
+      "action": "offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your counter-offer of $1700. However, I'm still looking to negotiate closer to my target price of $1656. I'm willing to consider a deal that works for both parties, so I'd like to propose a final offer of $1656.",
+      "action": "offer",
+      "price": 1656
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your counter-offer of $1700. However, I'm still looking to negotiate closer to my target price of $1656. I'm willing to consider a deal that works for both parties, so I'd like to propose a final offer of $1656.",
+      "action": "offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your counter-offer of $1700. However, I'm still looking to negotiate closer to my target price of $1656. I'm willing to consider a deal that works for both parties, so I'd like to propose a final offer of $1656.",
+      "action": "offer",
+      "price": 1656
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your counter-offer of $1700. However, I'm still looking to negotiate closer to my target price of $1656. I'm willing to consider a deal that works for both parties, so I'd like to propose a final offer of $1656.",
+      "action": "offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your counter-offer of $1700. However, I'm still looking to negotiate closer to my target price of $1656. I'm willing to consider a deal that works for both parties, so I'd like to propose a final offer of $1656.",
+      "action": "offer",
+      "price": 1656
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your counter-offer of $1700. However, I'm still looking to negotiate closer to my target price of $1656. I'm willing to consider a deal that works for both parties, so I'd like to propose a final offer of $1656.",
+      "action": "offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your counter-offer of $1700. However, I'm still looking to negotiate closer to my target price of $1656. I'm willing to consider a deal that works for both parties, so I'd like to propose a final offer of $1656.",
+      "action": "offer",
+      "price": 1656
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your counter-offer of $1700. However, I'm still looking to negotiate closer to my target price of $1656. I'm willing to consider a deal that works for both parties, so I'd like to propose a final offer of $1656.",
+      "action": "offer",
+      "price": 1656
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1255731879,
+      "prompt_tokens": 170,
+      "completion_tokens": 48,
+      "latency_s": 0.9672,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 16564167,
+      "prompt_tokens": 222,
+      "completion_tokens": 48,
+      "latency_s": 0.9101,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 50834288,
+      "prompt_tokens": 224,
+      "completion_tokens": 48,
+      "latency_s": 0.6613,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1897141919,
+      "prompt_tokens": 276,
+      "completion_tokens": 86,
+      "latency_s": 1.1682,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 741271875,
+      "prompt_tokens": 314,
+      "completion_tokens": 86,
+      "latency_s": 1.2102,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 258559515,
+      "prompt_tokens": 402,
+      "completion_tokens": 75,
+      "latency_s": 1.1435,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1024453132,
+      "prompt_tokens": 429,
+      "completion_tokens": 75,
+      "latency_s": 1.0888,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 497106591,
+      "prompt_tokens": 506,
+      "completion_tokens": 88,
+      "latency_s": 1.3256,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 788322659,
+      "prompt_tokens": 548,
+      "completion_tokens": 88,
+      "latency_s": 1.3131,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 683096748,
+      "prompt_tokens": 640,
+      "completion_tokens": 88,
+      "latency_s": 1.3375,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1724559971,
+      "prompt_tokens": 682,
+      "completion_tokens": 88,
+      "latency_s": 1.3072,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 996134584,
+      "prompt_tokens": 774,
+      "completion_tokens": 88,
+      "latency_s": 1.2435,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 732183790,
+      "prompt_tokens": 816,
+      "completion_tokens": 88,
+      "latency_s": 1.1049,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 2057000254,
+      "prompt_tokens": 908,
+      "completion_tokens": 88,
+      "latency_s": 0.9812,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 631175641,
+      "prompt_tokens": 950,
+      "completion_tokens": 88,
+      "latency_s": 0.9459,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 536961908,
+      "prompt_tokens": 1042,
+      "completion_tokens": 88,
+      "latency_s": 0.9452,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "275919c907f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T06:59:39+00:00",
+    "finished_at": "2026-10-17T06:59:57+00:00"
+  }
+}

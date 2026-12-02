@@ -1,0 +1,63 @@
+{
+  "scenario_id": "scenario-08",
+  "condition_id": "ko-none-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "error": "protocol violation: opening_not_offer",
+      "raw": "{\n  \"utterance\": \"Thank you for sharing that the iPhone 7 Plus is a unlocked device, which is a significant advantage. However, considering it's a slightly older model and market conditions, would you be willing to accept $700 as a counter-offer? This price still respects the original value but takes into account the current market rate for a used 128GB iPhone 7 Plus.\",\n  \"action\": \"counter-offer\",\n  \"price\": 700\n}"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 600707125,
+      "prompt_tokens": 210,
+      "completion_tokens": 116,
+      "latency_s": 1.2003,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 1781841989,
+      "prompt_tokens": 210,
+      "completion_tokens": 133,
+      "latency_s": 1.3939,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 923312176,
+      "prompt_tokens": 210,
+      "completion_tokens": 99,
+      "latency_s": 1.0305,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:10+00:00",
+    "finished_at": "2026-10-17T07:10:14+00:00"
+  }
+}

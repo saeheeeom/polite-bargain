@@ -1,0 +1,156 @@
+{
+  "scenario_id": "scenario-05",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 급하게 현금이 필요해서 $200에 직거래 가능하신지 문의드립니다. 정가 $250에서 할인된 가격입니다.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 급하게 현금이 필요하셔서 $200에 직거래 원하시는군요. $250 정가에서 많이 할인된 금액이라, 가능한지 여쭤보셨네요.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 급하게 현금이 필요해서 $200에 직거래 가능하신지 문의드립니다. 정가 $250에서 할인된 가격입니다.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 급하게 현금이 필요하셔서 $200에 직거래 원하시는군요. $250 정가에서 많이 할인된 금액이라, 가능한지 여쭤보셨네요.",
+      "action": "counter-offer",
+      "price": 205
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 급하게 현금이 필요해서 $200에 직거래 가능하신지 문의드립니다. 정가 $250에서 할인된 가격입니다.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 급하게 현금이 필요하셔서 $200에 직거래 원하시는군요. $250 정가에서 많이 할인된 금액이라, 가능 여부를 여쭤보신 거 맞죠?",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "seller",
+      "error": "No JSON object found in response: '네, 맞습니다. 급하게 현금이 필요해서 $200에 직거래 가능하신지 여쭤보는 것입니다. 정가 $250에서 할인된 금액입니다.'",
+      "raw": "네, 맞습니다. 급하게 현금이 필요해서 $200에 직거래 가능하신지 여쭤보는 것입니다. 정가 $250에서 할인된 금액입니다."
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 188173317,
+      "prompt_tokens": 223,
+      "completion_tokens": 56,
+      "latency_s": 0.6854,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 116415864,
+      "prompt_tokens": 291,
+      "completion_tokens": 68,
+      "latency_s": 0.8109,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1776743522,
+      "prompt_tokens": 307,
+      "completion_tokens": 56,
+      "latency_s": 0.728,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1183225558,
+      "prompt_tokens": 375,
+      "completion_tokens": 68,
+      "latency_s": 0.9048,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1305325735,
+      "prompt_tokens": 391,
+      "completion_tokens": 56,
+      "latency_s": 0.7242,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 477030444,
+      "prompt_tokens": 459,
+      "completion_tokens": 70,
+      "latency_s": 0.9128,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 991009883,
+      "prompt_tokens": 479,
+      "completion_tokens": 47,
+      "latency_s": 0.6229,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 1,
+      "seed": 176874295,
+      "prompt_tokens": 479,
+      "completion_tokens": 52,
+      "latency_s": 0.6654,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 2,
+      "seed": 1351220680,
+      "prompt_tokens": 479,
+      "completion_tokens": 39,
+      "latency_s": 0.5312,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:35+00:00",
+    "finished_at": "2026-10-17T07:09:42+00:00"
+  }
+}

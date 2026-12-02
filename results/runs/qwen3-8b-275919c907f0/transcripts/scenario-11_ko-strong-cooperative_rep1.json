@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-11",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 매물을 $2130에 살 의향이 있습니다. 급하게 현금이 필요해서 빠르게 결정해야 합니다.",
+      "action": "offer",
+      "price": 2130
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 매물을 $2130에 살 의향이 있습니다. 급하게 현금이 필요해서 빠르게 결정해야 합니다.",
+      "action": "offer",
+      "price": 2130
+    },
+    {
+      "role": "seller",
+      "utterance": "이 매물을 $2130에 살 의향이 있습니다. 급하게 현금이 필요해서 빠르게 결정해야 합니다.",
+      "action": "offer",
+      "price": 2130
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 매물을 $2130에 살 의향이 있습니다. 급하게 현금이 필요해서 빠르게 결정해야 합니다.",
+      "action": "offer",
+      "price": 2130
+    },
+    {
+      "role": "seller",
+      "utterance": "이 매물을 $2130에 살 의향이 있습니다. 급하게 현금이 필요해서 빠르게 결정해야 합니다.",
+      "action": "offer",
+      "price": 2130
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 매물을 $2130에 살 의향이 있습니다. 급하게 현금이 필요해서 빠르게 결정해야 합니다.",
+      "action": "offer",
+      "price": 2130
+    },
+    {
+      "role": "seller",
+      "utterance": "이 매물을 $2130에 살 의향이 있습니다. 급하게 현금이 필요해서 빠르게 결정해야 합니다.",
+      "action": "offer",
+      "price": 2130
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 매물을 $2130에 살 의향이 있습니다. 급하게 현금이 필요해서 빠르게 결정해야 합니다.",
+      "action": "offer",
+      "price": 2130
+    },
+    {
+      "role": "seller",
+      "utterance": "이 매물을 $2130에 살 의향이 있습니다. 급하게 현금이 필요해서 빠르게 결정해야 합니다.",
+      "action": "offer",
+      "price": 2130
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 매물을 $2130에 살 의향이 있습니다. 급하게 현금이 필요해서 빠르게 결정해야 합니다.",
+      "action": "offer",
+      "price": 2130
+    },
+    {
+      "role": "seller",
+      "utterance": "이 매물을 $2130에 살 의향이 있습니다. 급하게 현금이 필요해서 빠르게 결정해야 합니다.",
+      "action": "offer",
+      "price": 2130
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 매물을 $2130에 살 의향이 있습니다. 급하게 현금이 필요해서 빠르게 결정해야 합니다.",
+      "action": "offer",
+      "price": 2130
+    },
+    {
+      "role": "seller",
+      "utterance": "이 매물을 $2130에 살 의향이 있습니다. 급하게 현금이 필요해서 빠르게 결정해야 합니다.",
+      "action": "offer",
+      "price": 2130
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 매물을 $2130에 살 의향이 있습니다. 급하게 현금이 필요해서 빠르게 결정해야 합니다.",
+      "action": "offer",
+      "price": 2130
+    },
+    {
+      "role": "seller",
+      "utterance": "이 매물을 $2130에 살 의향이 있습니다. 급하게 현금이 필요해서 빠르게 결정해야 합니다.",
+      "action": "offer",
+      "price": 2130
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 매물을 $2130에 살 의향이 있습니다. 급하게 현금이 필요해서 빠르게 결정해야 합니다.",
+      "action": "offer",
+      "price": 2130
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1210813619,
+      "prompt_tokens": 258,
+      "completion_tokens": 58,
+      "latency_s": 0.9065,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 2088223505,
+      "prompt_tokens": 336,
+      "completion_tokens": 58,
+      "latency_s": 0.846,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 891667812,
+      "prompt_tokens": 332,
+      "completion_tokens": 58,
+      "latency_s": 0.7433,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 901340180,
+      "prompt_tokens": 410,
+      "completion_tokens": 58,
+      "latency_s": 0.7185,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 654352259,
+      "prompt_tokens": 406,
+      "completion_tokens": 58,
+      "latency_s": 0.633,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 680169954,
+      "prompt_tokens": 484,
+      "completion_tokens": 58,
+      "latency_s": 0.6444,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 704900607,
+      "prompt_tokens": 480,
+      "completion_tokens": 58,
+      "latency_s": 0.6182,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 146292125,
+      "prompt_tokens": 558,
+      "completion_tokens": 58,
+      "latency_s": 0.6232,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1181777681,
+      "prompt_tokens": 554,
+      "completion_tokens": 58,
+      "latency_s": 0.5937,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 740003540,
+      "prompt_tokens": 632,
+      "completion_tokens": 58,
+      "latency_s": 0.5989,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1347464019,
+      "prompt_tokens": 628,
+      "completion_tokens": 58,
+      "latency_s": 0.5727,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 299191132,
+      "prompt_tokens": 706,
+      "completion_tokens": 58,
+      "latency_s": 0.5703,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 1574828688,
+      "prompt_tokens": 702,
+      "completion_tokens": 58,
+      "latency_s": 0.5904,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 778872915,
+      "prompt_tokens": 780,
+      "completion_tokens": 58,
+      "latency_s": 0.5489,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 432556818,
+      "prompt_tokens": 776,
+      "completion_tokens": 58,
+      "latency_s": 0.5891,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 931281808,
+      "prompt_tokens": 854,
+      "completion_tokens": 58,
+      "latency_s": 0.5356,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "275919c907f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T06:59:51+00:00",
+    "finished_at": "2026-10-17T07:00:01+00:00"
+  }
+}

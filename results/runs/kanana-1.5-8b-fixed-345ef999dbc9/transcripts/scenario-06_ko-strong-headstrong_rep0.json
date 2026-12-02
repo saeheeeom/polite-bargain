@@ -1,0 +1,62 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "error": "protocol violation: opening_not_offer",
+      "raw": "{\n  \"utterance\": \"알겠습니다! 차량 상태가 전반적으로 좋고, 사고도 수리 완료된 상태라 안심하고 구매할 수 있겠네요. JBL 사운드 시스템도 포함되어 있어서 더 매력적입니다. 급하게 현금이 필요하다고 하셨으니, 최대한 맞춰드리고 싶습니다. 하지만 중고차 시장 시세를 고려했을 때, 목표 가격 $11,000은 다소 높아 보입니다. 현금이 급하신 점을 감안해 $10,500에 드릴 수 있습니다. 어떠신가요?\",\n  \"action\": \"counter-offer\",\n  \"price\": 10500\n}"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 786672476,
+      "prompt_tokens": 219,
+      "completion_tokens": 157,
+      "latency_s": 1.6599,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 138146933,
+      "prompt_tokens": 219,
+      "completion_tokens": 215,
+      "latency_s": 2.2342,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 838294103,
+      "prompt_tokens": 219,
+      "completion_tokens": 152,
+      "latency_s": 1.5585,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:09+00:00",
+    "finished_at": "2026-10-17T07:10:14+00:00"
+  }
+}

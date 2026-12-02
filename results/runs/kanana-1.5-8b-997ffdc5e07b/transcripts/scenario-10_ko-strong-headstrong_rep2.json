@@ -1,0 +1,124 @@
+{
+  "scenario_id": "scenario-10",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 빈티지 소형 그릇장은 아담한 사이즈로 공간 활용에 매우 좋습니다. 급하게 현금이 필요해 정가 $329.0에 드릴 수 있습니다. 바로 픽업 가능합니다.",
+      "action": "offer",
+      "price": 329.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "급하게 현금이 필요하시군요. 정가 $329.0에 바로 픽업 가능하다고 하셨는데, 목표 가격 $230.0보다 높아서 바로 구매 의사가 없습니다. 혹시 더 할인해주실 수 있나요?",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "네, 더 할인해드릴 수 있습니다. $300에 드리면 바로 픽업하실 수 있습니다. 이 가격도 정가보다 낮은 금액입니다.",
+      "action": "counter-offer",
+      "price": 300
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가보다 낮은 금액이지만 $300은 여전히 목표 가격 $230.0보다 높습니다. 더 할인해주실 의향이 있으신가요?",
+      "action": "counter-offer",
+      "price": 300
+    },
+    {
+      "role": "seller",
+      "error": "No JSON object found in response: '알겠습니다. 목표 가격을 고려해 $250에 드리겠습니다. 이 가격은 정가 대비 상당히 할인된 금액입니다. 바로 픽업 가능합니다.'",
+      "raw": "알겠습니다. 목표 가격을 고려해 $250에 드리겠습니다. 이 가격은 정가 대비 상당히 할인된 금액입니다. 바로 픽업 가능합니다."
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 613045871,
+      "prompt_tokens": 230,
+      "completion_tokens": 74,
+      "latency_s": 1.0435,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1888776518,
+      "prompt_tokens": 313,
+      "completion_tokens": 79,
+      "latency_s": 1.0394,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1896601558,
+      "prompt_tokens": 343,
+      "completion_tokens": 61,
+      "latency_s": 0.8048,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 649061128,
+      "prompt_tokens": 413,
+      "completion_tokens": 62,
+      "latency_s": 0.7634,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1270168842,
+      "prompt_tokens": 426,
+      "completion_tokens": 29,
+      "latency_s": 0.3748,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 1,
+      "seed": 640397680,
+      "prompt_tokens": 426,
+      "completion_tokens": 29,
+      "latency_s": 0.3483,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 2,
+      "seed": 115957919,
+      "prompt_tokens": 426,
+      "completion_tokens": 39,
+      "latency_s": 0.4664,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:45+00:00",
+    "finished_at": "2026-10-17T07:09:50+00:00"
+  }
+}

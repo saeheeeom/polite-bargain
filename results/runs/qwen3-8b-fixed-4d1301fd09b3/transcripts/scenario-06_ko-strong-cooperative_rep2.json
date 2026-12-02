@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "저희 차량은 주행 상태가 아주 좋고, 아무런 문제도 없습니다. 후면에 경미한 사고가 있었지만 이미 수리 완료된 상태로 구매했으니 사진은 따로 없습니다. JBL 사운드 시스템도 들어있고, 정가대로 $11,000에 판매합니다. 급하게 현금이 필요하신다면 이 가격으로 바로 결정해 주시면 됩니다.",
+      "action": "offer",
+      "price": 11000
+    },
+    {
+      "role": "buyer",
+      "utterance": "정말 고마워요. 차량 상태가 아주 좋아 보여서 관심이 많았는데, JBL 사운드 시스템도 있어서 더 좋은 선택이 될 것 같아요. 다만, 저희가 예산상 $7,699에 구매를 원하는데, 혹시 이 가격으로 협상 가능하신가요?",
+      "action": "counter-offer",
+      "price": 7699
+    },
+    {
+      "role": "seller",
+      "utterance": "저희는 정가 $11,000에 판매하고 있으며, 이 가격은 이미 수리 완료된 차량을 고려한 최종 가격입니다. $7,699는 상당히 낮은 가격이어서 협상이 어렵습니다. 혹시 다른 조건이나 추가 혜택을 원하시면 말씀해 주세요.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1522910354,
+      "prompt_tokens": 233,
+      "completion_tokens": 129,
+      "latency_s": 1.8285,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1270536926,
+      "prompt_tokens": 380,
+      "completion_tokens": 103,
+      "latency_s": 1.4126,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 179657351,
+      "prompt_tokens": 441,
+      "completion_tokens": 101,
+      "latency_s": 1.4743,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:16+00:00",
+    "finished_at": "2026-10-17T07:00:21+00:00"
+  }
+}

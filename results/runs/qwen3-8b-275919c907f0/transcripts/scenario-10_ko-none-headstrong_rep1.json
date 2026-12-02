@@ -1,0 +1,89 @@
+{
+  "scenario_id": "scenario-10",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 빈티지 소형 그릇장은 연그레이 톤 초크 페인트 마감으로 고급스럽고, 애매한 자투리 공간에 딱 어울리는 컴팩트한 사이즈입니다. 정가 $329입니다.",
+      "action": "offer",
+      "price": 329
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 그릇장은 정말 마음에 드는데, 제가 제안한 가격은 $230입니다. 이 가격에 거래가 가능하다면 좋겠습니다.",
+      "action": "offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "당신의 $230 제안에 대해 고려해보겠습니다. 하지만 이 가격은 제가 설정한 목표 가격보다 낮습니다. $275로 조정해보시겠습니까?",
+      "action": "counter-offer",
+      "price": 275
+    },
+    {
+      "role": "buyer",
+      "utterance": "저는 $230이 최대 제안입니다. 더 높은 가격은 받아들일 수 없습니다. 거래가 어려울 것 같다면, 그만두겠습니다.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 418293956,
+      "prompt_tokens": 240,
+      "completion_tokens": 89,
+      "latency_s": 1.3131,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1174413865,
+      "prompt_tokens": 353,
+      "completion_tokens": 63,
+      "latency_s": 0.9696,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1557547258,
+      "prompt_tokens": 352,
+      "completion_tokens": 74,
+      "latency_s": 1.0805,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 205268383,
+      "prompt_tokens": 448,
+      "completion_tokens": 64,
+      "latency_s": 0.9011,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "275919c907f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T06:59:49+00:00",
+    "finished_at": "2026-10-17T06:59:53+00:00"
+  }
+}

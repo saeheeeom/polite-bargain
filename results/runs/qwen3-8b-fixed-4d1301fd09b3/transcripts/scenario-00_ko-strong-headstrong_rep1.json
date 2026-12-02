@@ -1,0 +1,217 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 매트리스와 박스스프링, 프레임 세트는 정말 훌륭한 조합이에요. 트윈 XL 사이즈라 룸메이트와 함께 쓰기에도 충분한 공간이 있고, 누구나 편하게 잘 수 있을 정도로 넉넉해요. 정가로 바로 팔고 싶은데, 혹시 $275로 고려해줄 수 있을까요?",
+      "action": "offer",
+      "price": 275
+    },
+    {
+      "role": "buyer",
+      "utterance": "저희가 정가로 팔고 싶은 건 분명하지만, $275는 좀 비싸다고 생각해요. $137으로 살 수 있다면 더 나은 선택이 될 거예요.",
+      "action": "counter-offer",
+      "price": 137
+    },
+    {
+      "role": "seller",
+      "utterance": "그렇다면 $137은 너무 낮은 가격이에요. 제가 정가의 절반인 $137.50으로 팔 수는 없을까요? 이 세트는 정말 좋은 조건이에요. 룸메이트와 함께 쓰기에도 충분한 트윈 XL 사이즈이고, 편안하게 잘 수 있도록 설계되어 있어요. 조금만 가격을 조정해 주시면 정말 감사할게요.",
+      "action": "counter-offer",
+      "price": 137.5
+    },
+    {
+      "role": "buyer",
+      "utterance": "정말 좋은 조건이긴 하지만, $137.50은 여전히 너무 낮아요. 저희가 $137로 팔 수는 없어요. $150이면 받아드릴 수 있어요.",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "seller",
+      "utterance": "그렇다면 $150은 조금은 낮은 가격이에요. 제가 $160으로 받아드릴 수 있을까요? 이 세트는 트윈 XL 사이즈라 룸메이트와 함께 쓰기에도 충분하고, 편안하게 잘 수 있도록 설계되어 있어요. 조금 더 좋은 가격으로 거래할 수 있다면 정말 감사할게요.",
+      "action": "counter-offer",
+      "price": 160
+    },
+    {
+      "role": "buyer",
+      "utterance": "아, $160은 여전히 저희가 원하는 가격보다 낮아요. $175로 조정해 주시면 더 나은 거래가 될 수 있어요. 트윈 XL 사이즈라 공간도 넉넉하고, 편안하게 잘 수 있는 제품이니 조금만 더 생각해 주시면 감사하겠습니다.",
+      "action": "counter-offer",
+      "price": 175
+    },
+    {
+      "role": "seller",
+      "utterance": "그렇다면 $175은 조금 더 나은 가격이에요. 하지만 제가 $180으로 받아드릴 수 있을까요? 이 세트는 트윈 XL 사이즈라 룸메이트와 함께 쓰기에도 충분하고, 편안하게 잘 수 있도록 설계되어 있어요. 조금 더 가격을 올려서 거래할 수 있다면 정말 감사할게요.",
+      "action": "counter-offer",
+      "price": 180
+    },
+    {
+      "role": "buyer",
+      "utterance": "아, $180은 여전히 저희가 원하는 가격보다 낮아요. $200으로 조정해 주시면 더 나은 거래가 될 수 있어요. 트윈 XL 사이즈라 공간도 넉넉하고, 편안하게 잘 수 있는 제품이니 조금만 더 생각해 주시면 감사하겠습니다.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "seller",
+      "utterance": "그렇다면 $200은 조금 더 나은 가격이에요. 하지만 제가 $220으로 받아드릴 수 있을까요? 이 세트는 트윈 XL 사이즈라 룸메이트와 함께 쓰기에도 충분하고, 편안하게 잘 수 있도록 설계되어 있어요. 조금 더 가격을 올려서 거래할 수 있다면 정말 감사할게요.",
+      "action": "counter-offer",
+      "price": 220
+    },
+    {
+      "role": "buyer",
+      "utterance": "아, $220은 여전히 저희가 원하는 가격보다 낮아요. $250이면 받아드릴 수 있어요. 트윈 XL 사이즈라 공간도 넉넉하고, 편안하게 잘 수 있는 제품이니 조금만 더 생각해 주시면 감사하겠습니다.",
+      "action": "counter-offer",
+      "price": 250
+    },
+    {
+      "role": "seller",
+      "utterance": "그렇다면 $250은 거의 정가에 가까운 가격이에요. 하지만 제가 $275로 정가로 팔고 싶은 건 분명하지만, 혹시 $275로 고려해줄 수 있을까요? 이 세트는 트윈 XL 사이즈라 룸메이트와 함께 쓰기에도 충분하고, 편안하게 잘 수 있도록 설계되어 있어요. 조금만 더 생각해 주시면 정말 감사할게요.",
+      "action": "counter-offer",
+      "price": 275
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가인 $275은 저희가 원하는 가격이에요. 하지만 당신이 $275로 고려해줄 수 있다면, 거래를 진행할 수 있어요. 트윈 XL 사이즈라 공간도 넉넉하고, 편안하게 잘 수 있는 제품이니, 감사합니다.",
+      "action": "accept",
+      "price": 275
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 275,
+  "n_turns": 12,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1238570548,
+      "prompt_tokens": 209,
+      "completion_tokens": 128,
+      "latency_s": 1.514,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 2040935477,
+      "prompt_tokens": 350,
+      "completion_tokens": 77,
+      "latency_s": 0.907,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1847181640,
+      "prompt_tokens": 391,
+      "completion_tokens": 135,
+      "latency_s": 1.7059,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 350128928,
+      "prompt_tokens": 542,
+      "completion_tokens": 75,
+      "latency_s": 1.0524,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1798938512,
+      "prompt_tokens": 588,
+      "completion_tokens": 116,
+      "latency_s": 1.6152,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1634498001,
+      "prompt_tokens": 720,
+      "completion_tokens": 103,
+      "latency_s": 1.4398,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1283561514,
+      "prompt_tokens": 794,
+      "completion_tokens": 119,
+      "latency_s": 1.7041,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1213085921,
+      "prompt_tokens": 929,
+      "completion_tokens": 103,
+      "latency_s": 1.49,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 693373896,
+      "prompt_tokens": 1003,
+      "completion_tokens": 119,
+      "latency_s": 1.7747,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1254367453,
+      "prompt_tokens": 1138,
+      "completion_tokens": 94,
+      "latency_s": 1.5834,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 552100953,
+      "prompt_tokens": 1203,
+      "completion_tokens": 138,
+      "latency_s": 2.1888,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 42988912,
+      "prompt_tokens": 1357,
+      "completion_tokens": 93,
+      "latency_s": 1.2261,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:10+00:00",
+    "finished_at": "2026-10-17T07:00:28+00:00"
+  }
+}

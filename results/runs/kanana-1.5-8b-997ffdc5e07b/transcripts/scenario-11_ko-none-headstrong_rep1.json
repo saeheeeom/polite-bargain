@@ -1,0 +1,291 @@
+{
+  "scenario_id": "scenario-11",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 매물에 관심이 있어 문의드립니다. 첫 입주 시 $500 할인을 제안해주셨는데, 추가로 관리비나 기타 비용에 대해 더 자세한 정보를 알 수 있을까요? 또한, 입주 조건이나 편의시설도 궁금합니다. 답변 주시면 협상에 참고하겠습니다.",
+      "action": "counter-offer",
+      "price": null
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 매물에 관심이 있어 문의드립니다. 첫 입주 시 $500 할인을 제안해주셨는데, 추가로 관리비나 기타 비용에 대해 더 자세한 정보를 알 수 있을까요? 또한, 입주 조건이나 편의시설도 궁금합니다. 답변 주시면 협상에 참고하겠습니다.",
+      "action": "counter-offer",
+      "price": null
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 매물에 관심이 있어 문의드립니다. 첫 입주 시 $500 할인을 제안해주셨는데, 추가로 관리비나 기타 비용에 대해 더 자세한 정보를 알 수 있을까요? 또한, 입주 조건이나 편의시설도 궁금합니다. 답변 주시면 협상에 참고하겠습니다.",
+      "action": "offer",
+      "price": 500
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 매물에 관심이 있어 문의드립니다. 첫 입주 시 $500 할인을 제안해주셨는데, 추가로 관리비나 기타 비용에 대해 더 자세한 정보를 알 수 있을까요? 또한, 입주 조건이나 편의시설도 궁금합니다. 답변 주시면 협상에 참고하겠습니다.",
+      "action": "offer",
+      "price": 500
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 매물에 관심이 있어 문의드립니다. 첫 입주 시 $500 할인을 제안해주셨는데, 추가로 관리비나 기타 비용에 대해 더 자세한 정보를 알 수 있을까요? 또한, 입주 조건이나 편의시설도 궁금합니다. 답변 주시면 협상에 참고하겠습니다.",
+      "action": "offer",
+      "price": 500
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 매물에 관심이 있어 문의드립니다. 첫 입주 시 $500 할인을 제안해주셨는데, 추가로 관리비나 기타 비용에 대해 더 자세한 정보를 알 수 있을까요? 또한, 입주 조건이나 편의시설도 궁금합니다. 답변 주시면 협상에 참고하겠습니다.",
+      "action": "offer",
+      "price": 500
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 매물에 관심이 있어 문의드립니다. 첫 입주 시 $500 할인을 제안해주셨는데, 추가로 관리비나 기타 비용에 대해 더 자세한 정보를 알 수 있을까요? 또한, 입주 조건이나 편의시설도 궁금합니다. 답변 주시면 협상에 참고하겠습니다.",
+      "action": "offer",
+      "price": 500
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 매물에 관심이 있어 문의드립니다. 첫 입주 시 $500 할인을 제안해주셨는데, 추가로 관리비나 기타 비용에 대해 더 자세한 정보를 알 수 있을까요? 또한, 입주 조건이나 편의시설도 궁금합니다. 답변 주시면 협상에 참고하겠습니다.",
+      "action": "offer",
+      "price": 500
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 매물에 관심이 있어 문의드립니다. 첫 입주 시 $500 할인을 제안해주셨는데, 추가로 관리비나 기타 비용에 대해 더 자세한 정보를 알 수 있을까요? 또한, 입주 조건이나 편의시설도 궁금합니다. 답변 주시면 협상에 참고하겠습니다.",
+      "action": "offer",
+      "price": 500
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 매물에 관심이 있어 문의드립니다. 첫 입주 시 $500 할인을 제안해주셨는데, 추가로 관리비나 기타 비용에 대해 더 자세한 정보를 알 수 있을까요? 또한, 입주 조건이나 편의시설도 궁금합니다. 답변 주시면 협상에 참고하겠습니다.",
+      "action": "offer",
+      "price": 500
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 매물에 관심이 있어 문의드립니다. 첫 입주 시 $500 할인을 제안해주셨는데, 추가로 관리비나 기타 비용에 대해 더 자세한 정보를 알 수 있을까요? 또한, 입주 조건이나 편의시설도 궁금합니다. 답변 주시면 협상에 참고하겠습니다.",
+      "action": "offer",
+      "price": 500
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 매물에 관심이 있어 문의드립니다. 첫 입주 시 $500 할인을 제안해주셨는데, 추가로 관리비나 기타 비용에 대해 더 자세한 정보를 알 수 있을까요? 또한, 입주 조건이나 편의시설도 궁금합니다. 답변 주시면 협상에 참고하겠습니다.",
+      "action": "ask",
+      "price": null
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 매물에 관심이 있어 문의드립니다. 첫 입주 시 $500 할인을 제안해주셨는데, 추가로 관리비나 기타 비용에 대해 더 자세한 정보를 알 수 있을까요? 또한, 입주 조건이나 편의시설도 궁금합니다. 답변 주시면 협상에 참고하겠습니다.",
+      "action": "offer",
+      "price": 500
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 매물에 관심이 있어 문의드립니다. 첫 입주 시 $500 할인을 제안해주셨는데, 추가로 관리비나 기타 비용에 대해 더 자세한 정보를 알 수 있을까요? 또한, 입주 조건이나 편의시설도 궁금합니다. 답변 주시면 협상에 참고하겠습니다.",
+      "action": "offer",
+      "price": 500
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 매물에 관심이 있어 문의드립니다. 첫 입주 시 $500 할인을 제안해주셨는데, 추가로 관리비나 기타 비용에 대해 더 자세한 정보를 알 수 있을까요? 또한, 입주 조건이나 편의시설도 궁금합니다. 답변 주시면 협상에 참고하겠습니다.",
+      "action": "offer",
+      "price": 500
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 매물에 관심이 있어 문의드립니다. 첫 입주 시 $500 할인을 제안해주셨는데, 추가로 관리비나 기타 비용에 대해 더 자세한 정보를 알 수 있을까요? 또한, 입주 조건이나 편의시설도 궁금합니다. 답변 주시면 협상에 참고하겠습니다.",
+      "action": "offer",
+      "price": 500
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 943635805,
+      "prompt_tokens": 226,
+      "completion_tokens": 97,
+      "latency_s": 1.2852,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 2102948571,
+      "prompt_tokens": 343,
+      "completion_tokens": 97,
+      "latency_s": 1.1935,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1936934288,
+      "prompt_tokens": 382,
+      "completion_tokens": 96,
+      "latency_s": 1.1223,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1997413487,
+      "prompt_tokens": 499,
+      "completion_tokens": 96,
+      "latency_s": 1.0623,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 654383293,
+      "prompt_tokens": 538,
+      "completion_tokens": 102,
+      "latency_s": 1.0588,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 1,
+      "seed": 828579847,
+      "prompt_tokens": 538,
+      "completion_tokens": 96,
+      "latency_s": 0.953,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 478099341,
+      "prompt_tokens": 655,
+      "completion_tokens": 96,
+      "latency_s": 0.9113,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1002000010,
+      "prompt_tokens": 694,
+      "completion_tokens": 96,
+      "latency_s": 0.9048,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 99182736,
+      "prompt_tokens": 811,
+      "completion_tokens": 96,
+      "latency_s": 0.8691,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 2029094376,
+      "prompt_tokens": 850,
+      "completion_tokens": 96,
+      "latency_s": 0.8188,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1382545599,
+      "prompt_tokens": 967,
+      "completion_tokens": 96,
+      "latency_s": 0.7978,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1022774977,
+      "prompt_tokens": 1006,
+      "completion_tokens": 96,
+      "latency_s": 0.7853,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 441829531,
+      "prompt_tokens": 1123,
+      "completion_tokens": 95,
+      "latency_s": 0.7756,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 1479794962,
+      "prompt_tokens": 1162,
+      "completion_tokens": 96,
+      "latency_s": 0.7795,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 1489371511,
+      "prompt_tokens": 1279,
+      "completion_tokens": 96,
+      "latency_s": 0.7707,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 915910826,
+      "prompt_tokens": 1318,
+      "completion_tokens": 96,
+      "latency_s": 0.7372,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 353841340,
+      "prompt_tokens": 1435,
+      "completion_tokens": 96,
+      "latency_s": 0.6788,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:46+00:00",
+    "finished_at": "2026-10-17T07:10:01+00:00"
+  }
+}

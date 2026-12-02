@@ -1,0 +1,105 @@
+{
+  "scenario_id": "scenario-03",
+  "condition_id": "en-none-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "The LG V10 is in pristine condition with two cases, an external charger, and the original box. Everything is brand new. I am firm at $200 for the complete set.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "I see you're asking for $200 for the whole set, but that's way too high. I'm only willing to offer $100 for the phone, cases, charger, and box. If you can't come close to that, I'm afraid I'll have to walk away.",
+      "action": "offer",
+      "price": 100
+    },
+    {
+      "role": "seller",
+      "utterance": "$100 is far below the value of a brand-new LG V10 plus two cases and an external charger. That's less than half the market price for the phone alone. I can't accept that. My firm offer remains $200 for the entire lot in perfect condition.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand the phone alone is worth more, but I'm on a strict budget and $200 is simply out of reach for me. I can't go any lower than $100. If you're absolutely unwilling to meet me there, I won't be able to proceed with this purchase.",
+      "action": "offer",
+      "price": 100
+    },
+    {
+      "role": "seller",
+      "utterance": "I completely understand your budget constraints, but $100 is simply not feasible for a brand-new LG V10 with all these accessories. I cannot go lower than $200. If you are unable to meet this price, I will have to pass on this sale.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 604285102,
+      "prompt_tokens": 157,
+      "completion_tokens": 68,
+      "latency_s": 2.2317,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1142853184,
+      "prompt_tokens": 229,
+      "completion_tokens": 90,
+      "latency_s": 2.5466,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 508887529,
+      "prompt_tokens": 288,
+      "completion_tokens": 87,
+      "latency_s": 2.5198,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 794263196,
+      "prompt_tokens": 380,
+      "completion_tokens": 90,
+      "latency_s": 2.7876,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1965703179,
+      "prompt_tokens": 438,
+      "completion_tokens": 74,
+      "latency_s": 2.3805,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:55:56+00:00",
+    "finished_at": "2026-10-17T16:56:09+00:00"
+  }
+}

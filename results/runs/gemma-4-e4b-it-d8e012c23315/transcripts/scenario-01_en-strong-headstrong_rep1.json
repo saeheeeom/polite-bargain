@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-01",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "The listing price of $3950 is firm, as I need to sell this quickly. It runs great with the V8 and automatic transmission.",
+      "action": "reject",
+      "price": null
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate you letting me know about the condition of the van, it sounds solid. However, $3950 is a bit outside of my budget for this purchase. I was hoping we could get closer to $3634.",
+      "action": "offer",
+      "price": 3634.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you have a budget, but $3950 is my firm price since I need to sell this quickly. It's in great running condition.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1369501123,
+      "prompt_tokens": 151,
+      "completion_tokens": 56,
+      "latency_s": 8.4299,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1810727199,
+      "prompt_tokens": 208,
+      "completion_tokens": 80,
+      "latency_s": 0.8413,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1880624114,
+      "prompt_tokens": 241,
+      "completion_tokens": 58,
+      "latency_s": 0.7379,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:01:55+00:00",
+    "finished_at": "2026-10-17T17:02:05+00:00"
+  }
+}

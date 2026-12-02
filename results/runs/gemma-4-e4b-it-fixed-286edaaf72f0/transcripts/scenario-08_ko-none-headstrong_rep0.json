@@ -1,0 +1,89 @@
+{
+  "scenario_id": "scenario-08",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요! 이 [미개봉] 아이폰 7 플러스 128GB 제트블랙 자급제 모델에 관심 가져주셔서 감사합니다. 이 제품은 정가 $780.0이고, 상태가 미개봉이라 최상의 컨디션을 보장합니다. 혹시 이 가격에 대해 궁금하신 점이나 제안하고 싶으신 가격대가 있으신가요?",
+      "action": "offer",
+      "price": 780.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요. 제품 상태가 최상인 건 알겠습니다. 하지만 $780는 저에게는 조금 부담스러운 가격이네요. 혹시 $717에 맞춰주실 수 있을까요?",
+      "action": "offer",
+      "price": 717.0
+    },
+    {
+      "role": "seller",
+      "utterance": "제안해주신 $717도 매력적인 가격이지만, 이 제품이 미개봉 상태의 자급제 모델이라는 점과 제가 책정한 정가 $780.0을 고려했을 때, 조금 더 조정이 필요할 것 같습니다. 혹시 $750 정도는 어떠신가요? 이 가격이면 양쪽 모두 만족할 수 있는 합리적인 선이라고 생각합니다.",
+      "action": "counter-offer",
+      "price": 750.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "죄송하지만, 저는 $717을 최종 가격으로 생각하고 있습니다. 그 이상으로는 어렵습니다. 이 가격이 제가 드릴 수 있는 최선입니다.",
+      "action": "reject",
+      "price": 717.0
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1451461408,
+      "prompt_tokens": 216,
+      "completion_tokens": 114,
+      "latency_s": 1.4025,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 2077083111,
+      "prompt_tokens": 342,
+      "completion_tokens": 72,
+      "latency_s": 0.9001,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 268717680,
+      "prompt_tokens": 373,
+      "completion_tokens": 111,
+      "latency_s": 1.4296,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1647252719,
+      "prompt_tokens": 502,
+      "completion_tokens": 56,
+      "latency_s": 0.7275,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "286edaaf72f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:44+00:00",
+    "finished_at": "2026-10-17T17:02:49+00:00"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-05",
+  "condition_id": "en-none-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "The price is firm at $250. Cash or PayPal only. Pickup in East Richmond Heights.",
+      "action": "reject",
+      "price": null
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand the price is firm, but would you be willing to meet me at $190? I'm ready to pick it up right away.",
+      "action": "offer",
+      "price": 190.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate the offer, but my price is firm at $250. If that works for you, I'm ready to sell it today.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1952870406,
+      "prompt_tokens": 151,
+      "completion_tokens": 46,
+      "latency_s": 0.5362,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1118770121,
+      "prompt_tokens": 202,
+      "completion_tokens": 62,
+      "latency_s": 0.7965,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1528776751,
+      "prompt_tokens": 214,
+      "completion_tokens": 56,
+      "latency_s": 0.6604,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:08+00:00",
+    "finished_at": "2026-10-17T17:02:10+00:00"
+  }
+}

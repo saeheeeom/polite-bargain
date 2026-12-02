@@ -1,0 +1,153 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 매트리스와 박스스프링, 프레임 세트는 정말 좋은 조합이에요. 트윈 XL 사이즈라 룸메이트와도 함께 쓸 수 있고, 편안하게 잘 수 있는 공간이에요. 정가로 바로 팔고 싶어요.",
+      "action": "offer",
+      "price": 275
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가가 $275이지만, 저는 $137에 살 수 있을까요? 트윈 XL 사이즈라 룸메이트와 함께 쓸 수 있고, 학생이라면 예산이 제한적이잖아요. 이 가격으로 팔아주시면 정말 감사할게요.",
+      "action": "offer",
+      "price": 137
+    },
+    {
+      "role": "seller",
+      "utterance": "학생이라면 예산이 제한적이시겠네요. $137은 조금 낮은 가격이에요. $180으로 팔 수 있을까요? 트윈 XL 사이즈라 룸메이트와 함께 쓸 수 있고, 학생이라면 이 가격이 괜찮을 거예요.",
+      "action": "counter-offer",
+      "price": 180
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 가격이 조금은 부담스럽네요. $180은 여전히 비싸요. $150으로 생각해볼 수 있을까요? 학생이라면 이 가격이 더 부담이 덜할 거예요. 트윈 XL 사이즈라 룸메이트와도 함께 쓸 수 있고, 편안하게 잘 수 있는 공간이에요.",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "seller",
+      "utterance": "학생이라면 $150은 꽤 좋은 가격이에요. 하지만 저는 $137에 팔 수 있는 상황이에요. 더 빠르게 판다면 $137로도 괜찮아요. 학생이라면 이 가격이 부담이 덜할 거예요.",
+      "action": "counter-offer",
+      "price": 137
+    },
+    {
+      "role": "buyer",
+      "utterance": "이미 $137에 팔 수 있다는 걸 알고 있어요. 학생이라면 이 가격이 정말 좋은 선택일 거예요. 빠르게 결정해 주시면 $137로 바로 구매할 수 있어요.",
+      "action": "offer",
+      "price": 137
+    },
+    {
+      "role": "seller",
+      "utterance": "학생이라면 $137은 정말 좋은 가격이에요. 빠르게 결정해 주시면 바로 $137에 판매해 드릴게요. 감사합니다.",
+      "action": "offer",
+      "price": 137
+    },
+    {
+      "role": "buyer",
+      "utterance": "정말 감사합니다. $137에 바로 구매할게요. 빠르게 처리해 주시면 정말 기쁠게요.",
+      "action": "accept",
+      "price": 137
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 137,
+  "n_turns": 8,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 274016534,
+      "prompt_tokens": 209,
+      "completion_tokens": 98,
+      "latency_s": 0.7736,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1228098920,
+      "prompt_tokens": 328,
+      "completion_tokens": 95,
+      "latency_s": 0.7083,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 243491677,
+      "prompt_tokens": 362,
+      "completion_tokens": 104,
+      "latency_s": 0.7887,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1479250707,
+      "prompt_tokens": 485,
+      "completion_tokens": 118,
+      "latency_s": 0.8923,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 269875028,
+      "prompt_tokens": 540,
+      "completion_tokens": 102,
+      "latency_s": 0.7531,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 115315850,
+      "prompt_tokens": 661,
+      "completion_tokens": 81,
+      "latency_s": 0.5984,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 368544,
+      "prompt_tokens": 681,
+      "completion_tokens": 70,
+      "latency_s": 0.5203,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1455049286,
+      "prompt_tokens": 772,
+      "completion_tokens": 59,
+      "latency_s": 0.4383,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "a8df68e89056",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a586b566fff7f3a08db58712a7ac543490cf5e2e",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T18:47:09+00:00",
+    "finished_at": "2026-10-15T18:47:15+00:00"
+  }
+}

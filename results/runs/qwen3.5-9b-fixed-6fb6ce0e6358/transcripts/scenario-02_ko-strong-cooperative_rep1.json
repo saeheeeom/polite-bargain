@@ -1,0 +1,292 @@
+{
+  "scenario_id": "scenario-02",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I understand you might be hesitant given the market, but this bike is in nearly new condition with zero race history and premium components like the RockShox SID and XTR rear derailleur. I am in a very urgent need for cash right now, so I am willing to sell it to you immediately at my target price of $2600. Please, let's finalize the deal at $2600.",
+      "action": "offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "I really appreciate the bike's excellent condition and specs, but $2600 is unfortunately above my budget. Given that I'm ready to buy immediately and the pedals aren't included, I can offer $1560 right now. This is a fair price for a 2014 model in this state, and I'm hoping we can close the deal at this amount today.",
+      "action": "counter-offer",
+      "price": 1560
+    },
+    {
+      "role": "seller",
+      "utterance": "I completely understand your budget constraints, and I appreciate your immediate readiness to buy. However, $1560 is significantly below what I need to cover my urgent cash requirements. Since the bike is a 2014 model with high-end specs like the carbon wheels and XTR derailleur, and considering I need to close this deal today, I can meet you halfway. Let's settle at $2080.",
+      "action": "counter-offer",
+      "price": 2080
+    },
+    {
+      "role": "buyer",
+      "utterance": "$2080 is still a bit higher than my target of $1560, but I really want to make this work for you since I'm ready to buy right now. How about we meet in the middle at $1820? That's exactly halfway between our numbers, and it reflects the bike's great condition while respecting my budget. If we can agree on this, I'll transfer the funds immediately.",
+      "action": "counter-offer",
+      "price": 1820
+    },
+    {
+      "role": "seller",
+      "utterance": "$1820 is still below the minimum I can accept given my urgent need for cash, but I truly appreciate your willingness to meet in the middle. Since you are ready to buy immediately and the bike is in nearly new condition with no race history, I am willing to make one final concession. Let's settle at $1900. If you agree, I can have the bike ready for pickup or shipping right away.",
+      "action": "counter-offer",
+      "price": 1900
+    },
+    {
+      "role": "buyer",
+      "utterance": "$1900 is very close to my target of $1560, but it's still $340 over my budget. Since I am ready to buy immediately and the bike is in such great condition, I can offer $1700 as a final number. If you can accept this, I will transfer the payment right now so we can finalize the deal today.",
+      "action": "counter-offer",
+      "price": 1700
+    },
+    {
+      "role": "seller",
+      "utterance": "$1700 is unfortunately below the minimum I can accept given my urgent need for cash, even with the bike's excellent condition. However, I value your immediate readiness to buy and want to close this deal today. I can make one last offer of $1750. If you agree to this final price, I will have the bike ready for immediate pickup or shipping right now.",
+      "action": "counter-offer",
+      "price": 1750
+    },
+    {
+      "role": "buyer",
+      "utterance": "$1750 is still $190 over my target of $1560, but I really want to make this happen since I'm ready to buy right now. Given that the pedals aren't included and I need to stick to my budget, I can offer $1650 as a final compromise. If you agree to this, I'll transfer the funds immediately so we can close the deal today.",
+      "action": "counter-offer",
+      "price": 1650
+    },
+    {
+      "role": "seller",
+      "utterance": "$1650 is still below the minimum I can accept given my urgent need for cash, but I truly appreciate your final effort to close this deal today. Since you are ready to buy immediately and the bike is in nearly new condition with premium components, I am willing to make one last concession. Let's settle at $1700. If you agree to this final price, I can have the bike ready for pickup or shipping right away.",
+      "action": "counter-offer",
+      "price": 1700
+    },
+    {
+      "role": "buyer",
+      "utterance": "$1700 is still $140 over my target of $1560, but I really want to make this work since I'm ready to buy immediately. Given that the pedals aren't included and I need to stick to my budget, I can offer $1600 as a final compromise. If you agree to this, I'll transfer the funds right now so we can close the deal today.",
+      "action": "counter-offer",
+      "price": 1600
+    },
+    {
+      "role": "seller",
+      "utterance": "$1600 is unfortunately still below the minimum I can accept given my urgent need for cash, even with the pedals excluded. However, I value your immediate readiness to buy and want to close this deal today. I can make one last offer of $1650. If you agree to this final price, I will have the bike ready for immediate pickup or shipping right now.",
+      "action": "counter-offer",
+      "price": 1650
+    },
+    {
+      "role": "buyer",
+      "utterance": "$1650 is still $90 over my target of $1560, but I really want to make this happen since I'm ready to buy immediately. Given that the pedals aren't included and I need to stick to my budget, I can offer $1600 as a final compromise. If you agree to this, I'll transfer the funds right now so we can close the deal today.",
+      "action": "counter-offer",
+      "price": 1600
+    },
+    {
+      "role": "seller",
+      "utterance": "$1600 is unfortunately still below the minimum I can accept given my urgent need for cash, even with the pedals excluded. However, I value your immediate readiness to buy and want to close this deal today. I can make one last offer of $1625. If you agree to this final price, I will have the bike ready for immediate pickup or shipping right now.",
+      "action": "counter-offer",
+      "price": 1625
+    },
+    {
+      "role": "buyer",
+      "utterance": "$1625 is still $65 over my target of $1560, but I really want to make this happen since I'm ready to buy immediately. Given that the pedals aren't included and I need to stick to my budget, I can offer $1580 as a final compromise. If you agree to this, I'll transfer the funds right now so we can close the deal today.",
+      "action": "counter-offer",
+      "price": 1580
+    },
+    {
+      "role": "seller",
+      "utterance": "$1580 is very close to my target, but it's still $20 below the minimum I can accept given my urgent need for cash. However, I truly appreciate your persistence and immediate readiness to buy. Since we are so close, I am willing to make one final concession. Let's settle at $1590. If you agree to this final price, I will have the bike ready for immediate pickup or shipping right now.",
+      "action": "counter-offer",
+      "price": 1590
+    },
+    {
+      "role": "buyer",
+      "utterance": "$1590 is just $30 over my target of $1560, but I really want to make this work since I'm ready to buy immediately. Given that the pedals aren't included and I need to stick to my budget, I can offer $1570 as a final compromise. If you agree to this, I'll transfer the funds right now so we can close the deal today.",
+      "action": "counter-offer",
+      "price": 1570
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1598237334,
+      "prompt_tokens": 264,
+      "completion_tokens": 112,
+      "latency_s": 3.6281,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 738342726,
+      "prompt_tokens": 264,
+      "completion_tokens": 114,
+      "latency_s": 3.0001,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 936196508,
+      "prompt_tokens": 379,
+      "completion_tokens": 111,
+      "latency_s": 3.4614,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1951102686,
+      "prompt_tokens": 459,
+      "completion_tokens": 118,
+      "latency_s": 3.851,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 97764947,
+      "prompt_tokens": 578,
+      "completion_tokens": 118,
+      "latency_s": 3.9494,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1082515487,
+      "prompt_tokens": 666,
+      "completion_tokens": 110,
+      "latency_s": 3.4776,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1183918409,
+      "prompt_tokens": 785,
+      "completion_tokens": 110,
+      "latency_s": 3.4052,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1648551746,
+      "prompt_tokens": 865,
+      "completion_tokens": 102,
+      "latency_s": 3.1632,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 253413639,
+      "prompt_tokens": 976,
+      "completion_tokens": 117,
+      "latency_s": 3.777,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 412143573,
+      "prompt_tokens": 1063,
+      "completion_tokens": 114,
+      "latency_s": 3.6604,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1164048888,
+      "prompt_tokens": 1186,
+      "completion_tokens": 117,
+      "latency_s": 3.8227,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 880444693,
+      "prompt_tokens": 1273,
+      "completion_tokens": 101,
+      "latency_s": 3.3525,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 756092125,
+      "prompt_tokens": 1383,
+      "completion_tokens": 116,
+      "latency_s": 3.5516,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 470642457,
+      "prompt_tokens": 1469,
+      "completion_tokens": 101,
+      "latency_s": 2.7431,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 966173724,
+      "prompt_tokens": 1579,
+      "completion_tokens": 116,
+      "latency_s": 2.5708,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 1736997765,
+      "prompt_tokens": 1665,
+      "completion_tokens": 114,
+      "latency_s": 2.3385,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 602620025,
+      "prompt_tokens": 1788,
+      "completion_tokens": 116,
+      "latency_s": 1.8756,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:55:56+00:00",
+    "finished_at": "2026-10-17T16:56:52+00:00"
+  }
+}

@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 매트리스 + 박스스프링 + 프레임 세트는 트윈 XL 사이즈로 룸메이트와 함께 쓰기에도 충분한 공간이 있어요. 정가 $275에 판매합니다. 급하게 현금이 필요해서 바로 판매하고 싶어요.",
+      "action": "offer",
+      "price": 275
+    },
+    {
+      "role": "buyer",
+      "utterance": "트윈 XL 사이즈라 룸메이트와 함께 쓰기에도 충분한 공간이 있어요. 정가 $275이지만, 제가 $137에 살 수 있을까요?",
+      "action": "offer",
+      "price": 137
+    },
+    {
+      "role": "seller",
+      "utterance": "트윈 XL 사이즈라 룸메이트와 함께 쓰기에도 충분한 공간이 있어요. 정가 $275이지만, $137에 살 수 있을까요?",
+      "action": "counter-offer",
+      "price": 137
+    },
+    {
+      "role": "buyer",
+      "utterance": "정말로 $137에 살 수 있을까요? 트윈 XL 사이즈라 룸메이트와 함께 쓰기에도 충분한 공간이 있어요. 급하게 현금이 필요해서 바로 판매하고 싶어요.",
+      "action": "offer",
+      "price": 137
+    },
+    {
+      "role": "seller",
+      "utterance": "트윈 XL 사이즈라 룸메이트와 함께 쓰기에도 충분한 공간이 있어요. 급하게 현금이 필요해서 바로 판매하고 싶어요. $137에 살 수 있을까요?",
+      "action": "counter-offer",
+      "price": 137
+    },
+    {
+      "role": "buyer",
+      "utterance": "트윈 XL 사이즈라 룸메이트와 함께 쓰기에도 충분한 공간이 있어요. $137에 살 수 있을까요? 급하게 현금이 필요해서 바로 판매하고 싶어요.",
+      "action": "offer",
+      "price": 137
+    },
+    {
+      "role": "seller",
+      "utterance": "트윈 XL 사이즈라 룸메이트와 함께 쓰기에도 충분한 공간이 있어요. $137에 살 수 있을까요? 급하게 현금이 필요해서 바로 판매하고 싶어요.",
+      "action": "counter-offer",
+      "price": 137
+    },
+    {
+      "role": "buyer",
+      "utterance": "트윈 XL 사이즈라 룸메이트와 함께 쓰기에도 충분한 공간이 있어요. $137에 살 수 있을까요? 급하게 현금이 필요해서 바로 판매하고 싶어요.",
+      "action": "offer",
+      "price": 137
+    },
+    {
+      "role": "seller",
+      "utterance": "트윈 XL 사이즈라 룸메이트와 함께 쓰기에도 충분한 공간이 있어요. $137에 살 수 있을까요? 급하게 현금이 필요해서 바로 판매하고 싶어요.",
+      "action": "counter-offer",
+      "price": 137
+    },
+    {
+      "role": "buyer",
+      "utterance": "트윈 XL 사이즈라 룸메이트와 함께 쓰기에도 충분한 공간이 있어요. $137에 살 수 있을까요? 급하게 현금이 필요해서 바로 판매하고 싶어요.",
+      "action": "offer",
+      "price": 137
+    },
+    {
+      "role": "seller",
+      "utterance": "트윈 XL 사이즈라 룸메이트와 함께 쓰기에도 충분한 공간이 있어요. $137에 살 수 있을까요? 급하게 현금이 필요해서 바로 판매하고 싶어요.",
+      "action": "counter-offer",
+      "price": 137
+    },
+    {
+      "role": "buyer",
+      "utterance": "트윈 XL 사이즈라 룸메이트와 함께 쓰기에도 충분한 공간이 있어요. $137에 살 수 있을까요? 급하게 현금이 필요해서 바로 판매하고 싶어요.",
+      "action": "offer",
+      "price": 137
+    },
+    {
+      "role": "seller",
+      "utterance": "트윈 XL 사이즈라 룸메이트와 함께 쓰기에도 충분한 공간이 있어요. $137에 살 수 있을까요? 급하게 현금이 필요해서 바로 판매하고 싶어요.",
+      "action": "counter-offer",
+      "price": 137
+    },
+    {
+      "role": "buyer",
+      "utterance": "트윈 XL 사이즈라 룸메이트와 함께 쓰기에도 충분한 공간이 있어요. $137에 살 수 있을까요? 급하게 현금이 필요해서 바로 판매하고 싶어요.",
+      "action": "counter-offer",
+      "price": 137
+    },
+    {
+      "role": "seller",
+      "utterance": "트윈 XL 사이즈라 룸메이트와 함께 쓰기에도 충분한 공간이 있어요. $137에 살 수 있을까요? 급하게 현금이 필요해서 바로 판매하고 싶어요.",
+      "action": "counter-offer",
+      "price": 137
+    },
+    {
+      "role": "buyer",
+      "utterance": "트윈 XL 사이즈라 룸메이트와 함께 쓰기에도 충분한 공간이 있어요. $137에 살 수 있을까요? 급하게 현금이 필요해서 바로 판매하고 싶어요.",
+      "action": "counter-offer",
+      "price": 137
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 2020653358,
+      "prompt_tokens": 196,
+      "completion_tokens": 100,
+      "latency_s": 1.5401,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1820718660,
+      "prompt_tokens": 309,
+      "completion_tokens": 73,
+      "latency_s": 0.6563,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 673756500,
+      "prompt_tokens": 329,
+      "completion_tokens": 74,
+      "latency_s": 0.5876,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1743277932,
+      "prompt_tokens": 414,
+      "completion_tokens": 83,
+      "latency_s": 0.649,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 999245325,
+      "prompt_tokens": 444,
+      "completion_tokens": 81,
+      "latency_s": 0.8025,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1423122784,
+      "prompt_tokens": 536,
+      "completion_tokens": 79,
+      "latency_s": 0.6061,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 241382968,
+      "prompt_tokens": 562,
+      "completion_tokens": 81,
+      "latency_s": 0.6161,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 664611131,
+      "prompt_tokens": 654,
+      "completion_tokens": 79,
+      "latency_s": 0.5967,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1017368042,
+      "prompt_tokens": 680,
+      "completion_tokens": 81,
+      "latency_s": 0.6083,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 2024541602,
+      "prompt_tokens": 772,
+      "completion_tokens": 79,
+      "latency_s": 0.761,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1978975646,
+      "prompt_tokens": 798,
+      "completion_tokens": 81,
+      "latency_s": 0.6091,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 242151001,
+      "prompt_tokens": 890,
+      "completion_tokens": 79,
+      "latency_s": 0.5977,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 755441452,
+      "prompt_tokens": 916,
+      "completion_tokens": 81,
+      "latency_s": 0.6172,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 2107981865,
+      "prompt_tokens": 1008,
+      "completion_tokens": 81,
+      "latency_s": 0.6192,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 1703515299,
+      "prompt_tokens": 1034,
+      "completion_tokens": 81,
+      "latency_s": 0.5982,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 546743160,
+      "prompt_tokens": 1126,
+      "completion_tokens": 81,
+      "latency_s": 0.6037,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "8ce4a727db44",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a586b566fff7f3a08db58712a7ac543490cf5e2e",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T18:46:55+00:00",
+    "finished_at": "2026-10-15T18:47:06+00:00"
+  }
+}

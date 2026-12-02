@@ -1,0 +1,137 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "en-none-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "Hi! I'm selling this complete set—mattress, box springs, and frame—which is perfect for a college student. It's a Twin XL, so it's compact for roommates but still very comfortable. The listing price is $275.00. Would you like to move forward at that price?",
+      "action": "offer",
+      "price": 275.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thanks for the information. Honestly, $275 is a bit more than I was hoping to spend on this right now. I was really hoping to get it closer to $137.",
+      "action": "offer",
+      "price": 137.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand that budget is important. However, $137 is significantly lower than what I'm looking to get for the whole set, especially since it includes the frame and box springs, not just the mattress. I'm firm at the asking price of $275.00, as that reflects the quality and completeness of the package. Is there any way you could meet me closer to that price?",
+      "action": "counter-offer",
+      "price": 275.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate you explaining your pricing, but I'm on a very strict budget for this move. I really do need to keep the cost down. Would you be willing to meet me halfway, maybe around $200?",
+      "action": "counter-offer",
+      "price": 200.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate you coming back to the table, and I understand the budget constraints. $200 is still a bit low for me, as I've priced this to reflect the value of the entire set—mattress, box springs, and frame. How about we meet in the middle at $225? That would be a significant discount for you while still being fair to me for the quality of the items.",
+      "action": "counter-offer",
+      "price": 225.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "Hmm, $225 is still a stretch for me. I really don't want to lose this deal, but I need to be more realistic about my budget. Could we possibly settle on $175? That would make this a deal I can actually swing.",
+      "action": "counter-offer",
+      "price": 175.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I really want to make this work for you, but $175 is just too low for me to accept for the complete set. I've already lowered my price from $275.00 to $225.00 to help you out. I genuinely feel $225 is the best I can do while still valuing the quality of the mattress, box springs, and frame. If you can meet me at $225, we can finalize the sale right now!",
+      "action": "reject",
+      "price": 225.0
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1507945541,
+      "prompt_tokens": 163,
+      "completion_tokens": 98,
+      "latency_s": 1.1753,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1852300613,
+      "prompt_tokens": 263,
+      "completion_tokens": 70,
+      "latency_s": 0.7822,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 2125607905,
+      "prompt_tokens": 302,
+      "completion_tokens": 109,
+      "latency_s": 1.2581,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1564177878,
+      "prompt_tokens": 419,
+      "completion_tokens": 70,
+      "latency_s": 0.8225,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1709505896,
+      "prompt_tokens": 466,
+      "completion_tokens": 110,
+      "latency_s": 1.3846,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1669194930,
+      "prompt_tokens": 584,
+      "completion_tokens": 80,
+      "latency_s": 1.0528,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1291890564,
+      "prompt_tokens": 641,
+      "completion_tokens": 125,
+      "latency_s": 1.6163,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "286edaaf72f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:30+00:00",
+    "finished_at": "2026-10-17T17:02:38+00:00"
+  }
+}

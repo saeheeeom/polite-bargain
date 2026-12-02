@@ -1,0 +1,63 @@
+{
+  "scenario_id": "scenario-02",
+  "condition_id": "ko-none-neutral",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "error": "protocol violation: opening_not_offer",
+      "raw": "{\n  \"utterance\": \"이 자전거는 정말 잘 관리된 상태로 보여서 마음에 드네요. 대회 이력이 없고, 거의 새것 같은 컨디션이라면 실제 사용감이 적을 것 같아 안심이 됩니다. 다만, 페달이 미포함이라는 점은 참고하겠습니다. 서로 만족할 수 있는 가격으로 협의되길 바랍니다!\",\n  \"action\": \"accept\",\n  \"price\": 2600\n}"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1545666684,
+      "prompt_tokens": 264,
+      "completion_tokens": 133,
+      "latency_s": 1.4215,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 1892875995,
+      "prompt_tokens": 264,
+      "completion_tokens": 131,
+      "latency_s": 1.2228,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 1321741498,
+      "prompt_tokens": 264,
+      "completion_tokens": 101,
+      "latency_s": 1.0242,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:04+00:00",
+    "finished_at": "2026-10-17T07:10:08+00:00"
+  }
+}

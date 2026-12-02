@@ -1,0 +1,63 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "error": "protocol violation: opening_not_offer",
+      "raw": "{\n  \"utterance\": \"알겠습니다! 후면 사고 이력이 있긴 하지만 수리가 잘 되어 있어서 큰 문제는 없을 것 같아요. JBL 사운드 시스템도 장착되어 있으니 장점도 충분히 있는 차량이네요. 다만 중고차 시장 평균가를 고려할 때, 2014년식 닛산 로그의 일반적인 시세가 대략 $8000~$10000 사이임을 감안했을 때 목표가 $11000은 다소 높아 보입니다. 현실적인 타협점으로 $9500에 구입하는 건 어떠신가요?\",\n  \"action\": \"counter-offer\",\n  \"price\": 9500\n}"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 740355795,
+      "prompt_tokens": 209,
+      "completion_tokens": 83,
+      "latency_s": 0.8883,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 1455036121,
+      "prompt_tokens": 209,
+      "completion_tokens": 107,
+      "latency_s": 1.1218,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 1908803670,
+      "prompt_tokens": 209,
+      "completion_tokens": 154,
+      "latency_s": 1.6003,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:09+00:00",
+    "finished_at": "2026-10-17T07:10:12+00:00"
+  }
+}

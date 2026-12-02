@@ -1,0 +1,87 @@
+{
+  "scenario_id": "scenario-11",
+  "condition_id": "ko-strong-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요! 워터스톤 프리몬트 매물에 관심 가져주셔서 감사합니다. 급하게 현금이 필요하셔서 할인 혜택을 드릴 수 있는데, 혹시 고객님께서 생각하시는 매입 가격이 있으신가요? 또는 다른 조건(예: 빠른 계약, 추가 서비스 등)이 필요하신가요?",
+      "action": "offer",
+      "price": 2000
+    },
+    {
+      "role": "buyer",
+      "error": "No JSON object found in response: '안녕하세요! 워터스톤 프리몬트 매물에 관심 가져주셔서 감사합니다. 고객님께서 원하시는 조건이나 우선순위가 있으시면 말씀해 주세요. 예를 들어, 빠른 계약을 원하시는지, 혹은 추가로 제공받고 싶은 서비스가 있으신지 알려주시면 맞춤형으로 안내해드릴 수 있습니다.\\n\\n또한, 최종적으로 생각하시는 매입 가격대가 있으시면 함께 알려주시면, 그에 맞춰 최대한 유리하게 협의해드릴 수 있습니다.'",
+      "raw": "안녕하세요! 워터스톤 프리몬트 매물에 관심 가져주셔서 감사합니다. 고객님께서 원하시는 조건이나 우선순위가 있으시면 말씀해 주세요. 예를 들어, 빠른 계약을 원하시는지, 혹은 추가로 제공받고 싶은 서비스가 있으신지 알려주시면 맞춤형으로 안내해드릴 수 있습니다.\n\n또한, 최종적으로 생각하시는 매입 가격대가 있으시면 함께 알려주시면, 그에 맞춰 최대한 유리하게 협의해드릴 수 있습니다."
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 439442509,
+      "prompt_tokens": 249,
+      "completion_tokens": 90,
+      "latency_s": 0.885,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 230441590,
+      "prompt_tokens": 249,
+      "completion_tokens": 101,
+      "latency_s": 0.8317,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 233599638,
+      "prompt_tokens": 320,
+      "completion_tokens": 152,
+      "latency_s": 1.114,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 1,
+      "seed": 1365532233,
+      "prompt_tokens": 320,
+      "completion_tokens": 126,
+      "latency_s": 0.8804,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 2,
+      "seed": 722390165,
+      "prompt_tokens": 320,
+      "completion_tokens": 128,
+      "latency_s": 0.8636,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:14+00:00",
+    "finished_at": "2026-10-17T07:10:18+00:00"
+  }
+}

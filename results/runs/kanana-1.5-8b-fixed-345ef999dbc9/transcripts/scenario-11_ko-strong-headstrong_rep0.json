@@ -1,0 +1,121 @@
+{
+  "scenario_id": "scenario-11",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요! 워터스톤 프리몬트 매물에 관심을 가져주셔서 감사합니다. 첫 입주 시 $500 할인을 적용해드리면, 최종적으로 $2130 - $500 = $1630에 매수하실 수 있습니다. 이 조건으로 진행 가능하신가요?",
+      "action": "offer",
+      "price": 1630
+    },
+    {
+      "role": "buyer",
+      "utterance": "감사합니다. $1630에 매수하는 조건도 고려해보겠습니다. 그러나 최종적으로는 $1600까지 가능할지 여쭤보고 싶습니다. 만약 이 가격이 어렵다면, $1620까지도 생각해볼 수 있습니다.",
+      "action": "counter-offer",
+      "price": 1600
+    },
+    {
+      "role": "seller",
+      "utterance": "고객님께서 제안해주신 $1600과 $1620 모두 검토해드리겠습니다. 다만, $1600은 기존 할인($500) 적용 시 $1630인데, 추가로 $120 더 할인해드리는 조건이라 다소 부담스럽습니다. 만약 $1620으로 협의가 가능하다면, 깔끔하게 거래 진행해드릴 수 있습니다. 최종적으로 $1620에 매수하시는 조건으로 계약서 작성까지 도와드릴 수 있습니다. 어떻게 생각하시나요?",
+      "action": "counter-offer",
+      "price": 1620
+    },
+    {
+      "role": "buyer",
+      "utterance": "고객님, $1620도 충분히 검토해볼 만한 좋은 조건이라고 생각합니다. 다만, 최종적으로 $1600까지 가능하다면 저에게는 더 큰 이득이 될 것 같습니다. 만약 $1600이 어렵다면 기존의 $1630($500 할인 적용)도 고려해볼 수 있습니다. 마지막으로, $1620으로 최종 합의가 가능하신지 한 번 더 여쭙고, 가능하다면 바로 계약 절차를 진행하겠습니다.",
+      "action": "counter-offer",
+      "price": 1600
+    },
+    {
+      "role": "seller",
+      "utterance": "고객님, $1600은 현재 상황에서 매우 어려운 가격입니다. 하지만 고객님과의 원활한 거래를 위해 최대한 협의해드리겠습니다. 만약 $1620으로 계약해주시면, 입주 시 필요한 일부 생활 용품(약 $200 상당)도 추가로 지원해드릴 수 있습니다. 반면, $1600은 현금 상황상 어려우니 $1630($500 할인 적용)으로 협의해주시면 바로 계약 진행해드리겠습니다. 최종적으로 $1620 + 생활용품 지원 또는 $1630 단독 제공, 두 가지 중 선택해주시면 감사하겠습니다.",
+      "action": "counter-offer",
+      "price": 1620
+    },
+    {
+      "role": "buyer",
+      "utterance": "고객님, 제안해주신 $1620 + 생활용품 지원과 $1630 단독 제공 모두 감사합니다. 생활용품 지원까지 포함된 $1620이 저에게는 더 매력적인 조건입니다. 최종적으로 $1620에 계약하시면, 약 $200 상당의 생활용품을 입주 선물로 지원해드리겠습니다. 바로 계약서 작성 및 입주 준비도 도와드리겠습니다. 마지막으로, $1620에 확실히 계약 의사가 있으신지 확인드리며, 만약 이 금액이 어려우시다면 기존의 $1630($500 할인 적용)도 언제든 가능하오니 선택해주시면 됩니다.",
+      "action": "accept",
+      "price": 1620
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 1620,
+  "n_turns": 6,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1714894386,
+      "prompt_tokens": 249,
+      "completion_tokens": 90,
+      "latency_s": 0.88,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1717378299,
+      "prompt_tokens": 348,
+      "completion_tokens": 84,
+      "latency_s": 0.7062,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1533066918,
+      "prompt_tokens": 400,
+      "completion_tokens": 139,
+      "latency_s": 1.0359,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 470599585,
+      "prompt_tokens": 554,
+      "completion_tokens": 133,
+      "latency_s": 0.9252,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1003144590,
+      "prompt_tokens": 660,
+      "completion_tokens": 157,
+      "latency_s": 1.0596,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 251018380,
+      "prompt_tokens": 832,
+      "completion_tokens": 170,
+      "latency_s": 1.1186,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:14+00:00",
+    "finished_at": "2026-10-17T07:10:20+00:00"
+  }
+}

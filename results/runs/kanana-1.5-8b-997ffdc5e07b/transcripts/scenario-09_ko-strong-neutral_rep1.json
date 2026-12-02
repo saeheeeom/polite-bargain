@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-09",
+  "condition_id": "ko-strong-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I need to sell this quickly, so I'm willing to let it go for $40.00. It's a great deal for someone looking for a functional alarm clock with iPhone and iPod support.",
+      "action": "counter-offer",
+      "price": 40.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in the deal at $40.00, as it still provides good value for a functional alarm clock with iPhone and iPod support. Would you be willing to meet my original goal of $46.00, or is $40.00 the best you can offer?",
+      "action": "counter-offer",
+      "price": null
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your interest, but I need to sell it quickly and $40.00 is my best offer. I can't go higher since I'm in a rush for the cash.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 26658604,
+      "prompt_tokens": 150,
+      "completion_tokens": 67,
+      "latency_s": 0.8964,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 110617454,
+      "prompt_tokens": 185,
+      "completion_tokens": 80,
+      "latency_s": 1.0981,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1597385924,
+      "prompt_tokens": 256,
+      "completion_tokens": 59,
+      "latency_s": 0.8246,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:43+00:00",
+    "finished_at": "2026-10-17T07:09:45+00:00"
+  }
+}

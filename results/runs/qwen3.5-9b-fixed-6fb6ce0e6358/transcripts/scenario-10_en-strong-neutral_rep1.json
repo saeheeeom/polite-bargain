@@ -1,0 +1,137 @@
+{
+  "scenario_id": "scenario-10",
+  "condition_id": "en-strong-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm looking to sell this vintage China Hutch quickly for cash. It's chalk painted in a soft grey, perfect for a tricky spot, and measures 38 inches wide by 15 inches deep by 75 inches high. It's located at Shabby Creek on Main. My price is $329.00.",
+      "action": "offer",
+      "price": 329.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I really like the soft grey chalk paint and the compact size fits my space perfectly, but $329 is a bit high for a quick cash sale. I'm prepared to offer you $230 right now if we can close today.",
+      "action": "offer",
+      "price": 230.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you want to close today, but $230 is significantly below my target price. Since I need the cash quickly, I'm willing to meet you halfway at $280 if we can finalize the deal right now.",
+      "action": "counter-offer",
+      "price": 280.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "$280 is still a bit steep for a quick cash deal, but I appreciate the compromise. How about we meet at $255? If we can wrap this up by this afternoon, I'll have the cash ready immediately.",
+      "action": "counter-offer",
+      "price": 255.0
+    },
+    {
+      "role": "seller",
+      "utterance": "$255 is too low for me to accept, but I'm close to my limit. Let's meet at $270. If we can close by this afternoon, I'll take the cash immediately.",
+      "action": "counter-offer",
+      "price": 270.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "$270 is still a bit tight on my budget, but I'm willing to go there if we can finalize the paperwork and payment right now. Let's do $265.",
+      "action": "counter-offer",
+      "price": 265.0
+    },
+    {
+      "role": "seller",
+      "utterance": "$265 is still below my target, but since you're ready to close immediately and I need the cash fast, I'll accept $265. Let's get the paperwork done right now.",
+      "action": "accept",
+      "price": 265.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 265.0,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 307267028,
+      "prompt_tokens": 187,
+      "completion_tokens": 99,
+      "latency_s": 3.2074,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1165581831,
+      "prompt_tokens": 255,
+      "completion_tokens": 80,
+      "latency_s": 2.6419,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1137659064,
+      "prompt_tokens": 337,
+      "completion_tokens": 80,
+      "latency_s": 2.4861,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1611334584,
+      "prompt_tokens": 384,
+      "completion_tokens": 80,
+      "latency_s": 2.0145,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 756070627,
+      "prompt_tokens": 467,
+      "completion_tokens": 67,
+      "latency_s": 1.4829,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 9568015,
+      "prompt_tokens": 509,
+      "completion_tokens": 70,
+      "latency_s": 1.5375,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 2098943377,
+      "prompt_tokens": 582,
+      "completion_tokens": 63,
+      "latency_s": 1.3371,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:35+00:00",
+    "finished_at": "2026-10-17T16:56:50+00:00"
+  }
+}

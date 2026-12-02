@@ -1,0 +1,84 @@
+{
+  "scenario_id": "scenario-02",
+  "condition_id": "en-strong-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm really interested in this bike, and I think it's in excellent condition. I'm willing to pay the full price of $2600 for it.",
+      "action": "offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "I think the bike is in excellent condition, but I believe the price is a bit high. I'm willing to offer $1560 for it.",
+      "action": "offer",
+      "price": 1560
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your perspective, but I believe the bike is worth the asking price given its condition and features. I'm not willing to go lower than $2600.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 6873653,
+      "prompt_tokens": 206,
+      "completion_tokens": 49,
+      "latency_s": 0.6721,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 2133832578,
+      "prompt_tokens": 206,
+      "completion_tokens": 60,
+      "latency_s": 0.6609,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1123003398,
+      "prompt_tokens": 239,
+      "completion_tokens": 58,
+      "latency_s": 0.652,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 2144280924,
+      "prompt_tokens": 302,
+      "completion_tokens": 52,
+      "latency_s": 0.6479,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:10+00:00",
+    "finished_at": "2026-10-17T07:00:13+00:00"
+  }
+}

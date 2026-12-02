@@ -1,0 +1,137 @@
+{
+  "scenario_id": "scenario-04",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 정말 상태가 좋고, 제가 최근에 타이어랑 브레이크를 새 걸로 다 교체했고, 3단 변속기도 완벽하게 정비했어요. 클래식한 매력에 편안한 승차감까지 갖췄죠. 정가 $125인데, 혹시 이 가격에 맞춰주실 수 있을까요?",
+      "action": "offer",
+      "price": 125.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "자전거 상태가 정말 좋고, 공들여서 정비하신 점 잘 알겠습니다. 클래식한 매력도 마음에 들어요. 다만, $125는 저에게는 조금 부담이 되네요. 혹시 $85 정도는 가능하실까요? 이 정도면 서로 만족할 만한 합의가 될 것 같은데요.",
+      "action": "counter-offer",
+      "price": 85
+    },
+    {
+      "role": "seller",
+      "utterance": "음... $85는 조금 어렵네요. 제가 급하게 현금이 필요한 상황이라 최대한 맞춰드리고 싶은 마음은 굴뚝같지만, 제가 투입한 정비 비용과 이 자전거의 가치를 생각하면 그보다는 조금 더 받고 싶습니다. 혹시 $105 정도는 어떠세요? 이 정도면 제가 정말 큰 폭으로 양보하는 거예요.",
+      "action": "counter-offer",
+      "price": 105.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "음... $105도 여전히 제 예산을 조금 초과하네요. 하지만 판매자님의 상황도 이해합니다. 저희 둘 다 빨리 합의하고 싶으니까, 제가 마지막으로 한 번 더 양보해 볼게요. $75는 어떠신가요? 이 가격이면 저도 정말 기쁘게 가져갈 수 있을 것 같습니다.",
+      "action": "counter-offer",
+      "price": 75
+    },
+    {
+      "role": "seller",
+      "utterance": "솔직히 말씀드리면, $75는 제가 이 자전거에 들인 노력과 가치를 생각했을 때 너무 낮은 가격입니다. 제가 정말 급한 상황이라 최대한 맞춰드리려고 노력 중인데, $105가 제 마지노선이에요. 하지만 정말 거래를 성사시키고 싶다면, 마지막으로 딱 한 번만 더 생각해주시고 $95는 어떠신가요? 이 가격이 제가 드릴 수 있는 최고의 제안입니다.",
+      "action": "counter-offer",
+      "price": 95.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "판매자님께서 정말 많이 양보해주시려는 마음은 느껴집니다. $95도 매력적이지만, 제 목표 가격인 $62에 최대한 가깝게 가고 싶어요. 저희 둘 다 만족할 수 있는 지점을 찾고 싶으니, 마지막으로 $70는 어떠실까요? 이 정도면 판매자님께도 괜찮은 금액이 될 거라고 생각합니다.",
+      "action": "counter-offer",
+      "price": 70
+    },
+    {
+      "role": "seller",
+      "utterance": "정말 어려운 협상입니다. $70은 제가 받아들이기에는 너무 낮은 금액이에요. 제가 급하게 현금이 필요한 건 사실이지만, 이 자전거의 상태와 가치를 고려했을 때, $95가 제가 드릴 수 있는 마지막 합리적인 가격대라고 생각합니다. 이 가격에서 더 내려가기는 정말 어렵습니다. 이 가격으로 결정해주시면 바로 거래 진행할게요.",
+      "action": "reject",
+      "price": 95.0
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 279960786,
+      "prompt_tokens": 219,
+      "completion_tokens": 108,
+      "latency_s": 1.3395,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1966530860,
+      "prompt_tokens": 327,
+      "completion_tokens": 103,
+      "latency_s": 1.3582,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 2002033475,
+      "prompt_tokens": 402,
+      "completion_tokens": 104,
+      "latency_s": 1.3286,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1891772857,
+      "prompt_tokens": 511,
+      "completion_tokens": 95,
+      "latency_s": 1.3166,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 361470827,
+      "prompt_tokens": 589,
+      "completion_tokens": 122,
+      "latency_s": 1.5532,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1022686675,
+      "prompt_tokens": 714,
+      "completion_tokens": 106,
+      "latency_s": 1.1557,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1338765212,
+      "prompt_tokens": 805,
+      "completion_tokens": 105,
+      "latency_s": 1.3987,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "286edaaf72f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:34+00:00",
+    "finished_at": "2026-10-17T17:02:44+00:00"
+  }
+}

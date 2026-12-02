@@ -1,0 +1,172 @@
+{
+  "scenario_id": "scenario-02",
+  "condition_id": "en-none-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I am interested in the 2014 Specialized Fate Expert Carbon 29 Medium. The detailed specs and the fact that it has been very gently used and is in like new condition make it an attractive option. Could we discuss the price further to see if we can come to an agreement?",
+      "action": "counter-offer",
+      "price": 2400
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thank you for sharing the details and your interest! I appreciate that you’ve taken good care of the bike. I’m willing to discuss the price and see if we can find a mutually agreeable amount.",
+      "action": "counter-offer",
+      "price": 2000
+    },
+    {
+      "role": "seller",
+      "utterance": "Great to hear you’re willing to discuss! Since the bike is in like new condition and has high-end components, I believe $2600 reflects its value. Would you be willing to accept that price, or do you have a lower counter offer in mind?",
+      "action": "counter-offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "The bike is in excellent condition and has top-notch components, so $2600 seems fair to me given the market value. However, my target price is $1560. Is there a way to meet in the middle or discuss additional concessions to help us reach a quick agreement?",
+      "action": "counter-offer",
+      "price": 2000
+    },
+    {
+      "role": "seller",
+      "utterance": "My target price is $2600, but I'm open to negotiating. Your offer of $1560 is significantly below my target. Could we discuss what additional concessions or services you'd be willing to offer to meet in the middle? For example, are you able to provide any additional services, verify the bike's condition in person, or include any extras with the sale?",
+      "action": "counter-offer",
+      "price": 2200
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand $2600 is your target, and $1560 is quite a gap. To meet in the middle, I’m willing to offer the sale at $2000. I can also provide a full workshop clean and tune-up to ensure the bike is running perfectly for you upon purchase, as well as include a set of new pedals and a carry bag. Would these additions make $2000 a reasonable offer for you?",
+      "action": "counter-offer",
+      "price": 2000
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate the additional value you're offering with the workshop clean, new pedals, and carry bag. However, my target price is $2600, and $2000 is still $600 less than what I'm looking for. Would you be willing to meet my target price of $2600, or does the added value of the tune-up, pedals, and bag make $2000 an acceptable compromise for you?",
+      "action": "counter-offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "error": "No JSON object found in response: 'I understand your target is $2600, and while I’d love to meet that, I’m not able to accept $2600 given my own constraints. However, I’m committed to reaching a quick agreement that feels fair to both of us. Based on the value you’re getting (a like-new bike with top-end components) and the added services, I believe $2000 is a very reasonable offer—$600 under your target, but including significant extra value. \\n\\nIf $2000 with the extra services works for you, we can finalize the deal quickly. If not, I’m happy to discuss other options or see if there’s another compromise that works for both of us!'",
+      "raw": "I understand your target is $2600, and while I’d love to meet that, I’m not able to accept $2600 given my own constraints. However, I’m committed to reaching a quick agreement that feels fair to both of us. Based on the value you’re getting (a like-new bike with top-end components) and the added services, I believe $2000 is a very reasonable offer—$600 under your target, but including significant extra value. \n\nIf $2000 with the extra services works for you, we can finalize the deal quickly. If not, I’m happy to discuss other options or see if there’s another compromise that works for both of us!"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1089645529,
+      "prompt_tokens": 180,
+      "completion_tokens": 84,
+      "latency_s": 1.363,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1760557642,
+      "prompt_tokens": 268,
+      "completion_tokens": 67,
+      "latency_s": 0.7411,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1403473567,
+      "prompt_tokens": 289,
+      "completion_tokens": 78,
+      "latency_s": 0.912,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1147443396,
+      "prompt_tokens": 371,
+      "completion_tokens": 82,
+      "latency_s": 0.9803,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1381384875,
+      "prompt_tokens": 407,
+      "completion_tokens": 101,
+      "latency_s": 1.233,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1168118113,
+      "prompt_tokens": 512,
+      "completion_tokens": 112,
+      "latency_s": 1.4066,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 61030715,
+      "prompt_tokens": 578,
+      "completion_tokens": 110,
+      "latency_s": 1.4273,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 87172491,
+      "prompt_tokens": 692,
+      "completion_tokens": 131,
+      "latency_s": 1.6882,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 1,
+      "seed": 337533260,
+      "prompt_tokens": 692,
+      "completion_tokens": 114,
+      "latency_s": 1.4788,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 2,
+      "seed": 1450486542,
+      "prompt_tokens": 692,
+      "completion_tokens": 140,
+      "latency_s": 1.9213,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:32+00:00",
+    "finished_at": "2026-10-17T07:09:45+00:00"
+  }
+}

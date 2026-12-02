@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-01",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 차량은 2003년식 쉐보레 익스프레스 3500 카고밴입니다. V8 엔진과 자동 변속기를 갖추고 있으며, 상태가 매우 양호하고 주행 상태도 최상입니다. 정가로 $3950에 판매합니다.",
+      "action": "offer",
+      "price": 3950
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 차량은 상태가 매우 양호하고 주행 상태도 최상이라서 $3950이라는 정가에 판매하고 있지만, 저는 $3634에 구매하고자 합니다. 이 가격이 최종 제안입니다.",
+      "action": "offer",
+      "price": 3634
+    },
+    {
+      "role": "seller",
+      "utterance": "당신의 $3634 제안은 제가 설정한 정가보다 낮은 가격입니다. 차량 상태가 매우 양호하고 주행 상태도 최상이라서 $3950이라는 정가에 판매하고 있습니다. 더 높은 가격을 제안해 주시면 고려해 드리겠습니다.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1433645650,
+      "prompt_tokens": 210,
+      "completion_tokens": 102,
+      "latency_s": 1.196,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 28902466,
+      "prompt_tokens": 335,
+      "completion_tokens": 82,
+      "latency_s": 0.9282,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 573450075,
+      "prompt_tokens": 372,
+      "completion_tokens": 94,
+      "latency_s": 1.1844,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:10+00:00",
+    "finished_at": "2026-10-17T07:00:14+00:00"
+  }
+}

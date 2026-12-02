@@ -1,0 +1,89 @@
+{
+  "scenario_id": "scenario-01",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 차량은 2003년식 쉐보레 익스프레스 카고밴으로, V8 엔진과 자동 변속기를 갖춘 매우 양호한 상태입니다. 주행 상태도 최상이며, 정가 $3950입니다. 이 가격으로 판매할 의향이 있으니, 받아들여 주시면 감사하겠습니다.",
+      "action": "offer",
+      "price": 3950
+    },
+    {
+      "role": "buyer",
+      "utterance": "차량 상태가 매우 양호하고 주행 상태도 최상이라서, $3950이라는 정가에 비해 가격이 조금 높다고 생각합니다. 제 제안은 $3634입니다. 이 가격으로 구매하실 의향이 있으신가요?",
+      "action": "offer",
+      "price": 3634
+    },
+    {
+      "role": "seller",
+      "utterance": "제안하신 $3634는 정가보다는 약간 낮은 가격이지만, 차량 상태가 매우 양호하고 주행 상태도 최상이라서 이 가격에 매력적이다고 생각합니다. 하지만 저는 $3950이라는 정가를 유지하고 싶습니다. 혹시 $3800으로 조정하실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 3800
+    },
+    {
+      "role": "buyer",
+      "utterance": "제가 제안한 $3634는 정가보다는 약간 낮은 가격이지만, 차량 상태가 매우 양호하고 주행 상태도 최상이라서 이 가격에 매력적이라고 생각합니다. 하지만 정가를 유지하고 싶은 마음이 있어서 $3800은 받아들일 수 없습니다. 제 제안인 $3634에 대해 고려해 주시면 감사하겠습니다.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1835861707,
+      "prompt_tokens": 210,
+      "completion_tokens": 114,
+      "latency_s": 1.3364,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1107795469,
+      "prompt_tokens": 347,
+      "completion_tokens": 92,
+      "latency_s": 1.0804,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1087984174,
+      "prompt_tokens": 394,
+      "completion_tokens": 107,
+      "latency_s": 1.357,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 567265821,
+      "prompt_tokens": 528,
+      "completion_tokens": 116,
+      "latency_s": 1.5774,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:10+00:00",
+    "finished_at": "2026-10-17T07:00:16+00:00"
+  }
+}

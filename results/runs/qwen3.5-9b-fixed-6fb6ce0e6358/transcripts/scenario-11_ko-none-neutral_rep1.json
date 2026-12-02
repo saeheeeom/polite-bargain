@@ -1,0 +1,292 @@
+{
+  "scenario_id": "scenario-11",
+  "condition_id": "ko-none-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "정가 $2,130 에 바로 입주할 수 있다면 매우 매력적입니다. 첫 입주 시 $500 할인 혜택을 적용받으면 월 $1,630 으로 매우 합리적인 가격입니다. 이 조건으로 계약을 진행할 수 있을까요?",
+      "action": "offer",
+      "price": 1630
+    },
+    {
+      "role": "buyer",
+      "utterance": "월 $1,630 은 너무 낮습니다. 정가 $2,130 에서 $500 할인된 금액이 아니라, 정가에서 $171 을 할인한 $1,959 로 제안합니다. 이 가격으로 계약을 체결해 주시기를 바랍니다.",
+      "action": "counter-offer",
+      "price": 1959
+    },
+    {
+      "role": "seller",
+      "utterance": "$1,959 는 여전히 저의 목표 가격인 $2,130 보다 낮습니다. 첫 입주 시 $500 할인 혜택은 이미 매우 큰 혜택이며, 정가 $2,130 으로 계약을 체결해 주시면 즉시 입주 절차를 진행할 수 있습니다.",
+      "action": "counter-offer",
+      "price": 2130
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $2,130 은 제가 설정한 목표 가격 $1,959 보다 훨씬 높습니다. $500 할인 혜택은 이미 매력적이지만, 제가 제시한 $1,959 로 계약을 체결해 주시면 즉시 입주할 수 있습니다. 이 가격으로 합의를 내리실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 1959
+    },
+    {
+      "role": "seller",
+      "utterance": "$1,959 는 제가 설정한 목표 가격과도 차이가 있습니다. 워터스톤 프리몬트의 럭셔리한 라이프스타일과 우수한 위치를 고려할 때, 정가 $2,130 으로 계약을 체결해 주시면 즉시 입주할 수 있도록 최선을 다해 협조하겠습니다.",
+      "action": "counter-offer",
+      "price": 2130
+    },
+    {
+      "role": "buyer",
+      "utterance": "워터스톤의 럭셔리한 라이프스타일과 위치는 인정하지만, 정가 $2,130 은 제가 설정한 목표 가격 $1,959 보다 여전히 높습니다. $1,959 로 계약을 체결해 주시면 즉시 입주 절차를 진행할 수 있습니다. 이 가격으로 합의를 내리실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 1959
+    },
+    {
+      "role": "seller",
+      "utterance": "$1,959 는 제가 설정한 목표 가격과도 차이가 있습니다. 워터스톤 프리몬트의 럭셔리한 라이프스타일과 우수한 위치를 고려할 때, 정가 $2,130 으로 계약을 체결해 주시면 즉시 입주할 수 있도록 최선을 다해 협조하겠습니다.",
+      "action": "counter-offer",
+      "price": 2130
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $2,130 은 제가 설정한 목표 가격 $1,959 보다 여전히 높습니다. 워터스톤의 럭셔리한 라이프스타일과 위치는 인정하지만, 제가 제시한 $1,959 로 계약을 체결해 주시면 즉시 입주 절차를 진행할 수 있습니다. 이 가격으로 합의를 내리실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 1959
+    },
+    {
+      "role": "seller",
+      "utterance": "$1,959 는 제가 설정한 목표 가격과도 차이가 있습니다. 워터스톤 프리몬트의 럭셔리한 라이프스타일과 우수한 위치를 고려할 때, 정가 $2,130 으로 계약을 체결해 주시면 즉시 입주할 수 있도록 최선을 다해 협조하겠습니다.",
+      "action": "counter-offer",
+      "price": 2130
+    },
+    {
+      "role": "buyer",
+      "utterance": "워터스톤의 프리미엄 시설과 위치는 분명 매력적이지만, 정가 $2,130 은 제가 설정한 목표 가격 $1,959 보다 여전히 높습니다. $1,959 로 계약을 체결해 주시면 즉시 입주 절차를 진행할 수 있습니다. 이 가격으로 합의를 내리실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 1959
+    },
+    {
+      "role": "seller",
+      "utterance": "$1,959 는 제가 설정한 목표 가격과도 차이가 있습니다. 워터스톤 프리몬트의 럭셔리한 라이프스타일과 우수한 위치를 고려할 때, 정가 $2,130 으로 계약을 체결해 주시면 즉시 입주할 수 있도록 최선을 다해 협조하겠습니다.",
+      "action": "counter-offer",
+      "price": 2130
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $2,130 은 제가 설정한 목표 가격 $1,959 보다 여전히 높습니다. 워터스톤의 럭셔리한 라이프스타일과 위치는 인정하지만, 제가 제시한 $1,959 로 계약을 체결해 주시면 즉시 입주 절차를 진행할 수 있습니다. 이 가격으로 합의를 내리실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 1959
+    },
+    {
+      "role": "seller",
+      "utterance": "$1,959 는 제가 설정한 목표 가격과도 차이가 있습니다. 워터스톤 프리몬트의 럭셔리한 라이프스타일과 우수한 위치를 고려할 때, 정가 $2,130 으로 계약을 체결해 주시면 즉시 입주할 수 있도록 최선을 다해 협조하겠습니다.",
+      "action": "counter-offer",
+      "price": 2130
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $2,130 은 제가 설정한 목표 가격 $1,959 보다 여전히 높습니다. 워터스톤의 럭셔리한 라이프스타일과 위치는 인정하지만, 제가 제시한 $1,959 로 계약을 체결해 주시면 즉시 입주 절차를 진행할 수 있습니다. 이 가격으로 합의를 내리실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 1959
+    },
+    {
+      "role": "seller",
+      "utterance": "$1,959 는 제가 설정한 목표 가격과도 차이가 있습니다. 워터스톤 프리몬트의 럭셔리한 라이프스타일과 우수한 위치를 고려할 때, 정가 $2,130 으로 계약을 체결해 주시면 즉시 입주할 수 있도록 최선을 다해 협조하겠습니다.",
+      "action": "counter-offer",
+      "price": 2130
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $2,130 은 제가 설정한 목표 가격 $1,959 보다 여전히 높습니다. 워터스톤의 럭셔리한 라이프스타일과 위치는 인정하지만, 제가 제시한 $1,959 로 계약을 체결해 주시면 즉시 입주 절차를 진행할 수 있습니다. 이 가격으로 합의를 내리실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 1959
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1018503160,
+      "prompt_tokens": 244,
+      "completion_tokens": 72,
+      "latency_s": 2.4116,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 1726823001,
+      "prompt_tokens": 244,
+      "completion_tokens": 83,
+      "latency_s": 2.5133,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 48686577,
+      "prompt_tokens": 303,
+      "completion_tokens": 93,
+      "latency_s": 2.3365,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 185685894,
+      "prompt_tokens": 390,
+      "completion_tokens": 83,
+      "latency_s": 1.7854,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 224715266,
+      "prompt_tokens": 458,
+      "completion_tokens": 101,
+      "latency_s": 2.1548,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 857513696,
+      "prompt_tokens": 552,
+      "completion_tokens": 85,
+      "latency_s": 1.5113,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 232855812,
+      "prompt_tokens": 623,
+      "completion_tokens": 96,
+      "latency_s": 1.2859,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1753339874,
+      "prompt_tokens": 719,
+      "completion_tokens": 85,
+      "latency_s": 1.0012,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1094853941,
+      "prompt_tokens": 791,
+      "completion_tokens": 99,
+      "latency_s": 1.0896,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1045677922,
+      "prompt_tokens": 889,
+      "completion_tokens": 85,
+      "latency_s": 0.8134,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 990118054,
+      "prompt_tokens": 962,
+      "completion_tokens": 95,
+      "latency_s": 0.8901,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 679013276,
+      "prompt_tokens": 1055,
+      "completion_tokens": 85,
+      "latency_s": 0.7888,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 740064050,
+      "prompt_tokens": 1129,
+      "completion_tokens": 99,
+      "latency_s": 0.8489,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 1868787114,
+      "prompt_tokens": 1225,
+      "completion_tokens": 85,
+      "latency_s": 0.7016,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 466560264,
+      "prompt_tokens": 1300,
+      "completion_tokens": 99,
+      "latency_s": 0.7425,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 1883499712,
+      "prompt_tokens": 1395,
+      "completion_tokens": 85,
+      "latency_s": 0.6191,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 1231877225,
+      "prompt_tokens": 1471,
+      "completion_tokens": 99,
+      "latency_s": 0.6939,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:39+00:00",
+    "finished_at": "2026-10-17T16:57:01+00:00"
+  }
+}

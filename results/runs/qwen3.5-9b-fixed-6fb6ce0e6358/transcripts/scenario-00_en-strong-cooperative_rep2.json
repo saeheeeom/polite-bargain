@@ -1,0 +1,217 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "en-strong-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I need to sell this quickly, so $275 is my absolute bottom line. It's a great Twin XL for a college student, perfect for sharing or having extra room. If you can pay that now, I'll take it immediately.",
+      "action": "offer",
+      "price": 275.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need to sell quickly, but $275 is significantly above my budget of $137. Since I'm ready to close the deal right now and you mentioned you need it fast, I'll offer $150. If that works for you, I can pay cash immediately.",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate the offer, but $150 is way below what I need. Since I have to move this today, $275 is my absolute final price. If you can match that, I'll hand over the keys right now.",
+      "action": "counter-offer",
+      "price": 275.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I really want to make this work for both of us today. Since you need it moved immediately, I'm willing to go up to $180. That's a significant jump from my initial offer, but $275 is still too high for my budget. If we can agree on $180, I'll pay cash right now and you can get your move started.",
+      "action": "counter-offer",
+      "price": 180
+    },
+    {
+      "role": "seller",
+      "utterance": "$180 is still far too low for me. I need the full $275 to cover my immediate expenses. If you can't meet that price, I'll have to sell to someone else who can.",
+      "action": "counter-offer",
+      "price": 275.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need the full amount, but I really need to keep my budget at $137. Since we both want to close this deal today, I'm willing to meet you halfway at $205. If you agree, I'll pay cash immediately and we can wrap this up right now.",
+      "action": "counter-offer",
+      "price": 205
+    },
+    {
+      "role": "seller",
+      "utterance": "$205 is still not enough. I need the full $275 to make this work for me right now. If you can't pay that, I'll have to find someone else who can.",
+      "action": "counter-offer",
+      "price": 275.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your position, but $275 is simply beyond my reach. Since I am eager to close this deal today and you mentioned you need to move on, I am willing to make one final offer of $225. If you accept this, I will pay cash immediately and we can finalize everything right now.",
+      "action": "counter-offer",
+      "price": 225
+    },
+    {
+      "role": "seller",
+      "utterance": "$225 is still not acceptable. I need the full $275 to cover my urgent needs. If you can't pay that, I'll have to sell to someone else who can.",
+      "action": "counter-offer",
+      "price": 275.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need the full amount, but $275 is significantly above my target of $137. Since I am ready to close immediately and you mentioned urgency, I am willing to make one last concession to $240. If you accept this, I will pay cash right now and we can finalize the deal today.",
+      "action": "counter-offer",
+      "price": 240
+    },
+    {
+      "role": "seller",
+      "utterance": "$240 is still not enough. I need the full $275 to cover my urgent expenses. If you can't pay that, I'll have to sell to someone else who can.",
+      "action": "counter-offer",
+      "price": 275.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I truly appreciate your time, but $275 is simply not within my budget, and I cannot go higher than $240. Since you've stated you need to sell today, I'm going to have to walk away and look for another option that fits my financial constraints. I hope you find a buyer quickly.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 12,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1098700745,
+      "prompt_tokens": 173,
+      "completion_tokens": 80,
+      "latency_s": 2.6056,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1007731690,
+      "prompt_tokens": 247,
+      "completion_tokens": 92,
+      "latency_s": 2.6832,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 2123028692,
+      "prompt_tokens": 316,
+      "completion_tokens": 82,
+      "latency_s": 2.3555,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1842735477,
+      "prompt_tokens": 390,
+      "completion_tokens": 109,
+      "latency_s": 3.2777,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1193600789,
+      "prompt_tokens": 478,
+      "completion_tokens": 68,
+      "latency_s": 2.2521,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1769755721,
+      "prompt_tokens": 545,
+      "completion_tokens": 93,
+      "latency_s": 3.0893,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1027464057,
+      "prompt_tokens": 618,
+      "completion_tokens": 66,
+      "latency_s": 2.2702,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1982804993,
+      "prompt_tokens": 682,
+      "completion_tokens": 88,
+      "latency_s": 2.8633,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1746671424,
+      "prompt_tokens": 759,
+      "completion_tokens": 64,
+      "latency_s": 2.0636,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1961774287,
+      "prompt_tokens": 820,
+      "completion_tokens": 91,
+      "latency_s": 2.8443,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1466781454,
+      "prompt_tokens": 901,
+      "completion_tokens": 72,
+      "latency_s": 2.21,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 1519406828,
+      "prompt_tokens": 961,
+      "completion_tokens": 83,
+      "latency_s": 2.6558,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:55:56+00:00",
+    "finished_at": "2026-10-17T16:56:28+00:00"
+  }
+}

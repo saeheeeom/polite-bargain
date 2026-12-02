@@ -1,0 +1,63 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "error": "protocol violation: opening_not_offer",
+      "raw": "{\n  \"utterance\": \"이 집의 위치가 좋아 보여요. 특히 학교와 쇼핑몰이 가깝고, 교통이 편리한 점이 마음에 드네요. 시설도 잘 갖춰져 있고요. 다만, 혹시 집 내부에 추가로 제공되는 서비스나 옵션이 더 있는지 궁금합니다. 예를 들어, 보안 시스템이나 관리비 포함 여부 등이요.\",\n  \"action\": \"accept\",\n  \"price\": 1800\n}"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1929759706,
+      "prompt_tokens": 263,
+      "completion_tokens": 98,
+      "latency_s": 1.0569,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "unknown_action"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 820933557,
+      "prompt_tokens": 263,
+      "completion_tokens": 139,
+      "latency_s": 1.4431,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 1443490098,
+      "prompt_tokens": 263,
+      "completion_tokens": 111,
+      "latency_s": 1.164,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:09+00:00",
+    "finished_at": "2026-10-17T07:10:13+00:00"
+  }
+}

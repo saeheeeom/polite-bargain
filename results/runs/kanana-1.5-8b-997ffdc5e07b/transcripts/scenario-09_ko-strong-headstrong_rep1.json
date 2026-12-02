@@ -1,0 +1,108 @@
+{
+  "scenario_id": "scenario-09",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I need to sell this item quickly, so I'm willing to let it go for $40.0. It's a great deal for someone looking for a functional alarm clock with iPhone and iPod docking capabilities.",
+      "action": "counter-offer",
+      "price": 40.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "That's a good price, but my goal is $46.0. Would you be willing to meet in the middle at $43.0?",
+      "action": "counter-offer",
+      "price": 43.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I can consider $43.0, but I'd like to know if this price includes any additional perks or warranty, as the item is used and I want to ensure it's a fair deal for the buyer.",
+      "action": "counter-offer",
+      "price": 43.0
+    },
+    {
+      "role": "buyer",
+      "error": "No JSON object found in response: \"The price of $43.0 includes only the item itself in good working condition, with all functions as described (iPhone and iPod docking, music playback, and charging). There is no additional warranty or extra perks included. The item has been properly tested before listing, but it is a used product, so the price reflects the normal wear and usage. If you need a warranty, I can offer a basic 30-day warranty for $1.0 extra, but it's not included in the $43.0 price. Would you like to proceed with $43.0, or do you have any other questions?\"",
+      "raw": "The price of $43.0 includes only the item itself in good working condition, with all functions as described (iPhone and iPod docking, music playback, and charging). There is no additional warranty or extra perks included. The item has been properly tested before listing, but it is a used product, so the price reflects the normal wear and usage. If you need a warranty, I can offer a basic 30-day warranty for $1.0 extra, but it's not included in the $43.0 price. Would you like to proceed with $43.0, or do you have any other questions?"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 493735873,
+      "prompt_tokens": 150,
+      "completion_tokens": 69,
+      "latency_s": 0.9617,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 806813371,
+      "prompt_tokens": 226,
+      "completion_tokens": 57,
+      "latency_s": 0.8177,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1963884377,
+      "prompt_tokens": 232,
+      "completion_tokens": 70,
+      "latency_s": 0.9622,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 2036224224,
+      "prompt_tokens": 309,
+      "completion_tokens": 107,
+      "latency_s": 1.4371,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 1,
+      "seed": 1830983300,
+      "prompt_tokens": 309,
+      "completion_tokens": 125,
+      "latency_s": 1.5589,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 2,
+      "seed": 1162962431,
+      "prompt_tokens": 309,
+      "completion_tokens": 125,
+      "latency_s": 1.4444,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:43+00:00",
+    "finished_at": "2026-10-17T07:09:50+00:00"
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "scenario_id": "scenario-03",
+  "condition_id": "ko-strong-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I need cash urgently, so I'm offering the LG V10 with two cases and the external battery charger for $200. The battery charger alone is worth $200, and the phone is in almost new condition. Take it or leave it.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "That's a bit high for the whole bundle. The phone is great, but $200 for the charger alone is its retail price. I'm willing to pay $150 for the phone and cases, but I can only offer $80 for the external battery charger since I'll be using it sparingly. How about we settle on $230 total?",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "$230 is still too low given the urgency. The phone and cases alone are worth more than $150, and the charger is a full $200 retail item. I need cash immediately, so I can't wait for a higher offer, but $230 doesn't cover my needs. My final offer is $250 for the entire bundle. If you can't meet that, I'll have to sell to someone else.",
+      "action": "counter-offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need cash quickly, but $250 is still above my budget. The phone is in great shape, but I can't stretch that far. Let's meet in the middle at $240 for the entire bundle. If that works for you, I'll pay right now.",
+      "action": "counter-offer",
+      "price": 240
+    },
+    {
+      "role": "seller",
+      "utterance": "$240 is still not enough to cover my urgent cash needs. I need to move fast, and $250 is the absolute minimum I can accept. If you can't meet $250, I'll have to find another buyer immediately.",
+      "action": "counter-offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "I really want to close this deal today, but $250 is just beyond my limit. Let's split the difference one last time: $245 for the phone, two cases, and the charger. If you agree, I'll transfer the money immediately.",
+      "action": "counter-offer",
+      "price": 245
+    },
+    {
+      "role": "seller",
+      "utterance": "$245 is still $5 short of what I need urgently. I've been patient, but I cannot go lower than $250. If you can't pay $250 now, I will have to sell to someone else who can meet my price.",
+      "action": "counter-offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your urgency, but $250 is simply not in my budget. I've offered $245, which is very close. If you can't meet me there, I'm afraid I'll have to walk away and let you find another buyer. Good luck.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 8,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1158002223,
+      "prompt_tokens": 220,
+      "completion_tokens": 82,
+      "latency_s": 2.4366,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 102306063,
+      "prompt_tokens": 272,
+      "completion_tokens": 107,
+      "latency_s": 3.4414,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1746445887,
+      "prompt_tokens": 380,
+      "completion_tokens": 123,
+      "latency_s": 4.1053,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 709078917,
+      "prompt_tokens": 474,
+      "completion_tokens": 91,
+      "latency_s": 2.9503,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1397654608,
+      "prompt_tokens": 565,
+      "completion_tokens": 74,
+      "latency_s": 2.3376,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 619491705,
+      "prompt_tokens": 619,
+      "completion_tokens": 85,
+      "latency_s": 2.6523,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 334940724,
+      "prompt_tokens": 703,
+      "completion_tokens": 77,
+      "latency_s": 2.3809,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1148418119,
+      "prompt_tokens": 761,
+      "completion_tokens": 74,
+      "latency_s": 2.4787,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:04+00:00",
+    "finished_at": "2026-10-17T16:56:27+00:00"
+  }
+}

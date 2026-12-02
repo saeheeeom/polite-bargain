@@ -1,0 +1,41 @@
+{
+  "scenario_id": "scenario-01",
+  "condition_id": "en-strong-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm ready to sell this van for $3950.00. Since I need the cash quickly, that's my best and final offer.",
+      "action": "accept",
+      "price": 3950.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 3950.0,
+  "n_turns": 1,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 83637988,
+      "prompt_tokens": 151,
+      "completion_tokens": 65,
+      "latency_s": 8.7423,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:01:55+00:00",
+    "finished_at": "2026-10-17T17:02:04+00:00"
+  }
+}

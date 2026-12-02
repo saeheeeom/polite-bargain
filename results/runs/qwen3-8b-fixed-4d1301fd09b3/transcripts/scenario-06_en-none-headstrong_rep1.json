@@ -1,0 +1,196 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "en-none-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "The car is in excellent condition with no issues, and it has a JBL sound system. I'm willing to offer $11,000 for it.",
+      "action": "offer",
+      "price": 11000
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your offer, but I'm looking to negotiate a lower price. My target is $7,699, and I'm not willing to go below that.",
+      "action": "counter-offer",
+      "price": 7699
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you're looking for a lower price, but $7,699 is significantly below the market value. I'm willing to consider a counter-offer if you're open to something closer to $9,500.",
+      "action": "counter-offer",
+      "price": 9500
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your willingness to consider a higher price, but $9,500 is still above my target. I'm willing to compromise and offer $8,500 if you're open to that.",
+      "action": "counter-offer",
+      "price": 8500
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your willingness to compromise, but $8,500 is still below the value of the car. I'm willing to consider a counter-offer if you're open to something closer to $9,000.",
+      "action": "counter-offer",
+      "price": 9000
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your point about the car's value, but I'm still not comfortable going above $9,000. I'm willing to accept $8,750 as a final offer.",
+      "action": "counter-offer",
+      "price": 8750
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your final offer, but $8,750 is still below the car's value. I'm sorry, but I can't accept that. I'm willing to consider a counter-offer if you're open to something closer to $9,250.",
+      "action": "counter-offer",
+      "price": 9250
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm sorry, but I can't go higher than $9,000. I believe that's the maximum I can offer, and I'm not willing to go beyond that.",
+      "action": "counter-offer",
+      "price": 9000
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your position, but $9,000 is still below the car's value. I'm sorry, but I can't accept that. I'm willing to consider a counter-offer if you're open to something closer to $9,500.",
+      "action": "counter-offer",
+      "price": 9500
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm sorry, but I can't go higher than $9,000. I've already made my final offer, and I'm not willing to compromise further.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 10,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 31170360,
+      "prompt_tokens": 175,
+      "completion_tokens": 60,
+      "latency_s": 0.8166,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 650582080,
+      "prompt_tokens": 175,
+      "completion_tokens": 61,
+      "latency_s": 0.8831,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 77792570,
+      "prompt_tokens": 240,
+      "completion_tokens": 63,
+      "latency_s": 0.9309,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1185093100,
+      "prompt_tokens": 275,
+      "completion_tokens": 71,
+      "latency_s": 1.008,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 830437900,
+      "prompt_tokens": 355,
+      "completion_tokens": 66,
+      "latency_s": 0.94,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1275197626,
+      "prompt_tokens": 398,
+      "completion_tokens": 70,
+      "latency_s": 1.018,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 149059159,
+      "prompt_tokens": 477,
+      "completion_tokens": 64,
+      "latency_s": 0.9399,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 445475638,
+      "prompt_tokens": 518,
+      "completion_tokens": 79,
+      "latency_s": 1.1805,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 891177598,
+      "prompt_tokens": 606,
+      "completion_tokens": 61,
+      "latency_s": 0.9785,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 842507137,
+      "prompt_tokens": 644,
+      "completion_tokens": 78,
+      "latency_s": 1.1356,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 919313882,
+      "prompt_tokens": 731,
+      "completion_tokens": 52,
+      "latency_s": 0.8858,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:15+00:00",
+    "finished_at": "2026-10-17T07:00:26+00:00"
+  }
+}

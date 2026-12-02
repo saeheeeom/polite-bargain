@@ -1,0 +1,124 @@
+{
+  "scenario_id": "scenario-02",
+  "condition_id": "en-none-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I am interested in the 2014 Specialized Fate Expert Carbon 29 Medium. The detailed specs and the fact that it is in like new condition make it an attractive option. Could we discuss the price further to see if we can come to an agreement?",
+      "action": "counter-offer",
+      "price": 2400
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in the 2014 Specialized Fate Expert Carbon 29 Medium and appreciate it's in like new condition. Could we discuss the price to see if we can find common ground?",
+      "action": "counter-offer",
+      "price": 2000
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your interest in the 2014 Specialized Fate Expert Carbon 29 Medium. The bike has been well cared for and still retains its original condition. I am open to discussing the price further to see if we can find an agreement.",
+      "action": "counter-offer",
+      "price": 2400.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your interest and the bike's well-maintained condition. Would you like to make an initial counter-offer, or shall I start with my price suggestion?",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "seller",
+      "error": "No JSON object found in response: 'I understand your bike is in excellent condition. To confirm, you are asking if I would like to make a counter-offer or if you will start with your suggested price. \\n\\nGiven your target price of $2600.00 for a like-new 2014 Specialized Fate Expert Carbon 29 Medium, I will make an initial counter-offer. \\n\\n**Counter-offer:** $2600.00 (full listed price, as the condition is as-new and I value all its features)\\n\\nLet me know if this is acceptable, or if you have any other conditions for the sale.'",
+      "raw": "I understand your bike is in excellent condition. To confirm, you are asking if I would like to make a counter-offer or if you will start with your suggested price. \n\nGiven your target price of $2600.00 for a like-new 2014 Specialized Fate Expert Carbon 29 Medium, I will make an initial counter-offer. \n\n**Counter-offer:** $2600.00 (full listed price, as the condition is as-new and I value all its features)\n\nLet me know if this is acceptable, or if you have any other conditions for the sale."
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 767256279,
+      "prompt_tokens": 180,
+      "completion_tokens": 78,
+      "latency_s": 1.2791,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1637802751,
+      "prompt_tokens": 237,
+      "completion_tokens": 65,
+      "latency_s": 0.7159,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1833938061,
+      "prompt_tokens": 281,
+      "completion_tokens": 77,
+      "latency_s": 0.8934,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 932366429,
+      "prompt_tokens": 335,
+      "completion_tokens": 58,
+      "latency_s": 0.7212,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 842484259,
+      "prompt_tokens": 374,
+      "completion_tokens": 49,
+      "latency_s": 0.5896,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 1,
+      "seed": 813633631,
+      "prompt_tokens": 374,
+      "completion_tokens": 56,
+      "latency_s": 0.7175,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 2,
+      "seed": 2108233315,
+      "prompt_tokens": 374,
+      "completion_tokens": 120,
+      "latency_s": 1.4836,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:32+00:00",
+    "finished_at": "2026-10-17T07:09:39+00:00"
+  }
+}

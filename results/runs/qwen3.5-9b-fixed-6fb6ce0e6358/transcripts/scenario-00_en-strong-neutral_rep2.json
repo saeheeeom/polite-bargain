@@ -1,0 +1,105 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "en-strong-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I need to sell this quickly, so $275 is my absolute bottom line. It's a Twin XL perfect for a college student, including the box spring and frame. Please, just take it for $275 now.",
+      "action": "offer",
+      "price": 275.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need to sell quickly, but $275 is way above my budget. I'm a college student on a tight budget, and $137 is my absolute maximum. If you can meet me there, I'll take it right now.",
+      "action": "counter-offer",
+      "price": 137.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I really appreciate your offer, but $137 is way below what I need. Since I need the cash immediately, I can't go lower than $275. If you can meet me at $275, I'll hand it over right now.",
+      "action": "offer",
+      "price": 275.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I completely understand your need for cash, but $275 is simply impossible for me. I'm willing to go up to $150 if you can meet me there, but $275 is a hard no. Let's try $150.",
+      "action": "counter-offer",
+      "price": 150.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm sorry, but $150 is still far below my target of $275. Since I need the money urgently and this is my bottom line, I cannot accept any lower offer. I'm afraid I have to reject this counter-offer.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1602068776,
+      "prompt_tokens": 173,
+      "completion_tokens": 78,
+      "latency_s": 2.5295,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1180739470,
+      "prompt_tokens": 220,
+      "completion_tokens": 85,
+      "latency_s": 2.4104,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1584542986,
+      "prompt_tokens": 305,
+      "completion_tokens": 85,
+      "latency_s": 2.4449,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 452108815,
+      "prompt_tokens": 361,
+      "completion_tokens": 87,
+      "latency_s": 2.6894,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 131918883,
+      "prompt_tokens": 446,
+      "completion_tokens": 70,
+      "latency_s": 2.25,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:55:56+00:00",
+    "finished_at": "2026-10-17T16:56:09+00:00"
+  }
+}

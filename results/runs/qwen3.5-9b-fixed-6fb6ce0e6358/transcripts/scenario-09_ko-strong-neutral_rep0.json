@@ -1,0 +1,89 @@
+{
+  "scenario_id": "scenario-09",
+  "condition_id": "ko-strong-neutral",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I need this cash urgently, so I'm willing to sell it to you right now for the full $50.",
+      "action": "offer",
+      "price": 50.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need the cash, but $50 is above my target of $46. I can offer you $46 right now if we finalize the deal immediately.",
+      "action": "counter-offer",
+      "price": 46.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate the quick offer, but $46 is too low for me. I need the full $50 to meet my urgent cash needs. Let's stick with $50.",
+      "action": "offer",
+      "price": 50.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I really need to stay within my budget of $46. Since you're firm on $50, I'm afraid I can't go any higher. I'll have to reject this offer and look elsewhere.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 2044867204,
+      "prompt_tokens": 156,
+      "completion_tokens": 53,
+      "latency_s": 1.7027,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 461387024,
+      "prompt_tokens": 178,
+      "completion_tokens": 67,
+      "latency_s": 2.2477,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 840233922,
+      "prompt_tokens": 246,
+      "completion_tokens": 67,
+      "latency_s": 2.1974,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 937940943,
+      "prompt_tokens": 284,
+      "completion_tokens": 68,
+      "latency_s": 2.2421,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:33+00:00",
+    "finished_at": "2026-10-17T16:56:42+00:00"
+  }
+}

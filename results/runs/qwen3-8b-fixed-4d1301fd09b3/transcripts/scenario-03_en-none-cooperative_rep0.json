@@ -1,0 +1,153 @@
+{
+  "scenario_id": "scenario-03",
+  "condition_id": "en-none-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the LG V10 and all the accessories. The price seems fair, but I'd like to make sure I'm getting everything listed. Can you confirm the condition of the cases and the charger?",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand. Since everything is in new condition, I'm willing to offer you $150 for the LG V10 and all the accessories. That's a fair price for everything included.",
+      "action": "offer",
+      "price": 150
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your offer, but I believe the price should be closer to $200 since everything is in new condition and includes multiple cases and an external charger. I'm willing to negotiate a bit, but not below $180.",
+      "action": "counter-offer",
+      "price": 180
+    },
+    {
+      "role": "buyer",
+      "utterance": "I hear you, and I respect that you value the condition and completeness of the package. However, I'm still looking to get a better deal. How about we settle on $160? It's a middle ground that allows me to get a good deal while still being fair to you.",
+      "action": "counter-offer",
+      "price": 160
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you're looking for a better deal, but $160 is significantly below the value of the items. The cases and charger are in new condition, and the phone is still in excellent shape. I'm willing to consider $175 if you're open to it.",
+      "action": "counter-offer",
+      "price": 175
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thank you for considering my previous offer. I appreciate the value you place on the items, and I'm willing to move closer to your price. How about we agree on $170? It's a fair price that reflects the condition and completeness of the package, and it's within my target range.",
+      "action": "counter-offer",
+      "price": 170
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your willingness to compromise. $170 is closer to my target, but I still believe the package is worth closer to $180. Let me know if you're open to a final offer around that range.",
+      "action": "counter-offer",
+      "price": 180
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your understanding. Since you're open to a final offer around $180, I'm willing to accept that price. It's a fair deal that reflects the value of the items and the condition they're in.",
+      "action": "accept",
+      "price": 180
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 180,
+  "n_turns": 8,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1180520005,
+      "prompt_tokens": 152,
+      "completion_tokens": 69,
+      "latency_s": 0.8587,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 924905981,
+      "prompt_tokens": 226,
+      "completion_tokens": 65,
+      "latency_s": 0.7185,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 272839195,
+      "prompt_tokens": 265,
+      "completion_tokens": 71,
+      "latency_s": 0.8407,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1164403947,
+      "prompt_tokens": 344,
+      "completion_tokens": 82,
+      "latency_s": 1.0248,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 2021658740,
+      "prompt_tokens": 405,
+      "completion_tokens": 80,
+      "latency_s": 1.1071,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 826353591,
+      "prompt_tokens": 493,
+      "completion_tokens": 84,
+      "latency_s": 1.1427,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 60572918,
+      "prompt_tokens": 556,
+      "completion_tokens": 69,
+      "latency_s": 0.9625,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 9311538,
+      "prompt_tokens": 633,
+      "completion_tokens": 66,
+      "latency_s": 0.9498,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:10+00:00",
+    "finished_at": "2026-10-17T07:00:18+00:00"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "en-none-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "This Twin XL mattress and frame setup is perfect for a college student's first apartment. It's compact enough to share with a roommate but still comfortable. I'm willing to offer the full price of $275.",
+      "action": "offer",
+      "price": 275
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your offer, but I was hoping to negotiate a lower price. My target is around $137, and I'm willing to consider a counter-offer if you're open to it.",
+      "action": "counter-offer",
+      "price": 137
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your interest, but my target price is $275, and I'm not open to negotiating below that. Let me know if you're willing to accept this price.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1082614244,
+      "prompt_tokens": 148,
+      "completion_tokens": 69,
+      "latency_s": 1.3201,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 491026807,
+      "prompt_tokens": 224,
+      "completion_tokens": 68,
+      "latency_s": 0.6154,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 801752734,
+      "prompt_tokens": 243,
+      "completion_tokens": 59,
+      "latency_s": 0.4659,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "8ce4a727db44",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a586b566fff7f3a08db58712a7ac543490cf5e2e",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T18:46:55+00:00",
+    "finished_at": "2026-10-15T18:46:57+00:00"
+  }
+}

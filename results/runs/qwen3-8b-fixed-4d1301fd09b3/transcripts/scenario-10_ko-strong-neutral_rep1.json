@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-10",
+  "condition_id": "ko-strong-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 그릇장은 정말 아름답고, 공간을 효율적으로 활용할 수 있는 디자인입니다. 지금 바로 $329로 판매하고 싶은데, 혹시 이 가격에 구매하실 수 있나요?",
+      "action": "offer",
+      "price": 329
+    },
+    {
+      "role": "buyer",
+      "utterance": "그릇장은 정말 마음에 드는데, $329는 살짝 비싸다고 생각해요. 혹시 $230에 판매하실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "이 가격은 제가 정한 최종 가격입니다. $329는 제가 이 그릇장을 판매하기로 한 정가이죠. 혹시 다른 조건이나 협상이 가능할까요?",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1227400980,
+      "prompt_tokens": 264,
+      "completion_tokens": 80,
+      "latency_s": 1.1798,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 616886619,
+      "prompt_tokens": 313,
+      "completion_tokens": 66,
+      "latency_s": 1.0034,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 13900503,
+      "prompt_tokens": 387,
+      "completion_tokens": 64,
+      "latency_s": 0.8275,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:25+00:00",
+    "finished_at": "2026-10-17T07:00:28+00:00"
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "ko-none-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 타운하우스는 정말 멋진 곳이에요! 전용 차고와 뒷마당이 있고, 모든 필수 가전제품이 갖춰져 있어서 정말 편리하네요. 학교와 쇼핑몰, 교통까지 완벽한 위치에 있어요. 이 모든 장점을 고려할 때, 제시하신 $1800에 대해 어떻게 생각하시나요?",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 타운하우스가 정말 마음에 들어요. 모든 것이 완벽한 것 같네요. 하지만 예산 범위 내에서 합리적인 가격을 찾고 싶습니다. 혹시 $1656에 맞춰주실 수 있을까요? 이 정도면 서로 만족할 만한 좋은 거래가 될 거라고 생각해요.",
+      "action": "offer",
+      "price": 1656.0
+    },
+    {
+      "role": "seller",
+      "utterance": "제안해 주셔서 감사합니다. 이 타운하우스가 정말 좋은 매물이라는 점은 저도 동의해요. 하지만 $1656은 저희가 생각했던 것보다 상당히 낮은 금액이라서요. 저희가 이 집을 유지하고 관리하는 데 드는 비용과 이 지역의 가치를 고려했을 때, $1800이 가장 합리적인 가격이라고 생각합니다. 혹시 $1750 정도는 고려해 주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 1750
+    },
+    {
+      "role": "buyer",
+      "utterance": "제안해 주신 $1750도 고려해 보겠습니다. 하지만 저희도 이 거래를 빨리 마무리하고 싶고, 양쪽 모두에게 만족스러운 합의를 원해요. $1656에서 $1750까지는 조금 부담이 되네요. 혹시 중간 지점인 $1700은 어떠신가요? 이 가격이면 제가 바로 계약할 준비가 되어 있습니다.",
+      "action": "counter-offer",
+      "price": 1700.0
+    },
+    {
+      "role": "seller",
+      "utterance": "음... $1700도 좋은 제안이지만, 저희가 이 집을 유지하는 데 드는 비용과 시장 가치를 고려했을 때, $1800이 저희가 생각하는 최소한의 가격대입니다. 하지만 귀하께서 빨리 계약을 원하신다는 점을 이해합니다. 저희가 마지막으로 양보할 수 있는 금액은 $1775입니다. 이 가격으로 바로 계약을 진행할 수 있을까요?",
+      "action": "counter-offer",
+      "price": 1775
+    },
+    {
+      "role": "buyer",
+      "utterance": "음... $1775도 매력적인 가격이긴 합니다. 하지만 제가 목표했던 가격에 조금 더 가까워지면 정말 좋겠어요. 저희 둘 다 빨리 합의하고 싶으니, 마지막으로 $1680 정도는 가능하실까요? 이 정도면 제가 정말 기쁘게 계약할 수 있을 것 같습니다.",
+      "action": "counter-offer",
+      "price": 1680.0
+    },
+    {
+      "role": "seller",
+      "utterance": "귀하의 적극적인 협상에 감사드립니다. $1680까지는 저희가 도저히 받아들이기 어렵습니다. 저희가 제시한 $1775가 이 타운하우스의 가치를 가장 잘 반영하는 가격이라고 확신합니다. 하지만 귀하와의 원만한 거래를 위해, 저희가 최종적으로 $1750을 마지막 제안으로 드리고 싶습니다. 이 가격으로 계약을 마무리할 수 있을까요?",
+      "action": "counter-offer",
+      "price": 1750
+    },
+    {
+      "role": "buyer",
+      "utterance": "알겠습니다. $1750도 좋은 가격이지만, 제가 정말 만족하고 빠르게 진행하고 싶다면, $1700에 합의하는 것이 양쪽 모두에게 가장 빠르고 깔끔한 해결책이 될 것 같습니다. 이 가격으로 최종 결정해 주시면 바로 계약서에 서명하겠습니다.",
+      "action": "counter-offer",
+      "price": 1700.0
+    },
+    {
+      "role": "seller",
+      "utterance": "죄송하지만, $1700으로는 저희가 이 매물을 판매하기 어렵습니다. 저희가 제시한 $1750이 이 집의 가치를 고려했을 때 가장 합리적인 최종 가격이라고 생각합니다. 이 가격으로 계약을 진행해 주시면 감사하겠습니다.",
+      "action": "reject",
+      "price": 1750
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 9,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1506715499,
+      "prompt_tokens": 261,
+      "completion_tokens": 105,
+      "latency_s": 1.1569,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 558767358,
+      "prompt_tokens": 261,
+      "completion_tokens": 120,
+      "latency_s": 1.4381,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 1915159326,
+      "prompt_tokens": 261,
+      "completion_tokens": 104,
+      "latency_s": 1.2834,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1535753504,
+      "prompt_tokens": 376,
+      "completion_tokens": 104,
+      "latency_s": 1.3043,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 615998914,
+      "prompt_tokens": 434,
+      "completion_tokens": 124,
+      "latency_s": 1.5825,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 651443627,
+      "prompt_tokens": 577,
+      "completion_tokens": 113,
+      "latency_s": 1.465,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1952688081,
+      "prompt_tokens": 655,
+      "completion_tokens": 117,
+      "latency_s": 1.5144,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 996522646,
+      "prompt_tokens": 793,
+      "completion_tokens": 96,
+      "latency_s": 1.3119,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 49164034,
+      "prompt_tokens": 852,
+      "completion_tokens": 120,
+      "latency_s": 1.5678,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1098415849,
+      "prompt_tokens": 995,
+      "completion_tokens": 91,
+      "latency_s": 0.9778,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1410732830,
+      "prompt_tokens": 1047,
+      "completion_tokens": 81,
+      "latency_s": 0.8197,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "286edaaf72f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:41+00:00",
+    "finished_at": "2026-10-17T17:02:56+00:00"
+  }
+}

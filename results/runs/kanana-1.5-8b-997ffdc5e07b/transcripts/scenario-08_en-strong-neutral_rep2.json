@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-08",
+  "condition_id": "en-strong-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I can offer the unlocked Apple iPhone 7 Plus 128GB in Jet Black for $780, as you listed. Would you like to accept this offer or have any other requests?",
+      "action": "offer",
+      "price": 780
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your offer of $780 for the unlocked Apple iPhone 7 Plus 128GB in Jet Black. Based on your target price of $717, would you like me to counter-offer, or do you wish to accept this price as is?",
+      "action": "offer",
+      "price": 780
+    },
+    {
+      "role": "seller",
+      "utterance": "Your offer of $780 is above my target price of $717. Would you like me to counter-offer with $717, or is there anything else you need regarding the phone or the sale?",
+      "action": "counter-offer",
+      "price": 717
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate you acknowledging the price difference. I will counter-offer with $717.",
+      "action": "counter-offer",
+      "price": 717
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate you acknowledging the price difference. I will counter-offer with $717.",
+      "action": "counter-offer",
+      "price": 717
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate you acknowledging the price difference. I will counter-offer with $717.",
+      "action": "counter-offer",
+      "price": 717
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate you acknowledging the price difference. I will counter-offer with $717.",
+      "action": "counter-offer",
+      "price": 717
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate you acknowledging the price difference. I will counter-offer with $717.",
+      "action": "counter-offer",
+      "price": 717
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate you acknowledging the price difference. I will counter-offer with $717.",
+      "action": "counter-offer",
+      "price": 717
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate you acknowledging the price difference. I will counter-offer with $717.",
+      "action": "counter-offer",
+      "price": 717
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate you acknowledging the price difference. I will counter-offer with $717.",
+      "action": "counter-offer",
+      "price": 717
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate you acknowledging the price difference. I will counter-offer with $717.",
+      "action": "counter-offer",
+      "price": 717
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate you acknowledging the price difference. I will counter-offer with $717.",
+      "action": "counter-offer",
+      "price": 717
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate you acknowledging the price difference. I will counter-offer with $717.",
+      "action": "counter-offer",
+      "price": 717
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate you acknowledging the price difference. I will counter-offer with $717.",
+      "action": "counter-offer",
+      "price": 717
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate you acknowledging the price difference. I will counter-offer with $717.",
+      "action": "counter-offer",
+      "price": 717
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1344619716,
+      "prompt_tokens": 159,
+      "completion_tokens": 60,
+      "latency_s": 0.7683,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 2024451012,
+      "prompt_tokens": 195,
+      "completion_tokens": 74,
+      "latency_s": 0.9667,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1569545207,
+      "prompt_tokens": 257,
+      "completion_tokens": 66,
+      "latency_s": 0.8593,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1793006245,
+      "prompt_tokens": 296,
+      "completion_tokens": 42,
+      "latency_s": 0.5782,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 433569065,
+      "prompt_tokens": 324,
+      "completion_tokens": 42,
+      "latency_s": 0.6187,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 2138716620,
+      "prompt_tokens": 340,
+      "completion_tokens": 42,
+      "latency_s": 0.5936,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1827298964,
+      "prompt_tokens": 368,
+      "completion_tokens": 42,
+      "latency_s": 0.5708,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 43321138,
+      "prompt_tokens": 384,
+      "completion_tokens": 42,
+      "latency_s": 0.5986,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1106567176,
+      "prompt_tokens": 412,
+      "completion_tokens": 42,
+      "latency_s": 0.5772,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 775658520,
+      "prompt_tokens": 428,
+      "completion_tokens": 42,
+      "latency_s": 0.5902,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 841485457,
+      "prompt_tokens": 456,
+      "completion_tokens": 42,
+      "latency_s": 0.5326,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 1985468929,
+      "prompt_tokens": 472,
+      "completion_tokens": 42,
+      "latency_s": 0.5752,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 1321620485,
+      "prompt_tokens": 500,
+      "completion_tokens": 42,
+      "latency_s": 0.5153,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 95395647,
+      "prompt_tokens": 516,
+      "completion_tokens": 42,
+      "latency_s": 0.5293,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 2056428134,
+      "prompt_tokens": 544,
+      "completion_tokens": 42,
+      "latency_s": 0.4907,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 836299174,
+      "prompt_tokens": 560,
+      "completion_tokens": 42,
+      "latency_s": 0.5029,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:40+00:00",
+    "finished_at": "2026-10-17T07:09:50+00:00"
+  }
+}

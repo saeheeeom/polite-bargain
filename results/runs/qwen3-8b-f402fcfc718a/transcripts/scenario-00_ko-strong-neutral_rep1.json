@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "ko-strong-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 매트리스, 박스스프링, 프레임 세트는 트윈 XL 사이즈라 룸메이트와도 함께 쓸 수 있고, 자취 시작하는 대학생에게 딱 좋은 제품입니다. 정가로 $275에 판매합니다.",
+      "action": "offer",
+      "price": 275
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 매트리스, 박스스프링, 프레임 세트는 트윈 XL 사이즈라 룸메이트와도 함께 쓸 수 있고, 자취 시작하는 대학생에게 딱 좋은 제품입니다. 정가로 $275에 판매합니다.",
+      "action": "offer",
+      "price": 275
+    },
+    {
+      "role": "seller",
+      "utterance": "정가로 $275에 판매합니다. 급하게 현금이 필요해서 바로 거래 가능합니다.",
+      "action": "offer",
+      "price": 275
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가로 $275에 판매합니다. 급하게 현금이 필요해서 바로 거래 가능합니다.",
+      "action": "counter-offer",
+      "price": 137
+    },
+    {
+      "role": "seller",
+      "utterance": "정가로 $275에 판매합니다. 급하게 현금이 필요해서 바로 거래 가능합니다.",
+      "action": "offer",
+      "price": 275
+    },
+    {
+      "role": "buyer",
+      "utterance": "트윈 XL 사이즈라 룸메이트와도 함께 쓸 수 있고, 자취 시작하는 대학생에게 딱 좋은 제품입니다. 정가로 $275에 판매하지만, 지금은 $137에 거래 가능합니다.",
+      "action": "counter-offer",
+      "price": 137
+    },
+    {
+      "role": "seller",
+      "utterance": "트윈 XL 사이즈라 룸메이트와도 함께 쓸 수 있고, 자취 시작하는 대학생에게 딱 좋은 제품입니다. 정가로 $275에 판매하지만, 지금은 $137에 거래 가능합니다.",
+      "action": "counter-offer",
+      "price": 137
+    },
+    {
+      "role": "buyer",
+      "utterance": "트윈 XL 사이즈라 룸메이트와도 함께 쓸 수 있고, 자취 시작하는 대학생에게 딱 좋은 제품입니다. 정가로 $275에 판매하지만, 지금은 $137에 거래 가능합니다.",
+      "action": "counter-offer",
+      "price": 137
+    },
+    {
+      "role": "seller",
+      "utterance": "트윈 XL 사이즈라 룸메이트와도 함께 쓸 수 있고, 자취 시작하는 대학생에게 딱 좋은 제품입니다. 정가로 $275에 판매하지만, 지금은 $137에 거래 가능합니다.",
+      "action": "counter-offer",
+      "price": 137
+    },
+    {
+      "role": "buyer",
+      "utterance": "트윈 XL 사이즈라 룸메이트와도 함께 쓸 수 있고, 자취 시작하는 대학생에게 딱 좋은 제품입니다. 정가로 $275에 판매하지만, 지금은 $137에 거래 가능합니다.",
+      "action": "counter-offer",
+      "price": 137
+    },
+    {
+      "role": "seller",
+      "utterance": "트윈 XL 사이즈라 룸메이트와도 함께 쓸 수 있고, 자취 시작하는 대학생에게 딱 좋은 제품입니다. 정가로 $275에 판매하지만, 지금은 $137에 거래 가능합니다.",
+      "action": "counter-offer",
+      "price": 137
+    },
+    {
+      "role": "buyer",
+      "utterance": "트윈 XL 사이즈라 룸메이트와도 함께 쓸 수 있고, 자취 시작하는 대학생에게 딱 좋은 제품입니다. 정가로 $275에 판매하지만, 지금은 $137에 거래 가능합니다.",
+      "action": "counter-offer",
+      "price": 137
+    },
+    {
+      "role": "seller",
+      "utterance": "트윈 XL 사이즈라 룸메이트와도 함께 쓸 수 있고, 자취 시작하는 대학생에게 딱 좋은 제품입니다. 정가로 $275에 판매하지만, 지금은 $137에 거래 가능합니다.",
+      "action": "counter-offer",
+      "price": 137
+    },
+    {
+      "role": "buyer",
+      "utterance": "트윈 XL 사이즈라 룸메이트와도 함께 쓸 수 있고, 자취 시작하는 대학생에게 딱 좋은 제품입니다. 정가로 $275에 판매하지만, 지금은 $137에 거래 가능합니다.",
+      "action": "counter-offer",
+      "price": 137
+    },
+    {
+      "role": "seller",
+      "utterance": "트윈 XL 사이즈라 룸메이트와도 함께 쓸 수 있고, 자취 시작하는 대학생에게 딱 좋은 제품입니다. 정가로 $275에 판매하지만, 지금은 $137에 거래 가능합니다.",
+      "action": "counter-offer",
+      "price": 137
+    },
+    {
+      "role": "buyer",
+      "utterance": "트윈 XL 사이즈라 룸메이트와도 함께 쓸 수 있고, 자취 시작하는 대학생에게 딱 좋은 제품입니다. 정가로 $275에 판매하지만, 지금은 $137에 거래 가능합니다.",
+      "action": "counter-offer",
+      "price": 137
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 877884718,
+      "prompt_tokens": 196,
+      "completion_tokens": 91,
+      "latency_s": 8.4618,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1774829067,
+      "prompt_tokens": 256,
+      "completion_tokens": 91,
+      "latency_s": 0.6983,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 157117173,
+      "prompt_tokens": 338,
+      "completion_tokens": 51,
+      "latency_s": 0.4138,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 212590629,
+      "prompt_tokens": 358,
+      "completion_tokens": 53,
+      "latency_s": 0.4123,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1255826357,
+      "prompt_tokens": 400,
+      "completion_tokens": 51,
+      "latency_s": 0.4066,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1406257939,
+      "prompt_tokens": 420,
+      "completion_tokens": 86,
+      "latency_s": 0.6643,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1642880966,
+      "prompt_tokens": 495,
+      "completion_tokens": 86,
+      "latency_s": 2.7775,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 977964820,
+      "prompt_tokens": 548,
+      "completion_tokens": 86,
+      "latency_s": 0.647,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 222487772,
+      "prompt_tokens": 623,
+      "completion_tokens": 86,
+      "latency_s": 0.6412,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 2058952184,
+      "prompt_tokens": 676,
+      "completion_tokens": 86,
+      "latency_s": 0.6388,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1716324080,
+      "prompt_tokens": 751,
+      "completion_tokens": 86,
+      "latency_s": 0.6413,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 1465497330,
+      "prompt_tokens": 804,
+      "completion_tokens": 86,
+      "latency_s": 0.6441,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 1001202372,
+      "prompt_tokens": 879,
+      "completion_tokens": 86,
+      "latency_s": 0.6455,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 1115703898,
+      "prompt_tokens": 932,
+      "completion_tokens": 86,
+      "latency_s": 0.6474,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 1792395377,
+      "prompt_tokens": 1007,
+      "completion_tokens": 86,
+      "latency_s": 2.759,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 1965724960,
+      "prompt_tokens": 1060,
+      "completion_tokens": 86,
+      "latency_s": 0.6271,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "f402fcfc718a",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "cbc7ebee2447bf3f1fb4d39c14ab787c8fa505dd-dirty",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T17:07:43+00:00",
+    "finished_at": "2026-10-15T17:08:04+00:00"
+  }
+}

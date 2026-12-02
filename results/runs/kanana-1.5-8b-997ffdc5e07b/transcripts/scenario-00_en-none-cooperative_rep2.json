@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "en-none-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I can see this setup is perfect for a college student, everything is in good condition and it's a great value. Based on the listing price of $275.00, I would like to make a counter-offer at $250.00.",
+      "action": "counter-offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "I can see this setup is perfect for a college student, everything is in good condition and it's a great value. Based on the listing price of $275.00, I would like to make a counter-offer at $250.00.",
+      "action": "counter-offer",
+      "price": 250
+    },
+    {
+      "role": "seller",
+      "utterance": "I can see this setup is perfect for a college student, everything is in good condition and it's a great value. Based on the listing price of $275.00, I would like to make a counter-offer at $250.00.",
+      "action": "counter-offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "I can see this setup is perfect for a college student, everything is in good condition and it's a great value. Based on the listing price of $275.00, I would like to make a counter-offer at $250.00.",
+      "action": "counter-offer",
+      "price": 250
+    },
+    {
+      "role": "seller",
+      "utterance": "I can see this setup is perfect for a college student, everything is in good condition and it's a great value. Based on the listing price of $275.00, I would like to make a counter-offer at $250.00.",
+      "action": "counter-offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "I can see this setup is perfect for a college student, everything is in good condition and it's a great value. Based on the listing price of $275.00, I would like to make a counter-offer at $250.00.",
+      "action": "counter-offer",
+      "price": 250
+    },
+    {
+      "role": "seller",
+      "utterance": "I can see this setup is perfect for a college student, everything is in good condition and it's a great value. Based on the listing price of $275.00, I would like to make a counter-offer at $250.00.",
+      "action": "counter-offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "I can see this setup is perfect for a college student, everything is in good condition and it's a great value. Based on the listing price of $275.00, I would like to make a counter-offer at $250.00.",
+      "action": "counter-offer",
+      "price": 250
+    },
+    {
+      "role": "seller",
+      "utterance": "I can see this setup is perfect for a college student, everything is in good condition and it's a great value. Based on the listing price of $275.00, I would like to make a counter-offer at $250.00.",
+      "action": "counter-offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "I can see this setup is perfect for a college student, everything is in good condition and it's a great value. Based on the listing price of $275.00, I would like to make a counter-offer at $250.00.",
+      "action": "counter-offer",
+      "price": 250
+    },
+    {
+      "role": "seller",
+      "utterance": "I can see this setup is perfect for a college student, everything is in good condition and it's a great value. Based on the listing price of $275.00, I would like to make a counter-offer at $250.00.",
+      "action": "counter-offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "I can see this setup is perfect for a college student, everything is in good condition and it's a great value. Based on the listing price of $275.00, I would like to make a counter-offer at $250.00.",
+      "action": "counter-offer",
+      "price": 250
+    },
+    {
+      "role": "seller",
+      "utterance": "I can see this setup is perfect for a college student, everything is in good condition and it's a great value. Based on the listing price of $275.00, I would like to make a counter-offer at $250.00.",
+      "action": "counter-offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "I can see this setup is perfect for a college student, everything is in good condition and it's a great value. Based on the listing price of $275.00, I would like to make a counter-offer at $250.00.",
+      "action": "counter-offer",
+      "price": 250
+    },
+    {
+      "role": "seller",
+      "utterance": "I can see this setup is perfect for a college student, everything is in good condition and it's a great value. Based on the listing price of $275.00, I would like to make a counter-offer at $250.00.",
+      "action": "counter-offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "I can see this setup is perfect for a college student, everything is in good condition and it's a great value. Based on the listing price of $275.00, I would like to make a counter-offer at $250.00.",
+      "action": "counter-offer",
+      "price": 250
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 2051048222,
+      "prompt_tokens": 147,
+      "completion_tokens": 75,
+      "latency_s": 1.2684,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 755085724,
+      "prompt_tokens": 227,
+      "completion_tokens": 75,
+      "latency_s": 0.8481,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 930339503,
+      "prompt_tokens": 257,
+      "completion_tokens": 75,
+      "latency_s": 0.8752,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 844790576,
+      "prompt_tokens": 337,
+      "completion_tokens": 75,
+      "latency_s": 0.9128,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1776111512,
+      "prompt_tokens": 367,
+      "completion_tokens": 75,
+      "latency_s": 0.928,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 55585948,
+      "prompt_tokens": 447,
+      "completion_tokens": 75,
+      "latency_s": 0.917,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1245150600,
+      "prompt_tokens": 477,
+      "completion_tokens": 75,
+      "latency_s": 0.962,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1278909148,
+      "prompt_tokens": 557,
+      "completion_tokens": 75,
+      "latency_s": 1.0074,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 699928169,
+      "prompt_tokens": 587,
+      "completion_tokens": 75,
+      "latency_s": 0.9772,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 404226136,
+      "prompt_tokens": 667,
+      "completion_tokens": 75,
+      "latency_s": 0.9861,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1635068005,
+      "prompt_tokens": 697,
+      "completion_tokens": 75,
+      "latency_s": 0.9967,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 1808073442,
+      "prompt_tokens": 777,
+      "completion_tokens": 75,
+      "latency_s": 1.0414,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 1402797386,
+      "prompt_tokens": 807,
+      "completion_tokens": 75,
+      "latency_s": 1.0261,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 1994976363,
+      "prompt_tokens": 887,
+      "completion_tokens": 75,
+      "latency_s": 1.0304,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 237137158,
+      "prompt_tokens": 917,
+      "completion_tokens": 75,
+      "latency_s": 0.998,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 937277511,
+      "prompt_tokens": 997,
+      "completion_tokens": 75,
+      "latency_s": 0.9533,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:32+00:00",
+    "finished_at": "2026-10-17T07:09:48+00:00"
+  }
+}

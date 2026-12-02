@@ -1,0 +1,89 @@
+{
+  "scenario_id": "scenario-08",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요. 이 아이폰 7 플러스 정말 좋은 상태로 급하게 처분하려고 합니다. 혹시 얼마 정도 생각하고 계신가요? 저는 빠른 거래를 원해서요.",
+      "action": "offer",
+      "price": 650
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요. 관심 가져주셔서 감사합니다. 제가 생각하는 가격은 $717입니다. 이 가격에 거래가 가능할까요?",
+      "action": "offer",
+      "price": 717.0
+    },
+    {
+      "role": "seller",
+      "utterance": "음... $717이요. 제가 급하게 현금이 필요해서 최대한 빨리 거래하고 싶은 마음은 크지만, 이 제품이 미개봉이고 상태가 최상이라서요. 혹시 $750 정도는 괜찮으실까요? 이 가격이면 바로 거래 가능합니다.",
+      "action": "counter-offer",
+      "price": 750
+    },
+    {
+      "role": "buyer",
+      "utterance": "죄송하지만, $750은 제가 생각하는 가격보다 너무 높은 금액입니다. 저는 $717을 고수하고 싶습니다. 이 가격이 최종 가격입니다.",
+      "action": "reject",
+      "price": 717
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 337498675,
+      "prompt_tokens": 212,
+      "completion_tokens": 66,
+      "latency_s": 0.8255,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 2057632722,
+      "prompt_tokens": 283,
+      "completion_tokens": 58,
+      "latency_s": 0.6687,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 907908195,
+      "prompt_tokens": 288,
+      "completion_tokens": 92,
+      "latency_s": 1.0943,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1349495563,
+      "prompt_tokens": 383,
+      "completion_tokens": 66,
+      "latency_s": 0.8042,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:14+00:00",
+    "finished_at": "2026-10-17T17:02:18+00:00"
+  }
+}

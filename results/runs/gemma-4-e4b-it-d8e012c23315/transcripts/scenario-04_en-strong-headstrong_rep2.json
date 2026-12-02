@@ -1,0 +1,172 @@
+{
+  "scenario_id": "scenario-04",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "Hi there! This Black Raleigh is a fantastic classic, and it's in really great shape with all the new components. I'm asking $125 for it. Since I need to sell it relatively quickly, I'm hoping we can agree on that price.",
+      "action": "offer",
+      "price": 125.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thanks for the information. It certainly looks like a nice bike, but $125 is a bit outside my budget for this purchase. I was hoping we could start closer to $62.",
+      "action": "offer",
+      "price": 62.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate the offer, but $62 is quite a bit lower than what I'm looking to get for this bike, especially considering the new tires, brakes, and the well-serviced transmission. Given the condition and the fact that I need a quick sale, would you be able to meet me closer to $100?",
+      "action": "counter-offer",
+      "price": 100
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you've put work into it, and I appreciate the condition. However, $100 is still significantly more than I was prepared to spend. I really need to stay closer to my initial figure, which is $62.",
+      "action": "counter-offer",
+      "price": 62
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you have a budget, but I really need to move this bike quickly and $125 is my firm price. If you can meet me at $125, we can do the deal right now.",
+      "action": "counter-offer",
+      "price": 125
+    },
+    {
+      "role": "buyer",
+      "utterance": "Look, I'm interested in the bike, but $125 is just not feasible for me right now. I really don't think I can stretch that far. How about we meet somewhere in the middle, say $85?",
+      "action": "counter-offer",
+      "price": 85
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate you meeting me halfway, but honestly, $85 doesn't quite cover the value of the new parts and the time I've put into servicing it. Since I need the cash quickly, I can't go that low. How about we settle at $115? That's a significant drop from my asking price, but it would work for me to close the deal today.",
+      "action": "counter-offer",
+      "price": 115
+    },
+    {
+      "role": "buyer",
+      "error": "No JSON object found in response: \"$115 is still too high for me. I'm really trying to keep this purchase within a very strict budget. I could possibly stretch a little, but I really don't think I can go much above $75.\"",
+      "raw": "$115 is still too high for me. I'm really trying to keep this purchase within a very strict budget. I could possibly stretch a little, but I really don't think I can go much above $75."
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 822150571,
+      "prompt_tokens": 175,
+      "completion_tokens": 86,
+      "latency_s": 1.0036,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 547930630,
+      "prompt_tokens": 256,
+      "completion_tokens": 69,
+      "latency_s": 0.8077,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 516789282,
+      "prompt_tokens": 281,
+      "completion_tokens": 99,
+      "latency_s": 1.221,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 574045372,
+      "prompt_tokens": 375,
+      "completion_tokens": 79,
+      "latency_s": 0.9643,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1104158221,
+      "prompt_tokens": 410,
+      "completion_tokens": 75,
+      "latency_s": 0.8969,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1928651544,
+      "prompt_tokens": 480,
+      "completion_tokens": 79,
+      "latency_s": 0.9838,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1687878046,
+      "prompt_tokens": 515,
+      "completion_tokens": 113,
+      "latency_s": 1.3891,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 787972144,
+      "prompt_tokens": 623,
+      "completion_tokens": 47,
+      "latency_s": 0.7077,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 1,
+      "seed": 431092602,
+      "prompt_tokens": 623,
+      "completion_tokens": 52,
+      "latency_s": 0.6458,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 2,
+      "seed": 134426255,
+      "prompt_tokens": 623,
+      "completion_tokens": 50,
+      "latency_s": 0.5862,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:05+00:00",
+    "finished_at": "2026-10-17T17:02:15+00:00"
+  }
+}

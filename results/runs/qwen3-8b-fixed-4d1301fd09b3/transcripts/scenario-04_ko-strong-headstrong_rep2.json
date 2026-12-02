@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-04",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 상태가 매우 양호하고 대부분 새 부품으로 교체되어 완전히 정비되었습니다. 타이어와 브레이크는 새 제품이고, 3단 변속기도 정상적으로 작동합니다. 더치 바이크 스타일의 편안한 승차 자세로 허리를 세워 타는 것이 가능합니다. 정가인 125달러에 판매하고 싶습니다.",
+      "action": "offer",
+      "price": 125
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 자전거는 정말 좋은 상태로, 대부분 새 부품으로 교체되어 완전히 정비되었습니다. 타이어와 브레이크도 새 제품이고, 변속기 역시 잘 작동합니다. 더치 바이크 스타일의 편안한 자세로 탈 수 있어서 매우 만족스럽습니다. 하지만 저는 62달러에만 구매하고 싶습니다.",
+      "action": "offer",
+      "price": 62
+    },
+    {
+      "role": "seller",
+      "utterance": "62달러는 너무 낮은 가격입니다. 이 자전거는 정가인 125달러에 판매하고 싶습니다. 상태가 매우 양호하고, 대부분 새 부품으로 교체되어 완전히 정비되었습니다. 타이어, 브레이크, 변속기 모두 잘 작동하며, 편안한 승차 자세로 탈 수 있습니다. 125달러가 정가이니, 그 가격에만 판매하겠습니다.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 673119680,
+      "prompt_tokens": 249,
+      "completion_tokens": 134,
+      "latency_s": 1.738,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 2057710375,
+      "prompt_tokens": 394,
+      "completion_tokens": 120,
+      "latency_s": 1.6324,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1837165364,
+      "prompt_tokens": 482,
+      "completion_tokens": 133,
+      "latency_s": 1.8965,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:13+00:00",
+    "finished_at": "2026-10-17T07:00:18+00:00"
+  }
+}

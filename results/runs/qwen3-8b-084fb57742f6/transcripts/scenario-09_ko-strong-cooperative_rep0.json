@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-09",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 아이폰 알람시계 독은 정가대로 $50입니다. 급하게 현금이 필요하신가 봐요, 바로 거래 가능합니다.",
+      "action": "offer",
+      "price": 50
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가보다 조금 적은 $46에 살 수 있을까요? 급하게 필요해서 빠르게 결정하고 싶어요.",
+      "action": "counter-offer",
+      "price": 46
+    },
+    {
+      "role": "seller",
+      "utterance": "46달러는 조금 저렴해요. 하지만 정가 $50이니 그 가격으로 거래해 주시면 바로 처리할 수 있습니다.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1057565356,
+      "prompt_tokens": 157,
+      "completion_tokens": 62,
+      "latency_s": 0.942,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 415706527,
+      "prompt_tokens": 241,
+      "completion_tokens": 57,
+      "latency_s": 0.8589,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 804763990,
+      "prompt_tokens": 236,
+      "completion_tokens": 57,
+      "latency_s": 0.8278,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:17+00:00",
+    "finished_at": "2026-10-15T21:56:20+00:00"
+  }
+}

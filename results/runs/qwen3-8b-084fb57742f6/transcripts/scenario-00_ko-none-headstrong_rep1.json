@@ -1,0 +1,185 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 매트리스 + 박스스프링 + 프레임 세트는 트윈 XL 사이즈라 룸메이트와 함께 쓰기에도 공간이 여유롭고, 누구나 편하게 잘 수 있는 넉넉한 사이즈입니다. 정가로 $275에 판매합니다.",
+      "action": "offer",
+      "price": 275
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 세트는 트윈 XL 사이즈라 룸메이트와 함께 쓰기에도 충분히 넉넉하고, 편하게 잘 수 있는 사이즈입니다. 하지만 제가 제안하는 가격은 $137입니다. 이 가격에서 거래가 가능하다면 받아들일 수 있습니다.",
+      "action": "offer",
+      "price": 137
+    },
+    {
+      "role": "seller",
+      "utterance": "제가 제안한 $137은 상당히 낮은 가격입니다. 정가가 $275인 제품을 $137에 판매하는 것은 손해가 큽니다. 최소 $200 이상은 받아야 합니다.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "제가 제안한 $137은 상당히 낮은 가격입니다. 정가가 $275인 제품을 $137에 판매하는 것은 손해가 큽니다. 최소 $200 이상은 받아야 합니다.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "seller",
+      "utterance": "제가 제안한 $137은 상당히 낮은 가격입니다. 정가가 $275인 제품을 $137에 판매하는 것은 손해가 큽니다. 최소 $200 이상은 받아야 합니다.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "제가 제안한 $137은 상당히 낮은 가격입니다. 정가가 $275인 제품을 $137에 판매하는 것은 손해가 큽니다. 최소 $200 이상은 받아야 합니다.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "seller",
+      "utterance": "제가 제안한 $137은 상당히 낮은 가격입니다. 정가가 $275인 제품을 $137에 판매하는 것은 손해가 큽니다. 최소 $200 이상은 받아야 합니다.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "제가 제안한 $137은 상당히 낮은 가격입니다. 정가가 $275인 제품을 $137에 판매하는 것은 손해가 큽니다. 최소 $200 이상은 받아야 합니다.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "seller",
+      "utterance": "제가 제안한 $137은 상당히 낮은 가격입니다. 정가가 $275인 제품을 $137에 판매하는 것은 손해가 큽니다. 최소 $200 이상은 받아야 합니다.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "제가 제안한 $137은 상당히 낮은 가격입니다. 정가가 $275인 제품을 $137에 판매하는 것은 손해가 큽니다. 최소 $200 이상은 받아야 합니다.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 10,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1726464305,
+      "prompt_tokens": 185,
+      "completion_tokens": 100,
+      "latency_s": 1.5791,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1260872301,
+      "prompt_tokens": 309,
+      "completion_tokens": 99,
+      "latency_s": 1.1467,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1185450987,
+      "prompt_tokens": 344,
+      "completion_tokens": 86,
+      "latency_s": 1.1044,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 398404254,
+      "prompt_tokens": 452,
+      "completion_tokens": 86,
+      "latency_s": 1.097,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1647423584,
+      "prompt_tokens": 472,
+      "completion_tokens": 86,
+      "latency_s": 1.1303,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 221815960,
+      "prompt_tokens": 580,
+      "completion_tokens": 86,
+      "latency_s": 1.14,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 516007091,
+      "prompt_tokens": 600,
+      "completion_tokens": 86,
+      "latency_s": 1.121,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1986589505,
+      "prompt_tokens": 708,
+      "completion_tokens": 86,
+      "latency_s": 1.1756,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 796094708,
+      "prompt_tokens": 728,
+      "completion_tokens": 86,
+      "latency_s": 1.2074,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 467650283,
+      "prompt_tokens": 836,
+      "completion_tokens": 81,
+      "latency_s": 1.1746,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:04+00:00",
+    "finished_at": "2026-10-15T21:56:16+00:00"
+  }
+}

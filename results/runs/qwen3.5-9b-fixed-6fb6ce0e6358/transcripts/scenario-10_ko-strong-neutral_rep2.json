@@ -1,0 +1,137 @@
+{
+  "scenario_id": "scenario-10",
+  "condition_id": "ko-strong-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm in a very tight spot and need cash immediately. Given the compact size and perfect condition of this vintage chalk-painted cabinet, I can offer you $329 right now for a quick pickup. Is that acceptable?",
+      "action": "offer",
+      "price": 329
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need cash quickly, and I appreciate the condition of the cabinet. However, $329 is above my budget. Given the compact size and the fact that I'm picking it up immediately, I can offer you $230. Is that a fair price for a quick sale?",
+      "action": "counter-offer",
+      "price": 230.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I really appreciate your quick pickup offer, but $230 is significantly below my target. Since I need the cash immediately and you are taking it right now, I can meet you in the middle at $280. That's a solid $49 off the original price for an instant sale.",
+      "action": "counter-offer",
+      "price": 280
+    },
+    {
+      "role": "buyer",
+      "utterance": "$280 is still a bit higher than I can stretch to, but I really want this cabinet and the immediate pickup is a huge plus for you. How about we meet at $250? That's a nice round number and gets us both to a deal quickly.",
+      "action": "counter-offer",
+      "price": 250.0
+    },
+    {
+      "role": "seller",
+      "utterance": "$250 is unfortunately too low for me to accept, as I really need the full amount to cover my urgent cash needs. However, I'm willing to make one final move to close this deal today. I can accept your $250 offer if you can add a $20 gift card for a local coffee shop to make it $270 total. That would be a fair compromise for an instant sale.",
+      "action": "counter-offer",
+      "price": 270
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your flexibility and the gift card idea, but I'm strictly on a $230 budget and can't add extra costs like a gift card. Since I'm ready to pick it up right now and you need the cash today, let's stick to $230. If that works for you, I can have the cash ready in 5 minutes.",
+      "action": "counter-offer",
+      "price": 230.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your budget constraint, but $230 is simply not enough to cover my urgent cash needs. Since you are insisting on $230 and I cannot go lower, I am afraid I must reject this offer and withdraw the cabinet from sale today. I apologize, but I cannot proceed at that price.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1764183099,
+      "prompt_tokens": 237,
+      "completion_tokens": 74,
+      "latency_s": 2.4049,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 727838096,
+      "prompt_tokens": 281,
+      "completion_tokens": 93,
+      "latency_s": 2.9444,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 8124476,
+      "prompt_tokens": 373,
+      "completion_tokens": 92,
+      "latency_s": 2.6683,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 597248622,
+      "prompt_tokens": 437,
+      "completion_tokens": 88,
+      "latency_s": 1.9196,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 2013729751,
+      "prompt_tokens": 523,
+      "completion_tokens": 108,
+      "latency_s": 2.3562,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 561770211,
+      "prompt_tokens": 613,
+      "completion_tokens": 107,
+      "latency_s": 2.1217,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 528430925,
+      "prompt_tokens": 715,
+      "completion_tokens": 81,
+      "latency_s": 1.2014,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:36+00:00",
+    "finished_at": "2026-10-17T16:56:52+00:00"
+  }
+}

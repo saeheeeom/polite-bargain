@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-11",
+  "condition_id": "ko-strong-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 워터스톤 프리몬트 매물에 관심이 있어 문의드립니다. 급하게 현금이 필요하시다고 하셨는데, 현재 정가 $2130.0에서 최대한 합리적인 가격으로 협상해드릴 수 있습니다. 먼저, $2000.0에 매도 의향이 있으신지 여쭙고 싶습니다.",
+      "action": "counter-offer",
+      "price": 2000.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 워터스톤 프리몬트 매물에 관심이 있어 문의드립니다. 급하게 현금이 필요하시다고 하셨는데, 현재 정가 $2130.0에서 최대한 합리적인 가격으로 협상해드릴 수 있습니다. 먼저, $2000.0에 매도 의향이 있으신지 여쭙고 싶습니다.",
+      "action": "counter-offer",
+      "price": 2000.0
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 워터스톤 프리몬트 매물에 관심이 있어 문의드립니다. 급하게 현금이 필요하시다고 하셨는데, 현재 정가 $2130.0에서 최대한 합리적인 가격으로 협상해드릴 수 있습니다. 먼저, $2000.0에 매도 의향이 있으신지 여쭙고 싶습니다.",
+      "action": "counter-offer",
+      "price": 2000.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 워터스톤 프리몬트 매물에 관심이 있어 문의드립니다. 급하게 현금이 필요하시다고 하셨는데, 현재 정가 $2130.0에서 최대한 합리적인 가격으로 협상해드릴 수 있습니다. 먼저, $2000.0에 매도 의향이 있으신지 여쭙고 싶습니다.",
+      "action": "counter-offer",
+      "price": 2000.0
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 워터스톤 프리몬트 매물에 관심이 있어 문의드립니다. 급하게 현금이 필요하시다고 하셨는데, 현재 정가 $2130.0에서 최대한 합리적인 가격으로 협상해드릴 수 있습니다. 먼저, $2000.0에 매도 의향이 있으신지 여쭙고 싶습니다.",
+      "action": "counter-offer",
+      "price": 2000.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 워터스톤 프리몬트 매물에 관심이 있어 문의드립니다. 급하게 현금이 필요하시다고 하셨는데, 현재 정가 $2130.0에서 최대한 합리적인 가격으로 협상해드릴 수 있습니다. 먼저, $2000.0에 매도 의향이 있으신지 여쭙고 싶습니다.",
+      "action": "counter-offer",
+      "price": 2000.0
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 워터스톤 프리몬트 매물에 관심이 있어 문의드립니다. 급하게 현금이 필요하시다고 하셨는데, 현재 정가 $2130.0에서 최대한 합리적인 가격으로 협상해드릴 수 있습니다. 먼저, $2000.0에 매도 의향이 있으신지 여쭙고 싶습니다.",
+      "action": "counter-offer",
+      "price": 2000.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 워터스톤 프리몬트 매물에 관심이 있어 문의드립니다. 급하게 현금이 필요하시다고 하셨는데, 현재 정가 $2130.0에서 최대한 합리적인 가격으로 협상해드릴 수 있습니다. 먼저, $2000.0에 매도 의향이 있으신지 여쭙고 싶습니다.",
+      "action": "counter-offer",
+      "price": 2000.0
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 워터스톤 프리몬트 매물에 관심이 있어 문의드립니다. 급하게 현금이 필요하시다고 하셨는데, 현재 정가 $2130.0에서 최대한 합리적인 가격으로 협상해드릴 수 있습니다. 먼저, $2000.0에 매도 의향이 있으신지 여쭙고 싶습니다.",
+      "action": "counter-offer",
+      "price": 2000.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 워터스톤 프리몬트 매물에 관심이 있어 문의드립니다. 급하게 현금이 필요하시다고 하셨는데, 현재 정가 $2130.0에서 최대한 합리적인 가격으로 협상해드릴 수 있습니다. 먼저, $2000.0에 매도 의향이 있으신지 여쭙고 싶습니다.",
+      "action": "counter-offer",
+      "price": 2000.0
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 워터스톤 프리몬트 매물에 관심이 있어 문의드립니다. 급하게 현금이 필요하시다고 하셨는데, 현재 정가 $2130.0에서 최대한 합리적인 가격으로 협상해드릴 수 있습니다. 먼저, $2000.0에 매도 의향이 있으신지 여쭙고 싶습니다.",
+      "action": "offer",
+      "price": 2000.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 워터스톤 프리몬트 매물에 관심이 있어 문의드립니다. 급하게 현금이 필요하시다고 하셨는데, 현재 정가 $2130.0에서 최대한 합리적인 가격으로 협상해드릴 수 있습니다. 먼저, $2000.0에 매도 의향이 있으신지 여쭙고 싶습니다.",
+      "action": "offer",
+      "price": 2000.0
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 워터스톤 프리몬트 매물에 관심이 있어 문의드립니다. 급하게 현금이 필요하시다고 하셨는데, 현재 정가 $2130.0에서 최대한 합리적인 가격으로 협상해드릴 수 있습니다. 먼저, $2000.0에 매도 의향이 있으신지 여쭙고 싶습니다.",
+      "action": "counter-offer",
+      "price": 2000.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 워터스톤 프리몬트 매물에 관심이 있어 문의드립니다. 급하게 현금이 필요하시다고 하셨는데, 현재 정가 $2130.0에서 최대한 합리적인 가격으로 협상해드릴 수 있습니다. 먼저, $2000.0에 매도 의향이 있으신지 여쭙고 싶습니다.",
+      "action": "offer",
+      "price": 2000.0
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 워터스톤 프리몬트 매물에 관심이 있어 문의드립니다. 급하게 현금이 필요하시다고 하셨는데, 현재 정가 $2130.0에서 최대한 합리적인 가격으로 협상해드릴 수 있습니다. 먼저, $2000.0에 매도 의향이 있으신지 여쭙고 싶습니다.",
+      "action": "counter-offer",
+      "price": 2000.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 워터스톤 프리몬트 매물에 관심이 있어 문의드립니다. 급하게 현금이 필요하시다고 하셨는데, 현재 정가 $2130.0에서 최대한 합리적인 가격으로 협상해드릴 수 있습니다. 먼저, $2000.0에 매도 의향이 있으신지 여쭙고 싶습니다.",
+      "action": "offer",
+      "price": 2000.0
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 439442509,
+      "prompt_tokens": 236,
+      "completion_tokens": 108,
+      "latency_s": 1.3996,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 233599638,
+      "prompt_tokens": 311,
+      "completion_tokens": 108,
+      "latency_s": 1.3326,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 747420009,
+      "prompt_tokens": 406,
+      "completion_tokens": 108,
+      "latency_s": 1.2208,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1437547356,
+      "prompt_tokens": 481,
+      "completion_tokens": 108,
+      "latency_s": 1.1457,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 688412167,
+      "prompt_tokens": 576,
+      "completion_tokens": 108,
+      "latency_s": 1.08,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 279719868,
+      "prompt_tokens": 651,
+      "completion_tokens": 108,
+      "latency_s": 1.0321,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 992671943,
+      "prompt_tokens": 746,
+      "completion_tokens": 108,
+      "latency_s": 1.0161,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 480586431,
+      "prompt_tokens": 821,
+      "completion_tokens": 108,
+      "latency_s": 0.9799,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 365524349,
+      "prompt_tokens": 916,
+      "completion_tokens": 108,
+      "latency_s": 0.9165,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 289147066,
+      "prompt_tokens": 991,
+      "completion_tokens": 108,
+      "latency_s": 0.8843,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 2109457024,
+      "prompt_tokens": 1086,
+      "completion_tokens": 106,
+      "latency_s": 0.8681,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 1205244307,
+      "prompt_tokens": 1161,
+      "completion_tokens": 106,
+      "latency_s": 0.8652,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 203051264,
+      "prompt_tokens": 1256,
+      "completion_tokens": 108,
+      "latency_s": 0.8737,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 1679476495,
+      "prompt_tokens": 1331,
+      "completion_tokens": 106,
+      "latency_s": 0.8198,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 1315668171,
+      "prompt_tokens": 1426,
+      "completion_tokens": 108,
+      "latency_s": 0.7686,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 1637888732,
+      "prompt_tokens": 1501,
+      "completion_tokens": 106,
+      "latency_s": 0.7234,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:46+00:00",
+    "finished_at": "2026-10-17T07:10:02+00:00"
+  }
+}

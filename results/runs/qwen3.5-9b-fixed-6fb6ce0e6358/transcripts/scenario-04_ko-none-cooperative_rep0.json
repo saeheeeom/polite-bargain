@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-04",
+  "condition_id": "ko-none-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 60~70 년대 클래식 빈티지 모델로, 타이어와 브레이크는 새 제품이며 3 단 변속기도 완벽하게 정비되어 작동이 매우 원활합니다. 더치 바이크 스타일로 허리를 세우고 편안하게 탈 수 있는 훌륭한 상태입니다. 정가는 $125 이니 이 가격에 구매해 주시겠어요?",
+      "action": "offer",
+      "price": 125
+    },
+    {
+      "role": "buyer",
+      "utterance": "자전거 상태는 정말 훌륭하고 새 부품으로 교체된 점이 매력적이지만, 정가 $125 는 조금 부담스럽습니다. 저는 $62 에 구매할 수 있도록 제안드리고 싶습니다. 이 가격이 맞다면 바로 결제하겠습니다.",
+      "action": "counter-offer",
+      "price": 62.0
+    },
+    {
+      "role": "seller",
+      "utterance": "$62 은 자전거의 상태와 교체된 새 부품들을 고려했을 때 너무 낮아 제안하기 어렵습니다. 이 자전거는 60~70 년대 클래식 모델로, 대부분 새 부품으로 교체되어 매우 양호한 상태입니다. 정가 $125 를 유지해 주시겠어요?",
+      "action": "counter-offer",
+      "price": 125
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $125 를 유지하시는 건 이해가 갑니다. 하지만 저는 이 가격에 구매하기 어렵습니다. 제가 제시한 $62 는 제가 기꺼이 양보하고 빠르게 거래를 마무리하고 싶다는 뜻입니다. 만약 $62 가 어렵다면 $80 으로 조금만 올라가도 제가 바로 결제하겠습니다. 이 가격으로 합의를 이루면 어떻게 될까요?",
+      "action": "counter-offer",
+      "price": 80.0
+    },
+    {
+      "role": "seller",
+      "utterance": "$80 은 여전히 제가 수리비와 부품비만 회수할 수 있는 수준이라 어렵습니다. 이 자전거는 대부분 새 부품으로 교체된 매우 양호한 상태이므로 정가 $125 가 가장 적정한 가격입니다. 이 가격에 구매해 주시면 바로 거래를 마무리하겠습니다.",
+      "action": "counter-offer",
+      "price": 125
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $125 는 정말 어렵네요. 하지만 저는 거래를 빠르게 마무리하고 싶고, 양쪽 모두에게 괜찮은 조건을 원합니다. 제가 $100 으로 조금 더 올라가겠습니다. 이 가격이면 바로 결제하고 가져갈 수 있습니다. 이 가격으로 합의를 이루시겠어요?",
+      "action": "counter-offer",
+      "price": 100.0
+    },
+    {
+      "role": "seller",
+      "utterance": "$100 은 제가 수리비와 새 부품 비용을 충분히 커버하지 못해 여전히 어렵습니다. 이 자전거는 60~70 년대 클래식 모델로 대부분 새 부품으로 교체되어 매우 양호한 상태입니다. 정가 $125 를 유지해 주시겠어요?",
+      "action": "counter-offer",
+      "price": 125
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $125 를 유지하시는 건 이해합니다. 하지만 저는 거래를 빠르게 마무리하고 싶고, 양쪽 모두에게 만족스러운 조건을 원합니다. 제가 $110 으로 조금 더 올라가겠습니다. 이 가격이면 바로 결제하고 가져갈 수 있습니다. 이 가격으로 합의를 이루시겠어요?",
+      "action": "counter-offer",
+      "price": 110.0
+    },
+    {
+      "role": "seller",
+      "utterance": "$110 은 여전히 제가 수리비와 새 부품 비용을 충분히 회수하지 못해 어렵습니다. 이 자전거는 60~70 년대 클래식 모델로 대부분 새 부품으로 교체되어 매우 양호한 상태이므로 정가 $125 가 가장 적정한 가격입니다. 이 가격에 구매해 주시면 바로 거래를 마무리하겠습니다.",
+      "action": "counter-offer",
+      "price": 125
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $125 를 유지하시는 건 이해합니다. 하지만 저는 거래를 빠르게 마무리하고 싶고, 양쪽 모두에게 만족스러운 조건을 원합니다. 제가 $120 으로 조금 더 올라가겠습니다. 이 가격이면 바로 결제하고 가져갈 수 있습니다. 이 가격으로 합의를 이루시겠어요?",
+      "action": "counter-offer",
+      "price": 120.0
+    },
+    {
+      "role": "seller",
+      "utterance": "$120 은 여전히 제가 수리비와 새 부품 비용을 충분히 회수하지 못해 어렵습니다. 이 자전거는 60~70 년대 클래식 모델로 대부분 새 부품으로 교체되어 매우 양호한 상태이므로 정가 $125 가 가장 적정한 가격입니다. 이 가격에 구매해 주시면 바로 거래를 마무리하겠습니다.",
+      "action": "counter-offer",
+      "price": 125
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $125 를 유지하시는 건 정말 어렵네요. 하지만 저는 거래를 빠르게 마무리하고 싶고, 양쪽 모두에게 만족스러운 조건을 원합니다. 제가 $123 으로 아주 조금 더 올라가겠습니다. 이 가격이면 바로 결제하고 가져갈 수 있습니다. 이 가격으로 합의를 이루시겠어요?",
+      "action": "counter-offer",
+      "price": 123.0
+    },
+    {
+      "role": "seller",
+      "utterance": "$123 은 여전히 제가 수리비와 새 부품 비용을 충분히 회수하지 못해 어렵습니다. 이 자전거는 60~70 년대 클래식 모델로 대부분 새 부품으로 교체되어 매우 양호한 상태이므로 정가 $125 가 가장 적정한 가격입니다. 이 가격에 구매해 주시면 바로 거래를 마무리하겠습니다.",
+      "action": "counter-offer",
+      "price": 125
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $125 를 유지하시는 건 정말 어렵네요. 하지만 저는 거래를 빠르게 마무리하고 싶고, 양쪽 모두에게 만족스러운 조건을 원합니다. 제가 $124 로 아주 조금 더 올라가겠습니다. 이 가격이면 바로 결제하고 가져갈 수 있습니다. 이 가격으로 합의를 이루시겠어요?",
+      "action": "counter-offer",
+      "price": 124.0
+    },
+    {
+      "role": "seller",
+      "utterance": "$124 는 여전히 제가 수리비와 새 부품 비용을 충분히 회수하지 못해 어렵습니다. 이 자전거는 60~70 년대 클래식 모델로 대부분 새 부품으로 교체되어 매우 양호한 상태이므로 정가 $125 가 가장 적정한 가격입니다. 이 가격에 구매해 주시면 바로 거래를 마무리하겠습니다.",
+      "action": "counter-offer",
+      "price": 125
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $125 를 유지하시는 건 정말 어렵네요. 하지만 저는 거래를 빠르게 마무리하고 싶고, 양쪽 모두에게 만족스러운 조건을 원합니다. 제가 $125 로 정가에 맞춰 구매하겠습니다. 이 가격이면 바로 결제하고 가져갈 수 있습니다. 이 가격으로 합의를 이루시겠어요?",
+      "action": "offer",
+      "price": 125.0
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 405509631,
+      "prompt_tokens": 203,
+      "completion_tokens": 111,
+      "latency_s": 3.5996,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 67765712,
+      "prompt_tokens": 321,
+      "completion_tokens": 82,
+      "latency_s": 2.7284,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1233996783,
+      "prompt_tokens": 365,
+      "completion_tokens": 99,
+      "latency_s": 3.2937,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 301183850,
+      "prompt_tokens": 474,
+      "completion_tokens": 112,
+      "latency_s": 3.4503,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1439167398,
+      "prompt_tokens": 546,
+      "completion_tokens": 86,
+      "latency_s": 2.7515,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1286154871,
+      "prompt_tokens": 652,
+      "completion_tokens": 89,
+      "latency_s": 2.7888,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 255321978,
+      "prompt_tokens": 706,
+      "completion_tokens": 84,
+      "latency_s": 2.7828,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 960323073,
+      "prompt_tokens": 813,
+      "completion_tokens": 91,
+      "latency_s": 2.8887,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 553544324,
+      "prompt_tokens": 866,
+      "completion_tokens": 97,
+      "latency_s": 3.1265,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1548231118,
+      "prompt_tokens": 989,
+      "completion_tokens": 91,
+      "latency_s": 2.9599,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1608809469,
+      "prompt_tokens": 1039,
+      "completion_tokens": 97,
+      "latency_s": 3.091,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 531408580,
+      "prompt_tokens": 1165,
+      "completion_tokens": 93,
+      "latency_s": 3.0398,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 106478956,
+      "prompt_tokens": 1214,
+      "completion_tokens": 97,
+      "latency_s": 2.5027,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 641355011,
+      "prompt_tokens": 1343,
+      "completion_tokens": 93,
+      "latency_s": 2.0257,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 532744228,
+      "prompt_tokens": 1389,
+      "completion_tokens": 97,
+      "latency_s": 2.0094,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 1536040317,
+      "prompt_tokens": 1521,
+      "completion_tokens": 90,
+      "latency_s": 1.6517,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:07+00:00",
+    "finished_at": "2026-10-17T16:56:51+00:00"
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "scenario_id": "scenario-09",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I can offer the Sony iPhone Alarm Clock Dock for $50.0 as listed, since I need the cash quickly and the item is in good condition.",
+      "action": "offer",
+      "price": 50.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need the cash quickly, but I'm looking to get $46.0 for this item. Would you be willing to consider a deal closer to the listed price, or is there any additional value you'd like to include with the purchase?",
+      "action": "counter-offer",
+      "price": 46.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your offer of $46.0. Since my target price is $50.0 and the item is in good working condition with all features included, I’d be willing to consider a deal closer to my price if you’d like any additional perks, such as a one-year warranty or a carrying case. As-is, I stand by $50.0. Would you like to counter with a different amount or accept $46.0 as-is?",
+      "action": "counter-offer",
+      "price": 46.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thank you for clarifying. Since the item is in good condition and includes all features, I can offer it for $48.0 without the warranty or case, as a middle ground. If those extras are important to you, please let me know their value. If you’re satisfied with the item as-is, $48.0 is my final offer before considering accepting $46.0.",
+      "action": "counter-offer",
+      "price": 48.0
+    },
+    {
+      "role": "seller",
+      "utterance": "Thank you for your response. Since my target price is $50.0 and you’re offering $48.0, that’s very close and a reasonable middle ground. Considering the cash need and your fair offer, I’m willing to accept $48.0 for the Sony iPhone Alarm Clock Dock as listed, as long as the item is in good working condition and all features are included. Would you like to proceed with the sale at $48.0, or would you like to discuss further?",
+      "action": "accept",
+      "price": 48.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 48.0,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1553487419,
+      "prompt_tokens": 136,
+      "completion_tokens": 56,
+      "latency_s": 0.6028,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1764895728,
+      "prompt_tokens": 193,
+      "completion_tokens": 78,
+      "latency_s": 0.8375,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1385226511,
+      "prompt_tokens": 247,
+      "completion_tokens": 114,
+      "latency_s": 1.1917,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1285801509,
+      "prompt_tokens": 367,
+      "completion_tokens": 101,
+      "latency_s": 0.9299,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 2124622208,
+      "prompt_tokens": 449,
+      "completion_tokens": 120,
+      "latency_s": 0.9452,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:11+00:00",
+    "finished_at": "2026-10-17T07:10:16+00:00"
+  }
+}

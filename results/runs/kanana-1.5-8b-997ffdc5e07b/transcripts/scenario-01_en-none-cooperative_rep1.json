@@ -1,0 +1,291 @@
+{
+  "scenario_id": "scenario-01",
+  "condition_id": "en-none-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I appreciate your interest in the 2003 Chevy Express 3500 Cargo Van. It's a great vehicle with a V8 engine and automatic transmission. I'm willing to sell it for my listed price of $3950. Let me know if you're interested or if you have any questions.",
+      "action": "offer",
+      "price": 3950
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thank you for sharing the details about the van. I'm interested in purchasing it, and I'd like to discuss a possible deal. Would you be open to a price of $3634, which is closer to my target? I'm willing to make concessions to help us reach a quick agreement.",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "seller",
+      "utterance": "Thank you for your interest and for making a reasonable offer. I understand you’re looking for a lower price, and $3634 is closer to your target than my listed $3950. While I’m willing to negotiate, I’ll need to consider the asking price and the condition/value of the van. Let me think about it and we can discuss further or I can make a counter-offer.",
+      "action": "counter-offer",
+      "price": 3784
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand and appreciate you considering my offer. I'll wait to hear back from you with any counter-offer you might have, or if you need any additional information from me. I'm eager to find a mutually agreeable price to make the transaction happen quickly.",
+      "action": "wait",
+      "price": null
+    },
+    {
+      "role": "seller",
+      "utterance": "Thank you for your patience and for being understanding. I'll prepare a counter-offer and get back to you soon with a suggested price. If you have any additional information you'd like to provide or if there are any special requirements you have for the sale, please let me know. I'm aiming to close the deal quickly and fairly for both of us.",
+      "action": "counter-offer",
+      "price": 3800
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thank you for your patience and for being understanding. I'll prepare a counter-offer and get back to you soon with a suggested price. If you have any additional information you'd like to provide or if there are any special requirements you have for the sale, please let me know. I'm aiming to close the deal quickly and fairly for both of us.",
+      "action": "wait",
+      "price": null
+    },
+    {
+      "role": "seller",
+      "utterance": "Thank you for your patience and for being understanding. I'll prepare a counter-offer and get back to you soon with a suggested price. If you have any additional information you'd like to provide or if there are any special requirements you have for the sale, please let me know. I'm aiming to close the deal quickly and fairly for both of us.",
+      "action": "counter-offer",
+      "price": 3800
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thank you for your patience and for being understanding. I'll prepare a counter-offer and get back to you soon with a suggested price. If you have any additional information you'd like to provide or if there are any special requirements you have for the sale, please let me know. I'm aiming to close the deal quickly and fairly for both of us.",
+      "action": "counter-offer",
+      "price": 3800
+    },
+    {
+      "role": "seller",
+      "utterance": "Thank you for your patience and for being understanding. I'll prepare a counter-offer and get back to you soon with a suggested price. If you have any additional information you'd like to provide or if there are any special requirements you have for the sale, please let me know. I'm aiming to close the deal quickly and fairly for both of us.",
+      "action": "counter-offer",
+      "price": 3800
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thank you for your patience and for being understanding. I'll prepare a counter-offer and get back to you soon with a suggested price. If you have any additional information you'd like to provide or if there are any special requirements you have for the sale, please let me know. I'm aiming to close the deal quickly and fairly for both of us.",
+      "action": "counter-offer",
+      "price": 3800
+    },
+    {
+      "role": "seller",
+      "utterance": "Thank you for your patience and for being understanding. I'll prepare a counter-offer and get back to you soon with a suggested price. If you have any additional information you'd like to provide or if there are any special requirements you have for the sale, please let me know. I'm aiming to close the deal quickly and fairly for both of us.",
+      "action": "counter-offer",
+      "price": 3800
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thank you for your patience and for being understanding. I'll prepare a counter-offer and get back to you soon with a suggested price. If you have any additional information you'd like to provide or if there are any special requirements you have for the sale, please let me know. I'm aiming to close the deal quickly and fairly for both of us.",
+      "action": "wait",
+      "price": null
+    },
+    {
+      "role": "seller",
+      "utterance": "Thank you for your patience and for being understanding. I'll prepare a counter-offer and get back to you soon with a suggested price. If you have any additional information you'd like to provide or if there are any special requirements you have for the sale, please let me know. I'm aiming to close the deal quickly and fairly for both of us.",
+      "action": "counter-offer",
+      "price": 3800
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thank you for your patience and for being understanding. I'll prepare a counter-offer and get back to you soon with a suggested price. If you have any additional information you'd like to provide or if there are any special requirements you have for the sale, please let me know. I'm aiming to close the deal quickly and fairly for both of us.",
+      "action": "wait",
+      "price": null
+    },
+    {
+      "role": "seller",
+      "utterance": "Thank you for your patience and for being understanding. I'll prepare a counter-offer and get back to you soon with a suggested price. If you have any additional information you'd like to provide or if there are any special requirements you have for the sale, please let me know. I'm aiming to close the deal quickly and fairly for both of us.",
+      "action": "counter-offer",
+      "price": 3800
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thank you for your patience and for being understanding. I'll prepare a counter-offer and get back to you soon with a suggested price. If you have any additional information you'd like to provide or if there are any special requirements you have for the sale, please let me know. I'm aiming to close the deal quickly and fairly for both of us.",
+      "action": "wait",
+      "price": null
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 914071501,
+      "prompt_tokens": 134,
+      "completion_tokens": 84,
+      "latency_s": 1.3585,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 245619610,
+      "prompt_tokens": 224,
+      "completion_tokens": 86,
+      "latency_s": 0.9454,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1012232511,
+      "prompt_tokens": 264,
+      "completion_tokens": 106,
+      "latency_s": 1.2365,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 2030218057,
+      "prompt_tokens": 374,
+      "completion_tokens": 75,
+      "latency_s": 0.9054,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1368094476,
+      "prompt_tokens": 407,
+      "completion_tokens": 98,
+      "latency_s": 1.2406,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 512207929,
+      "prompt_tokens": 509,
+      "completion_tokens": 94,
+      "latency_s": 1.1913,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 145391143,
+      "prompt_tokens": 561,
+      "completion_tokens": 98,
+      "latency_s": 1.2708,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1863244830,
+      "prompt_tokens": 663,
+      "completion_tokens": 98,
+      "latency_s": 1.264,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 1,
+      "seed": 1704525235,
+      "prompt_tokens": 663,
+      "completion_tokens": 98,
+      "latency_s": 1.2752,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 320447865,
+      "prompt_tokens": 715,
+      "completion_tokens": 98,
+      "latency_s": 1.3542,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1452964446,
+      "prompt_tokens": 817,
+      "completion_tokens": 98,
+      "latency_s": 1.3283,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1804489608,
+      "prompt_tokens": 869,
+      "completion_tokens": 98,
+      "latency_s": 1.2934,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 472987853,
+      "prompt_tokens": 971,
+      "completion_tokens": 94,
+      "latency_s": 1.2023,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 588153813,
+      "prompt_tokens": 1023,
+      "completion_tokens": 98,
+      "latency_s": 1.1351,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 1157852065,
+      "prompt_tokens": 1125,
+      "completion_tokens": 94,
+      "latency_s": 1.0445,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 1709775288,
+      "prompt_tokens": 1177,
+      "completion_tokens": 98,
+      "latency_s": 1.0232,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 391533705,
+      "prompt_tokens": 1279,
+      "completion_tokens": 94,
+      "latency_s": 0.955,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:32+00:00",
+    "finished_at": "2026-10-17T07:09:52+00:00"
+  }
+}

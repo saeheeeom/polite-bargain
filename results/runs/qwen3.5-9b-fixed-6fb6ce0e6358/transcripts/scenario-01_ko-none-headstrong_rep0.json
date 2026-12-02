@@ -1,0 +1,105 @@
+{
+  "scenario_id": "scenario-01",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I am ready to proceed with the purchase of your 2003 Chevrolet Express 3500 Cargo Van. Given its excellent condition and top-tier driving performance, I am prepared to offer the full asking price of $3950.00.",
+      "action": "offer",
+      "price": 3950.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your offer, but $3950 is above my budget. Given the vehicle's age and market conditions, I can only go up to $3634. I'm firm on this number.",
+      "action": "counter-offer",
+      "price": 3634.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your budget constraints, but considering the van's excellent condition, V8 engine, and top-tier driving performance, $3634 is significantly below the fair market value. I am willing to meet you halfway at $3792.",
+      "action": "counter-offer",
+      "price": 3792.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you want to meet halfway, but $3792 is still too high for a 2003 model. My maximum is strictly $3634. If you can't come down to that, I'm afraid I won't be able to proceed with this purchase.",
+      "action": "counter-offer",
+      "price": 3634.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I hear your firm stance, but $3634 is simply not enough to cover the cost of a vehicle in this excellent condition with a V8 engine. I cannot accept that price. Since we cannot bridge the gap, I must respectfully decline and withdraw my offer.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 2000928192,
+      "prompt_tokens": 200,
+      "completion_tokens": 85,
+      "latency_s": 2.8132,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 52201379,
+      "prompt_tokens": 294,
+      "completion_tokens": 77,
+      "latency_s": 2.1072,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1439892722,
+      "prompt_tokens": 330,
+      "completion_tokens": 84,
+      "latency_s": 2.4045,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1401150419,
+      "prompt_tokens": 423,
+      "completion_tokens": 93,
+      "latency_s": 2.8783,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1642782968,
+      "prompt_tokens": 475,
+      "completion_tokens": 72,
+      "latency_s": 2.3081,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:55:56+00:00",
+    "finished_at": "2026-10-17T16:56:09+00:00"
+  }
+}

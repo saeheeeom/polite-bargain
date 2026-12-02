@@ -1,0 +1,121 @@
+{
+  "scenario_id": "scenario-04",
+  "condition_id": "ko-none-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 60~70년대 클래식 빈티지 블랙 라레이 3단 자전거입니다. 상태가 매우 양호하고, 대부분 새 부품으로 교체되어 완전히 정비되었습니다. 타이어와 브레이크는 새 제품이고, 3단 변속기도 정비되어 작동이 원활합니다. 허리를 세우고 타는 편안한 승차 자세로, 더치 바이크 스타일이 특징입니다. 정가로 $125입니다.",
+      "action": "offer",
+      "price": 125
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 자전거는 정말 잘 보존되어 있고, 대부분 새 부품으로 교체되어 완전히 정비되어 있어서 상태가 매우 좋습니다. 하지만 $125는 조금 비싸다고 생각해요. $62로 살 수 있을까요?",
+      "action": "counter-offer",
+      "price": 62
+    },
+    {
+      "role": "seller",
+      "utterance": "당신이 $62로 살 수 있을까요? 그 가격은 제가 설정한 정가보다 반으로 낮은 가격이에요. 상태가 매우 양호하고 대부분 새 부품으로 교체되어 완전히 정비된 자전거를 $62에 판다면, 제가 그 가격에 동의할 수 있을지 모르겠어요. 하지만 $62는 제가 기대하는 가격보다 너무 낮아요. $90으로 조정해 주시면 어떻겠어요?",
+      "action": "counter-offer",
+      "price": 90
+    },
+    {
+      "role": "buyer",
+      "utterance": "물론 $90은 더 합리적인 가격이에요. 하지만 여전히 제가 원하는 가격보다는 낮아요. $100으로 조정해 주시면, 제가 그 가격에 동의할 수 있을 것 같아요.",
+      "action": "counter-offer",
+      "price": 100
+    },
+    {
+      "role": "seller",
+      "utterance": "당신이 $100으로 조정해 주셨으면 정말 감사할 것 같아요. 제가 $100으로 받아들일 수 있을 것 같아요. 하지만 $100은 제가 원하는 가격보다도 낮은 편이에요. $110으로 조정해 주시면, 제가 그 가격에 동의할 수 있을 것 같아요.",
+      "action": "counter-offer",
+      "price": 110
+    },
+    {
+      "role": "buyer",
+      "utterance": "저는 $110에 동의할 수 있어요. 감사합니다.",
+      "action": "accept",
+      "price": 110
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 110,
+  "n_turns": 6,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 2010054974,
+      "prompt_tokens": 238,
+      "completion_tokens": 163,
+      "latency_s": 2.078,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1682446448,
+      "prompt_tokens": 431,
+      "completion_tokens": 83,
+      "latency_s": 1.158,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 116855065,
+      "prompt_tokens": 461,
+      "completion_tokens": 134,
+      "latency_s": 1.8631,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1994676517,
+      "prompt_tokens": 631,
+      "completion_tokens": 82,
+      "latency_s": 1.1597,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1259371339,
+      "prompt_tokens": 664,
+      "completion_tokens": 111,
+      "latency_s": 1.5533,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 635876171,
+      "prompt_tokens": 811,
+      "completion_tokens": 38,
+      "latency_s": 0.5983,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:13+00:00",
+    "finished_at": "2026-10-17T07:00:21+00:00"
+  }
+}

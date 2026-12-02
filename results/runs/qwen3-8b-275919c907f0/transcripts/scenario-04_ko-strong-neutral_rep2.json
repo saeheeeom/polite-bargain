@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-04",
+  "condition_id": "ko-strong-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 블랙 라레이 3단 자전거는 60~70년대 클래식 빈티지 제품으로, 상태가 매우 양호합니다. 대부분 새 부품으로 교체했으며, 타이어와 브레이크는 새 제품입니다. 3단 변속기도 정비 완료되어 원활하게 작동합니다. 편안한 승차 자세로 허리를 세우고 타는 더치 바이크 스타일이 특징입니다. 정가 $125입니다. 급하게 현금이 필요해서 바로 거래하고 싶습니다.",
+      "action": "offer",
+      "price": 125
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 자전거는 상태가 매우 양호하고 대부분 새 부품으로 교체되어 완전히 정비된 제품입니다. 정가 $125이지만, 급하게 현금이 필요하신다면 $62로 거래해 주시겠습니까?",
+      "action": "offer",
+      "price": 62
+    },
+    {
+      "role": "seller",
+      "utterance": "정말 고마워요. $62는 너무 저렴해요. $125가 정가이니 그 가격으로 거래해 주시면 감사하겠습니다.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 708288950,
+      "prompt_tokens": 236,
+      "completion_tokens": 172,
+      "latency_s": 2.2071,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 852409499,
+      "prompt_tokens": 375,
+      "completion_tokens": 84,
+      "latency_s": 1.1117,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1336641978,
+      "prompt_tokens": 452,
+      "completion_tokens": 62,
+      "latency_s": 0.8206,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "275919c907f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T06:59:35+00:00",
+    "finished_at": "2026-10-17T06:59:39+00:00"
+  }
+}

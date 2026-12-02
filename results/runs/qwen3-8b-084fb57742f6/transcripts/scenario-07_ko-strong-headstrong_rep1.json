@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 집은 방 2개, 욕실 1.5개 타운하우스로 전용 차고와 뒷마당이 있어요. 스토브, 냉장고, 식기세척기, 음식물 처리기 모두 갖춰져 있고, 건물 내 세탁 시설도 이용 가능합니다. 학교와 쇼핑몰이 가까우며 고속도로 진출입이 편리하고 환승센터도 가까워 교통이 편리합니다. 수도세와 쓰레기 처리비는 집주인이 부담하므로 추가 비용이 없어요. 제가 급하게 현금이 필요해서 정가인 $1800에 판매합니다.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 집은 좋은 위치와 편리한 시설을 갖추고 있지만, 제가 목표 가격인 $1656에 고수하고 싶습니다. 더 낮은 가격으로 협상해 주시면 고려해 볼 수 있습니다.",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "당신이 $1656에 고수하고 싶다고 하셨군요. 저는 급하게 현금이 필요해서 정가인 $1800에 판매하고 싶습니다. 더 낮은 가격으로 협상해 주시면 고려해 볼 수 있지만, $1800은 최저 가격입니다.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 583589416,
+      "prompt_tokens": 286,
+      "completion_tokens": 197,
+      "latency_s": 2.7107,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1905382966,
+      "prompt_tokens": 495,
+      "completion_tokens": 88,
+      "latency_s": 1.2878,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1242208404,
+      "prompt_tokens": 527,
+      "completion_tokens": 101,
+      "latency_s": 1.489,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:12+00:00",
+    "finished_at": "2026-10-15T21:56:18+00:00"
+  }
+}

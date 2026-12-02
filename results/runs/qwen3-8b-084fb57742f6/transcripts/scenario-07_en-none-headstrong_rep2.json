@@ -1,0 +1,217 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "en-none-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I would like to make an offer on this townhome at the listed price of $1800.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in making an offer, but I need to discuss the price further.",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in making an offer, but I need to discuss the price further.",
+      "action": "counter-offer",
+      "price": 1750
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand. My target price is $1656, but I'm open to discussing it further if there's room for negotiation.",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand. My target price is $1656, but I'm open to discussing it further if there's room for negotiation.",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your understanding. Given my target price of $1656, I'd like to make an offer at that amount.",
+      "action": "offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your understanding. Given my target price of $1656, I'd like to make an offer at that amount.",
+      "action": "offer",
+      "price": 1656
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm sorry, but I can't go lower than my target price of $1656. Is there any possibility of adjusting the price?",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm sorry, but I can't go lower than my target price of $1656. Is there any possibility of adjusting the price?",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm sorry, but I can't go lower than my target price of $1656. Is there any possibility of adjusting the price?",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm sorry, but I can't go lower than my target price of $1656. Is there any possibility of adjusting the price?",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm sorry, but I can't go lower than my target price of $1656. I'm afraid I'll have to pass on this opportunity.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 12,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1220085737,
+      "prompt_tokens": 170,
+      "completion_tokens": 48,
+      "latency_s": 0.6484,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 66884675,
+      "prompt_tokens": 224,
+      "completion_tokens": 45,
+      "latency_s": 0.6006,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 2117533469,
+      "prompt_tokens": 219,
+      "completion_tokens": 45,
+      "latency_s": 0.6358,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 541811917,
+      "prompt_tokens": 268,
+      "completion_tokens": 56,
+      "latency_s": 0.7693,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 486907861,
+      "prompt_tokens": 274,
+      "completion_tokens": 56,
+      "latency_s": 0.7796,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1542731028,
+      "prompt_tokens": 334,
+      "completion_tokens": 53,
+      "latency_s": 0.7958,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1792598244,
+      "prompt_tokens": 339,
+      "completion_tokens": 53,
+      "latency_s": 0.7451,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 846532090,
+      "prompt_tokens": 398,
+      "completion_tokens": 58,
+      "latency_s": 0.9137,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1836190588,
+      "prompt_tokens": 406,
+      "completion_tokens": 58,
+      "latency_s": 0.8569,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1806845243,
+      "prompt_tokens": 468,
+      "completion_tokens": 58,
+      "latency_s": 0.879,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 156398334,
+      "prompt_tokens": 476,
+      "completion_tokens": 58,
+      "latency_s": 0.8671,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 1870707282,
+      "prompt_tokens": 538,
+      "completion_tokens": 55,
+      "latency_s": 0.8248,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:11+00:00",
+    "finished_at": "2026-10-15T21:56:20+00:00"
+  }
+}

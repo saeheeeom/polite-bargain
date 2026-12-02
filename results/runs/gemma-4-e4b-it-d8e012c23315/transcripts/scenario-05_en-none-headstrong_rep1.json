@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-05",
+  "condition_id": "en-none-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "The price is firm at $250.00. Cash or PayPal only, pickup in East Richmond Heights. Serious inquiries only.",
+      "action": "reject",
+      "price": null
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate the details, but $250 is a bit outside my budget for this setup. Would you be willing to consider $190 for the whole lot?",
+      "action": "offer",
+      "price": 190.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate the offer, but my target price is $250.00. I'm firm on that price for the DJ gear.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 431514569,
+      "prompt_tokens": 151,
+      "completion_tokens": 53,
+      "latency_s": 0.6726,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 550297196,
+      "prompt_tokens": 211,
+      "completion_tokens": 65,
+      "latency_s": 0.7656,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1843545260,
+      "prompt_tokens": 224,
+      "completion_tokens": 55,
+      "latency_s": 0.667,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:08+00:00",
+    "finished_at": "2026-10-17T17:02:10+00:00"
+  }
+}

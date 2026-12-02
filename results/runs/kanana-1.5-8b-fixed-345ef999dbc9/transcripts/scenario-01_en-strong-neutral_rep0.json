@@ -1,0 +1,116 @@
+{
+  "scenario_id": "scenario-01",
+  "condition_id": "en-strong-neutral",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I appreciate your interest in the 2003 Chevy Express 3500 Cargo Van. It's a great vehicle with a V8 engine and automatic transmission. Given that I need to sell it quickly and get the cash promptly, I'd like to discuss a possible deal. Would you be willing to meet the listing price of $3950.00?",
+      "action": "offer",
+      "price": 3950
+    },
+    {
+      "role": "buyer",
+      "utterance": "The van looks like a good fit for me, but I'm working with a budget of around $3634.00. Is there any flexibility on the price, or are you open to negotiating? For example, I could offer to pick it up as-is or pay in cash to help you get a better deal.",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "seller",
+      "utterance": "Thank you for your interest and for offering to pick it up as-is and pay in cash. I appreciate your flexibility! Given your budget of $3634, I am open to negotiating. Since the van is in good condition and runs great, I can consider going below the listing price. Would you be interested in a discounted price of $3800, and would you still be able to pick it up as-is and pay in cash?",
+      "action": "counter-offer",
+      "price": 3800
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate you coming down to $3800. That's a bit closer to my target, but I'm still a bit above my ideal price of $3634. If we can go to $3800, I can include an additional perk—would you like me to throw in a set of floor mats and a full tank of gas? This would help offset the difference somewhat and make the van even more value for you.",
+      "action": "counter-offer",
+      "price": 3800
+    },
+    {
+      "role": "seller",
+      "utterance": "That sounds like a great perk—adding floor mats and a full tank of gas would definitely make the van more appealing and save you some extra costs. To summarize, you’re offering $3800 for the van, with the addition of floor mats and a full tank of gas. I’m willing to accept that deal, as it’s very reasonable and includes some extra value for you. Would you like to finalize the sale at $3800, or is there anything else you need to check before we move forward?",
+      "action": "accept",
+      "price": 3800
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 3800,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1278367982,
+      "prompt_tokens": 153,
+      "completion_tokens": 103,
+      "latency_s": 1.1409,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 280543486,
+      "prompt_tokens": 153,
+      "completion_tokens": 94,
+      "latency_s": 0.8756,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 293486979,
+      "prompt_tokens": 222,
+      "completion_tokens": 90,
+      "latency_s": 0.8743,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 181714094,
+      "prompt_tokens": 315,
+      "completion_tokens": 109,
+      "latency_s": 1.0988,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1400313282,
+      "prompt_tokens": 404,
+      "completion_tokens": 107,
+      "latency_s": 1.15,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 474933731,
+      "prompt_tokens": 519,
+      "completion_tokens": 122,
+      "latency_s": 1.3047,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:04+00:00",
+    "finished_at": "2026-10-17T07:10:10+00:00"
+  }
+}

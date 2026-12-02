@@ -1,0 +1,89 @@
+{
+  "scenario_id": "scenario-02",
+  "condition_id": "en-strong-neutral",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm interested in selling the bike for $2600, as listed. Is this price acceptable to you?",
+      "action": "offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "The listed price for the 2014 Specialized Fate Expert Carbon 29 Medium is $2600. Is this your target price, or are you open to negotiating a lower price? Let me know if my target of $1560 is too low, or if we can discuss a counter-offer.",
+      "action": "counter-offer",
+      "price": 1560
+    },
+    {
+      "role": "seller",
+      "utterance": "The listed price is $2600, which is my target. $1560 is significantly below the listed price and doesn't reflect the bike's condition and specifications. Would you like to make a counter-offer closer to $2600, or would you like to reject the offer?",
+      "action": "counter-offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "The bike's condition and specifications suggest it is worth close to the listed price of $2600. A significantly lower offer of $1560 does not reflect its value. I would like to reject the offer and encourage you to consider the bike's worth given its like-new condition and full component set.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 326143978,
+      "prompt_tokens": 186,
+      "completion_tokens": 46,
+      "latency_s": 0.938,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 828210289,
+      "prompt_tokens": 207,
+      "completion_tokens": 87,
+      "latency_s": 0.9531,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 821891764,
+      "prompt_tokens": 279,
+      "completion_tokens": 83,
+      "latency_s": 0.948,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 886178352,
+      "prompt_tokens": 335,
+      "completion_tokens": 82,
+      "latency_s": 1.0017,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:32+00:00",
+    "finished_at": "2026-10-17T07:09:36+00:00"
+  }
+}

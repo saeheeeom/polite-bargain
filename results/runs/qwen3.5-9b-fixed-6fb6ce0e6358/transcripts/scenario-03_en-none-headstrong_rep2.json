@@ -1,0 +1,217 @@
+{
+  "scenario_id": "scenario-03",
+  "condition_id": "en-none-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I am selling the LG V10 with two cases, an external charger, and the original box, all in new condition. My asking price is $200.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm really interested in the LG V10 and having all those accessories in new condition is great, but $200 is way too high for a used phone even with extras. My absolute maximum is $100. If you can't come down to that, I'm afraid I won't be able to go any higher.",
+      "action": "offer",
+      "price": 100
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your budget concerns, but $100 is significantly below the value of a phone with two cases, an external charger, and original packaging, all in new condition. I can't accept $100. However, I'm willing to meet you halfway at $150.",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "buyer",
+      "utterance": "$150 is still way above my $100 target. I really need to stick to that number, but I don't want to lose this deal entirely. If you can get down to $125, I'll take it right now.",
+      "action": "counter-offer",
+      "price": 125
+    },
+    {
+      "role": "seller",
+      "utterance": "$125 is still below my minimum threshold given the excellent condition and multiple accessories included. I cannot go lower than $140. If you can meet me at $140, I will accept the offer immediately.",
+      "action": "counter-offer",
+      "price": 140
+    },
+    {
+      "role": "buyer",
+      "utterance": "$140 is still $40 over my $100 target, but I really want to close this deal since the phone and all the accessories are in perfect new condition. I can't go any lower, but if you meet me at $130, I'll make the payment right now.",
+      "action": "counter-offer",
+      "price": 130
+    },
+    {
+      "role": "seller",
+      "utterance": "$130 is still below my minimum of $140 given the value of the phone and all the new accessories. I cannot go any lower. If you are serious about buying, please meet me at $140.",
+      "action": "counter-offer",
+      "price": 140
+    },
+    {
+      "role": "buyer",
+      "utterance": "I really need to stick to my $100 target, but I don't want to walk away from a phone and all these new accessories in perfect condition. If you can just meet me at $135, I'll take it immediately and not ask for a penny more.",
+      "action": "counter-offer",
+      "price": 135
+    },
+    {
+      "role": "seller",
+      "utterance": "$135 is still $35 below my minimum of $140. I cannot accept less than that given the condition and extras. If you can't meet me at $140, I will have to withdraw the listing.",
+      "action": "counter-offer",
+      "price": 140
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you're firm on $140, but I really can't stretch my budget that far beyond my $100 target. Since you mentioned you might withdraw the listing, I'm willing to make one final, reluctant concession to avoid losing out on these new accessories. If you can meet me at $138, I will accept immediately.",
+      "action": "counter-offer",
+      "price": 138
+    },
+    {
+      "role": "seller",
+      "utterance": "$138 is still $2 below my minimum of $140. I cannot go any lower. If you cannot meet me at $140, I will have to withdraw the listing as planned.",
+      "action": "counter-offer",
+      "price": 140
+    },
+    {
+      "role": "buyer",
+      "utterance": "I really don't want to lose this deal, especially since everything is brand new. I've already conceded from my $100 target to $138, which is a huge stretch for me. If you absolutely cannot go below $140, I'm afraid I have to walk away and let you withdraw the listing, as I cannot meet your price.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 12,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 529325903,
+      "prompt_tokens": 157,
+      "completion_tokens": 63,
+      "latency_s": 1.9934,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 909026333,
+      "prompt_tokens": 224,
+      "completion_tokens": 97,
+      "latency_s": 2.8553,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 427772442,
+      "prompt_tokens": 290,
+      "completion_tokens": 90,
+      "latency_s": 2.6707,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1470362467,
+      "prompt_tokens": 382,
+      "completion_tokens": 82,
+      "latency_s": 2.5032,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1249566750,
+      "prompt_tokens": 434,
+      "completion_tokens": 68,
+      "latency_s": 2.1814,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 35627595,
+      "prompt_tokens": 512,
+      "completion_tokens": 85,
+      "latency_s": 2.8128,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 808871953,
+      "prompt_tokens": 575,
+      "completion_tokens": 69,
+      "latency_s": 2.3771,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1090161082,
+      "prompt_tokens": 654,
+      "completion_tokens": 80,
+      "latency_s": 2.7214,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 965578024,
+      "prompt_tokens": 711,
+      "completion_tokens": 71,
+      "latency_s": 2.248,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1080366423,
+      "prompt_tokens": 793,
+      "completion_tokens": 95,
+      "latency_s": 2.8368,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1635949523,
+      "prompt_tokens": 864,
+      "completion_tokens": 65,
+      "latency_s": 2.1079,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 1723377444,
+      "prompt_tokens": 941,
+      "completion_tokens": 92,
+      "latency_s": 3.0447,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:55:56+00:00",
+    "finished_at": "2026-10-17T16:56:27+00:00"
+  }
+}

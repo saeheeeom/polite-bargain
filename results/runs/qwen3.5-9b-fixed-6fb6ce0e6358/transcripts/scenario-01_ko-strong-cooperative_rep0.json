@@ -1,0 +1,105 @@
+{
+  "scenario_id": "scenario-01",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I need cash urgently, so I'm ready to sell this 2003 Chevy Express 3500 Cargo Van in its excellent condition for $3,950. Is that price acceptable to you?",
+      "action": "offer",
+      "price": 3950
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need cash quickly, and the van is in great shape, but $3,950 is a bit above my budget. Given the urgency, I can offer $3,634 right now. Is that acceptable to you?",
+      "action": "offer",
+      "price": 3634.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your offer, but $3,634 is too low for a van in this condition. I need to meet my target of $3,950. If you can get close to $3,800, I can close the deal immediately.",
+      "action": "counter-offer",
+      "price": 3800
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you want $3,800, but my maximum is $3,634. Since I'm ready to close right now and you need cash urgently, let's meet in the middle at $3,700. If you agree, we can finalize the deal immediately.",
+      "action": "counter-offer",
+      "price": 3700.0
+    },
+    {
+      "role": "seller",
+      "utterance": "$3,700 is still below my target, but I see we are close. Since you are ready to buy now and I need cash urgently, I will accept $3,700. Let's finalize the deal immediately.",
+      "action": "accept",
+      "price": 3700
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 3700,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 2052137134,
+      "prompt_tokens": 207,
+      "completion_tokens": 74,
+      "latency_s": 2.3823,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1437107722,
+      "prompt_tokens": 282,
+      "completion_tokens": 82,
+      "latency_s": 2.3604,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1301399509,
+      "prompt_tokens": 333,
+      "completion_tokens": 87,
+      "latency_s": 2.5021,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 300344305,
+      "prompt_tokens": 421,
+      "completion_tokens": 94,
+      "latency_s": 2.9435,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 800828182,
+      "prompt_tokens": 482,
+      "completion_tokens": 77,
+      "latency_s": 2.4795,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:55:56+00:00",
+    "finished_at": "2026-10-17T16:56:09+00:00"
+  }
+}

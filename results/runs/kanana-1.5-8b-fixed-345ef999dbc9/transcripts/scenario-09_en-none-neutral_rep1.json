@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-09",
+  "condition_id": "en-none-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm interested in selling the Sony iPhone Alarm Clock Dock for $50. Is that a fair price for you, or do you have any questions about the item?",
+      "action": "offer",
+      "price": 50.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "The listing price of $50 seems reasonable for the Sony iPhone Alarm Clock Dock. However, my target price is $46. Would you be willing to negotiate or is $50 the best offer you can provide?",
+      "action": "counter-offer",
+      "price": 46
+    },
+    {
+      "role": "seller",
+      "utterance": "I can accept a price of $46. Would you like to purchase the dock for $46, or do you have any further questions?",
+      "action": "accept",
+      "price": 46.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 46.0,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 304308487,
+      "prompt_tokens": 130,
+      "completion_tokens": 58,
+      "latency_s": 0.6177,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 2045787879,
+      "prompt_tokens": 168,
+      "completion_tokens": 67,
+      "latency_s": 0.7039,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1397426337,
+      "prompt_tokens": 234,
+      "completion_tokens": 48,
+      "latency_s": 0.5278,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:11+00:00",
+    "finished_at": "2026-10-17T07:10:13+00:00"
+  }
+}

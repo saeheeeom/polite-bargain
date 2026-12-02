@@ -1,0 +1,57 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "en-none-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "Hello, I'm interested in your 2014 Nissan Rogue. I'm prepared to offer $11,000 for it.",
+      "action": "offer",
+      "price": 11000.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thank you for your interest. I appreciate the offer, but $11,000 is the asking price, and I'm not looking to go any lower than that right now.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 2,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1453628095,
+      "prompt_tokens": 167,
+      "completion_tokens": 64,
+      "latency_s": 0.8032,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 896397412,
+      "prompt_tokens": 230,
+      "completion_tokens": 64,
+      "latency_s": 0.7742,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:10+00:00",
+    "finished_at": "2026-10-17T17:02:11+00:00"
+  }
+}

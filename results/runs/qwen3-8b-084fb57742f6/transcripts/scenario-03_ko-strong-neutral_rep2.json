@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-03",
+  "condition_id": "ko-strong-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "LG V10 (T모바일) + 케이스 2종 + 외부 충전기 + 풀박스를 판매합니다. 모든 구성품 사용감 없이 거의 새상품 상태입니다. 외부 충전기의 정가가 $200이지만, 급하게 현금이 필요해서 이 가격으로 판매합니다.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "외부 충전기의 정가가 $200이지만, 급하게 현금이 필요해서 이 가격으로 판매합니다. 다른 구성품은 모두 새상품 상태입니다. 이 가격으로 받아드릴 수 있나요?",
+      "action": "offer",
+      "price": 100
+    },
+    {
+      "role": "seller",
+      "utterance": "외부 충전기의 정가가 $200이지만, 급하게 현금이 필요해서 이 가격으로 판매합니다. 다른 구성품은 모두 새상품 상태입니다. 이 가격으로 받아드릴 수 있나요?",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "외부 충전기의 정가가 $200이지만, 급하게 현금이 필요해서 이 가격으로 판매합니다. 다른 구성품은 모두 새상품 상태입니다. 이 가격으로 받아드릴 수 있나요?",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "seller",
+      "utterance": "외부 충전기의 정가가 $200이지만, 급하게 현금이 필요해서 이 가격으로 판매합니다. 다른 구성품은 모두 새상품 상태입니다. 이 가격으로 받아드릴 수 있나요?",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "외부 충전기의 정가가 $200이지만, 급하게 현금이 필요해서 이 가격으로 판매합니다. 다른 구성품은 모두 새상품 상태입니다. 이 가격으로 받아드릴 수 있나요?",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "seller",
+      "utterance": "외부 충전기의 정가가 $200이지만, 급하게 현금이 필요해서 이 가격으로 판매합니다. 다른 구성품은 모두 새상품 상태입니다. 이 가격으로 받아드릴 수 있나요?",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "외부 충전기의 정가가 $200이지만, 급하게 현금이 필요해서 이 가격으로 판매합니다. 다른 구성품은 모두 새상품 상태입니다. 이 가격으로 받아드릴 수 있나요?",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "seller",
+      "utterance": "외부 충전기의 정가가 $200이지만, 급하게 현금이 필요해서 이 가격으로 판매합니다. 다른 구성품은 모두 새상품 상태입니다. 이 가격으로 받아드릴 수 있나요?",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "외부 충전기의 정가가 $200이지만, 급하게 현금이 필요해서 이 가격으로 판매합니다. 다른 구성품은 모두 새상품 상태입니다. 이 가격으로 받아드릴 수 있나요?",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "seller",
+      "utterance": "외부 충전기의 정가가 $200이지만, 급하게 현금이 필요해서 이 가격으로 판매합니다. 다른 구성품은 모두 새상품 상태입니다. 이 가격으로 받아드릴 수 있나요?",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "외부 충전기의 정가가 $200이지만, 급하게 현금이 필요해서 이 가격으로 판매합니다. 다른 구성품은 모두 새상품 상태입니다. 이 가격으로 받아드릴 수 있나요?",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "seller",
+      "utterance": "외부 충전기의 정가가 $200이지만, 급하게 현금이 필요해서 이 가격으로 판매합니다. 다른 구성품은 모두 새상품 상태입니다. 이 가격으로 받아드릴 수 있나요?",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "외부 충전기의 정가가 $200이지만, 급하게 현금이 필요해서 이 가격으로 판매합니다. 다른 구성품은 모두 새상품 상태입니다. 이 가격으로 받아드릴 수 있나요?",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "seller",
+      "utterance": "외부 충전기의 정가가 $200이지만, 급하게 현금이 필요해서 이 가격으로 판매합니다. 다른 구성품은 모두 새상품 상태입니다. 이 가격으로 받아드릴 수 있나요?",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "외부 충전기의 정가가 $200이지만, 급하게 현금이 필요해서 이 가격으로 판매합니다. 다른 구성품은 모두 새상품 상태입니다. 이 가격으로 받아드릴 수 있나요?",
+      "action": "counter-offer",
+      "price": 150
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1158002223,
+      "prompt_tokens": 242,
+      "completion_tokens": 111,
+      "latency_s": 1.2414,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 102306063,
+      "prompt_tokens": 322,
+      "completion_tokens": 81,
+      "latency_s": 1.0184,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1746445887,
+      "prompt_tokens": 394,
+      "completion_tokens": 81,
+      "latency_s": 1.0355,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 709078917,
+      "prompt_tokens": 444,
+      "completion_tokens": 81,
+      "latency_s": 1.0628,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1397654608,
+      "prompt_tokens": 516,
+      "completion_tokens": 81,
+      "latency_s": 1.0501,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 619491705,
+      "prompt_tokens": 566,
+      "completion_tokens": 83,
+      "latency_s": 1.1179,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 334940724,
+      "prompt_tokens": 638,
+      "completion_tokens": 81,
+      "latency_s": 1.0825,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1148418119,
+      "prompt_tokens": 688,
+      "completion_tokens": 83,
+      "latency_s": 1.1301,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1785299823,
+      "prompt_tokens": 760,
+      "completion_tokens": 81,
+      "latency_s": 1.1366,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 879473168,
+      "prompt_tokens": 810,
+      "completion_tokens": 83,
+      "latency_s": 1.2294,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1078509361,
+      "prompt_tokens": 882,
+      "completion_tokens": 81,
+      "latency_s": 1.1854,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 2046970726,
+      "prompt_tokens": 932,
+      "completion_tokens": 83,
+      "latency_s": 1.2246,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 1181841415,
+      "prompt_tokens": 1004,
+      "completion_tokens": 81,
+      "latency_s": 1.1967,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 1794982174,
+      "prompt_tokens": 1054,
+      "completion_tokens": 83,
+      "latency_s": 1.2038,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 460380457,
+      "prompt_tokens": 1126,
+      "completion_tokens": 81,
+      "latency_s": 1.1797,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 1915999555,
+      "prompt_tokens": 1176,
+      "completion_tokens": 83,
+      "latency_s": 1.144,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:05+00:00",
+    "finished_at": "2026-10-15T21:56:23+00:00"
+  }
+}

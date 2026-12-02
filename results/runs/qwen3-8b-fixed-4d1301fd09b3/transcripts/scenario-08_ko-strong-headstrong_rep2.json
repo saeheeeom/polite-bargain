@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-08",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 아이폰 7 플러스는 미개봉 상태로 완전히 새 상태에요. 제트블랙 색상이 정말 예뻐요. 정가 $780이니 이 가격에 바로 팔 수 있어요. 급하게 현금이 필요하시다면 이 가격으로 빠르게 결정해 주시면 됩니다.",
+      "action": "offer",
+      "price": 780
+    },
+    {
+      "role": "buyer",
+      "utterance": "저희가 제시한 $717은 이미 매우 좋은 가격이에요. 더 낮은 가격은 더 이상 생각하지 않으실 거예요?",
+      "action": "offer",
+      "price": 717
+    },
+    {
+      "role": "seller",
+      "utterance": "저희가 제시한 $717은 좋은 가격이긴 하지만, 정가 $780에 판매하고자 하는 점을 말씀드렸으니, 이 가격으로 결정해 주시면 빠르게 거래를 마칠 수 있어요. 더 낮은 가격은 고려하지 않으실 거예요.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 337498675,
+      "prompt_tokens": 233,
+      "completion_tokens": 107,
+      "latency_s": 1.5731,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 2057632722,
+      "prompt_tokens": 353,
+      "completion_tokens": 63,
+      "latency_s": 0.9486,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 907908195,
+      "prompt_tokens": 382,
+      "completion_tokens": 96,
+      "latency_s": 1.6018,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:21+00:00",
+    "finished_at": "2026-10-17T07:00:25+00:00"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "scenario_id": "scenario-08",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "error": "protocol violation: opening_not_offer",
+      "raw": "{\n  \"utterance\": \"이 아이폰 7 플러스는 미개봉 상태로 완전히 새 상태입니다. 제트블랙 색상으로, 자급제라서 해외 유심도 바로 사용 가능해요. 정가 $780이지만, 지금 바로 $750에 판매할 수 있어요.\",\n  \"action\": \"counter-offer\",\n  \"price\": 750\n}"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1042983738,
+      "prompt_tokens": 233,
+      "completion_tokens": 102,
+      "latency_s": 1.4693,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 1929930545,
+      "prompt_tokens": 233,
+      "completion_tokens": 108,
+      "latency_s": 1.6175,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 324724202,
+      "prompt_tokens": 233,
+      "completion_tokens": 98,
+      "latency_s": 1.6615,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:20+00:00",
+    "finished_at": "2026-10-17T07:00:25+00:00"
+  }
+}

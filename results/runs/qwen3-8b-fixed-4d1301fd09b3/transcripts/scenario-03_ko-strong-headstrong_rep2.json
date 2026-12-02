@@ -1,0 +1,89 @@
+{
+  "scenario_id": "scenario-03",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 제품은 거의 새상품 상태로, 모든 구성품이 사용감이 없어요. 외부 충전기까지 포함되어 있어서, $200에 판매합니다. 급하게 현금이 필요하신다면, 이 가격으로 바로 거래할 수 있어요.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "저희가 제시한 가격은 $100이에요. 외부 충전기까지 포함된 상태라, 이 가격이 최종입니다. 더 높은 가격을 원하시면, 다른 사람에게 판매하시길 권해드려요.",
+      "action": "counter-offer",
+      "price": 100
+    },
+    {
+      "role": "seller",
+      "utterance": "저희가 제시한 $100은 너무 낮은 가격이에요. 외부 충전기까지 포함된 상태라, 최소 $150 이상은 해야 할 것 같아요. 더 많은 금액을 원하시면, 다른 사람에게 판매하시길 권해드려요.",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "buyer",
+      "utterance": "저희가 제시한 $100은 최종 가격입니다. 외부 충전기 포함 여부와 상관없이, 이 가격은 저희가 감당할 수 있는 최대입니다. 더 높은 가격을 원하시면, 다른 사람에게 판매하시길 권해드려요.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 787811436,
+      "prompt_tokens": 255,
+      "completion_tokens": 88,
+      "latency_s": 1.0622,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 126988932,
+      "prompt_tokens": 356,
+      "completion_tokens": 90,
+      "latency_s": 1.2058,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 30565071,
+      "prompt_tokens": 410,
+      "completion_tokens": 95,
+      "latency_s": 1.3196,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1935955728,
+      "prompt_tokens": 523,
+      "completion_tokens": 89,
+      "latency_s": 1.2374,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:12+00:00",
+    "finished_at": "2026-10-17T07:00:17+00:00"
+  }
+}

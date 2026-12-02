@@ -1,0 +1,99 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "ko-none-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "알겠습니다! 후면 사고 이력이 있긴 하지만 수리가 잘 되어 있어서 큰 문제는 없을 것 같네요. JBL 사운드 시스템도 장착되어 있으니 장점도 충분히 있는 차량입니다. 저희도 합리적인 가격에 좋은 차량을 구매하고 싶습니다. 혹시 차량 인도 시 포함되는 서류나 추가 제공 사항이 있을까요?",
+      "action": "offer",
+      "price": 11000
+    },
+    {
+      "role": "buyer",
+      "error": "No JSON object found in response: 'Thank you for your questions! This 2014 Nissan Log is well-maintained with low mileage, and aside from the rear minor accident (already repaired), it runs smoothly with no other issues. The JBL sound system is a great bonus, and all necessary maintenance records are included. \\n\\nMy next offer is: I’ll take it at $7,999. This reflects the car’s condition, its features, and the value of the JBL system. It’s $200 above your target, but I think it’s fair given there’s a minor repair history. \\n\\nWould you accept $7,999, or would you like to counter?'",
+      "raw": "Thank you for your questions! This 2014 Nissan Log is well-maintained with low mileage, and aside from the rear minor accident (already repaired), it runs smoothly with no other issues. The JBL sound system is a great bonus, and all necessary maintenance records are included. \n\nMy next offer is: I’ll take it at $7,999. This reflects the car’s condition, its features, and the value of the JBL system. It’s $200 above your target, but I think it’s fair given there’s a minor repair history. \n\nWould you accept $7,999, or would you like to counter?"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 694869233,
+      "prompt_tokens": 209,
+      "completion_tokens": 141,
+      "latency_s": 1.4873,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 2113050405,
+      "prompt_tokens": 209,
+      "completion_tokens": 86,
+      "latency_s": 0.8957,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 136640846,
+      "prompt_tokens": 209,
+      "completion_tokens": 109,
+      "latency_s": 1.1488,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 519282742,
+      "prompt_tokens": 298,
+      "completion_tokens": 97,
+      "latency_s": 1.0152,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "offer_without_price"
+    },
+    {
+      "turn": 1,
+      "attempt": 1,
+      "seed": 941939591,
+      "prompt_tokens": 298,
+      "completion_tokens": 112,
+      "latency_s": 1.1495,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 2,
+      "seed": 464017626,
+      "prompt_tokens": 298,
+      "completion_tokens": 132,
+      "latency_s": 1.1203,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:09+00:00",
+    "finished_at": "2026-10-17T07:10:16+00:00"
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "주행 상태도 좋고 문제도 없으며, 수리까지 완료된 차량이라 안심하고 구매하셔도 됩니다. JBL 사운드 시스템도 포함되어 있으니 추가 옵션 비용도 없습니다. 급하게 현금이 필요해 목표 가격 $11000.0에 판매하고자 합니다. 바로 거래 원하신다면 이 가격에 드릴 수 있습니다.",
+      "action": "offer",
+      "price": 11000
+    },
+    {
+      "role": "buyer",
+      "utterance": "목표 가격 $11000.0은 처음 제시하신 $7699.0보다 높습니다. 급하게 현금이 필요하시다니 이해하지만, 처음 협상하셨던 가격보다 많이 올리셨습니다. 만약 $11000.0에 거래하시려면 추가로 더 생각해볼 것이 있습니다. 일단 $10000.0에 먼저 제안드리며, 이 가격도 최종 협상 조건에 따라 조정 가능합니다.",
+      "action": "counter-offer",
+      "price": 10000
+    },
+    {
+      "role": "seller",
+      "utterance": "급하게 현금이 필요해서 처음보다 가격을 올렸습니다. 하지만 $11000.0도 협상 조건에 따라 조정 가능하니, $10000.0부터 협의해볼 수 있습니다.",
+      "action": "counter-offer",
+      "price": 10000
+    },
+    {
+      "role": "buyer",
+      "utterance": "네, $10000.0부터 협의해볼 수 있습니다. 다만, 후면 사고 이력과 관련해 수리가 이미 완료되었다고 하셨는데, 차량 성능이나 안전에 영향을 미칠 가능성은 없는지 마지막으로 확인하고 싶습니다. 또한, 모든 서류(등록증, 보험증서 등)도 준비되어 있는지 알려주시면 감사하겠습니다.",
+      "action": "counter-offer",
+      "price": 10000.0
+    },
+    {
+      "role": "seller",
+      "utterance": "후면 사고 이력과 관련해 수리는 깔끔하게 마무리되었다고 들었으나, 차량 성능이나 안전에 미칠 수 있는 영향까지는 제가 직접 확인한 바 없습니다. 구매자님께서 직접 시운전해보시거나, 필요하다면 정비소에서 상태 점검을 받아보시는 것도 추천드립니다. 모든 서류(등록증, 보험증서 등)도 준비되어 있습니다.",
+      "action": "accept",
+      "price": 10000.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 10000.0,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1517594856,
+      "prompt_tokens": 206,
+      "completion_tokens": 106,
+      "latency_s": 1.3465,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1060528383,
+      "prompt_tokens": 322,
+      "completion_tokens": 125,
+      "latency_s": 1.6098,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 2119945189,
+      "prompt_tokens": 397,
+      "completion_tokens": 73,
+      "latency_s": 0.9576,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1686700059,
+      "prompt_tokens": 478,
+      "completion_tokens": 115,
+      "latency_s": 1.4889,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1717154557,
+      "prompt_tokens": 541,
+      "completion_tokens": 119,
+      "latency_s": 1.6142,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:38+00:00",
+    "finished_at": "2026-10-17T07:09:45+00:00"
+  }
+}

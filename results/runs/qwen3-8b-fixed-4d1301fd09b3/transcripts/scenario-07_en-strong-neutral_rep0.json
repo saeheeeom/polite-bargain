@@ -1,0 +1,84 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "en-strong-neutral",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm really interested in this townhome, and I believe the price is fair given the features and location. I'm willing to offer $1800 for it.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "I think the price is a bit high for the condition and the features. I'd like to make a counter-offer of $1656.",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your perspective, but I believe the price is fair considering the condition, features, and location. I'm not willing to lower my offer below $1800.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 353739673,
+      "prompt_tokens": 189,
+      "completion_tokens": 61,
+      "latency_s": 0.898,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 1945598928,
+      "prompt_tokens": 189,
+      "completion_tokens": 61,
+      "latency_s": 0.8845,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1697663762,
+      "prompt_tokens": 223,
+      "completion_tokens": 59,
+      "latency_s": 0.8352,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 684046276,
+      "prompt_tokens": 285,
+      "completion_tokens": 53,
+      "latency_s": 0.7768,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:17+00:00",
+    "finished_at": "2026-10-17T07:00:21+00:00"
+  }
+}

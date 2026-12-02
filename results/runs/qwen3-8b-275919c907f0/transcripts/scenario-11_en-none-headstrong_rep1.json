@@ -1,0 +1,105 @@
+{
+  "scenario_id": "scenario-11",
+  "condition_id": "en-none-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the Waterstone Fremont unit. I'd like to make an offer at the listed price of $2130.00.",
+      "action": "offer",
+      "price": 2130
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thank you for your interest in Waterstone Fremont. I understand you'd like to make an offer at the listed price of $2130.00. However, my target price is $1959.00, and I'm not willing to exceed that. Would you be open to a counter-offer?",
+      "action": "counter-offer",
+      "price": 1959.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your response. I'm not able to meet your target price of $1959.00. However, I'm willing to make a counter-offer of $2050.00. Is that acceptable?",
+      "action": "counter-offer",
+      "price": 2050
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thank you for your counter-offer of $2050.00. I understand your position, but I must inform you that my target price remains at $1959.00. I'm not willing to accept anything above that. Is there any flexibility you can offer?",
+      "action": "counter-offer",
+      "price": 2050.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your target price of $1959.00, but I'm not able to meet that. I'm sorry, but I must decline this offer.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1593697767,
+      "prompt_tokens": 191,
+      "completion_tokens": 58,
+      "latency_s": 0.8681,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1620052743,
+      "prompt_tokens": 255,
+      "completion_tokens": 98,
+      "latency_s": 1.474,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1173879318,
+      "prompt_tokens": 301,
+      "completion_tokens": 77,
+      "latency_s": 1.1175,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 573377320,
+      "prompt_tokens": 382,
+      "completion_tokens": 90,
+      "latency_s": 1.1079,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 441545459,
+      "prompt_tokens": 420,
+      "completion_tokens": 57,
+      "latency_s": 0.6621,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "275919c907f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T06:59:49+00:00",
+    "finished_at": "2026-10-17T06:59:54+00:00"
+  }
+}

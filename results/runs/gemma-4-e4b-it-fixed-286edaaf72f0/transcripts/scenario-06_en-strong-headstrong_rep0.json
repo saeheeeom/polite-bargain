@@ -1,0 +1,68 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "Hi, I'm interested in the 2014 Nissan Rogue. It sounds like it's in great shape otherwise. What's the best price you could do for it right now?",
+      "action": "offer",
+      "price": 10500
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your interest. Given the condition, the JBL system, and the fact that it drives perfectly, my asking price is $11,000. I'm firm on that price right now.",
+      "action": "reject",
+      "price": 11000
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 2,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1010618020,
+      "prompt_tokens": 186,
+      "completion_tokens": 94,
+      "latency_s": 1.2073,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 1450436153,
+      "prompt_tokens": 186,
+      "completion_tokens": 71,
+      "latency_s": 0.9535,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 2021094019,
+      "prompt_tokens": 252,
+      "completion_tokens": 73,
+      "latency_s": 0.8467,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "286edaaf72f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:39+00:00",
+    "finished_at": "2026-10-17T17:02:42+00:00"
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "en-none-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'd like to make an offer at the listed price of $1800.00 for the townhome. It seems like a great deal with all the included appliances and the convenient location.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your interest in the property, but I'm looking to make a slightly lower offer to make this work for both parties. How about $1656.00?",
+      "action": "counter-offer",
+      "price": 1656.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your offer of $1656.00, but I'm afraid I can't accept it at this time. My target price is $1800.00, and I believe it's a fair price for the property given its condition and location. Would you be open to a counter-offer closer to my target price?",
+      "action": "counter-offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your position, and I respect your target price of $1800.00. However, I'm still looking to make this work for both sides. Let's see if we can find a middle ground. How about $1728.00?",
+      "action": "counter-offer",
+      "price": 1728.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your willingness to compromise with the offer of $1728.00. However, I'm still not able to meet my target price of $1800.00. I believe the property is worth that amount based on its condition, location, and included features. Would you be open to a counter-offer closer to my target price?",
+      "action": "counter-offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your perspective and the value you see in the property. Given that we're both looking to reach an agreement, I'm willing to consider a final counter-offer of $1770.00. This is the closest I can come to your target price while still making this work for me as well. Would that be acceptable to you?",
+      "action": "counter-offer",
+      "price": 1770.0
+    },
+    {
+      "role": "seller",
+      "utterance": "Thank you for your final counter-offer of $1770.00. I appreciate your flexibility and willingness to meet closer to my target price. However, I'm still not able to accept this amount as it falls short of my target of $1800.00. I believe the property is worth the full amount based on its condition, location, and included features. I'm sorry, but I'll have to decline this offer.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 227282391,
+      "prompt_tokens": 183,
+      "completion_tokens": 67,
+      "latency_s": 0.963,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 29416368,
+      "prompt_tokens": 254,
+      "completion_tokens": 67,
+      "latency_s": 0.9758,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 375723754,
+      "prompt_tokens": 291,
+      "completion_tokens": 95,
+      "latency_s": 1.3314,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1742432753,
+      "prompt_tokens": 397,
+      "completion_tokens": 82,
+      "latency_s": 1.185,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1095836487,
+      "prompt_tokens": 452,
+      "completion_tokens": 98,
+      "latency_s": 1.4584,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 815939749,
+      "prompt_tokens": 563,
+      "completion_tokens": 97,
+      "latency_s": 1.4902,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 345473326,
+      "prompt_tokens": 631,
+      "completion_tokens": 110,
+      "latency_s": 1.7231,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:17+00:00",
+    "finished_at": "2026-10-17T07:00:26+00:00"
+  }
+}

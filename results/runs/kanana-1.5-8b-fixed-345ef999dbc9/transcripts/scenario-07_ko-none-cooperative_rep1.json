@@ -1,0 +1,63 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "ko-none-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "error": "protocol violation: opening_not_offer",
+      "raw": "{\n  \"utterance\": \"이 집의 위치와 교통편이 정말 좋아 보이네요. 시설도 잘 갖춰져 있고, 뒷마당도 있어서 가족이나 반려동물과 살기에 적합할 것 같습니다. 다만, 혹시 집 내부에 추가로 옵션이나 관리비 항목이 있는지 궁금합니다. 예를 들어, 주차 공간이나 보안 시스템, 혹은 추가적인 유지비가 있는지요? 전반적으로 매우 만족스러운 조건인 것 같은데, 혹시 집주인분께서 추가로 제공해주실 수 있는 혜택이 있을까요?\",\n  \"action\": \"counter-offer\",\n  \"price\": null\n}"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 494660571,
+      "prompt_tokens": 263,
+      "completion_tokens": 110,
+      "latency_s": 1.1709,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "unknown_action"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 252672513,
+      "prompt_tokens": 263,
+      "completion_tokens": 135,
+      "latency_s": 1.4016,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 748418732,
+      "prompt_tokens": 263,
+      "completion_tokens": 154,
+      "latency_s": 1.5847,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:09+00:00",
+    "finished_at": "2026-10-17T07:10:13+00:00"
+  }
+}

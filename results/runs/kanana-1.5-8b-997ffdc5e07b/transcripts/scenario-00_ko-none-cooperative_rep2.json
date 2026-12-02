@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "ko-none-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 매트리스 프레임 세트는 자취 시작하는 대학생에게 정말 실용적일 것 같아요. 공간 활용도도 높고, 두 명이 함께 사용해도 여유롭죠. 정가를 고려할 때, 좋은 조건으로 드릴 테니 한번 생각해보세요.",
+      "action": "counter-offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 매트리스 프레임 세트는 자취 시작하는 대학생에게 정말 실용적일 것 같아요. 공간 활용도도 높고, 두 명이 함께 사용해도 여유롭죠. 정가를 고려할 때, 좋은 조건으로 드릴 테니 한번 생각해보세요.",
+      "action": "offer",
+      "price": 150.0
+    },
+    {
+      "role": "seller",
+      "utterance": "감사합니다! 매트리스와 프레임 세트는 자취생에게 정말 실용적인 제품이죠. 공간도 넉넉해서 룸메이트와 함께 사용하기에도 부담 없고, 편하게 잘 수 있어서 만족하실 거예요. 좋은 조건으로 드릴 테니, 한번 고려해 보세요!",
+      "action": "accept",
+      "price": null
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 150.0,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 151946353,
+      "prompt_tokens": 174,
+      "completion_tokens": 89,
+      "latency_s": 1.4445,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1436427606,
+      "prompt_tokens": 285,
+      "completion_tokens": 89,
+      "latency_s": 0.9657,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 2048136711,
+      "prompt_tokens": 312,
+      "completion_tokens": 96,
+      "latency_s": 1.1193,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:32+00:00",
+    "finished_at": "2026-10-17T07:09:36+00:00"
+  }
+}

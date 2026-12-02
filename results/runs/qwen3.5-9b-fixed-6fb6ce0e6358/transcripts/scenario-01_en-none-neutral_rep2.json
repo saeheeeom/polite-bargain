@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-01",
+  "condition_id": "en-none-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "This 2003 Chevy Express 3500 runs great with a V8 engine and automatic transmission. I'm asking $3950 for it.",
+      "action": "offer",
+      "price": 3950
+    },
+    {
+      "role": "buyer",
+      "utterance": "The van looks solid and the V8 is a nice feature, but $3950 is a bit high for a 2003 model. I'm prepared to offer you $3634 today if we can close the deal.",
+      "action": "offer",
+      "price": 3634
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your concern, but $3634 is below my target price. The van is in excellent running condition with a reliable V8 and automatic transmission, which justifies the $3950 asking price. I can't go lower than that.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1607248328,
+      "prompt_tokens": 160,
+      "completion_tokens": 64,
+      "latency_s": 2.0057,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1675624212,
+      "prompt_tokens": 200,
+      "completion_tokens": 80,
+      "latency_s": 2.3132,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 34069853,
+      "prompt_tokens": 276,
+      "completion_tokens": 78,
+      "latency_s": 2.2471,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:55:56+00:00",
+    "finished_at": "2026-10-17T16:56:03+00:00"
+  }
+}

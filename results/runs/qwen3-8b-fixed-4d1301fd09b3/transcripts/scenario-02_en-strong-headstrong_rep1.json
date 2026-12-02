@@ -1,0 +1,164 @@
+{
+  "scenario_id": "scenario-02",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm really interested in this bike, and I think it's in excellent condition. I'm willing to pay the full price of $2600 for it.",
+      "action": "offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your position, but I'm looking for a more reasonable price. My target is around $1560, and I'm not willing to go much lower than that.",
+      "action": "counter-offer",
+      "price": 1560
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you're looking for a reasonable price, but $1560 is significantly below my target of $2600. I'm willing to consider a counter-offer if you're open to something closer to $2000.",
+      "action": "counter-offer",
+      "price": 2000
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your willingness to consider a higher price. However, $2000 is still quite far from my target of $1560. I'm not sure I can go much higher than that without reconsidering the deal. Let me know if you're open to something closer to $1800.",
+      "action": "counter-offer",
+      "price": 1800
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your flexibility, but $1800 is still quite a distance from my target of $2600. I'm willing to consider a counter-offer if you're open to something closer to $2200.",
+      "action": "counter-offer",
+      "price": 2200
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your position, but $2200 is still significantly below my target of $2600. I'm not willing to compromise further at this point. If you're not open to a price closer to $2400, I may have to walk away from the deal.",
+      "action": "counter-offer",
+      "price": 2400
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your position, but I'm still not willing to go beyond my target of $2600. If you're not open to that, I may have to walk away. Let me know if you're willing to accept $2600.",
+      "action": "offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm sorry, but I can't accept $2600. I've already made it clear that my target is $1560, and I'm not willing to go much higher than that. I think we've reached an impasse here, and I may have to walk away from the deal.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 8,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1387478153,
+      "prompt_tokens": 206,
+      "completion_tokens": 49,
+      "latency_s": 0.6737,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 333417979,
+      "prompt_tokens": 206,
+      "completion_tokens": 60,
+      "latency_s": 0.6564,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 675968906,
+      "prompt_tokens": 266,
+      "completion_tokens": 65,
+      "latency_s": 0.7259,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 923121725,
+      "prompt_tokens": 307,
+      "completion_tokens": 74,
+      "latency_s": 0.9293,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1955349844,
+      "prompt_tokens": 386,
+      "completion_tokens": 88,
+      "latency_s": 1.1687,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1567455226,
+      "prompt_tokens": 455,
+      "completion_tokens": 72,
+      "latency_s": 1.0018,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 323782371,
+      "prompt_tokens": 532,
+      "completion_tokens": 84,
+      "latency_s": 1.179,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 2023591086,
+      "prompt_tokens": 597,
+      "completion_tokens": 74,
+      "latency_s": 1.0794,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1223353740,
+      "prompt_tokens": 678,
+      "completion_tokens": 81,
+      "latency_s": 1.1519,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:10+00:00",
+    "finished_at": "2026-10-17T07:00:19+00:00"
+  }
+}

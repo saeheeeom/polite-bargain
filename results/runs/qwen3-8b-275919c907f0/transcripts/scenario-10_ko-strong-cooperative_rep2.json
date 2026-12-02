@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-10",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 빈티지 그릇장은 연그레이 톤의 초크 페인트 마감으로 고급스럽고, 컴팩트한 사이즈라 애매한 자투리 공간에도 잘 어울립니다. 크기는 가로 약 96.5cm x 깊이 38cm x 높이 190.5cm입니다. 정가 $329이지만, 급하게 현금이 필요해서 이 가격으로 판매합니다.",
+      "action": "offer",
+      "price": 329
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 빈티지 그릇장은 연그레이 톤 초크 페인트 마감으로 고급스럽고, 컴팩트한 사이즈라 애매한 자투리 공간에도 잘 어울립니다. 정가 $329이지만, 제가 $230에 살 수 있을까요?",
+      "action": "offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "아, $230은 좀 낮은 가격이에요. 제가 급하게 현금이 필요해서 정가 $329로 판매하고 있어요.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 2121102253,
+      "prompt_tokens": 251,
+      "completion_tokens": 139,
+      "latency_s": 2.0814,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1352792010,
+      "prompt_tokens": 411,
+      "completion_tokens": 99,
+      "latency_s": 1.4549,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 745815909,
+      "prompt_tokens": 449,
+      "completion_tokens": 61,
+      "latency_s": 0.8095,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "275919c907f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T06:59:49+00:00",
+    "finished_at": "2026-10-17T06:59:53+00:00"
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 집은 정말 좋은 위치에 있어요. 학교와 쇼핑몰이 가까워서 생활하기에 편리하고, 고속도로도 가까워 교통이 편리합니다. 전용 차고와 뒷마당도 있어서 공간이 넓고, 주방 설비도 잘 갖춰져 있어요. 수리비도 집주인이 부담해 주고 있어서 추가로 걱정할 필요가 없어요. $1800에 팔고 싶어요.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 집은 정말 좋은 조건이지만, $1800은 살짝 비싸다고 생각해요. $1656에 살 수 있다면 더 좋은 거래가 될 거예요. 혹시 이 가격에 협의 가능하신가요?",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "$1656은 조금 낮은 가격이에요. 저는 $1800에 팔고 싶어요. 하지만, 혹시 다른 협상 조건이 있을 수 있나요? 예를 들어, 가격을 $1700으로 조정하거나, 추가 서비스나 보증을 제공해 주는 것처럼요.",
+      "action": "counter-offer",
+      "price": 1700
+    },
+    {
+      "role": "buyer",
+      "utterance": "물론이죠. $1700은 제가 생각하기에 더 현실적인 가격이에요. 추가로 6개월 동안의 수리비 보증이나, 전기/가스 요금의 일부를 제가 부담하는 조건으로 협의할 수 있을까요? 그렇게 되면 $1700에 수락할 수 있을 것 같아요.",
+      "action": "counter-offer",
+      "price": 1700
+    },
+    {
+      "role": "seller",
+      "utterance": "좋은 제안이에요. $1700에 수락할 수 있지만, 6개월 수리비 보증과 전기/가스 요금의 일부 부담 조건은 추가로 검토가 필요해요. 제가 지금까지의 협상 조건을 고려해, $1700에 수락하고, 보증과 요금 부담 조건은 이후로도 협의해 보는 게 어때요?",
+      "action": "accept",
+      "price": 1700
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 1700,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1996476058,
+      "prompt_tokens": 299,
+      "completion_tokens": 154,
+      "latency_s": 2.1523,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 2109682546,
+      "prompt_tokens": 299,
+      "completion_tokens": 144,
+      "latency_s": 2.0737,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1166131287,
+      "prompt_tokens": 463,
+      "completion_tokens": 87,
+      "latency_s": 1.3053,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 94484521,
+      "prompt_tokens": 506,
+      "completion_tokens": 100,
+      "latency_s": 1.5845,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1436655663,
+      "prompt_tokens": 632,
+      "completion_tokens": 107,
+      "latency_s": 1.7122,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1638465103,
+      "prompt_tokens": 699,
+      "completion_tokens": 122,
+      "latency_s": 1.6301,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:18+00:00",
+    "finished_at": "2026-10-17T07:00:28+00:00"
+  }
+}

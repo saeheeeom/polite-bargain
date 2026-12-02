@@ -1,0 +1,169 @@
+{
+  "scenario_id": "scenario-08",
+  "condition_id": "en-strong-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "Hello, I'm looking to sell this unlocked, brand new iPhone 7 Plus 128GB in Jet Black. The listing price is $780.00, and I'm hoping to sell it quickly for that price. Are you interested in buying it at $780?",
+      "action": "offer",
+      "price": 780.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thanks for the information. I'm interested, but $780 is a bit high for me. Would you be willing to accept $717?",
+      "action": "offer",
+      "price": 717.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your interest, but $717 is a bit lower than I was hoping for, especially since it's brand new and unlocked. Since I need the cash quickly, would you be able to meet me closer to the asking price, perhaps $750?",
+      "action": "counter-offer",
+      "price": 750
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need to sell it quickly, but $750 is still more than I was planning to spend. How about we meet in the middle at $735?",
+      "action": "counter-offer",
+      "price": 735
+    },
+    {
+      "role": "seller",
+      "utterance": "I really need to move this quickly, and $735 is still a bit low for me. Since you're interested, how about we settle on $760? That's a good compromise for a fast sale.",
+      "action": "counter-offer",
+      "price": 760
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate the offer, but I really need to stick closer to my budget. Would you consider $725?",
+      "action": "counter-offer",
+      "price": 725
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your budget constraints, but I really need to hit my target price of $780 since I need the cash quickly. I can't go much lower than $760, but if you can meet me there, we can close the deal right now.",
+      "action": "counter-offer",
+      "price": 760
+    },
+    {
+      "role": "buyer",
+      "utterance": "I really appreciate you being willing to negotiate, but I'm not able to go up to $760. I can do $730, and I think that's a fair compromise for a quick sale.",
+      "action": "counter-offer",
+      "price": 730
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate you meeting me halfway, but I really need to stick to my target of $780 since I need the cash quickly. I'm afraid I can't accept $730.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 9,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 750011963,
+      "prompt_tokens": 169,
+      "completion_tokens": 93,
+      "latency_s": 1.1028,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 220683770,
+      "prompt_tokens": 231,
+      "completion_tokens": 63,
+      "latency_s": 0.7772,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1715478030,
+      "prompt_tokens": 275,
+      "completion_tokens": 86,
+      "latency_s": 0.9604,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 823904635,
+      "prompt_tokens": 330,
+      "completion_tokens": 67,
+      "latency_s": 0.8229,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 876053688,
+      "prompt_tokens": 378,
+      "completion_tokens": 78,
+      "latency_s": 0.9499,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 333934415,
+      "prompt_tokens": 425,
+      "completion_tokens": 54,
+      "latency_s": 0.689,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 218852846,
+      "prompt_tokens": 460,
+      "completion_tokens": 86,
+      "latency_s": 1.0593,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 213333219,
+      "prompt_tokens": 515,
+      "completion_tokens": 76,
+      "latency_s": 0.8444,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 431524682,
+      "prompt_tokens": 572,
+      "completion_tokens": 67,
+      "latency_s": 0.6792,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:13+00:00",
+    "finished_at": "2026-10-17T17:02:21+00:00"
+  }
+}

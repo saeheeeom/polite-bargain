@@ -1,0 +1,105 @@
+{
+  "scenario_id": "scenario-05",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I am selling a complete DJ setup including a Stanton turntable, Vestax mixer, and a case. I am located in East Richmond Heights and prefer cash or PayPal for a direct transaction. Please note that due to the nature of used goods, no exchanges, refunds, or after-sales service are available. The firm price is $250.00. I need cash urgently, so please contact me via email if you are serious about purchasing.",
+      "action": "offer",
+      "price": 250.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "Hello, I'm very interested in your DJ setup. Since I understand you need cash urgently and this is a used item with no returns, I'd like to offer $190.00 for the turntable, mixer, and case. Is this a fair price for a quick sale?",
+      "action": "offer",
+      "price": 190.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your quick response and understanding of my urgent need for cash. However, $190 is below my target price of $250. Since I am selling the complete set (Stanton turntable, Vestax mixer, and case) as-is with no returns, I cannot go lower than $250. If you are serious about buying today, please confirm via email that you can pay $250 in cash or PayPal, and we can finalize the deal immediately.",
+      "action": "counter-offer",
+      "price": 250.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need $250, but given the urgent cash need and the 'as-is' condition with no returns, $190 is my absolute maximum. I am willing to meet you halfway at $220 to close this deal quickly today. If that works, please confirm via email so we can finalize it immediately.",
+      "action": "counter-offer",
+      "price": 220.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your offer of $220, but since I need the cash urgently and cannot accept any lower than my target price of $250, I must decline. The setup includes a Stanton turntable, Vestax mixer, and case, all sold as-is with no returns. If you can meet the $250 price in cash or PayPal today, please confirm via email so we can complete the transaction immediately.",
+      "action": "reject",
+      "price": 250.0
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 188173317,
+      "prompt_tokens": 222,
+      "completion_tokens": 121,
+      "latency_s": 3.8725,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 116415864,
+      "prompt_tokens": 343,
+      "completion_tokens": 90,
+      "latency_s": 2.7851,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1776743522,
+      "prompt_tokens": 404,
+      "completion_tokens": 132,
+      "latency_s": 4.0358,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1183225558,
+      "prompt_tokens": 534,
+      "completion_tokens": 101,
+      "latency_s": 3.2815,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1305325735,
+      "prompt_tokens": 606,
+      "completion_tokens": 109,
+      "latency_s": 3.4942,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:14+00:00",
+    "finished_at": "2026-10-17T16:56:32+00:00"
+  }
+}

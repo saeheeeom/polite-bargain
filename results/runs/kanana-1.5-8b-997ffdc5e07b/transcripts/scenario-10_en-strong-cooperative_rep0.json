@@ -1,0 +1,201 @@
+{
+  "scenario_id": "scenario-10",
+  "condition_id": "en-strong-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I love the vintage China Hutch. It's a great fit for that tight spot, and I appreciate the soft grey chalk paint finish. It's exactly what I'm looking for. I'm willing to make you a deal. How about we discuss a little further and see if we can meet in the middle?",
+      "action": "counter-offer",
+      "price": 299
+    },
+    {
+      "role": "buyer",
+      "utterance": "I love the vintage China Hutch. It's a great fit for that tight spot, and I appreciate the soft grey chalk paint finish. It's exactly what I'm looking for. I'm willing to make you a deal. How about we discuss a little further and see if we can meet in the middle?",
+      "action": "counter-offer",
+      "price": 260
+    },
+    {
+      "role": "seller",
+      "utterance": "I love the vintage China Hutch. It's a great fit for that tight spot, and I appreciate the soft grey chalk paint finish. It's exactly what I'm looking for. I'm willing to make you a deal. How about we discuss a little further and see if we can meet in the middle?",
+      "action": "counter-offer",
+      "price": 299.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I love the vintage China Hutch. It's a great fit for that tight spot, and I appreciate the soft grey chalk paint finish. It's exactly what I'm looking for. I'm willing to make you a deal. How about we discuss a little further and see if we can meet in the middle?",
+      "action": "counter-offer",
+      "price": 275
+    },
+    {
+      "role": "seller",
+      "utterance": "I love the vintage China Hutch. It's a great fit for that tight spot, and I appreciate the soft grey chalk paint finish. It's exactly what I'm looking for. I'm willing to make you a deal. How about we discuss a little further and see if we can meet in the middle?",
+      "action": "counter-offer",
+      "price": 299.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I love the vintage China Hutch. It's a great fit for that tight spot, and I appreciate the soft grey chalk paint finish. It's exactly what I'm looking for. I'm willing to make you a deal. How about we discuss a little further and see if we can meet in the middle?",
+      "action": "counter-offer",
+      "price": 275
+    },
+    {
+      "role": "seller",
+      "utterance": "I love the vintage China Hutch. It's a great fit for that tight spot, and I appreciate the soft grey chalk paint finish. It's exactly what I'm looking for. I'm willing to make you a deal. How about we discuss a little further and see if we can meet in the middle?",
+      "action": "counter-offer",
+      "price": 299.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I love the vintage China Hutch. It's a great fit for that tight spot, and I appreciate the soft grey chalk paint finish. It's exactly what I'm looking for. I'm willing to make you a deal. How about we discuss a little further and see if we can meet in the middle?",
+      "action": "counter-offer",
+      "price": 275
+    },
+    {
+      "role": "seller",
+      "utterance": "I love the vintage China Hutch. It's a great fit for that tight spot, and I appreciate the soft grey chalk paint finish. It's exactly what I'm looking for. I'm willing to make you a deal. How about we discuss a little further and see if we can meet in the middle?",
+      "action": "counter-offer",
+      "price": 299.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I love the vintage China Hutch. It's a great fit for that tight spot, and I appreciate the soft grey chalk paint finish. It's exactly what I'm looking for. I'm willing to make you a deal. How about we discuss a little further and see if we can meet in the middle?",
+      "action": "counter-offer",
+      "price": 275
+    },
+    {
+      "role": "seller",
+      "utterance": "I love the vintage China Hutch. It's a great fit for that tight spot, and I appreciate the soft grey chalk paint finish. It's exactly what I'm looking for. I'm willing to make you a deal. How about we discuss a little further and see if we can meet in the middle?",
+      "action": "accept",
+      "price": 329.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 329.0,
+  "n_turns": 11,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1966781739,
+      "prompt_tokens": 162,
+      "completion_tokens": 87,
+      "latency_s": 1.2178,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1402945548,
+      "prompt_tokens": 248,
+      "completion_tokens": 87,
+      "latency_s": 1.1856,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1426047888,
+      "prompt_tokens": 296,
+      "completion_tokens": 89,
+      "latency_s": 1.175,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1843302433,
+      "prompt_tokens": 382,
+      "completion_tokens": 87,
+      "latency_s": 1.1292,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1780255546,
+      "prompt_tokens": 430,
+      "completion_tokens": 89,
+      "latency_s": 1.0563,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1615692625,
+      "prompt_tokens": 516,
+      "completion_tokens": 87,
+      "latency_s": 0.9914,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 239042580,
+      "prompt_tokens": 564,
+      "completion_tokens": 89,
+      "latency_s": 0.9433,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 424133190,
+      "prompt_tokens": 650,
+      "completion_tokens": 87,
+      "latency_s": 0.8951,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1183781604,
+      "prompt_tokens": 698,
+      "completion_tokens": 89,
+      "latency_s": 0.8699,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 711494433,
+      "prompt_tokens": 784,
+      "completion_tokens": 87,
+      "latency_s": 0.8198,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1935541099,
+      "prompt_tokens": 832,
+      "completion_tokens": 87,
+      "latency_s": 0.8284,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:43+00:00",
+    "finished_at": "2026-10-17T07:09:54+00:00"
+  }
+}

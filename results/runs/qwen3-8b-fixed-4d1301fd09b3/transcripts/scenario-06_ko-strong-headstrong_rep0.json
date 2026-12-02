@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "저희 차량은 주행 상태가 아주 좋고, 아무런 문제가 없습니다. 후면에 경미한 사고가 있었지만 이미 수리 완료된 차량이라 사진은 없지만 걱정하실 필요는 없습니다. JBL 사운드 시스템도 들어 있고, 정가대로 $11,000에 판매합니다. 급하게 현금이 필요해서 빠르게 결정해 주시면 더욱 좋겠습니다.",
+      "action": "offer",
+      "price": 11000
+    },
+    {
+      "role": "buyer",
+      "utterance": "저희가 제시한 가격은 $7,699입니다. 차량 상태가 아주 좋고 JBL 사운드 시스템도 포함되어 있으니, 이 가격이 최종입니다. 더 빠르게 결정해 주시면 더욱 좋겠습니다.",
+      "action": "offer",
+      "price": 7699
+    },
+    {
+      "role": "seller",
+      "utterance": "저희는 $11,000에 판매하고자 하는데, $7,699는 너무 낮은 가격입니다. 차량 상태가 아주 좋고 JBL 사운드 시스템도 포함되어 있으니, 이 가격은 최종입니다. 더 빠르게 결정해 주시면 더욱 좋겠습니다.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 786672476,
+      "prompt_tokens": 233,
+      "completion_tokens": 127,
+      "latency_s": 1.7833,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 925516121,
+      "prompt_tokens": 370,
+      "completion_tokens": 87,
+      "latency_s": 1.2219,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 374589175,
+      "prompt_tokens": 425,
+      "completion_tokens": 94,
+      "latency_s": 1.397,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:17+00:00",
+    "finished_at": "2026-10-17T07:00:21+00:00"
+  }
+}

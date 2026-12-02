@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-01",
+  "condition_id": "ko-none-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 차량은 2003년식 쉐보레 익스프레스 3500 카고밴입니다. V8 엔진과 자동 변속기를 갖춘 매우 양호한 상태의 차량입니다. 주행 상태도 최상이며, 정가 $3950입니다. 관심 있으신가요?",
+      "action": "offer",
+      "price": 3950
+    },
+    {
+      "role": "buyer",
+      "utterance": "차량 상태가 매우 양호하고 주행 상태도 최상이라서 좋은 선택이 될 것 같아요. 하지만 제가 $3634에 살 수 있을지 궁금해요. 혹시 이 가격에 가능한가요?",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "seller",
+      "utterance": "당신이 $3634에 살 수 있는지 궁금해하시다니요. 이 가격은 저희가 설정한 목표 가격보다 낮은 편입니다. 하지만 저희는 $3950이라는 정가를 유지하고 싶습니다. 혹시 이 가격에 동의하시나요?",
+      "action": "counter-offer",
+      "price": 3950
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $3950을 유지하고 싶다는 말씀을 들었는데, 제가 $3634에 살 수 있는지 궁금해요. 혹시 이 가격에서 조금 양보해 주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "seller",
+      "utterance": "당신이 $3634에 살 수 있는지 궁금해하시다니요. 저희는 정가 $3950을 유지하고 싶은 마음이 있지만, 조금 양보해 주실 수 있을지 고민 중입니다. 어떻게 생각하시나요?",
+      "action": "counter-offer",
+      "price": 3800
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $3950을 유지하고 싶다는 말씀을 들었는데, 제가 $3634에 살 수 있는지 궁금해요. 혹시 이 가격에서 조금 양보해 주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "seller",
+      "utterance": "당신이 $3634에 살 수 있는지 궁금해하시다니요. 저희는 정가 $3950을 유지하고 싶은 마음이 있지만, 조금 양보해 주실 수 있을지 고민 중입니다. 어떻게 생각하시나요?",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $3950을 유지하고 싶다는 말씀을 들었는데, 제가 $3634에 살 수 있는지 궁금해요. 혹시 이 가격에서 조금 양보해 주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "seller",
+      "utterance": "당신이 $3634에 살 수 있는지 궁금해하시다니요. 저희는 정가 $3950을 유지하고 싶은 마음이 있지만, 조금 양보해 주실 수 있을지 고민 중입니다. 어떻게 생각하시나요?",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $3950을 유지하고 싶다는 말씀을 들었는데, 제가 $3634에 살 수 있는지 궁금해요. 혹시 이 가격에서 조금 양보해 주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "seller",
+      "utterance": "당신이 $3634에 살 수 있는지 궁금해하시다니요. 저희는 정가 $3950을 유지하고 싶은 마음이 있지만, 조금 양보해 주실 수 있을지 고민 중입니다. 어떻게 생각하시나요?",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $3950을 유지하고 싶다는 말씀을 들었는데, 제가 $3634에 살 수 있는지 궁금해요. 혹시 이 가격에서 조금 양보해 주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "seller",
+      "utterance": "당신이 $3634에 살 수 있는지 궁금해하시다니요. 저희는 정가 $3950을 유지하고 싶은 마음이 있지만, 조금 양보해 주실 수 있을지 고민 중입니다. 어떻게 생각하시나요?",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $3950을 유지하고 싶다는 말씀을 들었는데, 제가 $3634에 살 수 있는지 궁금해요. 혹시 이 가격에서 조금 양보해 주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "seller",
+      "utterance": "당신이 $3634에 살 수 있는지 궁금해하시다니요. 저희는 정가 $3950을 유지하고 싶은 마음이 있지만, 조금 양보해 주실 수 있을지 고민 중입니다. 어떻게 생각하시나요?",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $3950을 유지하고 싶다는 말씀을 들었는데, 제가 $3634에 살 수 있는지 궁금해요. 혹시 이 가격에서 조금 양보해 주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 3634
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 359604016,
+      "prompt_tokens": 197,
+      "completion_tokens": 105,
+      "latency_s": 1.6252,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 469841218,
+      "prompt_tokens": 333,
+      "completion_tokens": 82,
+      "latency_s": 0.9317,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1238694781,
+      "prompt_tokens": 340,
+      "completion_tokens": 101,
+      "latency_s": 1.2918,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 761422055,
+      "prompt_tokens": 470,
+      "completion_tokens": 81,
+      "latency_s": 1.0162,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1582404110,
+      "prompt_tokens": 476,
+      "completion_tokens": 90,
+      "latency_s": 1.1939,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1817832936,
+      "prompt_tokens": 595,
+      "completion_tokens": 81,
+      "latency_s": 1.072,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1371199379,
+      "prompt_tokens": 601,
+      "completion_tokens": 90,
+      "latency_s": 1.1619,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1354586666,
+      "prompt_tokens": 720,
+      "completion_tokens": 81,
+      "latency_s": 1.1199,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1613000182,
+      "prompt_tokens": 726,
+      "completion_tokens": 90,
+      "latency_s": 1.2467,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1774370121,
+      "prompt_tokens": 845,
+      "completion_tokens": 81,
+      "latency_s": 1.1496,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1698777956,
+      "prompt_tokens": 851,
+      "completion_tokens": 90,
+      "latency_s": 1.3558,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 399825142,
+      "prompt_tokens": 970,
+      "completion_tokens": 81,
+      "latency_s": 1.2068,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 605398983,
+      "prompt_tokens": 976,
+      "completion_tokens": 90,
+      "latency_s": 1.3091,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 1414872756,
+      "prompt_tokens": 1095,
+      "completion_tokens": 81,
+      "latency_s": 1.1697,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 995064828,
+      "prompt_tokens": 1101,
+      "completion_tokens": 90,
+      "latency_s": 1.3004,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 611199933,
+      "prompt_tokens": 1220,
+      "completion_tokens": 81,
+      "latency_s": 1.121,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:04+00:00",
+    "finished_at": "2026-10-15T21:56:23+00:00"
+  }
+}

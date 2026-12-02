@@ -1,0 +1,137 @@
+{
+  "scenario_id": "scenario-04",
+  "condition_id": "ko-none-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요! 이 블랙 라레이 빈티지 자전거에 관심을 가져주셔서 감사합니다. 이 자전거는 60~70년대의 멋진 클래식 디자인을 유지하면서도, 타이어와 브레이크는 새것으로 교체했고 3단 변속기까지 완벽하게 정비해서 바로 타실 수 있는 상태입니다. 정가 $125.0에 판매하고 싶은데, 혹시 생각하고 계신 가격대가 있으신가요?",
+      "action": "offer",
+      "price": 125.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "자전거 상태가 정말 좋아 보이네요. 새 부품으로 교체되고 정비까지 완료되었다니 만족스럽습니다. 하지만 $125는 저에게는 조금 부담스러운 가격입니다. 이 자전거를 정말 갖고 싶어서 그런데, 혹시 $62 정도까지는 가격을 조정해 주실 수 있을까요?",
+      "action": "offer",
+      "price": 62.0
+    },
+    {
+      "role": "seller",
+      "utterance": "가격에 대한 관심은 감사드립니다. 하지만 $62는 이 자전거의 가치나 제가 들인 정비 비용을 고려했을 때 너무 낮은 금액인 것 같습니다. 이 자전거는 단순한 빈티지 자전거가 아니라, 클래식한 매력과 더불어 최신 부품으로 안전성과 주행감이 보장된 상태입니다. 제가 마지막으로 드릴 수 있는 제안은 $100입니다. 이 가격이라면 만족하실 수 있을지 궁금합니다.",
+      "action": "counter-offer",
+      "price": 100.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "음... $100도 여전히 제 예산을 조금 초과합니다. 저는 이 자전거를 정말 좋아하지만, 예산 범위 내에서 최대한 합리적인 선을 찾고 싶습니다. 혹시 $75 정도는 가능하실까요? 이 가격이면 제가 이 멋진 클래식 자전거를 가져갈 수 있을 것 같습니다.",
+      "action": "counter-offer",
+      "price": 75.0
+    },
+    {
+      "role": "seller",
+      "utterance": "음... $75는 제가 생각했던 최소 가격보다 훨씬 낮은 금액입니다. 이 자전거의 상태와 제가 투입한 정비 비용을 고려하면, $100가 합리적인 가격이라고 생각합니다. 하지만 고객님께서 정말 이 자전거를 원하신다면, 제가 마지막으로 한 번 더 양보해 드릴 수는 있습니다. $90에 최종적으로 판매하는 것은 어떨까요? 이 가격이 고객님의 예산에 조금 더 가까우면서도, 저에게도 합당한 가격이라고 생각합니다.",
+      "action": "counter-offer",
+      "price": 90.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "최종적으로 $90까지 내려주신다니 정말 감사드립니다. 이 자전거가 제게는 정말 특별한 가치가 있어서 고민이 많았습니다. $90도 매력적이지만, 제가 처음에 생각했던 목표 가격에 조금 더 가깝게 맞춰주시면 정말 기쁘겠습니다. 마지막으로 $70에 거래하는 것은 어떨까요? 이 정도면 서로 만족할 수 있는 지점이라고 생각합니다.",
+      "action": "counter-offer",
+      "price": 70.0
+    },
+    {
+      "role": "seller",
+      "utterance": "고객님의 열정은 정말 감사드립니다. 하지만 $70은 제가 이 자전거에 대해 생각하는 가치와는 너무 큰 차이가 있습니다. 저는 이 자전거가 최소한 $90 이상의 가치가 있다고 확신합니다. 제가 $90까지 내려간 것이 이미 큰 양보라고 생각합니다. 이 가격을 고수해 주시면, 제가 이 자전거를 판매하는 데 있어 더 이상 양보하기는 어려울 것 같습니다. $90에 거래하시는 것을 다시 한번 제안드립니다.",
+      "action": "reject",
+      "price": 90.0
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1550810781,
+      "prompt_tokens": 210,
+      "completion_tokens": 131,
+      "latency_s": 1.594,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 259028998,
+      "prompt_tokens": 315,
+      "completion_tokens": 98,
+      "latency_s": 1.2937,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 199114288,
+      "prompt_tokens": 411,
+      "completion_tokens": 125,
+      "latency_s": 1.5974,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1676374823,
+      "prompt_tokens": 515,
+      "completion_tokens": 95,
+      "latency_s": 1.2743,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1318357031,
+      "prompt_tokens": 617,
+      "completion_tokens": 135,
+      "latency_s": 1.7819,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 708416465,
+      "prompt_tokens": 731,
+      "completion_tokens": 114,
+      "latency_s": 1.2673,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 2089196509,
+      "prompt_tokens": 852,
+      "completion_tokens": 130,
+      "latency_s": 1.7374,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "286edaaf72f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:33+00:00",
+    "finished_at": "2026-10-17T17:02:44+00:00"
+  }
+}

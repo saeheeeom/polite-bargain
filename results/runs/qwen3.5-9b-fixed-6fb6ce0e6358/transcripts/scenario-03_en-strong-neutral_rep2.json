@@ -1,0 +1,201 @@
+{
+  "scenario_id": "scenario-03",
+  "condition_id": "en-strong-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I need to sell this quickly, so $200 is my final price. If you can pay cash now, I can hand everything over immediately.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need to sell quickly, but $200 is significantly above my budget of $100 given that you are offering two cases, a box, and an external charger. Since I'm ready to pay cash immediately, I can offer $100 right now. Is that acceptable?",
+      "action": "counter-offer",
+      "price": 100
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate the cash offer, but $100 is too low for two cases, a box, and a charger. Since I need this done quickly, I can't go lower than $150. If you can meet me at $150, I'll take it now.",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "buyer",
+      "utterance": "$150 is still $50 over my target of $100. Given that you are selling multiple items (two cases, a box, and a charger) in one lot, I believe $125 is a fair compromise that allows you to close the deal quickly with cash in hand. Can we agree on $125?",
+      "action": "counter-offer",
+      "price": 125
+    },
+    {
+      "role": "seller",
+      "utterance": "$125 is still too low for the LG V10 and all the accessories. I need to move fast, so I'll drop to $135, but that's my absolute bottom line. If you can match that, we can finalize it right now.",
+      "action": "counter-offer",
+      "price": 135
+    },
+    {
+      "role": "buyer",
+      "utterance": "$135 is still $35 above my target of $100. Since you've already dropped from $200 to $135, I'm willing to meet you halfway at $120. If you agree, I can hand over the cash immediately.",
+      "action": "counter-offer",
+      "price": 120
+    },
+    {
+      "role": "seller",
+      "utterance": "$120 is still not enough to cover the value of the phone and two cases. I need to close this deal fast, so I'll go down to $115. That's my final offer.",
+      "action": "counter-offer",
+      "price": 115
+    },
+    {
+      "role": "buyer",
+      "utterance": "$115 is still $15 above my target of $100. Since you've already made significant concessions and I'm ready to pay cash immediately, I can only go down to $100. If you agree to $100, I'll take the phone and all accessories right now.",
+      "action": "counter-offer",
+      "price": 100
+    },
+    {
+      "role": "seller",
+      "utterance": "$100 is too low; I need at least $110 to make this work quickly. If you can meet me at $110, I'll take the deal right now.",
+      "action": "counter-offer",
+      "price": 110
+    },
+    {
+      "role": "buyer",
+      "utterance": "$110 is still $10 above my absolute maximum of $100. Since I am ready to pay cash immediately and you have already dropped from $200 to $110, I cannot go any lower. If you agree to $100, I will take the phone and all accessories right now. Otherwise, I will have to walk away.",
+      "action": "counter-offer",
+      "price": 100
+    },
+    {
+      "role": "seller",
+      "utterance": "I really need this cash now, so I'll accept $100. Please hand over the cash and the items immediately.",
+      "action": "accept",
+      "price": 100
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 100,
+  "n_turns": 11,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1187763714,
+      "prompt_tokens": 163,
+      "completion_tokens": 59,
+      "latency_s": 1.8562,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1849555272,
+      "prompt_tokens": 193,
+      "completion_tokens": 92,
+      "latency_s": 2.7201,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1925384844,
+      "prompt_tokens": 285,
+      "completion_tokens": 90,
+      "latency_s": 2.5746,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1355659876,
+      "prompt_tokens": 346,
+      "completion_tokens": 93,
+      "latency_s": 2.8842,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 305896505,
+      "prompt_tokens": 448,
+      "completion_tokens": 77,
+      "latency_s": 2.4831,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1689704319,
+      "prompt_tokens": 504,
+      "completion_tokens": 80,
+      "latency_s": 2.6274,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 548564192,
+      "prompt_tokens": 593,
+      "completion_tokens": 65,
+      "latency_s": 2.2483,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 911235819,
+      "prompt_tokens": 637,
+      "completion_tokens": 86,
+      "latency_s": 2.8925,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 590747937,
+      "prompt_tokens": 732,
+      "completion_tokens": 62,
+      "latency_s": 1.9781,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1154373610,
+      "prompt_tokens": 773,
+      "completion_tokens": 99,
+      "latency_s": 2.9638,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 92698831,
+      "prompt_tokens": 881,
+      "completion_tokens": 46,
+      "latency_s": 1.5443,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:55:56+00:00",
+    "finished_at": "2026-10-17T16:56:23+00:00"
+  }
+}

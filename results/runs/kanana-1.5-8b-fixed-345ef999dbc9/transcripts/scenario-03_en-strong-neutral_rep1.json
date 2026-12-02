@@ -1,0 +1,137 @@
+{
+  "scenario_id": "scenario-03",
+  "condition_id": "en-strong-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I appreciate your interest. I can offer the T-Mobile LG V10 with both a folio case and an otter box, along with an external charger and all items in new condition, for the listed price of $200. I need to sell quickly, so I cannot go below my asking price.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need to sell quickly, but $200 is significantly above my target price for this setup. I’m willing to make a counter-offer of $150, which is 30% below the listed price and still provides you with a fair, timely sale.",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you’re looking to save money, but $150 is below my target price and doesn’t cover the cost of all items in new condition, which include two high-quality cases, an external charger, and the original book box. If you’re flexible on price and can meet $200, I can close the sale quickly. Otherwise, I may need to consider other options or wait for a higher offer.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand the value of all the included items, but $200 is 100% above my target and harder to justify for a used device, even with multiple cases and accessories. Would you be willing to accept $120 as a final offer, which is 40% below the listed price and still gives me a good deal on everything?",
+      "action": "counter-offer",
+      "price": 120
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your reasonable offer of $120. However, given that all items are in new condition, including two premium cases, a high-quality external charger, and original boxes, $120 is significantly below my cost basis and would not allow me to fulfill my needs for the quick sale. I can consider going as low as $170, which is a 32% discount from the listed price and still reflects the value of everything included. If you are unable to meet $170, I will need to hold out for the listed price of $200 or consider other options.",
+      "action": "counter-offer",
+      "price": 170
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thank you for your response. $170 is a fair compromise, especially considering the condition and completeness of the items. To summarize, you are offering the LG V10 with both a folio and Otter Box, an external charger, and all original boxes for $170. I appreciate the value you’ve highlighted. Would you be willing to meet me halfway at $180, which still provides me a decent profit and gets you a quicker sale?",
+      "action": "counter-offer",
+      "price": 180
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your willingness to meet in the middle at $180. That’s a reasonable offer and gets me closer to my target price while still offering you a good deal on everything included. If we can close the sale quickly, I’m happy to accept $180. Would you like to pick up the items in person or ship them? Also, do you have any questions about the devices or accessories before you make your final decision?",
+      "action": "accept",
+      "price": 180
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 180,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 406766584,
+      "prompt_tokens": 156,
+      "completion_tokens": 84,
+      "latency_s": 0.9522,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1651734812,
+      "prompt_tokens": 216,
+      "completion_tokens": 79,
+      "latency_s": 0.7489,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1154060805,
+      "prompt_tokens": 298,
+      "completion_tokens": 102,
+      "latency_s": 0.9921,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 498834105,
+      "prompt_tokens": 381,
+      "completion_tokens": 88,
+      "latency_s": 0.8918,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 286165050,
+      "prompt_tokens": 477,
+      "completion_tokens": 134,
+      "latency_s": 1.4047,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 514697685,
+      "prompt_tokens": 592,
+      "completion_tokens": 109,
+      "latency_s": 1.1466,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 108949352,
+      "prompt_tokens": 709,
+      "completion_tokens": 104,
+      "latency_s": 1.1011,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:04+00:00",
+    "finished_at": "2026-10-17T07:10:11+00:00"
+  }
+}

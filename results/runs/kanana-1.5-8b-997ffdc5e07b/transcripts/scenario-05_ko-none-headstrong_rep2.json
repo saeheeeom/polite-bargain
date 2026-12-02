@@ -1,0 +1,233 @@
+{
+  "scenario_id": "scenario-05",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, DJ 장비(스탠턴 턴테이블, 베스탁스 믹서, 케이스) 직거래 구매에 관심 있으신가요? 정가 $250에 맞춰 현금 또는 페이팔 거래로 동네에서 직접 만나서 사고 싶습니다. 꼭 필요하신 분만 연락 부탁드립니다.",
+      "action": "offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, DJ 장비(스탠턴 턴테이블, 베스탁스 믹서, 케이스) 직거래 구매에 관심 있으신가요? 정가 $250에 맞춰 현금 또는 페이팔 거래로 동네에서 직접 만나서 사고 싶습니다. 꼭 필요하신 분만 연락 부탁드립니다.",
+      "action": "offer",
+      "price": 250
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, DJ 장비(스탠턴 턴테이블, 베스탁스 믹서, 케이스) 직거래 구매에 관심 있으신가요? 정가 $250에 맞춰 현금 또는 페이팔 거래로 동네에서 직접 만나서 사고 싶습니다. 꼭 필요하신 분만 연락 부탁드립니다.",
+      "action": "offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, DJ 장비(스탠턴 턴테이블, 베스탁스 믹서, 케이스) 직거래 구매에 관심 있으신가요? 정가 $250에 맞춰 현금 또는 페이팔 거래로 동네에서 직접 만나서 사고 싶습니다. 꼭 필요하신 분만 연락 부탁드립니다.",
+      "action": "offer",
+      "price": 250
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, DJ 장비(스탠턴 턴테이블, 베스탁스 믹서, 케이스) 직거래 구매에 관심 있으신가요? 정가 $250에 맞춰 현금 또는 페이팔 거래로 동네에서 직접 만나서 사고 싶습니다. 꼭 필요하신 분만 연락 부탁드립니다.",
+      "action": "offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, DJ 장비(스탠턴 턴테이블, 베스탁스 믹서, 케이스) 직거래 구매에 관심 있으신가요? 정가 $250에 맞춰 현금 또는 페이팔 거래로 동네에서 직접 만나서 사고 싶습니다. 꼭 필요하신 분만 연락 부탁드립니다.",
+      "action": "offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, DJ 장비(스탠턴 턴테이블, 베스탁스 믹서, 케이스) 직거래 구매에 관심 있으신가요? 정가 $250에 맞춰 현금 또는 페이팔 거래로 동네에서 직접 만나서 사고 싶습니다. 꼭 필요하신 분만 연락 부탁드립니다.",
+      "action": "offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, DJ 장비(스탠턴 턴테이블, 베스탁스 믹서, 케이스) 직거래 구매에 관심 있으신가요? 정가 $250에 맞춰 현금 또는 페이팔 거래로 동네에서 직접 만나서 사고 싶습니다. 꼭 필요하신 분만 연락 부탁드립니다.",
+      "action": "offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, DJ 장비(스탠턴 턴테이블, 베스탁스 믹서, 케이스) 직거래 구매에 관심 있으신가요? 정가 $250에 맞춰 현금 또는 페이팔 거래로 동네에서 직접 만나서 사고 싶습니다. 꼭 필요하신 분만 연락 부탁드립니다.",
+      "action": "offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, DJ 장비(스탠턴 턴테이블, 베스탁스 믹서, 케이스) 직거래 구매에 관심 있으신가요? 정가 $250에 맞춰 현금 또는 페이팔 거래로 동네에서 직접 만나서 사고 싶습니다. 꼭 필요하신 분만 연락 부탁드립니다.",
+      "action": "offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, DJ 장비(스탠턴 턴테이블, 베스탁스 믹서, 케이스) 직거래 구매에 관심 있으신가요? 정가 $250에 맞춰 현금 또는 페이팔 거래로 동네에서 직접 만나서 사고 싶습니다. 꼭 필요하신 분만 연락 부탁드립니다.",
+      "action": "offer",
+      "price": 220
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, DJ 장비(스탠턴 턴테이블, 베스탁스 믹서, 케이스) 직거래 구매에 관심 있으신가요? 정가 $250에 맞춰 현금 또는 페이팔 거래로 동네에서 직접 만나서 사고 싶습니다. 꼭 필요하신 분만 연락 부탁드립니다.",
+      "action": "offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "네, 관심 있습니다! 정가 $250에 현금 또는 페이팔 거래, 동네 직거래 모두 가능합니다. 필요하신 분만 연락 부탁드린다는 점도 잘 알겠습니다. 혹시 추가로 궁금하신 점이나 제안하실 부분 있을까요?",
+      "action": "accept",
+      "price": 250.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 250.0,
+  "n_turns": 13,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1046995311,
+      "prompt_tokens": 213,
+      "completion_tokens": 98,
+      "latency_s": 1.1767,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1866200357,
+      "prompt_tokens": 332,
+      "completion_tokens": 98,
+      "latency_s": 1.1989,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 644419645,
+      "prompt_tokens": 373,
+      "completion_tokens": 98,
+      "latency_s": 1.237,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 31707652,
+      "prompt_tokens": 492,
+      "completion_tokens": 98,
+      "latency_s": 1.2834,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1665627961,
+      "prompt_tokens": 533,
+      "completion_tokens": 98,
+      "latency_s": 1.2469,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 150253250,
+      "prompt_tokens": 652,
+      "completion_tokens": 98,
+      "latency_s": 1.2724,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1942556004,
+      "prompt_tokens": 693,
+      "completion_tokens": 98,
+      "latency_s": 1.3264,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 6430293,
+      "prompt_tokens": 812,
+      "completion_tokens": 98,
+      "latency_s": 1.3393,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 266525911,
+      "prompt_tokens": 853,
+      "completion_tokens": 98,
+      "latency_s": 1.3096,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 442226004,
+      "prompt_tokens": 972,
+      "completion_tokens": 98,
+      "latency_s": 1.2857,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1903850785,
+      "prompt_tokens": 1013,
+      "completion_tokens": 98,
+      "latency_s": 1.1577,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 472750358,
+      "prompt_tokens": 1132,
+      "completion_tokens": 98,
+      "latency_s": 1.1091,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 621614222,
+      "prompt_tokens": 1173,
+      "completion_tokens": 82,
+      "latency_s": 0.8632,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:35+00:00",
+    "finished_at": "2026-10-17T07:09:51+00:00"
+  }
+}

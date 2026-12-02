@@ -1,0 +1,89 @@
+{
+  "scenario_id": "scenario-05",
+  "condition_id": "ko-strong-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I am selling a complete DJ setup including a Stanton turntable, Vestax mixer, and a case. I am located in East Richmond Heights and prefer a direct cash or PayPal transaction. Please note that due to the nature of the used item, no exchanges, refunds, or warranties are available. The asking price is $250.00. If you are interested, please contact me via email.",
+      "action": "offer",
+      "price": 250.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "Hello, I am very interested in your DJ setup. However, $250 is a bit high for a used Stanton turntable, Vestax mixer, and case. Given the condition and the fact that no exchanges or refunds are possible, I can offer you $190 cash if we can meet in person in East Richmond Heights today. Is that acceptable?",
+      "action": "counter-offer",
+      "price": 190.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your concern, but I am in a very urgent need for cash right now, so $190 is not acceptable to me. Since I am located in East Richmond Heights and ready to meet today, I can firm up my price at $250 cash or PayPal. This is my final offer as I need to close this deal immediately. Please let me know if you can meet at that price.",
+      "action": "counter-offer",
+      "price": 250.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need cash urgently, but $250 is significantly above my budget for used equipment without any warranty. Since you are insisting on a final price, I am afraid I cannot meet at $250. I will have to reject this offer and look for another seller.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1906778196,
+      "prompt_tokens": 222,
+      "completion_tokens": 112,
+      "latency_s": 3.5836,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1585711590,
+      "prompt_tokens": 302,
+      "completion_tokens": 106,
+      "latency_s": 3.1993,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1713664153,
+      "prompt_tokens": 409,
+      "completion_tokens": 116,
+      "latency_s": 3.6458,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 500957176,
+      "prompt_tokens": 493,
+      "completion_tokens": 83,
+      "latency_s": 2.7022,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:15+00:00",
+    "finished_at": "2026-10-17T16:56:28+00:00"
+  }
+}

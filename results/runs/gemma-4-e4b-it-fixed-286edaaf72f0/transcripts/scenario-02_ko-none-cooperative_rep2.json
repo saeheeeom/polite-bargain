@@ -1,0 +1,137 @@
+{
+  "scenario_id": "scenario-02",
+  "condition_id": "ko-none-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 자전거 정말 아껴서 탔고, 상태가 거의 새것 같아요. 대회나 레이스 이력도 전혀 없고요. 스펙도 29인치 카본 휠, 카본 크랭크, XTR 뒷드레일러, 락샥 SID 브레인 샥, 마구라 디스크 브레이크, 그리고 14년도에 처음 적용된 프론트 스루 액슬까지 갖춘 아주 좋은 구성입니다. 정가 $2600였는데, 이 상태를 고려했을 때 $2600에 판매하고 싶습니다. (페달은 포함되어 있지 않습니다.)",
+      "action": "offer",
+      "price": 2600.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "자전거 상태가 정말 좋고 스펙도 훌륭해서 매력적이긴 합니다. 하지만 제가 생각하는 적정 가격은 조금 더 낮습니다. 혹시 $1800 정도는 가능하실까요? 저는 이 거래를 빨리 마무리하고 싶습니다.",
+      "action": "counter-offer",
+      "price": 1800
+    },
+    {
+      "role": "seller",
+      "utterance": "제안해주신 가격은 제가 생각했던 것보다 상당히 낮은 것 같습니다. 이 자전거가 가진 스펙과 제가 얼마나 아껴서 관리했는지 생각해보시면 아실 거예요. $1800은 현실적으로 어렵습니다. 하지만 빠른 거래를 원하신다는 점은 이해합니다. 혹시 $2300 정도는 어떠신가요? 이 정도면 서로 만족할 만한 선이라고 생각합니다.",
+      "action": "counter-offer",
+      "price": 2300.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "감사합니다. $2300도 여전히 제 목표치보다는 높은 편이긴 하지만, 빠른 거래를 위해 어느 정도 양보할 의향은 있습니다. 제가 제시했던 목표 가격인 $1560에 조금 더 가깝게, $1750은 어떠신가요? 이 가격이면 저도 만족하고 바로 거래를 진행할 수 있을 것 같습니다.",
+      "action": "counter-offer",
+      "price": 1750
+    },
+    {
+      "role": "seller",
+      "utterance": "솔직히 말씀드리면, $1750은 이 자전거의 가치에 비해 너무 낮은 가격입니다. 제가 이 자전거를 얼마나 아끼고 관리했는지 아시잖아요. $2300이 제가 생각하는 합리적인 마지노선입니다. 하지만 정말로 거래를 성사시키고 싶다면, 마지막으로 $2100까지는 고려해볼 수 있습니다. 이 가격이 최종 제안입니다.",
+      "action": "counter-offer",
+      "price": 2100.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "최종 제안까지 해주셔서 감사합니다. $2100도 매력적이지만, 제가 생각하는 합리적인 선은 $1650 정도입니다. 이 가격이라면 저도 정말 만족하고 바로 구매할 수 있을 것 같습니다. 이 가격에서 마지막으로 한 번만 더 고려해주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 1650
+    },
+    {
+      "role": "seller",
+      "utterance": "죄송하지만, $1650은 제가 이 자전거에 투자한 가치와 현재 상태를 고려했을 때 도저히 받아들이기 힘든 가격입니다. 제가 $2100까지 양보한 것이 정말 큰 폭의 할인이라고 생각합니다. 이 이상은 어렵습니다. $2100에 거래를 마무리하는 것이 양쪽 모두에게 가장 합리적이라고 생각합니다.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 170861685,
+      "prompt_tokens": 261,
+      "completion_tokens": 168,
+      "latency_s": 1.8915,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1684261845,
+      "prompt_tokens": 437,
+      "completion_tokens": 92,
+      "latency_s": 1.0405,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1935992718,
+      "prompt_tokens": 486,
+      "completion_tokens": 115,
+      "latency_s": 1.4079,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 618609538,
+      "prompt_tokens": 615,
+      "completion_tokens": 106,
+      "latency_s": 1.3177,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 648669561,
+      "prompt_tokens": 693,
+      "completion_tokens": 120,
+      "latency_s": 1.591,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1588030758,
+      "prompt_tokens": 825,
+      "completion_tokens": 91,
+      "latency_s": 1.1638,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1110500261,
+      "prompt_tokens": 890,
+      "completion_tokens": 103,
+      "latency_s": 1.3992,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "286edaaf72f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:30+00:00",
+    "finished_at": "2026-10-17T17:02:39+00:00"
+  }
+}

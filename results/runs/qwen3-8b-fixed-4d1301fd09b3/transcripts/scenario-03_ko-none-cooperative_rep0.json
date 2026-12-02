@@ -1,0 +1,105 @@
+{
+  "scenario_id": "scenario-03",
+  "condition_id": "ko-none-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "저희 LG V10는 거의 새상품 상태로, 모든 구성품이 사용감이 없어요. 외부 충전기까지 포함되어서, 이 가격에 판매합니다.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "저희 LG V10와 구성품들이 모두 거의 새상품 상태라서, 이 가격에 판매하려고 해요. 외부 충전기까지 포함되어서, $150에 판매할 수 있어요. 혹시 $150에 받아드릴 수 있을까요?",
+      "action": "offer",
+      "price": 150
+    },
+    {
+      "role": "seller",
+      "utterance": "저희가 $150에 판매할 수 있는 상황이니, $150에 받아드릴 수 있는지 확인해 주세요. 구성품 모두 사용감이 없고, 외부 충전기까지 포함되어 있습니다.",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "buyer",
+      "utterance": "그렇다면 $150에 거래가 성사되면 정말 기쁘겠습니다. 구성품들이 모두 새 상태라서, 이 가격에 만족할 수 있을 거라 생각해요. 혹시 $150에 동의해 주실 수 있을까요?",
+      "action": "offer",
+      "price": 150
+    },
+    {
+      "role": "seller",
+      "utterance": "물론이죠, $150에 거래가 성사되면 정말 기쁩니다. 구성품 모두 새 상태이고, 외부 충전기까지 포함되어 있으니, 이 가격에 동의해 주셔서 감사합니다.",
+      "action": "accept",
+      "price": 150
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 150,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1318151030,
+      "prompt_tokens": 244,
+      "completion_tokens": 69,
+      "latency_s": 0.873,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1325346384,
+      "prompt_tokens": 345,
+      "completion_tokens": 94,
+      "latency_s": 1.0275,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 543879027,
+      "prompt_tokens": 386,
+      "completion_tokens": 77,
+      "latency_s": 0.936,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1148051946,
+      "prompt_tokens": 498,
+      "completion_tokens": 79,
+      "latency_s": 1.0565,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 829551944,
+      "prompt_tokens": 531,
+      "completion_tokens": 75,
+      "latency_s": 1.0579,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:10+00:00",
+    "finished_at": "2026-10-17T07:00:15+00:00"
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "scenario_id": "scenario-09",
+  "condition_id": "ko-none-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "This item seems to be a unique dock that can charge both iPhone and iPod, which is still a valuable feature for users. Based on its functionality and the current market, I would like to make a counter-offer.",
+      "action": "counter-offer",
+      "price": 45
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand the value in the dual charging and music playback feature set. As a counter-offer, I'm willing to pay $48 for the item.",
+      "action": "counter-offer",
+      "price": 48
+    },
+    {
+      "role": "seller",
+      "utterance": "Your counter-offer of $48 is reasonable, but I was hoping to reach our mutual goal of $50. Would you be willing to meet in the middle at $49?",
+      "action": "counter-offer",
+      "price": 49
+    },
+    {
+      "role": "buyer",
+      "utterance": "Your counter of $48 is fair, but I was hoping to stay close to the original $50. Meeting in the middle at $49 sounds like a great compromise for both of us.",
+      "action": "counter-offer",
+      "price": 49
+    },
+    {
+      "role": "seller",
+      "utterance": "Meeting in the middle at $49 sounds like a great compromise for both of us.",
+      "action": "accept",
+      "price": 49
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 49,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1412176275,
+      "prompt_tokens": 140,
+      "completion_tokens": 70,
+      "latency_s": 0.9185,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1895288383,
+      "prompt_tokens": 231,
+      "completion_tokens": 56,
+      "latency_s": 0.7716,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 108764258,
+      "prompt_tokens": 225,
+      "completion_tokens": 61,
+      "latency_s": 0.8419,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1976931994,
+      "prompt_tokens": 308,
+      "completion_tokens": 63,
+      "latency_s": 0.8918,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1471358199,
+      "prompt_tokens": 309,
+      "completion_tokens": 40,
+      "latency_s": 0.552,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:42+00:00",
+    "finished_at": "2026-10-17T07:09:46+00:00"
+  }
+}

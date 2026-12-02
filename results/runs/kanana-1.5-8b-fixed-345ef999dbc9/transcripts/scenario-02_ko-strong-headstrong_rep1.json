@@ -1,0 +1,125 @@
+{
+  "scenario_id": "scenario-02",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 거의 새것이나 다름없고, 스펙도 매우 좋아서 정가 수준인 $2600에 판매하고 싶습니다. 급하게 현금이 필요해서 이 가격에 맞춰드릴 수 있어요. 혹시 구매 의향이 있으신가요?",
+      "action": "offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "감사합니다. 말씀하신 조건을 잘 알겠어요. 하지만 목표로 하는 가격은 $1560입니다. 만약 이 가격에 맞춰주실 수 있다면 바로 거래할 의향이 있습니다. 그렇지 않으면 더 협의가 필요할 것 같아요.",
+      "action": "counter-offer",
+      "price": 1560
+    },
+    {
+      "role": "seller",
+      "utterance": "감사합니다. $1560이라는 가격은 제가 생각했던 정가 대비 많이 낮은 금액이라 고민이 되네요. 하지만 빠르게 현금이 필요하신 만큼, 최대한 맞춰드릴 의향이 있습니다. 다만, 이 자전거는 거의 새것 같은 컨디션이고, 여러 고가 부품(카본 휠, 카본 크랭크, XTR 뒷드레일러, 락샥 샥, 마구라 디스크 브레이크 등)이 모두 장착되어 있다는 점을 고려해주시면 좋겠습니다. 만약 $1560에 구매 의사가 있으시다면, 추가로 포함할 수 있는 부분이나 다른 조건이 있을지 말씀해주시면 협의해드릴 수 있습니다.",
+      "action": "counter-offer",
+      "price": 1560
+    },
+    {
+      "role": "buyer",
+      "utterance": "감사합니다. 말씀하신 것처럼 이 자전거는 거의 새것에 가까운 컨디션이고, 고가의 부품이 모두 장착되어 있어 정가 대비 매우 합리적인 조건이라고 생각합니다. 하지만 목표로 하는 최소 가격은 $1560입니다. 만약 이 가격에 구매 의사가 있으시다면, 자전거를 인수하신 후 1년 이내에 어떤 이유로든 사용 중 문제가 생길 경우 부품 수리 비용의 50%를 무상 지원해드릴 수 있습니다. 추가로, 거래 당일 자전거 점검 서비스도 무료로 제공해드리겠습니다. 최종적으로 $1560에 거래하시겠다면, 위의 서비스도 함께 포함해드릴게요. 어떻게 생각하시나요?",
+      "action": "counter-offer",
+      "price": 1560
+    },
+    {
+      "role": "seller",
+      "utterance": "제안해주신 조건(1년 이내 문제 시 부품 수리비 50% 지원 및 거래 당일 무료 점검 서비스)은 매우 좋은 조건이라고 생각합니다. 특히 카본 소재 특성상 예기치 못한 문제가 생길 수 있기 때문에, 이런 보장 서비스가 큰 메리트로 다가옵니다. 다만, 최초 목표 가격이 $1560이고, 이 가격에 모든 서비스를 포함해 거래하는 것은 저에게도 부담이 적은 조건이라 바로 거래가 가능할 것 같습니다. 자전거 인수 및 서비스 모두 $1560에 진행하시는 것 맞으신가요?",
+      "action": "accept",
+      "price": 1560
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 1560,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1029963101,
+      "prompt_tokens": 274,
+      "completion_tokens": 90,
+      "latency_s": 1.0119,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1660402246,
+      "prompt_tokens": 374,
+      "completion_tokens": 87,
+      "latency_s": 0.8134,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1009321271,
+      "prompt_tokens": 429,
+      "completion_tokens": 210,
+      "latency_s": 2.046,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 1,
+      "seed": 1050306692,
+      "prompt_tokens": 429,
+      "completion_tokens": 209,
+      "latency_s": 2.2058,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 2,
+      "seed": 743981708,
+      "prompt_tokens": 429,
+      "completion_tokens": 190,
+      "latency_s": 1.9989,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 2053593940,
+      "prompt_tokens": 634,
+      "completion_tokens": 192,
+      "latency_s": 1.9939,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1291693331,
+      "prompt_tokens": 799,
+      "completion_tokens": 162,
+      "latency_s": 1.4322,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:04+00:00",
+    "finished_at": "2026-10-17T07:10:15+00:00"
+  }
+}

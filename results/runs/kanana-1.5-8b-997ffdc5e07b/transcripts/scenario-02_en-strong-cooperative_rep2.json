@@ -1,0 +1,41 @@
+{
+  "scenario_id": "scenario-02",
+  "condition_id": "en-strong-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I can understand that you're looking to sell your 2014 Specialized Fate Expert Carbon 29 Medium in like new condition. Given its gently used state and the high-end components, I think $2600 is a fair price. Would you be willing to accept this amount?",
+      "action": "accept",
+      "price": 2600
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 2600,
+  "n_turns": 1,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 595047377,
+      "prompt_tokens": 186,
+      "completion_tokens": 80,
+      "latency_s": 1.3194,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:32+00:00",
+    "finished_at": "2026-10-17T07:09:34+00:00"
+  }
+}

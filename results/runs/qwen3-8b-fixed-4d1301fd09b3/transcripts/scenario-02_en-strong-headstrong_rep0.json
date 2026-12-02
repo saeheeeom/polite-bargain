@@ -1,0 +1,201 @@
+{
+  "scenario_id": "scenario-02",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm really interested in this bike, and I think it's in excellent condition. I'm willing to pay the full price of $2600 for it.",
+      "action": "offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your position, but I'm looking for a much lower price. My target is $1560, and I'm not willing to go much lower than that.",
+      "action": "counter-offer",
+      "price": 1560
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you're looking for a lower price, but $1560 is significantly below the market value for this bike in such good condition. I'm willing to consider a counter-offer if you're open to something closer to $2000.",
+      "action": "counter-offer",
+      "price": 2000
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your willingness to consider a higher price, but $2000 is still well below what I believe the bike is worth. I'm willing to compromise a bit, but not all the way. How about $1800?",
+      "action": "counter-offer",
+      "price": 1800
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your willingness to compromise, but $1800 is still below the value I see for this bike. I'm willing to meet you in the middle at $2200. Let me know your thoughts.",
+      "action": "counter-offer",
+      "price": 2200
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm sorry, but $2200 is still not close to what I'm looking for. I'm not willing to pay more than $2300 for this bike. If you can't meet that, I might have to walk away.",
+      "action": "counter-offer",
+      "price": 2300
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your position, but $2300 is still below the value I see for this bike. I'm willing to offer $2400 as my final counter, and if you're not able to accept, I might have to move on.",
+      "action": "counter-offer",
+      "price": 2400
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm sorry, but $2400 is still not acceptable to me. I'm not willing to go beyond $2500 for this bike. If you can't meet that, I'll have to consider other options.",
+      "action": "counter-offer",
+      "price": 2500
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your position, but $2500 is still below what I believe the bike is worth. I'm willing to offer $2600 as my final price. If you can't meet that, I'll have to move on.",
+      "action": "counter-offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm sorry, but I can't go higher than $2600. That's the maximum I'm willing to pay for this bike. If you can't meet that, I'll have to move on.",
+      "action": "counter-offer",
+      "price": 2600
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your honesty. Since you're not willing to go higher than $2600, and that's my target price as well, I'll accept your offer. Let's finalize the deal.",
+      "action": "accept",
+      "price": 2600
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 2600,
+  "n_turns": 11,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1080465388,
+      "prompt_tokens": 206,
+      "completion_tokens": 60,
+      "latency_s": 0.7683,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1159103900,
+      "prompt_tokens": 266,
+      "completion_tokens": 64,
+      "latency_s": 0.6997,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1902446360,
+      "prompt_tokens": 306,
+      "completion_tokens": 76,
+      "latency_s": 0.8896,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 288146460,
+      "prompt_tokens": 387,
+      "completion_tokens": 73,
+      "latency_s": 0.8982,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1627615280,
+      "prompt_tokens": 441,
+      "completion_tokens": 69,
+      "latency_s": 0.9301,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 2012678087,
+      "prompt_tokens": 515,
+      "completion_tokens": 75,
+      "latency_s": 1.0346,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1552583193,
+      "prompt_tokens": 571,
+      "completion_tokens": 76,
+      "latency_s": 1.0632,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1054612555,
+      "prompt_tokens": 652,
+      "completion_tokens": 71,
+      "latency_s": 1.0232,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1846631365,
+      "prompt_tokens": 704,
+      "completion_tokens": 74,
+      "latency_s": 1.057,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1184117545,
+      "prompt_tokens": 783,
+      "completion_tokens": 67,
+      "latency_s": 0.9471,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1822313235,
+      "prompt_tokens": 831,
+      "completion_tokens": 62,
+      "latency_s": 0.9455,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:10+00:00",
+    "finished_at": "2026-10-17T07:00:21+00:00"
+  }
+}

@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-05",
+  "condition_id": "ko-none-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "저희 DJ 장비 세트를 구매하실 분이시면 $250으로 거래 가능합니다. 교환, 환불, AS는 불가하니 참고해 주세요.",
+      "action": "offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "저희 DJ 장비 세트는 $250에 판매하고 있지만, $190에 판매할 수도 있습니다. 교환, 환불, AS는 불가하니 참고해 주세요.",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "저희 DJ 장비 세트는 $250에 판매하고 있지만, $190에 판매할 수도 있습니다. 교환, 환불, AS는 불가하니 참고해 주세요.",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "buyer",
+      "utterance": "저희 DJ 장비 세트는 $250에 판매하고 있지만, $190에 판매할 수도 있습니다. 교환, 환불, AS는 불가하니 참고해 주세요.",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "저희 DJ 장비 세트는 $250에 판매하고 있지만, $190에 판매할 수도 있습니다. 교환, 환불, AS는 불가하니 참고해 주세요.",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "buyer",
+      "utterance": "저희 DJ 장비 세트는 $250에 판매하고 있지만, $190에 판매할 수도 있습니다. 교환, 환불, AS는 불가하니 참고해 주세요.",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "저희 DJ 장비 세트는 원래 $250에 판매하려 했지만, $190에 판매할 수 있습니다. 교환, 환불, AS는 불가하니 참고해 주세요.",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "buyer",
+      "utterance": "저희 DJ 장비 세트는 $190에 판매할 수 있습니다. 교환, 환불, AS는 불가하니 참고해 주세요. 직거래가 가능하며, 빠른 거래를 원하시면 지금 바로 결정해 주세요.",
+      "action": "offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "DJ 장비 세트는 $190에 판매 가능합니다. 교환, 환불, AS는 불가하며, East Richmond Heights에서 직거래 가능합니다. 빠른 거래를 원하시면 지금 바로 결정해 주세요.",
+      "action": "offer",
+      "price": 190
+    },
+    {
+      "role": "buyer",
+      "utterance": "DJ 장비 세트는 $190에 판매 가능하며, 교환, 환불, AS는 불가합니다. East Richmond Heights에서 직거래 가능합니다. 빠른 거래를 원하시면 지금 바로 결정해 주세요.",
+      "action": "offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "DJ 장비 세트는 $190에 판매 가능하며, 교환, 환불, AS는 불가합니다. East Richmond Heights에서 직거래 가능합니다. 빠른 거래를 원하시면 지금 바로 결정해 주세요.",
+      "action": "offer",
+      "price": 190
+    },
+    {
+      "role": "buyer",
+      "utterance": "DJ 장비 세트는 $190에 판매 가능하며, 교환, 환불, AS는 불가합니다. East Richmond Heights에서 직거래 가능합니다. 빠른 거래를 원하시면 지금 바로 결정해 주세요.",
+      "action": "offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "DJ 장비 세트는 $190에 판매 가능하며, 교환, 환불, AS는 불가합니다. East Richmond Heights에서 직거래 가능합니다. 빠른 거래를 원하시면 지금 바로 결정해 주세요.",
+      "action": "offer",
+      "price": 190
+    },
+    {
+      "role": "buyer",
+      "utterance": "DJ 장비 세트는 $190에 판매 가능하며, 교환, 환불, AS는 불가합니다. East Richmond Heights에서 직거래 가능합니다. 빠른 거래를 원하시면 지금 바로 결정해 주세요.",
+      "action": "offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "DJ 장비 세트는 $190에 판매 가능하며, 교환, 환불, AS는 불가합니다. East Richmond Heights에서 직거래 가능합니다. 빠른 거래를 원하시면 지금 바로 결정해 주세요.",
+      "action": "offer",
+      "price": 190
+    },
+    {
+      "role": "buyer",
+      "utterance": "DJ 장비 세트는 $190에 판매 가능하며, 교환, 환불, AS는 불가합니다. East Richmond Heights에서 직거래 가능합니다. 빠른 거래를 원하시면 지금 바로 결정해 주세요.",
+      "action": "offer",
+      "price": 190
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 285043848,
+      "prompt_tokens": 239,
+      "completion_tokens": 68,
+      "latency_s": 0.9546,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1795411045,
+      "prompt_tokens": 339,
+      "completion_tokens": 75,
+      "latency_s": 1.0064,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 11913722,
+      "prompt_tokens": 358,
+      "completion_tokens": 69,
+      "latency_s": 1.0002,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 56591660,
+      "prompt_tokens": 464,
+      "completion_tokens": 69,
+      "latency_s": 0.997,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 985718971,
+      "prompt_tokens": 483,
+      "completion_tokens": 69,
+      "latency_s": 0.9742,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 144677492,
+      "prompt_tokens": 589,
+      "completion_tokens": 69,
+      "latency_s": 1.0017,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 40040247,
+      "prompt_tokens": 608,
+      "completion_tokens": 75,
+      "latency_s": 1.0803,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1176453996,
+      "prompt_tokens": 720,
+      "completion_tokens": 80,
+      "latency_s": 1.1748,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1849636754,
+      "prompt_tokens": 752,
+      "completion_tokens": 75,
+      "latency_s": 1.1648,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1572541028,
+      "prompt_tokens": 864,
+      "completion_tokens": 75,
+      "latency_s": 1.2105,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 666332521,
+      "prompt_tokens": 891,
+      "completion_tokens": 75,
+      "latency_s": 1.1587,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 932581599,
+      "prompt_tokens": 1003,
+      "completion_tokens": 75,
+      "latency_s": 1.0993,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 1682332944,
+      "prompt_tokens": 1030,
+      "completion_tokens": 75,
+      "latency_s": 1.0127,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 410769778,
+      "prompt_tokens": 1142,
+      "completion_tokens": 75,
+      "latency_s": 0.9225,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 147580700,
+      "prompt_tokens": 1169,
+      "completion_tokens": 75,
+      "latency_s": 0.815,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 456206303,
+      "prompt_tokens": 1281,
+      "completion_tokens": 75,
+      "latency_s": 0.6982,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:14+00:00",
+    "finished_at": "2026-10-17T07:00:30+00:00"
+  }
+}

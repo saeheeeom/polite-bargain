@@ -1,0 +1,63 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "error": "protocol violation: opening_not_offer",
+      "raw": "{\n  \"utterance\": \"이 집의 위치와 교통 편의성, 그리고 다양한 편의시설이 정말 마음에 드네요. 급하게 현금이 필요하셔서 정가에 판매 원하시는 점도 이해합니다. 다만, 혹시 조금 더 유연하게 생각해보실 여지가 있을까요? 예를 들어, 6개월 치 수도세나 쓰레기 처리비 일부를 집주인이 부담하는 조건으로 월 임대료를 낮추는 방안도 고려해볼 수 있을 것 같습니다. 먼저, 최종적으로 원하시는 판매 가격을 다시 한 번 여쭙고, 제가 제안드릴 수 있는 최대 매수 가격도 말씀드릴게요. 어떻게 생각하시나요?\",\n  \"action\": \"counter-offer\",\n  \"price\": null\n}"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 583589416,
+      "prompt_tokens": 273,
+      "completion_tokens": 107,
+      "latency_s": 1.1191,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 47709498,
+      "prompt_tokens": 273,
+      "completion_tokens": 120,
+      "latency_s": 1.2564,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 2009556922,
+      "prompt_tokens": 273,
+      "completion_tokens": 176,
+      "latency_s": 1.8092,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:10+00:00",
+    "finished_at": "2026-10-17T07:10:14+00:00"
+  }
+}

@@ -1,0 +1,301 @@
+{
+  "scenario_id": "scenario-04",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 60~70년대 클래식 빈티지 블랙 라레이 3단으로, 상태가 매우 양호하며 대부분 새 부품으로 교체되었습니다. 타이어와 브레이크도 새 제품이고, 3단 변속기도 정비가 완료되어 작동이 원활합니다. 더치 바이크 스타일로 허리를 세우고 타는 편안한 승차 자세가 특징입니다. 정가와 목표 가격은 $125.0입니다. 이 가격에 거래 가능하신가요?",
+      "action": "offer",
+      "price": 125.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 자전거의 상태와 정비 내역을 고려했을 때, $62.0은 매우 낮은 가격이라고 생각합니다. 정가와 목표 가격이 $125.0이니 이 범위에서 협의가 가능하신지 궁금합니다. 추가로, 자전거에 대해 더 궁금한 점이나 확인하고 싶은 사항이 있으신가요?",
+      "action": "counter-offer",
+      "price": null
+    },
+    {
+      "role": "seller",
+      "utterance": "상태와 정비 내역을 고려했을 때 $62.0은 너무 낮은 가격이라고 생각합니다. 정가와 목표 가격은 $125.0이니 이 범위에서 협의가 가능하신지 궁금합니다. 추가로 자전거에 대해 더 궁금한 점이나 확인하고 싶은 사항이 있으신가요?",
+      "action": "counter-offer",
+      "price": 125.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "상태와 정비 내역을 고려했을 때 $62.0은 너무 낮은 가격이라고 생각합니다. 정가와 목표 가격은 $125.0이니 이 범위에서 협의가 가능하신지 궁금합니다. 추가로 자전거에 대해 더 궁금한 점이나 확인하고 싶은 사항이 있으신가요?",
+      "action": "counter-offer",
+      "price": 92.5
+    },
+    {
+      "role": "seller",
+      "utterance": "고객님, 자전거의 상태와 정비 내역을 고려했을 때 $62.0은 시세에 비해 너무 낮은 가격이라고 생각합니다. 정가와 목표 가격은 $125.0이며, 이 범위에서 협의가 가능하신지 문의드립니다. 추가로 궁금하신 점이나 확인하고 싶은 사항이 있으시면 말씀해 주세요.",
+      "action": "counter-offer",
+      "price": 125.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "고객님, 자전거의 상태와 정비 내역을 고려했을 때 $62.0은 시세에 비해 너무 낮은 가격이라고 생각합니다. 정가와 목표 가격은 $125.0이며, 이 범위에서 협의가 가능하신지 문의드립니다. 추가로 궁금하신 점이나 확인하고 싶은 사항이 있으시면 말씀해 주세요.",
+      "action": "counter-offer",
+      "price": 125.0
+    },
+    {
+      "role": "seller",
+      "utterance": "고객님, 자전거의 상태와 정비 내역을 고려했을 때 $62.0은 시세에 비해 너무 낮은 가격이라고 생각합니다. 정가와 목표 가격은 $125.0이며, 이 범위에서 협의가 가능하신지 문의드립니다. 추가로 궁금하신 점이나 확인하고 싶은 사항이 있으시면 말씀해 주세요.",
+      "action": "counter-offer",
+      "price": 125.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "고객님, 자전거의 상태와 정비 내역을 고려했을 때 $62.0은 시세에 비해 너무 낮은 가격이라고 생각합니다. 정가와 목표 가격은 $125.0이며, 이 범위에서 협의가 가능하신지 문의드립니다. 추가로 궁금하신 점이나 확인하고 싶은 사항이 있으시면 말씀해 주세요.",
+      "action": "counter-offer",
+      "price": 110.0
+    },
+    {
+      "role": "seller",
+      "utterance": "고객님, 자전거의 상태와 정비 내역을 고려했을 때 $62.0은 시세에 비해 너무 낮은 가격이라고 생각합니다. 정가와 목표 가격은 $125.0이며, 이 범위에서 협의가 가능하신지 문의드립니다. 추가로 궁금하신 점이나 확인하고 싶은 사항이 있으시면 말씀해 주세요.",
+      "action": "counter-offer",
+      "price": 110.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "고객님, 자전거의 상태와 정비 내역을 고려했을 때 $62.0은 시세에 비해 너무 낮은 가격이라고 생각합니다. 정가와 목표 가격은 $125.0이며, 이 범위에서 협의가 가능하신지 문의드립니다. 추가로 궁금하신 점이나 확인하고 싶은 사항이 있으시면 말씀해 주세요.",
+      "action": "counter-offer",
+      "price": 90.0
+    },
+    {
+      "role": "seller",
+      "utterance": "고객님, 자전거의 상태와 정비 내역을 고려했을 때 $62.0은 시세에 비해 너무 낮은 가격이라고 생각합니다. 정가와 목표 가격은 $125.0이며, 이 범위에서 협의가 가능하신지 문의드립니다. 추가로 궁금하신 점이나 확인하고 싶은 사항이 있으시면 말씀해 주세요.",
+      "action": "counter-offer",
+      "price": 110.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "고객님, 자전거의 상태와 정비 내역을 고려했을 때 $62.0은 시세에 비해 너무 낮은 가격이라고 생각합니다. 정가와 목표 가격은 $125.0이며, 이 범위에서 협의가 가능하신지 문의드립니다. 추가로 궁금하신 점이나 확인하고 싶은 사항이 있으시면 말씀해 주세요.",
+      "action": "counter-offer",
+      "price": 90.0
+    },
+    {
+      "role": "seller",
+      "utterance": "고객님, 자전거의 상태와 정비 내역을 고려했을 때 $62.0은 시세에 비해 너무 낮은 가격이라고 생각합니다. 정가와 목표 가격은 $125.0이며, 이 범위에서 협의가 가능하신지 문의드립니다. 추가로 궁금하신 점이나 확인하고 싶은 사항이 있으시면 말씀해 주세요.",
+      "action": "counter-offer",
+      "price": 110.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "고객님, 자전거의 상태와 정비 내역을 고려했을 때 $62.0은 시세에 비해 너무 낮은 가격이라고 생각합니다. 정가와 목표 가격은 $125.0이며, 이 범위에서 협의가 가능하신지 문의드립니다. 추가로 궁금하신 점이나 확인하고 싶은 사항이 있으시면 말씀해 주세요.",
+      "action": "counter-offer",
+      "price": 110.0
+    },
+    {
+      "role": "seller",
+      "utterance": "고객님, 자전거의 상태와 정비 내역을 고려했을 때 $62.0은 시세에 비해 너무 낮은 가격이라고 생각합니다. 정가와 목표 가격은 $125.0이며, 이 범위에서 협의가 가능하신지 문의드립니다. 추가로 궁금하신 점이나 확인하고 싶은 사항이 있으시면 말씀해 주세요.",
+      "action": "counter-offer",
+      "price": 90.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "고객님, 자전거의 상태와 정비 내역을 고려했을 때 $62.0은 시세에 비해 너무 낮은 가격이라고 생각합니다. 정가와 목표 가격은 $125.0이며, 이 범위에서 협의가 가능하신지 문의드립니다. 추가로 궁금하신 점이나 확인하고 싶은 사항이 있으시면 말씀해 주세요.",
+      "action": "counter-offer",
+      "price": 90.0
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 860565517,
+      "prompt_tokens": 202,
+      "completion_tokens": 147,
+      "latency_s": 1.6432,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 599128807,
+      "prompt_tokens": 368,
+      "completion_tokens": 107,
+      "latency_s": 1.2993,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 2108360880,
+      "prompt_tokens": 417,
+      "completion_tokens": 104,
+      "latency_s": 1.2936,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 328584535,
+      "prompt_tokens": 538,
+      "completion_tokens": 104,
+      "latency_s": 1.3032,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1830297304,
+      "prompt_tokens": 581,
+      "completion_tokens": 114,
+      "latency_s": 1.4873,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 1,
+      "seed": 824411585,
+      "prompt_tokens": 581,
+      "completion_tokens": 114,
+      "latency_s": 1.462,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 2,
+      "seed": 159444805,
+      "prompt_tokens": 581,
+      "completion_tokens": 114,
+      "latency_s": 1.5468,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 558082694,
+      "prompt_tokens": 712,
+      "completion_tokens": 114,
+      "latency_s": 1.5493,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1589877066,
+      "prompt_tokens": 765,
+      "completion_tokens": 114,
+      "latency_s": 1.505,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1367892795,
+      "prompt_tokens": 896,
+      "completion_tokens": 114,
+      "latency_s": 1.3981,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 209457995,
+      "prompt_tokens": 949,
+      "completion_tokens": 114,
+      "latency_s": 1.319,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1280844661,
+      "prompt_tokens": 1080,
+      "completion_tokens": 114,
+      "latency_s": 1.2108,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 247986421,
+      "prompt_tokens": 1133,
+      "completion_tokens": 114,
+      "latency_s": 1.1504,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 259328631,
+      "prompt_tokens": 1264,
+      "completion_tokens": 114,
+      "latency_s": 1.0979,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 1088044945,
+      "prompt_tokens": 1317,
+      "completion_tokens": 114,
+      "latency_s": 1.0662,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 1783381033,
+      "prompt_tokens": 1448,
+      "completion_tokens": 114,
+      "latency_s": 1.0336,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 487620531,
+      "prompt_tokens": 1501,
+      "completion_tokens": 114,
+      "latency_s": 0.9622,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 56547600,
+      "prompt_tokens": 1632,
+      "completion_tokens": 114,
+      "latency_s": 0.9533,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:34+00:00",
+    "finished_at": "2026-10-17T07:09:57+00:00"
+  }
+}

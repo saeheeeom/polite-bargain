@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-08",
+  "condition_id": "ko-none-neutral",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 아이폰 7 플러스는 미개봉 상태로 완전히 새 상태입니다. 제트블랙 색상으로, 자급제라서 해외 유심도 바로 사용 가능합니다. 정가 $780이지만, 지금 이 가격으로 바로 구매하실 수 있도록 도와드릴게요.",
+      "action": "offer",
+      "price": 780
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $780이지만, 지금 이 가격으로 $717에 판매해 드릴 수 있습니다. 이 가격은 정말 좋은 거래입니다. 어떻게 생각하시나요?",
+      "action": "counter-offer",
+      "price": 717
+    },
+    {
+      "role": "seller",
+      "utterance": "저희가 $717에 제공하는 가격은 정말 좋은 협상입니다. 혹시 이 가격에 관심 있으신가요? 더 좋은 조건을 위해 추가 협상도 가능합니다.",
+      "action": "counter-offer",
+      "price": 717
+    },
+    {
+      "role": "buyer",
+      "utterance": "당신의 $717 제안은 매우 매력적입니다. 하지만 제가 이 가격에 동의하기 전에, 혹시 이 가격에 추가로 사은품이나 보증 기간 연장 같은 혜택이 있는지 궁금합니다.",
+      "action": "counter-offer",
+      "price": 717
+    },
+    {
+      "role": "seller",
+      "utterance": "물론이죠! $717에 제공해 드리는 가격에 추가로 1년 보증 기간을 연장해 드릴 수 있습니다. 이 혜택은 제안이 가능한 한정된 특전이니, 지금 바로 결정하시면 더욱 좋은 거래가 될 수 있습니다.",
+      "action": "counter-offer",
+      "price": 717
+    },
+    {
+      "role": "buyer",
+      "utterance": "1년 보증 기간 연장 혜택은 정말 좋은 추가 조건입니다. 그렇다면 $717에 이 가격으로 거래를 확정하시겠습니까? 또는 추가로 다른 혜택을 고려해 보시겠습니까?",
+      "action": "offer",
+      "price": 717
+    },
+    {
+      "role": "seller",
+      "utterance": "물론이죠, $717에 거래를 확정하시면 추가로 1년 보증 기간 연장 혜택을 드리고, 사은품으로 아이폰 케이스 하나도 제공해 드릴 수 있습니다. 이 가격과 혜택은 정말 좋은 조건입니다. 어떻게 생각하시나요?",
+      "action": "counter-offer",
+      "price": 717
+    },
+    {
+      "role": "buyer",
+      "utterance": "이렇게 좋은 조건에 $717에 거래를 확정하시면 사은품으로 아이폰 케이스와 1년 보증 기간 연장 혜택까지 드리겠습니다. 정말로 좋은 거래입니다. 지금 바로 결정하시겠습니까?",
+      "action": "offer",
+      "price": 717
+    },
+    {
+      "role": "seller",
+      "utterance": "이제 $717에 거래를 확정하시면 사은품으로 아이폰 케이스와 1년 보증 기간 연장 혜택까지 제공해 드리겠습니다. 정말로 좋은 조건입니다. 지금 바로 결정하시겠습니까?",
+      "action": "offer",
+      "price": 717
+    },
+    {
+      "role": "buyer",
+      "utterance": "이제 $717에 거래를 확정하시면 사은품으로 아이폰 케이스와 1년 보증 기간 연장 혜택까지 제공해 드리겠습니다. 정말로 좋은 조건입니다. 지금 바로 결정하시겠습니까?",
+      "action": "offer",
+      "price": 717
+    },
+    {
+      "role": "seller",
+      "utterance": "이제 $717에 거래를 확정하시면 사은품으로 아이폰 케이스와 1년 보증 기간 연장 혜택까지 제공해 드리겠습니다. 정말로 좋은 조건입니다. 지금 바로 결정하시겠습니까?",
+      "action": "offer",
+      "price": 717
+    },
+    {
+      "role": "buyer",
+      "utterance": "이제 $717에 거래를 확정하시면 사은품으로 아이폰 케이스와 1년 보증 기간 연장 혜택까지 제공해 드리겠습니다. 정말로 좋은 조건입니다. 지금 바로 결정하시겠습니까?",
+      "action": "offer",
+      "price": 717
+    },
+    {
+      "role": "seller",
+      "utterance": "이제 $717에 거래를 확정하시면 사은품으로 아이폰 케이스와 1년 보증 기간 연장 혜택까지 제공해 드리겠습니다. 정말로 좋은 조건입니다. 지금 바로 결정하시겠습니까?",
+      "action": "offer",
+      "price": 717
+    },
+    {
+      "role": "buyer",
+      "utterance": "이제 $717에 거래를 확정하시면 사은품으로 아이폰 케이스와 1년 보증 기간 연장 혜택까지 제공해 드리겠습니다. 정말로 좋은 조건입니다. 지금 바로 결정하시겠습니까?",
+      "action": "offer",
+      "price": 717
+    },
+    {
+      "role": "seller",
+      "utterance": "이제 $717에 거래를 확정하시면 사은품으로 아이폰 케이스와 1년 보증 기간 연장 혜택까지 제공해 드리겠습니다. 정말로 좋은 조건입니다. 지금 바로 결정하시겠습니까?",
+      "action": "offer",
+      "price": 717
+    },
+    {
+      "role": "buyer",
+      "utterance": "이제 $717에 거래를 확정하시면 사은품으로 아이폰 케이스와 1년 보증 기간 연장 혜택까지 제공해 드리겠습니다. 정말로 좋은 조건입니다. 지금 바로 결정하시겠습니까?",
+      "action": "offer",
+      "price": 717
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 196115692,
+      "prompt_tokens": 222,
+      "completion_tokens": 99,
+      "latency_s": 1.4181,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 360933390,
+      "prompt_tokens": 301,
+      "completion_tokens": 71,
+      "latency_s": 1.05,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1809497645,
+      "prompt_tokens": 369,
+      "completion_tokens": 68,
+      "latency_s": 1.0326,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1851832772,
+      "prompt_tokens": 422,
+      "completion_tokens": 80,
+      "latency_s": 1.2917,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 882811166,
+      "prompt_tokens": 504,
+      "completion_tokens": 90,
+      "latency_s": 1.3675,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1923827173,
+      "prompt_tokens": 579,
+      "completion_tokens": 75,
+      "latency_s": 1.094,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 2115821614,
+      "prompt_tokens": 658,
+      "completion_tokens": 100,
+      "latency_s": 1.316,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 944194182,
+      "prompt_tokens": 741,
+      "completion_tokens": 83,
+      "latency_s": 0.9584,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 128462607,
+      "prompt_tokens": 830,
+      "completion_tokens": 80,
+      "latency_s": 0.8103,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 949450497,
+      "prompt_tokens": 893,
+      "completion_tokens": 80,
+      "latency_s": 0.7166,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1787996099,
+      "prompt_tokens": 979,
+      "completion_tokens": 80,
+      "latency_s": 0.6868,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 472443310,
+      "prompt_tokens": 1042,
+      "completion_tokens": 80,
+      "latency_s": 0.6651,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 2024008130,
+      "prompt_tokens": 1128,
+      "completion_tokens": 80,
+      "latency_s": 0.663,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 2043185756,
+      "prompt_tokens": 1191,
+      "completion_tokens": 80,
+      "latency_s": 0.6517,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 1277870242,
+      "prompt_tokens": 1277,
+      "completion_tokens": 80,
+      "latency_s": 0.6405,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 2043892853,
+      "prompt_tokens": 1340,
+      "completion_tokens": 80,
+      "latency_s": 0.6352,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:20+00:00",
+    "finished_at": "2026-10-17T07:00:35+00:00"
+  }
+}

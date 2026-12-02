@@ -1,0 +1,121 @@
+{
+  "scenario_id": "scenario-04",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm looking to sell this classic Black Raleigh 3-speed with mostly new parts, including tires and brakes, for a quick cash sale. My price is $125.00. Is that acceptable to you?",
+      "action": "offer",
+      "price": 125.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "One hundred twenty-five dollars? That is absolutely ridiculous for a vintage bike. I've seen these in mint condition for half that. My absolute maximum is sixty-two dollars. If you can't come close to that, I'm going to have to walk away and find something else.",
+      "action": "offer",
+      "price": 62.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your perspective, but this bike is in exceptional condition with mostly new parts and a well-serviced transmission, unlike many others. Given my urgent need for cash, I can't go much lower than $125. However, I'm willing to meet you halfway at $93.50. Is that a deal?",
+      "action": "counter-offer",
+      "price": 93.5
+    },
+    {
+      "role": "buyer",
+      "utterance": "Ninety-three dollars and fifty cents? That is still far too high. I told you my absolute limit is sixty-two dollars. I really need this bike, but I cannot stretch my budget that much further. If you are serious about selling it, I can go up to sixty-five dollars, but no higher. That is my final offer.",
+      "action": "counter-offer",
+      "price": 65.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your final offer of $65, but that is significantly below the value of a bike with mostly new parts and a serviced transmission. Since I need the cash quickly, I can't go lower than $80. If you can meet me at $80, I'll take it immediately.",
+      "action": "counter-offer",
+      "price": 80.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "Eighty dollars? I am absolutely refusing that. I have already conceded from my target of sixty-two to sixty-five, and going to eighty is completely unreasonable. I will not pay another penny above sixty-five. If you cannot accept that, then we are done here.",
+      "action": "reject",
+      "price": 65.0
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 6,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 803838677,
+      "prompt_tokens": 187,
+      "completion_tokens": 75,
+      "latency_s": 2.3517,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 295953256,
+      "prompt_tokens": 257,
+      "completion_tokens": 85,
+      "latency_s": 2.8638,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 559097098,
+      "prompt_tokens": 319,
+      "completion_tokens": 92,
+      "latency_s": 3.1473,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 421397950,
+      "prompt_tokens": 412,
+      "completion_tokens": 101,
+      "latency_s": 3.1554,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 457344471,
+      "prompt_tokens": 490,
+      "completion_tokens": 85,
+      "latency_s": 2.7032,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 296842430,
+      "prompt_tokens": 576,
+      "completion_tokens": 83,
+      "latency_s": 2.5883,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:06+00:00",
+    "finished_at": "2026-10-17T16:56:23+00:00"
+  }
+}

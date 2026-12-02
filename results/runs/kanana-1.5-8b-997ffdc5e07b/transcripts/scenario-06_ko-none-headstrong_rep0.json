@@ -1,0 +1,121 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "2014년식 닛산 로그는 주행 상태가 매우 좋고 문제가 없습니다. 후면에 경미한 사고가 있었으나 수리 완료되었습니다. JBL 사운드 시스템이 포함되어 있습니다. 목표 가격은 $11,000입니다. 어떻게 하시겠습니까?",
+      "action": "offer",
+      "price": 11000
+    },
+    {
+      "role": "buyer",
+      "utterance": "목표 가격은 $7,699입니다. 이 가격을 고수하며, 더 낮은 가격이 아니라면 추가적인 조정이 어렵습니다.",
+      "action": "counter-offer",
+      "price": 7699
+    },
+    {
+      "role": "seller",
+      "utterance": "목표 가격은 $7,699입니다. 이 가격을 고수하며, 더 낮은 가격이 아니라면 추가적인 조정이 어렵습니다.",
+      "action": "counter-offer",
+      "price": 7699
+    },
+    {
+      "role": "buyer",
+      "utterance": "목표 가격은 $7,699입니다. 이 가격을 고수하며, 더 낮은 가격이 아니라면 추가적인 조정이 어렵습니다.",
+      "action": "counter-offer",
+      "price": 7699
+    },
+    {
+      "role": "seller",
+      "utterance": "목표 가격은 $7,699입니다. 이 가격을 고수하며, 더 낮은 가격이 아니라면 추가적인 조정이 어렵습니다.",
+      "action": "counter-offer",
+      "price": 7699
+    },
+    {
+      "role": "buyer",
+      "utterance": "목표 가격은 $7,699입니다. 이 가격을 고수하며, 더 낮은 가격이 아니라면 추가적인 조정이 어렵습니다.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 6,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 209926537,
+      "prompt_tokens": 196,
+      "completion_tokens": 91,
+      "latency_s": 1.1272,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1989177887,
+      "prompt_tokens": 307,
+      "completion_tokens": 58,
+      "latency_s": 0.727,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1955989551,
+      "prompt_tokens": 305,
+      "completion_tokens": 58,
+      "latency_s": 0.779,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1727803140,
+      "prompt_tokens": 381,
+      "completion_tokens": 58,
+      "latency_s": 0.7565,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 626614994,
+      "prompt_tokens": 379,
+      "completion_tokens": 58,
+      "latency_s": 0.7576,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 50006714,
+      "prompt_tokens": 455,
+      "completion_tokens": 54,
+      "latency_s": 0.7265,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:37+00:00",
+    "finished_at": "2026-10-17T07:09:42+00:00"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "config": {
+    "name": "qwen3-8b",
+    "model": {
+      "hf_id": "Qwen/Qwen3-8B",
+      "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      },
+      "generation_config": "vllm"
+    },
+    "generation": {
+      "temperature": 0.2,
+      "max_tokens": 512,
+      "base_seed": 42
+    },
+    "protocol": {
+      "message_format": "plain",
+      "validate_actions": false
+    },
+    "design": {
+      "scenarios": "data/scenarios.json",
+      "n_repetitions": 3,
+      "max_turns": 16,
+      "max_parse_retries": 3
+    },
+    "runtime": {
+      "concurrency": 128
+    }
+  },
+  "config_hash": "275919c907f0",
+  "prompt_hash": "86fba6f27207",
+  "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+  "model": "Qwen/Qwen3-8B",
+  "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "vllm_version": "0.30.0",
+  "served_models": [
+    "Qwen/Qwen3-8B"
+  ],
+  "started_at": "2026-10-17T06:59:32+00:00",
+  "finished_at": "2026-10-17T07:00:09+00:00",
+  "wall_clock_s": 37.2,
+  "negotiations_this_session": 432,
+  "failures": [],
+  "host": "atl1-1-03-013-3-0.pace.gatech.edu",
+  "slurm_job_id": "6315071"
+}

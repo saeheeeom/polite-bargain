@@ -1,0 +1,61 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "error": "Invalid control character at: line 2 column 150 (char 151)",
+      "raw": "{\n  \"utterance\": \"알겠습니다! 차량 상태가 전반적으로 좋고, 사고도 수리 완료된 상태라 안심하고 구매할 수 있겠네요. JBL 사운드 시스템도 장착되어 있어서 추가 옵션 비용이 없어 보입니다. 급하게 현금이 필요하시다니, 빠른 거래를 원하시는 것 같아요.  \n  제 입장에서도 차량이 아직 사용 가능한 상태라면 목표 가격 $11,000이 합리적으로 보입니다.  \n  혹시 추가로 제공해주실 수 있는 서비스나, 차량 인도 조건(예: 즉시 인도, 특정 기간 내 인도 등)이 있으신가요?  \n  아니면 바로 $11,000에 거래 진행하실 의향이 있으신가요?\",\n  \"action\": \"offer\",\n  \"price\": 11000\n}"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 282259334,
+      "prompt_tokens": 219,
+      "completion_tokens": 136,
+      "latency_s": 1.4441,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 1170199830,
+      "prompt_tokens": 219,
+      "completion_tokens": 138,
+      "latency_s": 1.4549,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 1637161389,
+      "prompt_tokens": 219,
+      "completion_tokens": 192,
+      "latency_s": 1.961,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:09+00:00",
+    "finished_at": "2026-10-17T07:10:14+00:00"
+  }
+}

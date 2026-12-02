@@ -1,0 +1,121 @@
+{
+  "scenario_id": "scenario-01",
+  "condition_id": "ko-none-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요. 이 2003년식 쉐보레 익스프레스 카고밴에 관심 가져주셔서 감사합니다. 이 차량은 V8 엔진과 자동 변속기를 갖추고 있으며, 상태가 매우 양호하고 주행 상태도 최상입니다. 정가는 $3950.0입니다. 이 가격에 판매하고 싶습니다.",
+      "action": "offer",
+      "price": 3950.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요. 차량 상태가 정말 좋아 보이네요. $3950.0은 조금 부담스럽습니다. 혹시 $3700 정도까지는 조정 가능하실까요? 빠르게 거래를 마무리하고 싶습니다.",
+      "action": "counter-offer",
+      "price": 3700.0
+    },
+    {
+      "role": "seller",
+      "utterance": "구매 의향이 있으시다니 기쁩니다. $3700은 조금 어렵지만, 빠른 거래를 원하신다는 점을 고려해서 마지막으로 $3850까지는 맞춰드릴 수 있을 것 같습니다. 이 가격이 괜찮으신가요?",
+      "action": "counter-offer",
+      "price": 3850
+    },
+    {
+      "role": "buyer",
+      "utterance": "감사합니다. $3850도 좋은 가격이지만, 저희 목표 가격에 조금 더 가깝게 가고 싶습니다. $3650은 어떠신가요? 이 정도면 서로 만족할 만한 합의가 될 것 같습니다.",
+      "action": "counter-offer",
+      "price": 3650
+    },
+    {
+      "role": "seller",
+      "utterance": "죄송하지만, $3650은 제가 드릴 수 있는 최저가보다 조금 낮습니다. 제가 제시한 $3850이 이 차량의 현재 상태와 가치를 고려했을 때 합리적인 가격이라고 생각합니다. 이 가격으로 거래를 진행해 주시면 감사하겠습니다.",
+      "action": "counter-offer",
+      "price": 3850
+    },
+    {
+      "role": "buyer",
+      "utterance": "알겠습니다. $3850에 구매하겠습니다. 거래를 진행해 주시면 감사하겠습니다.",
+      "action": "accept",
+      "price": 3850
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 3850,
+  "n_turns": 6,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 359604016,
+      "prompt_tokens": 188,
+      "completion_tokens": 108,
+      "latency_s": 8.9326,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 469841218,
+      "prompt_tokens": 305,
+      "completion_tokens": 79,
+      "latency_s": 0.8973,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1238694781,
+      "prompt_tokens": 321,
+      "completion_tokens": 92,
+      "latency_s": 1.0861,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 761422055,
+      "prompt_tokens": 417,
+      "completion_tokens": 86,
+      "latency_s": 1.0389,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1582404110,
+      "prompt_tokens": 442,
+      "completion_tokens": 93,
+      "latency_s": 1.1885,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1817832936,
+      "prompt_tokens": 544,
+      "completion_tokens": 50,
+      "latency_s": 0.587,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:01:55+00:00",
+    "finished_at": "2026-10-17T17:02:09+00:00"
+  }
+}

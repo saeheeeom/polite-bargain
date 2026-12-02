@@ -1,0 +1,63 @@
+{
+  "scenario_id": "scenario-08",
+  "condition_id": "ko-none-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "error": "protocol violation: opening_not_offer",
+      "raw": "{\n  \"utterance\": \"Thank you for sharing that the iPhone 7 Plus is a fully unlocked (sim-free) device, compatible with all major domestic and international networks. This flexibility is a significant advantage for international buyers. However, given the device is pre-owned but in mint condition, I understand a reasonable discount from the original $780.0 price. Would you be open to a counter-offer of $700.0?\", \n  \"action\": \"counter-offer\",\n  \"price\": 700.0\n}"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1005063546,
+      "prompt_tokens": 210,
+      "completion_tokens": 108,
+      "latency_s": 1.1324,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 2044647992,
+      "prompt_tokens": 210,
+      "completion_tokens": 82,
+      "latency_s": 0.8646,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 940213339,
+      "prompt_tokens": 210,
+      "completion_tokens": 109,
+      "latency_s": 1.1416,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:10+00:00",
+    "finished_at": "2026-10-17T07:10:13+00:00"
+  }
+}

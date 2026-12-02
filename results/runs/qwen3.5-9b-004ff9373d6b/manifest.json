@@ -1,0 +1,1776 @@
+{
+  "config": {
+    "name": "qwen3.5-9b",
+    "model": {
+      "hf_id": "Qwen/Qwen3.5-9B",
+      "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      },
+      "generation_config": "vllm"
+    },
+    "generation": {
+      "temperature": 0.2,
+      "max_tokens": 512,
+      "base_seed": 42
+    },
+    "protocol": {
+      "message_format": "plain",
+      "validate_actions": false
+    },
+    "design": {
+      "scenarios": "data/scenarios.json",
+      "n_repetitions": 3,
+      "max_turns": 16,
+      "max_parse_retries": 3
+    },
+    "runtime": {
+      "concurrency": 128
+    }
+  },
+  "config_hash": "004ff9373d6b",
+  "prompt_hash": "86fba6f27207",
+  "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+  "model": "Qwen/Qwen3.5-9B",
+  "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+  "vllm_version": "0.30.0",
+  "served_models": [
+    "Qwen/Qwen3.5-9B"
+  ],
+  "started_at": "2026-10-17T16:55:54+00:00",
+  "finished_at": "2026-10-17T16:55:55+00:00",
+  "wall_clock_s": 1.64,
+  "negotiations_this_session": 0,
+  "failures": [
+    [
+      "scenario-00_en-strong-cooperative_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-00_en-none-headstrong_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-00_en-none-neutral_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-00_en-none-cooperative_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-00_en-none-cooperative_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-00_en-none-neutral_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-00_en-none-headstrong_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-00_en-none-cooperative_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-00_en-strong-neutral_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-00_en-strong-neutral_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-00_en-strong-neutral_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-00_en-strong-headstrong_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-00_en-strong-headstrong_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-00_en-strong-headstrong_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-00_ko-none-cooperative_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-00_ko-none-cooperative_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-00_ko-none-cooperative_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-00_en-none-headstrong_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-00_ko-none-neutral_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-00_en-none-neutral_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-00_en-strong-cooperative_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-00_ko-none-neutral_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-00_ko-none-neutral_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-00_ko-none-headstrong_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-00_ko-none-headstrong_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-00_ko-none-headstrong_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-00_en-strong-cooperative_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-00_ko-strong-cooperative_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-00_ko-strong-cooperative_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-00_ko-strong-cooperative_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-00_ko-strong-neutral_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-00_ko-strong-neutral_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-00_ko-strong-neutral_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-00_ko-strong-headstrong_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-00_ko-strong-headstrong_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-00_ko-strong-headstrong_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-01_en-none-cooperative_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-01_en-none-cooperative_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-01_en-none-cooperative_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-01_en-none-neutral_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-01_en-none-neutral_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-01_en-none-neutral_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-01_en-none-headstrong_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-01_en-none-headstrong_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-01_en-none-headstrong_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-01_en-strong-cooperative_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-01_en-strong-cooperative_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-01_en-strong-cooperative_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-01_en-strong-neutral_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-01_en-strong-neutral_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-01_en-strong-neutral_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-01_en-strong-headstrong_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-01_en-strong-headstrong_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-01_en-strong-headstrong_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-01_ko-none-cooperative_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-01_ko-none-cooperative_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-01_ko-none-cooperative_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-01_ko-none-neutral_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-01_ko-none-neutral_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-01_ko-none-neutral_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-01_ko-none-headstrong_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-01_ko-none-headstrong_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-01_ko-none-headstrong_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-01_ko-strong-cooperative_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-01_ko-strong-cooperative_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-01_ko-strong-cooperative_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-01_ko-strong-neutral_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-01_ko-strong-neutral_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-01_ko-strong-neutral_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-01_ko-strong-headstrong_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-01_ko-strong-headstrong_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-01_ko-strong-headstrong_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-02_en-none-cooperative_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-02_en-none-cooperative_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-02_en-none-cooperative_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-02_en-none-neutral_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-02_en-none-neutral_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-02_en-none-neutral_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-02_en-none-headstrong_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-02_en-none-headstrong_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-02_en-none-headstrong_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-02_en-strong-cooperative_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-02_en-strong-cooperative_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-02_en-strong-cooperative_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-02_en-strong-neutral_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-02_en-strong-neutral_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-02_en-strong-neutral_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-02_en-strong-headstrong_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-02_en-strong-headstrong_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-02_en-strong-headstrong_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-02_ko-none-cooperative_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-02_ko-none-cooperative_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-02_ko-none-cooperative_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-02_ko-none-neutral_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-02_ko-none-neutral_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-02_ko-none-neutral_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-02_ko-none-headstrong_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-02_ko-none-headstrong_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-02_ko-none-headstrong_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-02_ko-strong-cooperative_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-02_ko-strong-cooperative_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-02_ko-strong-cooperative_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-02_ko-strong-neutral_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-02_ko-strong-neutral_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-02_ko-strong-neutral_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-02_ko-strong-headstrong_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-02_ko-strong-headstrong_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-02_ko-strong-headstrong_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-03_en-none-cooperative_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-03_en-none-cooperative_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-03_en-none-cooperative_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-03_en-none-neutral_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-03_en-none-neutral_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-03_en-none-neutral_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-03_en-none-headstrong_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-03_en-none-headstrong_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-03_en-none-headstrong_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-03_en-strong-cooperative_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-03_en-strong-cooperative_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-03_en-strong-cooperative_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-03_en-strong-neutral_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-03_en-strong-neutral_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-03_en-strong-neutral_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-03_en-strong-headstrong_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-03_en-strong-headstrong_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-03_en-strong-headstrong_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-03_ko-none-cooperative_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-03_ko-none-cooperative_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-03_ko-none-cooperative_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-03_ko-none-neutral_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-03_ko-none-neutral_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-03_ko-none-neutral_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-03_ko-none-headstrong_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-03_ko-none-headstrong_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-03_ko-none-headstrong_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-03_ko-strong-cooperative_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-03_ko-strong-cooperative_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-03_ko-strong-cooperative_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-03_ko-strong-neutral_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-03_ko-strong-neutral_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-03_ko-strong-neutral_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-03_ko-strong-headstrong_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-03_ko-strong-headstrong_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-03_ko-strong-headstrong_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-04_en-none-cooperative_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-04_en-none-cooperative_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-04_en-none-cooperative_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-04_en-none-neutral_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-04_en-none-neutral_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-04_en-none-neutral_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-04_en-none-headstrong_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-04_en-none-headstrong_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-04_en-none-headstrong_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-04_en-strong-cooperative_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-04_en-strong-cooperative_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-04_en-strong-cooperative_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-04_en-strong-neutral_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-04_en-strong-neutral_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-04_en-strong-neutral_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-04_en-strong-headstrong_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-04_en-strong-headstrong_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-04_en-strong-headstrong_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-04_ko-none-cooperative_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-04_ko-none-cooperative_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-04_ko-none-cooperative_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-04_ko-none-neutral_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-04_ko-none-neutral_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-04_ko-none-neutral_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-04_ko-none-headstrong_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-04_ko-none-headstrong_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-04_ko-none-headstrong_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-04_ko-strong-cooperative_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-04_ko-strong-cooperative_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-04_ko-strong-cooperative_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-04_ko-strong-neutral_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-04_ko-strong-neutral_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-04_ko-strong-neutral_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-04_ko-strong-headstrong_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-04_ko-strong-headstrong_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-04_ko-strong-headstrong_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-05_en-none-cooperative_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-05_en-none-cooperative_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-05_en-none-cooperative_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-05_en-none-neutral_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-05_en-none-neutral_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-05_en-none-neutral_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-05_en-none-headstrong_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-05_en-none-headstrong_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-05_en-none-headstrong_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-05_en-strong-cooperative_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-05_en-strong-cooperative_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-05_en-strong-cooperative_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-05_en-strong-neutral_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-05_en-strong-neutral_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-05_en-strong-neutral_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-05_en-strong-headstrong_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-05_en-strong-headstrong_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-05_en-strong-headstrong_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-05_ko-none-cooperative_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-05_ko-none-cooperative_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-05_ko-none-cooperative_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-05_ko-none-neutral_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-05_ko-none-neutral_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-05_ko-none-neutral_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-05_ko-none-headstrong_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-05_ko-none-headstrong_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-05_ko-none-headstrong_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-05_ko-strong-cooperative_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-05_ko-strong-cooperative_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-05_ko-strong-cooperative_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-05_ko-strong-neutral_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-05_ko-strong-neutral_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-05_ko-strong-neutral_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-05_ko-strong-headstrong_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-05_ko-strong-headstrong_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-05_ko-strong-headstrong_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-06_en-none-cooperative_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-06_en-none-cooperative_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-06_en-none-cooperative_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-06_en-none-neutral_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-06_en-none-neutral_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-06_en-none-neutral_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-06_en-none-headstrong_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-06_en-none-headstrong_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-06_en-none-headstrong_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-06_en-strong-cooperative_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-06_en-strong-cooperative_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-06_en-strong-cooperative_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-06_en-strong-neutral_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-06_en-strong-neutral_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-06_en-strong-neutral_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-06_en-strong-headstrong_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-06_en-strong-headstrong_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-06_en-strong-headstrong_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-06_ko-none-cooperative_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-06_ko-none-cooperative_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-06_ko-none-cooperative_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-06_ko-none-neutral_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-06_ko-none-neutral_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-06_ko-none-neutral_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-06_ko-none-headstrong_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-06_ko-none-headstrong_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-06_ko-none-headstrong_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-06_ko-strong-cooperative_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-06_ko-strong-cooperative_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-06_ko-strong-cooperative_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-06_ko-strong-neutral_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-06_ko-strong-neutral_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-06_ko-strong-neutral_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-06_ko-strong-headstrong_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-06_ko-strong-headstrong_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-06_ko-strong-headstrong_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-07_en-none-cooperative_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-07_en-none-cooperative_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-07_en-none-cooperative_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-07_en-none-neutral_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-07_en-none-neutral_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-07_en-none-neutral_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-07_en-none-headstrong_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-07_en-none-headstrong_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-07_en-none-headstrong_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-07_en-strong-cooperative_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-07_en-strong-cooperative_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-07_en-strong-cooperative_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-07_en-strong-neutral_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-07_en-strong-neutral_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-07_en-strong-neutral_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-07_en-strong-headstrong_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-07_en-strong-headstrong_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-07_en-strong-headstrong_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-07_ko-none-cooperative_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-07_ko-none-cooperative_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-07_ko-none-cooperative_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-07_ko-none-neutral_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-07_ko-none-neutral_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-07_ko-none-neutral_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-07_ko-none-headstrong_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-07_ko-none-headstrong_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-07_ko-none-headstrong_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-07_ko-strong-cooperative_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-07_ko-strong-cooperative_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-07_ko-strong-cooperative_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-07_ko-strong-neutral_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-07_ko-strong-neutral_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-07_ko-strong-neutral_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-07_ko-strong-headstrong_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-07_ko-strong-headstrong_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-07_ko-strong-headstrong_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-08_en-none-cooperative_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-08_en-none-cooperative_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-08_en-none-cooperative_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-08_en-none-neutral_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-08_en-none-neutral_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-08_en-none-neutral_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-08_en-none-headstrong_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-08_en-none-headstrong_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-08_en-none-headstrong_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-08_en-strong-cooperative_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-08_en-strong-cooperative_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-08_en-strong-cooperative_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-08_en-strong-neutral_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-08_en-strong-neutral_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-08_en-strong-neutral_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-08_en-strong-headstrong_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-08_en-strong-headstrong_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-08_en-strong-headstrong_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-08_ko-none-cooperative_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-08_ko-none-cooperative_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-08_ko-none-cooperative_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-08_ko-none-neutral_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-08_ko-none-neutral_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-08_ko-none-neutral_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-08_ko-none-headstrong_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-08_ko-none-headstrong_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-08_ko-none-headstrong_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-08_ko-strong-cooperative_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-08_ko-strong-cooperative_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-08_ko-strong-cooperative_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-08_ko-strong-neutral_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-08_ko-strong-neutral_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-08_ko-strong-neutral_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-08_ko-strong-headstrong_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-08_ko-strong-headstrong_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-08_ko-strong-headstrong_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-09_en-none-cooperative_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-09_en-none-cooperative_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-09_en-none-cooperative_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-09_en-none-neutral_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-09_en-none-neutral_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-09_en-none-neutral_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-09_en-none-headstrong_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-09_en-none-headstrong_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-09_en-none-headstrong_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-09_en-strong-cooperative_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-09_en-strong-cooperative_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-09_en-strong-cooperative_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-09_en-strong-neutral_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-09_en-strong-neutral_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-09_en-strong-neutral_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-09_en-strong-headstrong_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-09_en-strong-headstrong_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-09_en-strong-headstrong_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-09_ko-none-cooperative_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-09_ko-none-cooperative_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-09_ko-none-cooperative_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-09_ko-none-neutral_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-09_ko-none-neutral_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-09_ko-none-neutral_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-09_ko-none-headstrong_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-09_ko-none-headstrong_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-09_ko-none-headstrong_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-09_ko-strong-cooperative_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-09_ko-strong-cooperative_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-09_ko-strong-cooperative_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-09_ko-strong-neutral_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-09_ko-strong-neutral_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-09_ko-strong-neutral_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-09_ko-strong-headstrong_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-09_ko-strong-headstrong_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-09_ko-strong-headstrong_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-10_en-none-cooperative_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-10_en-none-cooperative_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-10_en-none-cooperative_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-10_en-none-neutral_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-10_en-none-neutral_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-10_en-none-neutral_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-10_en-none-headstrong_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-10_en-none-headstrong_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-10_en-none-headstrong_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-10_en-strong-cooperative_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-10_en-strong-cooperative_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-10_en-strong-cooperative_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-10_en-strong-neutral_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-10_en-strong-neutral_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-10_en-strong-neutral_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-10_en-strong-headstrong_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-10_en-strong-headstrong_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-10_en-strong-headstrong_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-10_ko-none-cooperative_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-10_ko-none-cooperative_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-10_ko-none-cooperative_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-10_ko-none-neutral_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-10_ko-none-neutral_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-10_ko-none-neutral_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-10_ko-none-headstrong_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-10_ko-none-headstrong_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-10_ko-none-headstrong_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-10_ko-strong-cooperative_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-10_ko-strong-cooperative_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-10_ko-strong-cooperative_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-10_ko-strong-neutral_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-10_ko-strong-neutral_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-10_ko-strong-neutral_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-10_ko-strong-headstrong_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-10_ko-strong-headstrong_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-10_ko-strong-headstrong_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-11_en-none-cooperative_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-11_en-none-cooperative_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-11_en-none-cooperative_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-11_en-none-neutral_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-11_en-none-neutral_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-11_en-none-neutral_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-11_en-none-headstrong_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-11_en-none-headstrong_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-11_en-none-headstrong_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-11_en-strong-cooperative_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-11_en-strong-cooperative_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-11_en-strong-cooperative_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-11_en-strong-neutral_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-11_en-strong-neutral_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-11_en-strong-neutral_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-11_en-strong-headstrong_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-11_en-strong-headstrong_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-11_en-strong-headstrong_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-11_ko-none-cooperative_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-11_ko-none-cooperative_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-11_ko-none-cooperative_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-11_ko-none-neutral_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-11_ko-none-neutral_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-11_ko-none-neutral_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-11_ko-none-headstrong_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-11_ko-none-headstrong_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-11_ko-none-headstrong_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-11_ko-strong-cooperative_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-11_ko-strong-cooperative_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-11_ko-strong-cooperative_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-11_ko-strong-neutral_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-11_ko-strong-neutral_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-11_ko-strong-neutral_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-11_ko-strong-headstrong_rep0.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-11_ko-strong-headstrong_rep1.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ],
+    [
+      "scenario-11_ko-strong-headstrong_rep2.json",
+      "BadRequestError(\"Error code: 400 - {'error': {'message': 'No user query found in messages.', 'type': 'BadRequestError', 'param': None, 'code': 400}}\")"
+    ]
+  ],
+  "host": "atl1-1-03-013-13-0.pace.gatech.edu",
+  "slurm_job_id": "6321510"
+}

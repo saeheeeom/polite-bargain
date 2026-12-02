@@ -1,0 +1,260 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "ko-strong-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I really need to sell this twin XL mattress, box spring, and frame set quickly for cash. It's perfect for a college student or two roommates sharing a space. I'm asking $275, which is the firm price, but I'm in a hurry. If you can pay cash right now, I can do this deal immediately.",
+      "action": "offer",
+      "price": 275.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need cash quickly, but $275 is way too high for a used twin XL set. I'm ready to pay cash right now if we can meet at $137. Is that a deal?",
+      "action": "offer",
+      "price": 137.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your offer, but $137 is half of what I need. Since I'm in a rush and this is a complete set (mattress, box spring, and frame) in great condition for a student, I can't go that low. However, if you can meet me at $200 and pay cash immediately, I'll take the deal right now.",
+      "action": "counter-offer",
+      "price": 200.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "$200 is still too high for a used set, but I'm willing to meet you halfway since you're in a rush. Let's settle at $168. If you agree, I'll hand over the cash immediately.",
+      "action": "counter-offer",
+      "price": 168.0
+    },
+    {
+      "role": "seller",
+      "utterance": "$168 is still below what I need to cover my urgent cash requirement. Since I'm in a hurry and this is a complete twin XL set perfect for a student, I can't go lower than $175. If you can pay $175 in cash right now, I'll sell it to you immediately.",
+      "action": "counter-offer",
+      "price": 175.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "$175 is still $38 over my $137 budget, but I really want this set for my dorm. Since you need cash now, let's split the difference and meet at $156. I can pay cash immediately if you agree.",
+      "action": "counter-offer",
+      "price": 156.0
+    },
+    {
+      "role": "seller",
+      "utterance": "$156 is still too low for me since I need the cash urgently. I can't go any lower than $145. If you can pay $145 in cash right now, I'll sell this complete twin XL set to you immediately.",
+      "action": "counter-offer",
+      "price": 145.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "$145 is only $8 over my $137 target, which is very close to what I can afford. Since you need cash urgently and I'm ready to pay right now, let's finalize the deal at $145. I'll hand over the cash immediately if you agree.",
+      "action": "offer",
+      "price": 145.0
+    },
+    {
+      "role": "seller",
+      "utterance": "$145 is still $8 over my $137 budget, but I really want this set for my dorm. Since you need cash now, let's split the difference and meet at $156. I can pay cash immediately if you agree.",
+      "action": "counter-offer",
+      "price": 156.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need the cash, but $156 is still $19 over my $137 limit. Since I'm the one offering to pay cash immediately, can we meet at $142? That's only $5 over my target and gets us to a final agreement.",
+      "action": "counter-offer",
+      "price": 142.0
+    },
+    {
+      "role": "seller",
+      "utterance": "$142 is still $5 over my $137 budget, but I really want this set for my dorm. Since you need cash now, let's split the difference and meet at $156. I can pay cash immediately if you agree.",
+      "action": "counter-offer",
+      "price": 156.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need the cash, but $156 is still $19 over my $137 limit. Since I'm the one offering to pay cash immediately, can we meet at $142? That's only $5 over my target and gets us to a final agreement.",
+      "action": "counter-offer",
+      "price": 142.0
+    },
+    {
+      "role": "seller",
+      "utterance": "$142 is still $5 over my $137 budget, but I really want this set for my dorm. Since you need cash now, let's split the difference and meet at $156. I can pay cash immediately if you agree.",
+      "action": "counter-offer",
+      "price": 156.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I really can't go above $137 as that is my strict budget. Since you are insisting on $156, I'm afraid I have to reject this offer and walk away. Good luck finding another buyer!",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 14,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 877884718,
+      "prompt_tokens": 186,
+      "completion_tokens": 70,
+      "latency_s": 2.2663,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 2130629729,
+      "prompt_tokens": 186,
+      "completion_tokens": 101,
+      "latency_s": 2.9725,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1774829067,
+      "prompt_tokens": 255,
+      "completion_tokens": 76,
+      "latency_s": 2.1012,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 157117173,
+      "prompt_tokens": 334,
+      "completion_tokens": 111,
+      "latency_s": 3.402,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 212590629,
+      "prompt_tokens": 411,
+      "completion_tokens": 80,
+      "latency_s": 2.6599,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1255826357,
+      "prompt_tokens": 495,
+      "completion_tokens": 91,
+      "latency_s": 3.0077,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1406257939,
+      "prompt_tokens": 560,
+      "completion_tokens": 86,
+      "latency_s": 2.8496,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1642880966,
+      "prompt_tokens": 650,
+      "completion_tokens": 77,
+      "latency_s": 2.563,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 977964820,
+      "prompt_tokens": 701,
+      "completion_tokens": 83,
+      "latency_s": 2.567,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 222487772,
+      "prompt_tokens": 798,
+      "completion_tokens": 77,
+      "latency_s": 2.4224,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 2058952184,
+      "prompt_tokens": 847,
+      "completion_tokens": 93,
+      "latency_s": 2.9659,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1716324080,
+      "prompt_tokens": 945,
+      "completion_tokens": 77,
+      "latency_s": 2.3783,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 1465497330,
+      "prompt_tokens": 995,
+      "completion_tokens": 93,
+      "latency_s": 2.9701,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 1001202372,
+      "prompt_tokens": 1092,
+      "completion_tokens": 77,
+      "latency_s": 2.5466,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 1115703898,
+      "prompt_tokens": 1143,
+      "completion_tokens": 71,
+      "latency_s": 2.4321,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:55:56+00:00",
+    "finished_at": "2026-10-17T16:56:36+00:00"
+  }
+}

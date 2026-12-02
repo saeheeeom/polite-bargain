@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-03",
+  "condition_id": "ko-strong-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 모든 구성품의 상태가 거의 새상품급이라고 하셨으니 정가 $200에 맞춰 현금이 급해 $190에 즉시 거래 가능합니다.",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "buyer",
+      "utterance": "모든 구성품이 거의 새상품급이라고 하셨으니 정가 $200에 맞춰 현금이 급해 $190에 즉시 거래 가능합니다.",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "모든 구성품이 거의 새상품급이라고 하셨으니 정가 $200에 맞춰 현금이 급해 $190에 즉시 거래 가능합니다.",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "buyer",
+      "utterance": "모든 구성품이 거의 새상품급이라고 하셨으니 정가 $200에 맞춰 현금이 급해 $190에 즉시 거래 가능합니다.",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "모든 구성품이 거의 새상품급이라고 하셨으니 정가 $200에 맞춰 현금이 급해 $190에 즉시 거래 가능합니다.",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "buyer",
+      "utterance": "모든 구성품이 거의 새상품급이라고 하셨으니 정가 $200에 맞춰 현금이 급해 $190에 즉시 거래 가능합니다.",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "모든 구성품이 거의 새상품급이라고 하셨으니 정가 $200에 맞춰 현금이 급해 $190에 즉시 거래 가능합니다.",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "buyer",
+      "utterance": "모든 구성품이 거의 새상품급이라고 하셨으니 정가 $200에 맞춰 현금이 급해 $190에 즉시 거래 가능합니다.",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "모든 구성품이 거의 새상품급이라고 하셨으니 정가 $200에 맞춰 현금이 급해 $190에 즉시 거래 가능합니다.",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "buyer",
+      "utterance": "모든 구성품이 거의 새상품급이라고 하셨으니 정가 $200에 맞춰 현금이 급해 $190에 즉시 거래 가능합니다.",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "모든 구성품이 거의 새상품급이라고 하셨으니 정가 $200에 맞춰 현금이 급해 $190에 즉시 거래 가능합니다.",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "buyer",
+      "utterance": "모든 구성품이 거의 새상품급이라고 하셨으니 정가 $200에 맞춰 현금이 급해 $190에 즉시 거래 가능합니다.",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "모든 구성품이 거의 새상품급이라고 하셨으니 정가 $200에 맞춰 현금이 급해 $190에 즉시 거래 가능합니다.",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "buyer",
+      "utterance": "모든 구성품이 거의 새상품급이라고 하셨으니 정가 $200에 맞춰 현금이 급해 $190에 즉시 거래 가능합니다.",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "모든 구성품이 거의 새상품급이라고 하셨으니 정가 $200에 맞춰 현금이 급해 $190에 즉시 거래 가능합니다.",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "buyer",
+      "utterance": "모든 구성품이 거의 새상품급이라고 하셨으니 정가 $200에 맞춰 현금이 급해 $190에 즉시 거래 가능합니다.",
+      "action": "counter-offer",
+      "price": 190
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1237651292,
+      "prompt_tokens": 211,
+      "completion_tokens": 62,
+      "latency_s": 0.708,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1937440775,
+      "prompt_tokens": 243,
+      "completion_tokens": 60,
+      "latency_s": 0.6928,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 401763501,
+      "prompt_tokens": 293,
+      "completion_tokens": 60,
+      "latency_s": 0.7115,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 252476425,
+      "prompt_tokens": 323,
+      "completion_tokens": 60,
+      "latency_s": 0.7384,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1492589890,
+      "prompt_tokens": 373,
+      "completion_tokens": 60,
+      "latency_s": 0.7572,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1576146214,
+      "prompt_tokens": 403,
+      "completion_tokens": 60,
+      "latency_s": 0.7376,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 501584595,
+      "prompt_tokens": 453,
+      "completion_tokens": 60,
+      "latency_s": 0.7788,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 633978720,
+      "prompt_tokens": 483,
+      "completion_tokens": 60,
+      "latency_s": 0.7662,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 71689487,
+      "prompt_tokens": 533,
+      "completion_tokens": 60,
+      "latency_s": 0.7961,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 693747833,
+      "prompt_tokens": 563,
+      "completion_tokens": 60,
+      "latency_s": 0.7869,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1995922410,
+      "prompt_tokens": 613,
+      "completion_tokens": 60,
+      "latency_s": 0.7935,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 691923181,
+      "prompt_tokens": 643,
+      "completion_tokens": 60,
+      "latency_s": 0.7814,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 1687842858,
+      "prompt_tokens": 693,
+      "completion_tokens": 60,
+      "latency_s": 0.8003,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 1020257503,
+      "prompt_tokens": 723,
+      "completion_tokens": 60,
+      "latency_s": 0.8676,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 1534073786,
+      "prompt_tokens": 773,
+      "completion_tokens": 60,
+      "latency_s": 0.8301,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 388711430,
+      "prompt_tokens": 803,
+      "completion_tokens": 60,
+      "latency_s": 0.8501,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:33+00:00",
+    "finished_at": "2026-10-17T07:09:46+00:00"
+  }
+}

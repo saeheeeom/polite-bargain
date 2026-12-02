@@ -1,0 +1,127 @@
+{
+  "scenario_id": "scenario-10",
+  "condition_id": "en-none-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "This vintage chalk-painted hutch is perfect for that tricky spot, with dimensions of 38 inches wide by 15 inches deep and 75 inches high. It's located at Shabby Creek on Main. I'm asking $329.",
+      "action": "offer",
+      "price": 329
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate the description, but $329 is way out of my budget for a smaller hutch. My absolute target price is $230. I need it to fit that specific spot, and I can't go higher than that. If you can't meet me there, I'm afraid I won't be able to move forward.",
+      "action": "offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your budget constraints, but $230 is significantly below my target of $329. Given the unique chalk paint finish and the fact that it's a smaller size perfect for your specific spot, I can't go that low. However, I'm willing to meet you in the middle at $280 to close the deal today.",
+      "action": "counter-offer",
+      "price": 280
+    },
+    {
+      "role": "buyer",
+      "utterance": "$280 is still $50 above my hard limit of $230. I really need this hutch for that specific spot, but I simply cannot stretch my budget further. If you can't come down to $230, I'm afraid I have to walk away and look elsewhere.",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "I completely understand your position, but $230 is $100 below my absolute floor, which makes it impossible for me to accept. Since we can't bridge that gap, I'm afraid I have to respectfully decline this offer and let you look elsewhere.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1819075950,
+      "prompt_tokens": 181,
+      "completion_tokens": 97,
+      "latency_s": 3.201,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 1375993140,
+      "prompt_tokens": 181,
+      "completion_tokens": 93,
+      "latency_s": 3.0208,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 1186984469,
+      "prompt_tokens": 181,
+      "completion_tokens": 81,
+      "latency_s": 2.5246,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1592775299,
+      "prompt_tokens": 266,
+      "completion_tokens": 98,
+      "latency_s": 2.4658,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1614772758,
+      "prompt_tokens": 333,
+      "completion_tokens": 102,
+      "latency_s": 2.2547,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1159559988,
+      "prompt_tokens": 437,
+      "completion_tokens": 92,
+      "latency_s": 1.9135,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1015852817,
+      "prompt_tokens": 499,
+      "completion_tokens": 71,
+      "latency_s": 1.2929,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:34+00:00",
+    "finished_at": "2026-10-17T16:56:51+00:00"
+  }
+}

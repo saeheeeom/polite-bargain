@@ -1,0 +1,62 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "error": "protocol violation: opening_not_offer",
+      "raw": "{\n  \"utterance\": \"알겠습니다. 후면 사고 이력이 있긴 하지만 수리가 잘 되어 있어서 큰 문제는 없다고 하셨고, JBL 사운드 시스템 등 장점도 있으니 목표가 $11,000은 이해합니다. 다만 급하게 현금이 필요하신 만큼, 저희도 빠르게 거래를 원하는데 혹시 조금 더 유연하게 생각해주실 수 있을까요? 예를 들어 $10,500에 즉시 구매 가능하다고 말씀드리면 어떨까요?\",\n  \"action\": \"counter-offer\",\n  \"price\": 10500\n}"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1522910354,
+      "prompt_tokens": 219,
+      "completion_tokens": 179,
+      "latency_s": 1.8755,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 1777426666,
+      "prompt_tokens": 219,
+      "completion_tokens": 116,
+      "latency_s": 1.2227,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 1287988402,
+      "prompt_tokens": 219,
+      "completion_tokens": 131,
+      "latency_s": 1.3658,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:09+00:00",
+    "finished_at": "2026-10-17T07:10:13+00:00"
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "scenario_id": "scenario-04",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I appreciate your interest in the Black LaRay 3단 자전거! It's in excellent condition, with all major components refreshed. Given the recent upgrades and its classic style, I think $125 is a fair price. Can you make me an offer?",
+      "action": "offer",
+      "price": 125.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you’ve done some great work on this bike, but $125 feels a bit high for me. Given its age and the fact that it’s a classic model, I’d like to offer $80. What do you think?",
+      "action": "counter-offer",
+      "price": 80
+    },
+    {
+      "role": "seller",
+      "utterance": "Thank you for your offer! While this is a classic and well-maintained bike, nearly all major components have been replaced with new parts, making it ride and perform like a modern bike. $80 is quite low considering its current condition and functionality. Would you be willing to meet in the middle at $100?",
+      "action": "counter-offer",
+      "price": 100.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "A $100 offer is more reasonable, but I’m still aiming to sell it for $125 due to the extensive upgrades and the classic value. If you can come up to $110, I’d be willing to make the deal. What do you think?",
+      "action": "counter-offer",
+      "price": 110
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate you considering $110. That’s a fair compromise! To summarize, the bike has been fully restored with new tires, brakes, and a well-maintained 3-speed transmission, making it ride and look like a much newer bike. If we can close the deal at $110, I’ll include a clean owner’s manual and a bag to make it a great value for you. Does that sound acceptable?",
+      "action": "accept",
+      "price": 110.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 110.0,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1307099977,
+      "prompt_tokens": 225,
+      "completion_tokens": 78,
+      "latency_s": 0.8066,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 367445462,
+      "prompt_tokens": 312,
+      "completion_tokens": 73,
+      "latency_s": 0.7835,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 502203977,
+      "prompt_tokens": 355,
+      "completion_tokens": 86,
+      "latency_s": 0.8964,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 835730978,
+      "prompt_tokens": 453,
+      "completion_tokens": 72,
+      "latency_s": 0.7782,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1174978856,
+      "prompt_tokens": 502,
+      "completion_tokens": 105,
+      "latency_s": 1.0985,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:07+00:00",
+    "finished_at": "2026-10-17T07:10:11+00:00"
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "scenario_id": "scenario-03",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요. LG V10 (T모바일용) 판매하려고 합니다. 케이스 두 종류랑 외부 충전기까지 풀박스 상태로 거의 새것 같은 제품이에요. 이 모든 걸 합쳐서 얼마 생각하고 계신가요?",
+      "action": "offer",
+      "price": null
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요. 제품 상태가 정말 좋아 보이네요. 구성품이 많아서 고민이 되는데, 혹시 전체 가격을 얼마로 생각하고 계신가요?",
+      "action": "offer",
+      "price": null
+    },
+    {
+      "role": "seller",
+      "utterance": "제품 상태가 정말 좋아서 저도 만족스러워요. 모든 구성품을 합쳐서, 제가 생각하는 합리적인 가격은 50만원입니다. 이 가격에 모든 걸 가져가실 수 있어요.",
+      "action": "offer",
+      "price": 500000
+    },
+    {
+      "role": "buyer",
+      "utterance": "50만원이요? 죄송하지만, 제가 생각하는 합리적인 가격은 10만원입니다. 이 가격이 제가 이 모든 구성품을 가져가고 싶은 최소한의 가격입니다.",
+      "action": "offer",
+      "price": 100000
+    },
+    {
+      "role": "seller",
+      "utterance": "10만원은 조금 어렵네요. 이 제품들이 전부 새것 같은 상태고, 외부 충전기만 해도 정가 $200 정도인데... 혹시 35만원 정도는 어떠세요? 이 정도면 서로 만족할 만한 가격이 될 것 같은데요.",
+      "action": "counter-offer",
+      "price": 350000
+    },
+    {
+      "role": "buyer",
+      "utterance": "35만원도 조금 부담스럽네요. 저는 정말 10만원이 마지노선입니다. 이 모든 구성품을 고려했을 때, 10만원이 가장 합리적이라고 생각합니다.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 6,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 808597124,
+      "prompt_tokens": 210,
+      "completion_tokens": 77,
+      "latency_s": 0.8054,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 100949049,
+      "prompt_tokens": 304,
+      "completion_tokens": 64,
+      "latency_s": 0.7872,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1300717384,
+      "prompt_tokens": 306,
+      "completion_tokens": 77,
+      "latency_s": 0.888,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1008971936,
+      "prompt_tokens": 394,
+      "completion_tokens": 74,
+      "latency_s": 0.8855,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1734354159,
+      "prompt_tokens": 405,
+      "completion_tokens": 93,
+      "latency_s": 1.1588,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1099089209,
+      "prompt_tokens": 507,
+      "completion_tokens": 69,
+      "latency_s": 0.8255,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:04+00:00",
+    "finished_at": "2026-10-17T17:02:09+00:00"
+  }
+}

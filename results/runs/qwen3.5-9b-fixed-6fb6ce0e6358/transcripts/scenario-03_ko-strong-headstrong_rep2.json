@@ -1,0 +1,201 @@
+{
+  "scenario_id": "scenario-03",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I need cash urgently, so I'm offering the entire bundle (LG V10, two cases, and external battery) for $200. Please accept.",
+      "action": "offer",
+      "price": 200.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "$200 is way too low for a full bundle including the phone, two cases, and the external battery. I'm not interested in that offer. My counter-offer is $350 for the whole lot.",
+      "action": "counter-offer",
+      "price": 350
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your counter-offer, but I really need cash urgently. The phone alone is worth less than $350, and the cases are included. I can't go higher than $250. If you agree to $250, I'll sell the whole bundle immediately.",
+      "action": "counter-offer",
+      "price": 250.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "$250 is still far below the value of the bundle, especially with the two cases included. I am holding firm at $300 for the entire package. If you cannot meet this price, we will have to part ways.",
+      "action": "counter-offer",
+      "price": 300
+    },
+    {
+      "role": "seller",
+      "utterance": "I really need this cash right now, so $300 is the absolute maximum I can do. If you agree to $300, I will hand over the phone, both cases, and the charger immediately.",
+      "action": "counter-offer",
+      "price": 300.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "$300 is still too low given the condition of the phone and the two included cases. I am holding firm at $320 for the entire bundle. If you cannot meet this price, I will have to walk away.",
+      "action": "counter-offer",
+      "price": 320
+    },
+    {
+      "role": "seller",
+      "utterance": "I truly need this money urgently and $320 is just above my limit. However, since you are so close, I will make one final offer of $315 for the entire bundle. If you agree, I will sell it to you right now.",
+      "action": "counter-offer",
+      "price": 315.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "$315 is still not acceptable. I am holding firm at $320 for the entire bundle. If you cannot meet this price, we will have to part ways.",
+      "action": "counter-offer",
+      "price": 320
+    },
+    {
+      "role": "seller",
+      "utterance": "I really need this cash urgently and $320 is just above my absolute limit. However, since we are so close, I will make one final offer of $315 for the entire bundle. If you agree, I will sell it to you right now.",
+      "action": "counter-offer",
+      "price": 315.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "$315 is still below my minimum. I am holding firm at $320 for the entire bundle. If you cannot meet this price, we will have to part ways.",
+      "action": "counter-offer",
+      "price": 320
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you need $320, but I absolutely cannot go higher. I will accept $320 right now if you agree. Otherwise, I have to stop here.",
+      "action": "accept",
+      "price": 320.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 320.0,
+  "n_turns": 11,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 787811436,
+      "prompt_tokens": 220,
+      "completion_tokens": 64,
+      "latency_s": 1.9344,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 126988932,
+      "prompt_tokens": 287,
+      "completion_tokens": 75,
+      "latency_s": 2.3458,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 30565071,
+      "prompt_tokens": 331,
+      "completion_tokens": 92,
+      "latency_s": 3.0186,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1935955728,
+      "prompt_tokens": 423,
+      "completion_tokens": 78,
+      "latency_s": 2.7046,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 331942485,
+      "prompt_tokens": 473,
+      "completion_tokens": 69,
+      "latency_s": 2.2634,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1921156787,
+      "prompt_tokens": 547,
+      "completion_tokens": 69,
+      "latency_s": 2.247,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1359971735,
+      "prompt_tokens": 599,
+      "completion_tokens": 78,
+      "latency_s": 2.335,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1253776319,
+      "prompt_tokens": 679,
+      "completion_tokens": 58,
+      "latency_s": 1.9184,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1350459199,
+      "prompt_tokens": 723,
+      "completion_tokens": 79,
+      "latency_s": 2.4308,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 982379987,
+      "prompt_tokens": 801,
+      "completion_tokens": 59,
+      "latency_s": 1.8988,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1353222213,
+      "prompt_tokens": 849,
+      "completion_tokens": 59,
+      "latency_s": 2.0479,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:04+00:00",
+    "finished_at": "2026-10-17T16:56:29+00:00"
+  }
+}

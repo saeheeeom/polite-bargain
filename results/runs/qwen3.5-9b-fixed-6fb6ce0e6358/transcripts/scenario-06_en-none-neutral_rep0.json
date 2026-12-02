@@ -1,0 +1,105 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "en-none-neutral",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm looking to sell my 2014 Nissan Rogue for $11,000. It drives perfectly with zero issues and features a JBL sound system. While it had a minor rear hit, it was professionally fixed when I bought it, so there are no current problems. I don't have photos of the repair, but I'm confident in its condition. Is that price acceptable to you?",
+      "action": "offer",
+      "price": 11000
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate the condition of the car, but $11,000 is significantly above the market value for a 2014 model. Given the age and the history of the rear repair, I can only offer $7,699. Is that a number you're willing to accept?",
+      "action": "counter-offer",
+      "price": 7699.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your concern about the market value and the repair history, but since the car was professionally fixed when I purchased it and drives perfectly with zero current issues, $7,699 is too low. I'm willing to meet you in the middle at $9,500. This reflects the JBL sound system and the fact that it's ready to drive immediately. Can we agree on that?",
+      "action": "counter-offer",
+      "price": 9500
+    },
+    {
+      "role": "buyer",
+      "utterance": "$9,500 is still higher than my target of $7,699. Given the rear repair history and the car's age, I can't go any higher. My final offer stands at $7,699. If that's not acceptable, I'll have to walk away.",
+      "action": "counter-offer",
+      "price": 7699.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your position, but $7,699 is below my absolute minimum given that the car drives perfectly and has a premium JBL sound system. The rear repair was handled professionally upon purchase, and there are no current mechanical issues. I cannot accept $7,699, so I'm afraid we cannot reach an agreement at this time. I'll have to pass.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 566650368,
+      "prompt_tokens": 181,
+      "completion_tokens": 114,
+      "latency_s": 3.5581,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 984584281,
+      "prompt_tokens": 269,
+      "completion_tokens": 96,
+      "latency_s": 2.9826,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 606454263,
+      "prompt_tokens": 359,
+      "completion_tokens": 114,
+      "latency_s": 3.6319,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 985749366,
+      "prompt_tokens": 449,
+      "completion_tokens": 95,
+      "latency_s": 3.0384,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 208486359,
+      "prompt_tokens": 537,
+      "completion_tokens": 95,
+      "latency_s": 3.0862,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:16+00:00",
+    "finished_at": "2026-10-17T16:56:33+00:00"
+  }
+}

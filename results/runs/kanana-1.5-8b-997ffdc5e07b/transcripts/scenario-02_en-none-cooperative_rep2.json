@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-02",
+  "condition_id": "en-none-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I am interested in the 2014 Specialized Fate Expert Carbon 29 Medium. It sounds like a high-quality bike in excellent condition. Based on the details, I would like to make a counter-offer for $2600.0, matching your listing price.",
+      "action": "counter-offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in the bike and would like to counter-offer at $2600.0 to match your listed price, as you've detailed a very high-quality and gently used vehicle.",
+      "action": "counter-offer",
+      "price": 2600.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the bike and would like to counter-offer at $2600.0 to match your listed price, as you've detailed a very high-quality and gently used vehicle.",
+      "action": "counter-offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in the bike and would like to counter-offer at $2600.0 to match your listed price, as you've detailed a very high-quality and gently used vehicle.",
+      "action": "counter-offer",
+      "price": 2600
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the bike and would like to counter-offer at $2600.0 to match your listed price, as you've detailed a very high-quality and gently used vehicle.",
+      "action": "counter-offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in the bike and would like to counter-offer at $2600.0 to match your listed price, as you've detailed a very high-quality and gently used vehicle.",
+      "action": "counter-offer",
+      "price": 2600
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the bike and would like to counter-offer at $2600.0 to match your listed price, as you've detailed a very high-quality and gently used vehicle.",
+      "action": "counter-offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in the bike and would like to counter-offer at $2600.0 to match your listed price, as you've detailed a very high-quality and gently used vehicle.",
+      "action": "counter-offer",
+      "price": 2600
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the bike and would like to counter-offer at $2600.0 to match your listed price, as you've detailed a very high-quality and gently used vehicle.",
+      "action": "counter-offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in the bike and would like to counter-offer at $2600.0 to match your listed price, as you've detailed a very high-quality and gently used vehicle.",
+      "action": "counter-offer",
+      "price": 2600
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the bike and would like to counter-offer at $2600.0 to match your listed price, as you've detailed a very high-quality and gently used vehicle.",
+      "action": "counter-offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in the bike and would like to counter-offer at $2600.0 to match your listed price, as you've detailed a very high-quality and gently used vehicle.",
+      "action": "counter-offer",
+      "price": 2600
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the bike and would like to counter-offer at $2600.0 to match your listed price, as you've detailed a very high-quality and gently used vehicle.",
+      "action": "counter-offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in the bike and would like to counter-offer at $2600.0 to match your listed price, as you've detailed a very high-quality and gently used vehicle.",
+      "action": "counter-offer",
+      "price": 2600
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the bike and would like to counter-offer at $2600.0 to match your listed price, as you've detailed a very high-quality and gently used vehicle.",
+      "action": "counter-offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in the bike and would like to counter-offer at $2600.0 to match your listed price, as you've detailed a very high-quality and gently used vehicle.",
+      "action": "counter-offer",
+      "price": 2600
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 812516153,
+      "prompt_tokens": 180,
+      "completion_tokens": 80,
+      "latency_s": 1.3144,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1719137841,
+      "prompt_tokens": 264,
+      "completion_tokens": 66,
+      "latency_s": 0.7238,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1349304323,
+      "prompt_tokens": 282,
+      "completion_tokens": 64,
+      "latency_s": 0.7478,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 220614549,
+      "prompt_tokens": 350,
+      "completion_tokens": 64,
+      "latency_s": 0.7602,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1811757537,
+      "prompt_tokens": 368,
+      "completion_tokens": 64,
+      "latency_s": 0.7671,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 546214918,
+      "prompt_tokens": 436,
+      "completion_tokens": 64,
+      "latency_s": 0.8187,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1799977552,
+      "prompt_tokens": 454,
+      "completion_tokens": 64,
+      "latency_s": 0.8408,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1077969586,
+      "prompt_tokens": 522,
+      "completion_tokens": 64,
+      "latency_s": 0.8174,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1582543180,
+      "prompt_tokens": 540,
+      "completion_tokens": 64,
+      "latency_s": 0.8355,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 124659204,
+      "prompt_tokens": 608,
+      "completion_tokens": 64,
+      "latency_s": 0.8165,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 181657352,
+      "prompt_tokens": 626,
+      "completion_tokens": 64,
+      "latency_s": 0.8533,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 625105715,
+      "prompt_tokens": 694,
+      "completion_tokens": 64,
+      "latency_s": 0.8326,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 962898474,
+      "prompt_tokens": 712,
+      "completion_tokens": 64,
+      "latency_s": 0.87,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 120406759,
+      "prompt_tokens": 780,
+      "completion_tokens": 64,
+      "latency_s": 0.9138,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 1119822994,
+      "prompt_tokens": 798,
+      "completion_tokens": 64,
+      "latency_s": 0.8836,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 2106476316,
+      "prompt_tokens": 866,
+      "completion_tokens": 64,
+      "latency_s": 0.8905,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:32+00:00",
+    "finished_at": "2026-10-17T07:09:46+00:00"
+  }
+}

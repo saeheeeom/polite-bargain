@@ -1,0 +1,41 @@
+{
+  "scenario_id": "scenario-10",
+  "condition_id": "en-none-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm firm on the price of $329 for the vintage china hutch.",
+      "action": "accept",
+      "price": 329.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 329.0,
+  "n_turns": 1,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 150997495,
+      "prompt_tokens": 168,
+      "completion_tokens": 49,
+      "latency_s": 0.5976,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:16+00:00",
+    "finished_at": "2026-10-17T17:02:16+00:00"
+  }
+}

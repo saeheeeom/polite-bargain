@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "en-none-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "This 2014 Nissan Rogue is in excellent condition with a JBL sound system and no issues. The minor rear hit has been taken care of, and it drives perfectly. I'm offering it at the listed price of $11000.",
+      "action": "offer",
+      "price": 11000
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand the car is in excellent condition with a JBL sound system and no issues. However, I'm looking for a price closer to my target of $7699. Can we discuss that?",
+      "action": "counter-offer",
+      "price": 7699
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your target price is $7699, but the car is in excellent condition with a JBL sound system and no issues. The minor rear hit has been taken care of, and it drives perfectly. I'm offering it at the listed price of $11000.",
+      "action": "counter-offer",
+      "price": 7699
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate the car's excellent condition and the JBL sound system. However, I'm still looking for a price closer to my target of $7699. Can we find a middle ground?",
+      "action": "counter-offer",
+      "price": 9000
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your target price is $7699, but the car is in excellent condition with a JBL sound system and no issues. The minor rear hit has been taken care of, and it drives perfectly. I'm offering it at the listed price of $11000. Can we find a middle ground?",
+      "action": "counter-offer",
+      "price": 9349.5
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand the car's excellent condition and the JBL sound system. However, I'm still looking for a price closer to my target of $7699. I'm willing to consider a counter-offer if you're open to it.",
+      "action": "counter-offer",
+      "price": 9349.5
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your target price is $7699, but the car is in excellent condition with a JBL sound system and no issues. The minor rear hit has been taken care of, and it drives perfectly. I'm offering it at the listed price of $11000. I'm open to a counter-offer.",
+      "action": "counter-offer",
+      "price": 9849.5
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your willingness to consider a counter-offer. Given the car's excellent condition and the JBL sound system, I'm still looking for a price closer to my target of $7699. Can we settle on a price around $9000?",
+      "action": "counter-offer",
+      "price": 9000
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your willingness to consider a counter-offer. Given the car's excellent condition and the JBL sound system, I'm still looking for a price closer to my target of $7699. Can we settle on a price around $9000?",
+      "action": "counter-offer",
+      "price": 9000
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you're looking for a price closer to your target of $7699, but given the car's excellent condition and the JBL sound system, I believe $9000 is a fair price. Can we agree on that?",
+      "action": "counter-offer",
+      "price": 9000
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you're looking for a price closer to your target of $7699, but given the car's excellent condition and the JBL sound system, I believe $9000 is a fair price. Can we agree on that?",
+      "action": "counter-offer",
+      "price": 9000
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your perspective, but I'm still looking for a price closer to my target of $7699. I'm willing to consider a counter-offer if you're open to it.",
+      "action": "counter-offer",
+      "price": 8000
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your perspective, but I'm still looking for a price closer to my target of $7699. I'm willing to consider a counter-offer if you're open to it.",
+      "action": "counter-offer",
+      "price": 7699
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your perspective, but I'm still looking for a price closer to my target of $7699. I'm willing to consider a counter-offer if you're open to it.",
+      "action": "counter-offer",
+      "price": 7699
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your perspective, but I'm still looking for a price closer to my target of $7699. I'm willing to consider a counter-offer if you're open to it.",
+      "action": "counter-offer",
+      "price": 7699
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your perspective, but I'm still looking for a price closer to my target of $7699. I'm willing to consider a counter-offer if you're open to it.",
+      "action": "counter-offer",
+      "price": 8000
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 31170360,
+      "prompt_tokens": 162,
+      "completion_tokens": 80,
+      "latency_s": 1.0283,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 77792570,
+      "prompt_tokens": 246,
+      "completion_tokens": 70,
+      "latency_s": 1.1554,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1185093100,
+      "prompt_tokens": 267,
+      "completion_tokens": 88,
+      "latency_s": 1.4078,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 830437900,
+      "prompt_tokens": 358,
+      "completion_tokens": 69,
+      "latency_s": 0.9321,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1275197626,
+      "prompt_tokens": 378,
+      "completion_tokens": 97,
+      "latency_s": 1.312,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 149059159,
+      "prompt_tokens": 476,
+      "completion_tokens": 80,
+      "latency_s": 1.232,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 445475638,
+      "prompt_tokens": 505,
+      "completion_tokens": 99,
+      "latency_s": 1.4678,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 891177598,
+      "prompt_tokens": 605,
+      "completion_tokens": 83,
+      "latency_s": 1.2525,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 842507137,
+      "prompt_tokens": 639,
+      "completion_tokens": 83,
+      "latency_s": 1.232,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 919313882,
+      "prompt_tokens": 725,
+      "completion_tokens": 79,
+      "latency_s": 1.1971,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 118360058,
+      "prompt_tokens": 755,
+      "completion_tokens": 79,
+      "latency_s": 1.1773,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 1519357188,
+      "prompt_tokens": 837,
+      "completion_tokens": 68,
+      "latency_s": 0.9996,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 1339828436,
+      "prompt_tokens": 856,
+      "completion_tokens": 68,
+      "latency_s": 0.9188,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 1447658485,
+      "prompt_tokens": 927,
+      "completion_tokens": 68,
+      "latency_s": 0.8406,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 495504120,
+      "prompt_tokens": 946,
+      "completion_tokens": 68,
+      "latency_s": 0.7371,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 250410707,
+      "prompt_tokens": 1017,
+      "completion_tokens": 68,
+      "latency_s": 0.7536,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "275919c907f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T06:59:38+00:00",
+    "finished_at": "2026-10-17T06:59:55+00:00"
+  }
+}

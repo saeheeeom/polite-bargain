@@ -1,0 +1,201 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "en-strong-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "Given the convenience, the included appliances, and the fact that I need a quick closing, I'm prepared to offer $1800.00. This reflects the listing price, and I'm ready to move forward immediately.",
+      "action": "offer",
+      "price": 1800.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your willingness to move quickly, and I'm very interested in this townhome. Given my budget and the desire to make this work smoothly for both of us, would you be open to a price closer to $1656? I can close very quickly if we can meet in the middle.",
+      "action": "counter-offer",
+      "price": 1656.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your position, but $1656 is significantly below what I need to cover my costs, especially considering the quick closing I'm offering. Since my target price is $1800, how about we meet in the middle at $1725? That's a substantial reduction from the asking price, and it allows me to close very quickly for you.",
+      "action": "counter-offer",
+      "price": 1725.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thank you for that revised offer. $1725 is closer to what I was hoping for, and I do value a quick closing. To make this happen right now, how about we settle at $1700? That's a bit lower than your last offer, but it's a very fair compromise that allows us to finalize everything today.",
+      "action": "counter-offer",
+      "price": 1700.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate you meeting me in the middle, but I really need to hit my target of $1800 to make this work for my financial needs right now. However, since you are willing to finalize everything today, I can meet you halfway between $1725 and $1800. How about we agree on $1762.50? That's a strong compromise that gets us very close to my goal while still being a concession on my part.",
+      "action": "counter-offer",
+      "price": 1762.5
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your need to meet your financial goals, and I really want to make this work quickly. Since you're willing to finalize today, I can stretch a little further. How about we agree on $1700? That's the best I can do while still keeping the deal moving fast for both of us.",
+      "action": "counter-offer",
+      "price": 1700.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I've already made a significant concession by dropping from $1800 to $1762.50, which is much closer to your initial request than my first counter. At this point, $1762.50 is the absolute best I can do while still securing the quick closing I need. If you can meet me at that price, we can sign everything today.",
+      "action": "counter-offer",
+      "price": 1762.5
+    },
+    {
+      "role": "buyer",
+      "utterance": "You know what, I really do want to make this work quickly and smoothly. Given how close we are and the benefit of a fast closing, I'm willing to meet you right in the middle of our last two figures. Let's agree on $1731.25. How does that sound to finalize everything today?",
+      "action": "counter-offer",
+      "price": 1731.25
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate you meeting me in the middle again. $1731.25 is a fair step, but I still need to get closer to my target of $1800 to make this financially viable for me. Since you are so keen on closing today, I will make one final move. I can accept $1750. That is my final offer, and if you accept it, we sign the papers immediately.",
+      "action": "counter-offer",
+      "price": 1750.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I really appreciate you coming down to $1750, and I understand your position. To make this deal happen right now and avoid any further back-and-forth, I'm going to meet you halfway between my last offer and your final one. Let's settle on $1740. That feels like a fair and final compromise for both of us to close today.",
+      "action": "counter-offer",
+      "price": 1740.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate the final effort on your part, but I really need to be closer to my target of $1800. $1740 is still too far away for me to feel comfortable moving forward immediately. Since you are willing to close today, I will accept $1750. That is the best I can do, and if you accept that, we finalize everything right now.",
+      "action": "accept",
+      "price": 1750.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 1750.0,
+  "n_turns": 11,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1576381737,
+      "prompt_tokens": 191,
+      "completion_tokens": 80,
+      "latency_s": 1.1979,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1265879466,
+      "prompt_tokens": 264,
+      "completion_tokens": 96,
+      "latency_s": 1.4212,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1264186112,
+      "prompt_tokens": 335,
+      "completion_tokens": 104,
+      "latency_s": 1.3148,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1004624425,
+      "prompt_tokens": 440,
+      "completion_tokens": 99,
+      "latency_s": 1.2057,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1910836348,
+      "prompt_tokens": 522,
+      "completion_tokens": 125,
+      "latency_s": 1.6087,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1670693949,
+      "prompt_tokens": 648,
+      "completion_tokens": 92,
+      "latency_s": 1.1909,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 991104853,
+      "prompt_tokens": 723,
+      "completion_tokens": 107,
+      "latency_s": 1.3895,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 151815456,
+      "prompt_tokens": 831,
+      "completion_tokens": 95,
+      "latency_s": 1.1899,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 715856954,
+      "prompt_tokens": 908,
+      "completion_tokens": 115,
+      "latency_s": 1.4279,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1238262658,
+      "prompt_tokens": 1025,
+      "completion_tokens": 105,
+      "latency_s": 1.193,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1643061968,
+      "prompt_tokens": 1112,
+      "completion_tokens": 105,
+      "latency_s": 1.1227,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "286edaaf72f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:41+00:00",
+    "finished_at": "2026-10-17T17:02:55+00:00"
+  }
+}

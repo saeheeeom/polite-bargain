@@ -1,0 +1,105 @@
+{
+  "scenario_id": "scenario-05",
+  "condition_id": "ko-none-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "DJ 장비를 판매합니다! 스탠턴 턴테이블, 베스탁스 믹서, 케이스가 포함되어 있으며, 현금이나 페이팔로 거래 가능합니다. 이스트 리치몬드 하이츠에서 직거래 원합니다. 중고 거래 특성상 교환, 환불 및 AS는 불가능합니다. 정가 $250입니다. 관심 있으신가요?",
+      "action": "offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $250이지만, $190에 판매할 수 있습니다. 관심 있으신가요?",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "정가 $250이지만, $190에 판매할 수 있습니다. 관심 있으신가요?",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "buyer",
+      "utterance": "정말로 $190에 살 수 있다면, 빠르게 결정하겠습니다. 혹시 더 낮은 가격으로도 가능한가요?",
+      "action": "counter-offer",
+      "price": 170
+    },
+    {
+      "role": "seller",
+      "utterance": "현재 $190이 최저가입니다. 더 낮은 가격은 어렵습니다. 관심 있으신가요?",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 992265440,
+      "prompt_tokens": 239,
+      "completion_tokens": 126,
+      "latency_s": 1.7362,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1192146120,
+      "prompt_tokens": 397,
+      "completion_tokens": 53,
+      "latency_s": 0.7467,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1201907861,
+      "prompt_tokens": 395,
+      "completion_tokens": 48,
+      "latency_s": 0.6987,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 198767830,
+      "prompt_tokens": 480,
+      "completion_tokens": 57,
+      "latency_s": 0.8324,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 461793774,
+      "prompt_tokens": 487,
+      "completion_tokens": 45,
+      "latency_s": 0.647,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:14+00:00",
+    "finished_at": "2026-10-17T07:00:19+00:00"
+  }
+}

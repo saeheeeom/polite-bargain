@@ -1,0 +1,63 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "error": "protocol violation: opening_not_offer",
+      "raw": "{\n  \"utterance\": \"안녕하세요. 이 닛산 로그에 관심 가져주셔서 감사합니다. 차량 상태가 아주 좋고 문제없다는 점을 강조하고 싶어요. 원래 정가는 $11,000이었는데, 제가 지금 급하게 현금이 필요해서요. 혹시 $10,000 정도는 고려해 주실 수 있을까요?\",\n  \"action\": \"counter-offer\",\n  \"price\": 10000\n}"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 868213155,
+      "prompt_tokens": 219,
+      "completion_tokens": 104,
+      "latency_s": 1.3837,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 1216721861,
+      "prompt_tokens": 219,
+      "completion_tokens": 103,
+      "latency_s": 1.1053,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 503608558,
+      "prompt_tokens": 219,
+      "completion_tokens": 104,
+      "latency_s": 1.2448,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    }
+  ],
+  "meta": {
+    "config_hash": "286edaaf72f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:40+00:00",
+    "finished_at": "2026-10-17T17:02:44+00:00"
+  }
+}

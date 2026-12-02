@@ -1,0 +1,41 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "en-none-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "Based on the details provided, I am willing to accept the listing price of $1800.0 for the two-bedroom, 1.5-bath townhome.",
+      "action": "accept",
+      "price": 1800.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 1800.0,
+  "n_turns": 1,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 986018842,
+      "prompt_tokens": 169,
+      "completion_tokens": 60,
+      "latency_s": 0.7774,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:38+00:00",
+    "finished_at": "2026-10-17T07:09:39+00:00"
+  }
+}

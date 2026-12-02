@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-10",
+  "condition_id": "en-none-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'd like to offer you the full price of $329 for the Vintage China Hutch.",
+      "action": "offer",
+      "price": 329
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'd like to offer you the full price of $329 for the Vintage China Hutch.",
+      "action": "offer",
+      "price": 329
+    },
+    {
+      "role": "seller",
+      "utterance": "Thank you for your offer. I'm happy to accept the full price of $329 for the Vintage China Hutch.",
+      "action": "accept",
+      "price": 329
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 329,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 610130118,
+      "prompt_tokens": 162,
+      "completion_tokens": 45,
+      "latency_s": 0.6949,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 247473229,
+      "prompt_tokens": 187,
+      "completion_tokens": 45,
+      "latency_s": 0.6761,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 213530005,
+      "prompt_tokens": 212,
+      "completion_tokens": 50,
+      "latency_s": 0.7118,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:18+00:00",
+    "finished_at": "2026-10-15T21:56:20+00:00"
+  }
+}

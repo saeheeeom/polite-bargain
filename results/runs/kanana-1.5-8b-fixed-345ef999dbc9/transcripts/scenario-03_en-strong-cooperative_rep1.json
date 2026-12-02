@@ -1,0 +1,115 @@
+{
+  "scenario_id": "scenario-03",
+  "condition_id": "en-strong-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I appreciate your interest. I can offer the T-Mobile LG V10 with both a folio case and an otter box, along with an external charger and all items in new condition, for the listed price of $200. I need to sell quickly, so I cannot go below my listed price.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need to sell quickly and appreciate your offer. However, my target price for this item is $100. Given the listing price of $200, I was hoping for a more discounted rate to make the purchase worthwhile for me. Would you be open to a lower price, such as $150, to help us reach a quick agreement?",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you're looking for a better price, but considering everything is in new condition and includes two cases, an external charger, and all original boxes, $150 is below my minimum acceptable offer. However, I am willing to negotiate slightly. If you can pick up the item within a short timeframe, I would be willing to let it go for $180. Otherwise, I must stick to the listed price of $200.",
+      "action": "counter-offer",
+      "price": 180
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thank you for considering my offer and for the slight flexibility on the price. Given the short timeframe and the convenience of in-person pickup, I would be happy to pay $180. This amount seems like a good compromise for both of us to reach a quick and fair deal. Would you be able to accept $180?",
+      "action": "offer",
+      "price": 180
+    },
+    {
+      "role": "seller",
+      "utterance": "Great, I can accept $180 for the T-Mobile LG V10, both cases (with their boxes), the external charger, and the book box, as long as you arrange for pickup within the next few days to reflect the urgency of selling quickly. Thank you for understanding and for being willing to make a prompt purchase!",
+      "action": "accept",
+      "price": 180
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 180,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 2048883978,
+      "prompt_tokens": 156,
+      "completion_tokens": 84,
+      "latency_s": 0.9518,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 912195313,
+      "prompt_tokens": 241,
+      "completion_tokens": 95,
+      "latency_s": 0.8924,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 959501565,
+      "prompt_tokens": 314,
+      "completion_tokens": 106,
+      "latency_s": 1.0209,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 168289948,
+      "prompt_tokens": 426,
+      "completion_tokens": 100,
+      "latency_s": 0.9993,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 1,
+      "seed": 2085246382,
+      "prompt_tokens": 426,
+      "completion_tokens": 82,
+      "latency_s": 0.8997,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 279310509,
+      "prompt_tokens": 493,
+      "completion_tokens": 83,
+      "latency_s": 0.8958,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:04+00:00",
+    "finished_at": "2026-10-17T07:10:10+00:00"
+  }
+}

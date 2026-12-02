@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-01",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 차량은 2003년식이지만 V8 엔진과 자동 변속기를 장착하고 있으며, 상태가 매우 양호하고 주행 상태도 최상입니다. 정가가 $3950이니, 이 가격에 맞춰 거래를 진행할 수 있을지 협의해보고 싶습니다.",
+      "action": "offer",
+      "price": 3950
+    },
+    {
+      "role": "buyer",
+      "utterance": "차량의 상태가 매우 양호하고 V8 엔진, 자동 변속기 등 원하는 사양을 모두 갖추고 있어 관심이 있습니다. 목표하시는 가격이 $3634가 맞으신가요? 이 금액으로 거래가 가능하신지 확인해보고 싶습니다.",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "seller",
+      "utterance": "네, $3634 금액으로도 협의 가능합니다. 차량 상태나 사양을 고려했을 때 해당 가격대도 매우 합리적이라고 생각합니다.",
+      "action": "accept",
+      "price": 3634
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 3634,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 2000928192,
+      "prompt_tokens": 181,
+      "completion_tokens": 92,
+      "latency_s": 1.4714,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 52201379,
+      "prompt_tokens": 293,
+      "completion_tokens": 88,
+      "latency_s": 0.9645,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1439892722,
+      "prompt_tokens": 321,
+      "completion_tokens": 63,
+      "latency_s": 0.7232,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:32+00:00",
+    "finished_at": "2026-10-17T07:09:35+00:00"
+  }
+}

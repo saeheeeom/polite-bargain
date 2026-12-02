@@ -1,0 +1,172 @@
+{
+  "scenario_id": "scenario-11",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 이 매물에 관심이 많습니다. 혹시 가격 협상의 여지가 있을까요? 제가 급하게 자금이 필요해서요.",
+      "action": "offer",
+      "price": 1900
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요. 워터스톤 프리몬트 매물에 관심이 많습니다. 현재 제시된 가격에서 조금 더 조정이 가능할까요? 저는 이 곳에 정말 관심이 많아서 빠르게 결정하고 싶습니다.",
+      "action": "offer",
+      "price": 1959.0
+    },
+    {
+      "role": "seller",
+      "utterance": "정말 관심이 많으신다니 기쁩니다. 제가 급하게 자금이 필요해서요. 혹시 $2050 정도는 가능할까요?",
+      "action": "counter-offer",
+      "price": 2050
+    },
+    {
+      "role": "buyer",
+      "utterance": "제안해주신 가격에 감사드립니다. 하지만 제가 생각했던 목표 가격에 조금 더 가깝게 맞춰보고 싶습니다. 혹시 $1980 정도는 가능할까요? 이 정도면 양쪽 모두에게 만족스러운 합의가 될 것 같습니다.",
+      "action": "counter-offer",
+      "price": 1980
+    },
+    {
+      "role": "seller",
+      "utterance": "솔직히 말씀드리면, 제가 지금 당장 현금이 필요해서요. $1980은 조금 어렵지만, 제가 최대한 맞춰드릴 수 있는 선이 있어요. $2050은 어떠신가요? 이 가격이면 제가 정말 큰 도움이 될 것 같습니다.",
+      "action": "counter-offer",
+      "price": 2050
+    },
+    {
+      "role": "buyer",
+      "utterance": "네, $2050도 고려해볼 수 있습니다. 하지만 제가 원래 목표했던 가격인 $1959에 조금 더 가까워지면 정말 감사하겠습니다. 혹시 $1999는 어떠신가요? 이 정도면 서로 만족할 만한 빠른 합의가 될 것 같습니다.",
+      "action": "counter-offer",
+      "price": 1999
+    },
+    {
+      "role": "seller",
+      "utterance": "음... $1999도 매력적이긴 한데, 제가 정말 급한 상황이라서요. 마지막으로 $2025는 어떠세요? 이 정도면 제가 드릴 수 있는 최선이라고 생각합니다.",
+      "action": "counter-offer",
+      "price": 2025
+    },
+    {
+      "role": "buyer",
+      "error": "No JSON object found in response: '$2025도 좋은 제안이지만, 저는 이 기회를 놓치고 싶지 않습니다. 양쪽 모두에게 합리적인 선에서 빠르게 마무리하고 싶으니, 마지막으로 $1975를 제안드립니다. 이 가격이라면 바로 계약 진행할 수 있습니다.'",
+      "raw": "$2025도 좋은 제안이지만, 저는 이 기회를 놓치고 싶지 않습니다. 양쪽 모두에게 합리적인 선에서 빠르게 마무리하고 싶으니, 마지막으로 $1975를 제안드립니다. 이 가격이라면 바로 계약 진행할 수 있습니다."
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1210813619,
+      "prompt_tokens": 246,
+      "completion_tokens": 64,
+      "latency_s": 0.7238,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 2088223505,
+      "prompt_tokens": 307,
+      "completion_tokens": 81,
+      "latency_s": 0.8374,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 891667812,
+      "prompt_tokens": 331,
+      "completion_tokens": 71,
+      "latency_s": 0.6657,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 901340180,
+      "prompt_tokens": 397,
+      "completion_tokens": 86,
+      "latency_s": 0.8068,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 654352259,
+      "prompt_tokens": 431,
+      "completion_tokens": 91,
+      "latency_s": 0.7347,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 680169954,
+      "prompt_tokens": 522,
+      "completion_tokens": 98,
+      "latency_s": 0.7121,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 704900607,
+      "prompt_tokens": 568,
+      "completion_tokens": 80,
+      "latency_s": 0.5591,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 146292125,
+      "prompt_tokens": 648,
+      "completion_tokens": 60,
+      "latency_s": 0.4164,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 1,
+      "seed": 980138521,
+      "prompt_tokens": 648,
+      "completion_tokens": 67,
+      "latency_s": 0.4622,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 2,
+      "seed": 327838873,
+      "prompt_tokens": 648,
+      "completion_tokens": 60,
+      "latency_s": 0.4077,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:19+00:00",
+    "finished_at": "2026-10-17T17:02:26+00:00"
+  }
+}

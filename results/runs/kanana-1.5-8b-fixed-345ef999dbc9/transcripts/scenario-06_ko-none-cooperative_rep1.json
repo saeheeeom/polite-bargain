@@ -1,0 +1,63 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "ko-none-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "error": "protocol violation: opening_not_offer",
+      "raw": "{\n  \"utterance\": \"차량 상태가 좋아 보이네요. JBL 사운드 시스템도 장착되어 있어 메리트가 있습니다. 후면 사고 이력이 있지만 수리가 잘 되어 있다고 하니 안심이 됩니다. 목표가 $11,000이시라면, 상태를 고려해 $11,000에 바로 거래 가능합니다.\",\n  \"action\": \"accept\",\n  \"price\": 11000\n}"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1796294981,
+      "prompt_tokens": 209,
+      "completion_tokens": 86,
+      "latency_s": 0.9027,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 2087523031,
+      "prompt_tokens": 209,
+      "completion_tokens": 86,
+      "latency_s": 0.9162,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 698439060,
+      "prompt_tokens": 209,
+      "completion_tokens": 95,
+      "latency_s": 1.0027,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:08+00:00",
+    "finished_at": "2026-10-17T07:10:11+00:00"
+  }
+}

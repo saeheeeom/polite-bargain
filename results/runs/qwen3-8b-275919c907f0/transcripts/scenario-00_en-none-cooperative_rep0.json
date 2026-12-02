@@ -1,0 +1,105 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "en-none-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "This Twin XL mattress and frame setup is perfect for a college student's first apartment. It's compact enough to share with a roommate but still comfortable. I'm willing to offer the full price of $275.",
+      "action": "offer",
+      "price": 275
+    },
+    {
+      "role": "buyer",
+      "utterance": "I love the mattress and frame setup, and I can see how it would be perfect for a college student's first apartment. However, I'm looking for a more affordable option. Would you be open to a price around $137?",
+      "action": "counter-offer",
+      "price": 137
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you're looking for a more affordable option. However, $137 is significantly below my target price of $275. I'm not willing to negotiate that low. Would you be open to a counter-offer closer to my target price?",
+      "action": "counter-offer",
+      "price": 275
+    },
+    {
+      "role": "buyer",
+      "utterance": "I completely understand your position. Let me think about this. How about a price of $200? It's a fair middle ground that still gives me some room to work with.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your willingness to compromise. $200 is a reasonable offer, but it's still below my target price of $275. I'm not willing to accept that. Would you be open to a counter-offer closer to my target price?",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1500628446,
+      "prompt_tokens": 148,
+      "completion_tokens": 69,
+      "latency_s": 1.8542,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 902633798,
+      "prompt_tokens": 222,
+      "completion_tokens": 76,
+      "latency_s": 0.8736,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1448241545,
+      "prompt_tokens": 251,
+      "completion_tokens": 80,
+      "latency_s": 0.9757,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 192088620,
+      "prompt_tokens": 334,
+      "completion_tokens": 65,
+      "latency_s": 0.8538,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 910828937,
+      "prompt_tokens": 352,
+      "completion_tokens": 75,
+      "latency_s": 0.9757,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "275919c907f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T06:59:32+00:00",
+    "finished_at": "2026-10-17T06:59:37+00:00"
+  }
+}

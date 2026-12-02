@@ -1,0 +1,116 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "This Twin XL mattress, box spring, and frame set is perfect for a college student starting out or sharing a room. It offers plenty of space for two people to sleep comfortably. Given its quality and value, I am offering the full price of $275.00.",
+      "action": "offer",
+      "price": 275.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate the quality, but $275 is way too high for a student budget. I'm looking to pay $137. Can we meet there?",
+      "action": "counter-offer",
+      "price": 137.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand the budget constraints, but $137 is half the value of this complete set. This includes a high-quality mattress, box spring, and frame, which alone would cost much more individually. I can meet you in the middle at $200 for the full package.",
+      "action": "counter-offer",
+      "price": 200.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "$200 is still way above my $137 limit. I really need to stick to that number to make this work for my budget. If you can't go down to $137, I'm afraid I won't be able to proceed with this purchase.",
+      "action": "counter-offer",
+      "price": 137.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your budget is tight, but $137 is simply not enough to cover the cost of a complete, high-quality set like this. Selling it at that price would be a significant loss for me. Since we can't meet at $137, I'm afraid I have to reject this offer and cannot proceed with the sale at that price.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1068536422,
+      "prompt_tokens": 179,
+      "completion_tokens": 83,
+      "latency_s": 2.7224,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 1352471822,
+      "prompt_tokens": 179,
+      "completion_tokens": 87,
+      "latency_s": 2.4963,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1853858954,
+      "prompt_tokens": 276,
+      "completion_tokens": 66,
+      "latency_s": 1.743,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 956439039,
+      "prompt_tokens": 301,
+      "completion_tokens": 90,
+      "latency_s": 2.8556,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 491971072,
+      "prompt_tokens": 401,
+      "completion_tokens": 88,
+      "latency_s": 2.791,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 274777887,
+      "prompt_tokens": 449,
+      "completion_tokens": 90,
+      "latency_s": 2.9825,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:55:56+00:00",
+    "finished_at": "2026-10-17T16:56:12+00:00"
+  }
+}

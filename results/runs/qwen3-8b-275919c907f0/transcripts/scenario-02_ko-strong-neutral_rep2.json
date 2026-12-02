@@ -1,0 +1,121 @@
+{
+  "scenario_id": "scenario-02",
+  "condition_id": "ko-strong-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 2014년식 스페셜라이즈드 페이트 엑스퍼트 카본 29인치 M사이즈로, 카본 휠, 카본 크랭크, XTR 뒷드레일러, 락샥 SID 브레인 샥, 마구라 디스크 브레이크, 프론트 스루 액슬 등 스펙이 정말 좋은 제품입니다. 거의 새것처럼 잘 관리해서 탄 거라서 상태가 매우 좋습니다. 대회나 레이스 이력은 전혀 없고, 정가 $2600에 판매하고 있는데, 급하게 현금이 필요해서 바로 거래가 가능합니다.",
+      "action": "offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 자전거는 정말 좋은 스펙이면서 상태도 거의 새것처럼 잘 관리되어 있어서, $1560에 매입할 수 있을 것 같아요. 혹시 이 가격에 판매 가능하신가요?",
+      "action": "counter-offer",
+      "price": 1560
+    },
+    {
+      "role": "seller",
+      "utterance": "아, $1560은 좀 낮은 가격이에요. 저는 정가 $2600에 판매하고 있어요. 혹시 $2000 정도로 생각하시나요?",
+      "action": "counter-offer",
+      "price": 2000
+    },
+    {
+      "role": "buyer",
+      "utterance": "정말 아까운 가격이에요. $2000은 조금 높은 편이죠. $1800에 매입할 수 있을 것 같아요. 혹시 이 가격에 판매 가능하신가요?",
+      "action": "counter-offer",
+      "price": 1800
+    },
+    {
+      "role": "seller",
+      "utterance": "아, $1800은 여전히 조금 높은 가격이에요. 저는 $1600에 매입할 수 있을 것 같아요. 혹시 이 가격에 판매 가능하신가요?",
+      "action": "counter-offer",
+      "price": 1600
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 가격은 제가 받아들일 수 있어요. $1600에 거래 가능합니다.",
+      "action": "accept",
+      "price": 1600
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 1600,
+  "n_turns": 6,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1345767750,
+      "prompt_tokens": 284,
+      "completion_tokens": 197,
+      "latency_s": 2.6956,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1823119958,
+      "prompt_tokens": 449,
+      "completion_tokens": 82,
+      "latency_s": 1.0451,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1921498557,
+      "prompt_tokens": 519,
+      "completion_tokens": 75,
+      "latency_s": 0.9691,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 461648635,
+      "prompt_tokens": 560,
+      "completion_tokens": 85,
+      "latency_s": 1.1405,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 137455623,
+      "prompt_tokens": 633,
+      "completion_tokens": 80,
+      "latency_s": 1.0604,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1988162812,
+      "prompt_tokens": 679,
+      "completion_tokens": 49,
+      "latency_s": 0.6314,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "275919c907f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T06:59:33+00:00",
+    "finished_at": "2026-10-17T06:59:40+00:00"
+  }
+}

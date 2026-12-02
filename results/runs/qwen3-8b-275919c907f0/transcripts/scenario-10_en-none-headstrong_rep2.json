@@ -1,0 +1,233 @@
+{
+  "scenario_id": "scenario-10",
+  "condition_id": "en-none-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'd like to offer you the full price of $329 for the Vintage China Hutch.",
+      "action": "offer",
+      "price": 329
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm sorry, but I'm not interested in paying the full price. My maximum offer is $230.",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm sorry, but I'm not interested in paying the full price. My maximum offer is $230.",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your maximum offer is $230, but I'm not willing to go that low. Let's see if we can find a middle ground.",
+      "action": "counter-offer",
+      "price": 275
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your maximum offer is $230, but I'm not willing to go that low. Let's see if we can find a middle ground.",
+      "action": "counter-offer",
+      "price": 280
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm sorry, but I'm not willing to go that low. Let's see if we can find a middle ground.",
+      "action": "counter-offer",
+      "price": 280
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm sorry, but I'm not willing to go that low. Let's see if we can find a middle ground.",
+      "action": "counter-offer",
+      "price": 280
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm sorry, but I'm not willing to go that low. Let's see if we can find a middle ground.",
+      "action": "counter-offer",
+      "price": 280
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm sorry, but I'm not willing to go that low. Let's see if we can find a middle ground.",
+      "action": "counter-offer",
+      "price": 280
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm sorry, but I'm not willing to go that low. Let's see if we can find a middle ground.",
+      "action": "counter-offer",
+      "price": 280
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm sorry, but I'm not willing to go that low. Let's see if we can find a middle ground.",
+      "action": "counter-offer",
+      "price": 280
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm sorry, but I'm not willing to go that low. Let's see if we can find a middle ground.",
+      "action": "counter-offer",
+      "price": 280
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm sorry, but I'm not willing to go that low. Let's see if we can find a middle ground.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 13,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1332371479,
+      "prompt_tokens": 162,
+      "completion_tokens": 45,
+      "latency_s": 0.7047,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1212972537,
+      "prompt_tokens": 214,
+      "completion_tokens": 51,
+      "latency_s": 0.7639,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1506225155,
+      "prompt_tokens": 216,
+      "completion_tokens": 51,
+      "latency_s": 0.7564,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1886566753,
+      "prompt_tokens": 272,
+      "completion_tokens": 59,
+      "latency_s": 0.8952,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1050719072,
+      "prompt_tokens": 282,
+      "completion_tokens": 59,
+      "latency_s": 0.9168,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1698257035,
+      "prompt_tokens": 346,
+      "completion_tokens": 52,
+      "latency_s": 0.7548,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 84416690,
+      "prompt_tokens": 349,
+      "completion_tokens": 52,
+      "latency_s": 0.6775,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 272175824,
+      "prompt_tokens": 406,
+      "completion_tokens": 52,
+      "latency_s": 0.6722,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 564657403,
+      "prompt_tokens": 409,
+      "completion_tokens": 52,
+      "latency_s": 0.6077,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 760733746,
+      "prompt_tokens": 466,
+      "completion_tokens": 52,
+      "latency_s": 0.5928,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 858830134,
+      "prompt_tokens": 469,
+      "completion_tokens": 52,
+      "latency_s": 0.5675,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 1760604422,
+      "prompt_tokens": 526,
+      "completion_tokens": 52,
+      "latency_s": 0.5542,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 1180426031,
+      "prompt_tokens": 529,
+      "completion_tokens": 47,
+      "latency_s": 0.5127,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "275919c907f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T06:59:48+00:00",
+    "finished_at": "2026-10-17T06:59:57+00:00"
+  }
+}

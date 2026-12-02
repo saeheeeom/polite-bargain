@@ -1,0 +1,153 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm interested in this townhome and would like to make an offer at the listed price of $1800.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in this townhome, but I'm looking to make an offer slightly below the listed price. How about $1656?",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in this townhome, but I'm looking to make an offer slightly below the listed price. How about $1656?",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your offer, but I'm still looking to negotiate a bit lower. Perhaps $1600 would be a fair price for this property?",
+      "action": "counter-offer",
+      "price": 1600
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your offer, but I'm still looking to negotiate a bit lower. Perhaps $1600 would be a fair price for this property?",
+      "action": "counter-offer",
+      "price": 1600
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your position, but I'm afraid I can't go lower than $1656. That's my final offer.",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your position, but I'm afraid I can't go lower than $1656. That's my final offer.",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm sorry, but I'm not able to meet your final offer of $1656. I'll have to pass on this deal.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 8,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1835808569,
+      "prompt_tokens": 176,
+      "completion_tokens": 51,
+      "latency_s": 0.8657,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 992454901,
+      "prompt_tokens": 227,
+      "completion_tokens": 58,
+      "latency_s": 0.782,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1923472504,
+      "prompt_tokens": 241,
+      "completion_tokens": 58,
+      "latency_s": 0.8106,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1974692516,
+      "prompt_tokens": 297,
+      "completion_tokens": 59,
+      "latency_s": 0.8307,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1597831918,
+      "prompt_tokens": 312,
+      "completion_tokens": 59,
+      "latency_s": 0.8958,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1919320088,
+      "prompt_tokens": 369,
+      "completion_tokens": 55,
+      "latency_s": 0.8062,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 860629267,
+      "prompt_tokens": 380,
+      "completion_tokens": 55,
+      "latency_s": 0.8108,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1003261046,
+      "prompt_tokens": 433,
+      "completion_tokens": 52,
+      "latency_s": 0.7977,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "275919c907f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T06:59:40+00:00",
+    "finished_at": "2026-10-17T06:59:47+00:00"
+  }
+}

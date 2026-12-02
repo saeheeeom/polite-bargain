@@ -1,0 +1,153 @@
+{
+  "scenario_id": "scenario-03",
+  "condition_id": "en-strong-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I appreciate your interest. I can offer the T-Mobile LG V10 with both a folio case and an otter box, along with an external charger and all items in new condition, for the listed price of $200. I need to sell quickly, so I cannot go below my listed price.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you're looking to sell quickly, but $200 is significantly above my target price for this setup. I'm willing to make a counter-offer of $150, which is 30% below the listed price. This still ensures you sell promptly and gets me a better value on the items.",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you’re looking for a better value, but $150 is quite below my listed price of $200, and all items are in new condition with both a folio and an otter box, plus an external charger. I can consider going slightly lower due to the urgency, but would you be willing to meet me at $170? This gives you significant savings while still respecting the condition and completeness of the offer.",
+      "action": "counter-offer",
+      "price": 170
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate you being flexible and offering $170. That's a significant compromise, especially considering the full set of new items and both a folio and otter box. However, my target price is $100, so $170 is still quite higher for me. Would you be willing to meet me halfway by accepting $150? This way, I get a better deal closer to my target, and you still get a good price for all the new accessories and the phone.",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you’re aiming for $150, and while that’s lower than my original $200 listing, it’s still higher than my personal target of $100. Given the urgency to sell and the fact that all items are in new condition, I can accept $150 if you’re willing to pick up the items within a short timeframe (e.g., today or tomorrow) to help me meet my need for quick cash. Otherwise, I would need to consider going closer to my target of $100. What timeframe are you able to meet for pickup?",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "buyer",
+      "utterance": "I can pick up the items within the next 24 hours if you accept $150. This will help me sell quickly and give you the items in very good condition with both types of cases and a charger, all in one transaction. If $150 is acceptable for you with the quick pickup, we can finalize the sale today. If you can’t meet the quick pickup window, I would need to consider lowering the price further or exploring other options. What works best for you regarding timing?",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "seller",
+      "utterance": "Given your prompt pickup offer and the value of having the cash quickly, I’m willing to accept $150 if you can pick up within 24 hours. To sweeten the deal and close the sale today, I’ll include an extra accessory of your choice (such as a screen protector or a car mount) at no additional cost. This way, you get even more value for $150 and I can meet my need for quick payment. Would that work for you?",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "buyer",
+      "utterance": "That sounds like a great addition and a fair deal—receiving not only the quick pickup but also an extra accessory for no additional cost makes this a strong offer from my side. To summarize, you’re offering $150 (with quick pickup within 24 hours) and including an extra accessory of my choice. This matches my goal of selling quickly and getting a decent price. I’m willing to accept your offer of $150 with the extra accessory, and we can finalize the sale today. Thank you for your flexibility!",
+      "action": "accept",
+      "price": 150
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 150,
+  "n_turns": 8,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1187763714,
+      "prompt_tokens": 156,
+      "completion_tokens": 84,
+      "latency_s": 0.9534,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1849555272,
+      "prompt_tokens": 216,
+      "completion_tokens": 86,
+      "latency_s": 0.8007,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1925384844,
+      "prompt_tokens": 305,
+      "completion_tokens": 105,
+      "latency_s": 1.0071,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1355659876,
+      "prompt_tokens": 391,
+      "completion_tokens": 115,
+      "latency_s": 1.155,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 305896505,
+      "prompt_tokens": 514,
+      "completion_tokens": 131,
+      "latency_s": 1.4017,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1689704319,
+      "prompt_tokens": 626,
+      "completion_tokens": 118,
+      "latency_s": 1.2455,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 548564192,
+      "prompt_tokens": 752,
+      "completion_tokens": 114,
+      "latency_s": 1.2075,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 911235819,
+      "prompt_tokens": 847,
+      "completion_tokens": 122,
+      "latency_s": 1.2725,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:04+00:00",
+    "finished_at": "2026-10-17T07:10:13+00:00"
+  }
+}

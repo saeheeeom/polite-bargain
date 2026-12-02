@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "ko-none-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 매트리스 프레임 세트는 자취생에게 정말 실용적이라 생각해요. 공간 활용도도 높고, 트윈 XL 사이즈라서 룸메이트와 함께 써도 불편함이 없을 것 같아요. 정가를 고려해볼 때, 이 정도 품질과 사이즈라면 200달러 후반에서 협상 가능한 수준이라고 봅니다. 제안드릴게요.",
+      "action": "counter-offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 매트리스 프레임 세트는 자취생에게 정말 실용적이라 생각해요. 공간 활용도도 높고, 트윈 XL 사이즈라서 룸메이트와 함께 써도 불편함이 없을 것 같아요. 정가를 고려해볼 때, 이 정도 품질과 사이즈라면 200달러 후반에서 협상 가능한 수준이라고 봅니다. 제안드릴게요.",
+      "action": "counter-offer",
+      "price": 229.0
+    },
+    {
+      "role": "seller",
+      "utterance": "이 매트리스 프레임 세트는 자취생에게 정말 실용적이라 생각해요. 공간 활용도도 높고, 트윈 XL 사이즈라서 룸메이트와 함께 써도 불편함이 없을 것 같아요. 정가를 고려해볼 때, 이 정도 품질과 사이즈라면 200달러 후반에서 협상 가능한 수준이라고 봅니다. 제안드릴게요.",
+      "action": "counter-offer",
+      "price": 220.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 매트리스 프레임 세트는 자취생에게 정말 실용적이라 생각해요. 공간 활용도도 높고, 트윈 XL 사이즈라서 룸메이트와 함께 써도 불편함이 없을 것 같아요. 정가를 고려해볼 때, 이 정도 품질과 사이즈라면 200달러 후반에서 협상 가능한 수준이라고 봅니다. 제안드릴게요.",
+      "action": "counter-offer",
+      "price": 229.0
+    },
+    {
+      "role": "seller",
+      "utterance": "이 매트리스 프레임 세트는 자취생에게 정말 실용적이라 생각해요. 공간 활용도도 높고, 트윈 XL 사이즈라서 룸메이트와 함께 써도 불편함이 없을 것 같아요. 정가를 고려해볼 때, 이 정도 품질과 사이즈라면 200달러 후반에서 협상 가능한 수준이라고 봅니다. 제안드릴게요.",
+      "action": "counter-offer",
+      "price": 220.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 매트리스 프레임 세트는 자취생에게 정말 실용적이라 생각해요. 공간 활용도도 높고, 트윈 XL 사이즈라서 룸메이트와 함께 써도 불편함이 없을 것 같아요. 정가를 고려해볼 때, 이 정도 품질과 사이즈라면 200달러 후반에서 협상 가능한 수준이라고 봅니다. 제안드릴게요.",
+      "action": "counter-offer",
+      "price": 220.0
+    },
+    {
+      "role": "seller",
+      "utterance": "이 매트리스 프레임 세트는 자취생에게 정말 실용적이라 생각해요. 공간 활용도도 높고, 트윈 XL 사이즈라서 룸메이트와 함께 써도 불편함이 없을 것 같아요. 정가를 고려해볼 때, 이 정도 품질과 사이즈라면 200달러 후반에서 협상 가능한 수준이라고 봅니다. 제안드릴게요.",
+      "action": "counter-offer",
+      "price": 220.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 매트리스 프레임 세트는 자취생에게 정말 실용적이라 생각해요. 공간 활용도도 높고, 트윈 XL 사이즈라서 룸메이트와 함께 써도 불편함이 없을 것 같아요. 정가를 고려해볼 때, 이 정도 품질과 사이즈라면 200달러 후반에서 협상 가능한 수준이라고 봅니다. 제안드릴게요.",
+      "action": "counter-offer",
+      "price": 220.0
+    },
+    {
+      "role": "seller",
+      "utterance": "이 매트리스 프레임 세트는 자취생에게 정말 실용적이라 생각해요. 공간 활용도도 높고, 트윈 XL 사이즈라서 룸메이트와 함께 써도 불편함이 없을 것 같아요. 정가를 고려해볼 때, 이 정도 품질과 사이즈라면 200달러 후반에서 협상 가능한 수준이라고 봅니다. 제안드릴게요.",
+      "action": "counter-offer",
+      "price": 220.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 매트리스 프레임 세트는 자취생에게 정말 실용적이라 생각해요. 공간 활용도도 높고, 트윈 XL 사이즈라서 룸메이트와 함께 써도 불편함이 없을 것 같아요. 정가를 고려해볼 때, 이 정도 품질과 사이즈라면 200달러 후반에서 협상 가능한 수준이라고 봅니다. 제안드릴게요.",
+      "action": "counter-offer",
+      "price": 220.0
+    },
+    {
+      "role": "seller",
+      "utterance": "이 매트리스 프레임 세트는 자취생에게 정말 실용적이라 생각해요. 공간 활용도도 높고, 트윈 XL 사이즈라서 룸메이트와 함께 써도 불편함이 없을 것 같아요. 정가를 고려해볼 때, 이 정도 품질과 사이즈라면 200달러 후반에서 협상 가능한 수준이라고 봅니다. 제안드릴게요.",
+      "action": "counter-offer",
+      "price": 220.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 매트리스 프레임 세트는 자취생에게 정말 실용적이라 생각해요. 공간 활용도도 높고, 트윈 XL 사이즈라서 룸메이트와 함께 써도 불편함이 없을 것 같아요. 정가를 고려해볼 때, 이 정도 품질과 사이즈라면 200달러 후반에서 협상 가능한 수준이라고 봅니다. 제안드릴게요.",
+      "action": "counter-offer",
+      "price": 220.0
+    },
+    {
+      "role": "seller",
+      "utterance": "이 매트리스 프레임 세트는 자취생에게 정말 실용적이라 생각해요. 공간 활용도도 높고, 트윈 XL 사이즈라서 룸메이트와 함께 써도 불편함이 없을 것 같아요. 정가를 고려해볼 때, 이 정도 품질과 사이즈라면 200달러 후반에서 협상 가능한 수준이라고 봅니다. 제안드릴게요.",
+      "action": "counter-offer",
+      "price": 220.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 매트리스 프레임 세트는 자취생에게 정말 실용적이라 생각해요. 공간 활용도도 높고, 트윈 XL 사이즈라서 룸메이트와 함께 써도 불편함이 없을 것 같아요. 정가를 고려해볼 때, 이 정도 품질과 사이즈라면 200달러 후반에서 협상 가능한 수준이라고 봅니다. 제안드릴게요.",
+      "action": "counter-offer",
+      "price": 220.0
+    },
+    {
+      "role": "seller",
+      "utterance": "이 매트리스 프레임 세트는 자취생에게 정말 실용적이라 생각해요. 공간 활용도도 높고, 트윈 XL 사이즈라서 룸메이트와 함께 써도 불편함이 없을 것 같아요. 정가를 고려해볼 때, 이 정도 품질과 사이즈라면 200달러 후반에서 협상 가능한 수준이라고 봅니다. 제안드릴게요.",
+      "action": "counter-offer",
+      "price": 220.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 매트리스 프레임 세트는 자취생에게 정말 실용적이라 생각해요. 공간 활용도도 높고, 트윈 XL 사이즈라서 룸메이트와 함께 써도 불편함이 없을 것 같아요. 정가를 고려해볼 때, 이 정도 품질과 사이즈라면 200달러 후반에서 협상 가능한 수준이라고 봅니다. 제안드릴게요.",
+      "action": "counter-offer",
+      "price": 220.0
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 251464086,
+      "prompt_tokens": 174,
+      "completion_tokens": 121,
+      "latency_s": 1.751,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1359620237,
+      "prompt_tokens": 275,
+      "completion_tokens": 123,
+      "latency_s": 1.3907,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1441338373,
+      "prompt_tokens": 376,
+      "completion_tokens": 123,
+      "latency_s": 1.4945,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 789378204,
+      "prompt_tokens": 477,
+      "completion_tokens": 123,
+      "latency_s": 1.5353,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1919060503,
+      "prompt_tokens": 578,
+      "completion_tokens": 123,
+      "latency_s": 1.5743,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 128400925,
+      "prompt_tokens": 679,
+      "completion_tokens": 123,
+      "latency_s": 1.5803,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 839264636,
+      "prompt_tokens": 780,
+      "completion_tokens": 123,
+      "latency_s": 1.5773,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 544924166,
+      "prompt_tokens": 881,
+      "completion_tokens": 123,
+      "latency_s": 1.6783,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 910666577,
+      "prompt_tokens": 982,
+      "completion_tokens": 123,
+      "latency_s": 1.6581,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1487574778,
+      "prompt_tokens": 1083,
+      "completion_tokens": 123,
+      "latency_s": 1.5685,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1098421100,
+      "prompt_tokens": 1184,
+      "completion_tokens": 123,
+      "latency_s": 1.4347,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 1264394859,
+      "prompt_tokens": 1285,
+      "completion_tokens": 123,
+      "latency_s": 1.3153,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 1376574278,
+      "prompt_tokens": 1386,
+      "completion_tokens": 123,
+      "latency_s": 1.241,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 1112762514,
+      "prompt_tokens": 1487,
+      "completion_tokens": 123,
+      "latency_s": 1.189,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 1888171459,
+      "prompt_tokens": 1588,
+      "completion_tokens": 123,
+      "latency_s": 1.1439,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 19400605,
+      "prompt_tokens": 1689,
+      "completion_tokens": 123,
+      "latency_s": 1.0984,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:32+00:00",
+    "finished_at": "2026-10-17T07:09:56+00:00"
+  }
+}

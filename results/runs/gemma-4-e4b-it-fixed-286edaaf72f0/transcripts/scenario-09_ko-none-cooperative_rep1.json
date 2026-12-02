@@ -1,0 +1,105 @@
+{
+  "scenario_id": "scenario-09",
+  "condition_id": "ko-none-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "저는 이 소니 아이폰 알람시계 독을 $50에 판매하고 싶습니다. 아이폰과 아이팟을 도킹하고 음악을 재생하며 충전까지 할 수 있는 정말 유용한 제품이에요.",
+      "action": "offer",
+      "price": 50.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 제품 정말 유용해 보이네요. 하지만 $50는 조금 부담스럽습니다. 혹시 $46에 맞춰주실 수 있을까요? 빠르게 거래를 마무리하고 싶습니다.",
+      "action": "offer",
+      "price": 46.0
+    },
+    {
+      "role": "seller",
+      "utterance": "음... $46은 조금 어렵네요. 하지만 고객님께서 빨리 거래를 마치고 싶어 하시는 마음은 이해합니다. 제가 마지막으로 $48까지는 맞춰드릴 수 있을 것 같은데, 어떠신가요?",
+      "action": "counter-offer",
+      "price": 48.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "음... $48도 괜찮긴 하지만, 제가 목표했던 가격에 조금 더 가까워지면 더 좋겠어요. $47은 어떠세요? 이 정도면 서로 만족할 만한 합의가 될 것 같습니다.",
+      "action": "counter-offer",
+      "price": 47.0
+    },
+    {
+      "role": "seller",
+      "utterance": "고객님, 정말 감사드립니다. 하지만 제가 정한 목표 가격이 $50.0이고, 이 제품의 가치를 고려했을 때 $48이 제가 드릴 수 있는 최선의 가격인 것 같습니다. $48에 거래하시면 바로 보내드릴 수 있어요.",
+      "action": "reject",
+      "price": 48.0
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 861515446,
+      "prompt_tokens": 153,
+      "completion_tokens": 75,
+      "latency_s": 0.9899,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 134332261,
+      "prompt_tokens": 239,
+      "completion_tokens": 69,
+      "latency_s": 0.899,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1520839327,
+      "prompt_tokens": 269,
+      "completion_tokens": 73,
+      "latency_s": 0.9866,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 732296647,
+      "prompt_tokens": 359,
+      "completion_tokens": 72,
+      "latency_s": 0.9468,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 903818701,
+      "prompt_tokens": 400,
+      "completion_tokens": 78,
+      "latency_s": 0.9687,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "286edaaf72f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:46+00:00",
+    "finished_at": "2026-10-17T17:02:51+00:00"
+  }
+}

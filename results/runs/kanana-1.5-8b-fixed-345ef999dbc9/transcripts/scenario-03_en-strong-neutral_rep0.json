@@ -1,0 +1,196 @@
+{
+  "scenario_id": "scenario-03",
+  "condition_id": "en-strong-neutral",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I appreciate your interest. I can offer the T-Mobile LG V10 with both a folio case and an otter box, along with an external charger and all items in new condition, for the listed price of $200. I need to sell quickly, so I cannot go below my listed price.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you're looking to sell quickly, but $200 is significantly above my target price for this setup. I'm willing to make a counter-offer of $150, which is 30% below the listed price and still provides you with a fair and timely sale.",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you’re looking to pay $150, but both cases (one folio, one otter box) and the external charger add significant value. I can’t accept $150 as it’s below my cost and target for all new condition items. Would you be willing to meet at $170, which includes both cases, the charger, and the book box, or is that not acceptable?",
+      "action": "counter-offer",
+      "price": 170
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand that both cases and the external charger significantly increase the value, and I appreciate your willingness to negotiate. However, $170 is still quite a bit above my target price of $100 for all these items together. If we can’t meet at $170, would you be open to a compromise where I take home just the two cases and the charger for $100, and you can keep the external charger and book box for $50? This would ensure both of us get a fair deal and helps me move the items more quickly.",
+      "action": "counter-offer",
+      "price": 100
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your willingness to move things quickly and your fair approach. However, splitting the items into separate transactions makes it more complicated for me to clear out all the items at once. If you’re set on taking just the two cases and the charger for $100, I would need to keep the external charger and book box for at least $100 as well to meet my goal, or we can discuss another split that keeps everything together. Otherwise, I’ll need to consider listing the items separately to get the best outcome for myself.",
+      "action": "counter-offer",
+      "price": 100
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your point about keeping everything together for ease of sale. To make it simple for both of us, how about this: I will take the T-Mobile LG V10, both cases (folio and Otter box), and the external charger for $160. The book box can be yours for $40. This keeps everything grouped for you and gets me a fair price for all the cases and charger. Would that work for you, or do you have another proposal in mind?",
+      "action": "counter-offer",
+      "price": 160
+    },
+    {
+      "role": "seller",
+      "utterance": "That proposal is very close to what I was hoping for, and it keeps everything grouped as I prefer. However, considering I have both cases (a high-quality folio and a sturdy Otter box) and the external charger—all in new condition—it’s a bit below my target for that full bundle. Would you be willing to meet me halfway and split the difference on the total? If we settle at $180 for the phone, both cases, and the charger, I can part with the book box for $20, or we can adjust the split to make it most fair for you. Let me know your preference!",
+      "action": "counter-offer",
+      "price": 180
+    },
+    {
+      "role": "buyer",
+      "utterance": "Your proposal of $180 for the phone, both cases, and the charger, plus $20 for the book box, is very reasonable and keeps everything together as I prefer. To make it as fair as possible for both of us, how about we settle on $175 for the phone, both cases, and the charger, and I'll include the book box for free? This comes in at $175 total, which is very close to the midpoint of our original $100 and $200 targets. Let me know if that works for you!",
+      "action": "counter-offer",
+      "price": 175
+    },
+    {
+      "role": "seller",
+      "utterance": "That sounds like a very fair and generous offer—having the book box included for free would be a big help in making this sale quick and easy for me. However, considering the bundle includes two new cases (one high-quality folio and one Otter box), plus a charger and the phone, I’m a bit below my target price even at $175. To make it a great deal for both of us and move things quickly, would you be open to $180 for the phone, both cases, and the charger, with the book box still included for free? This would be my final offer on my side and helps me meet my cash goal as quickly as possible.",
+      "action": "counter-offer",
+      "price": 180
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thank you for your understanding and for being so flexible. To summarize, you’re proposing $180 for the phone, both cases, and the charger, with the book box included for free. I appreciate you valuing the full bundle and moving quickly. After considering your offer, I can accept $180 for the LG V10, both cases (folio and Otter box), the external charger, and the book box. This keeps everything together as you prefer and meets my goal for moving the items efficiently. Thank you for your cooperation—we have a deal!",
+      "action": "accept",
+      "price": 180
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 180,
+  "n_turns": 10,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 801886962,
+      "prompt_tokens": 156,
+      "completion_tokens": 93,
+      "latency_s": 1.0307,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 529056791,
+      "prompt_tokens": 156,
+      "completion_tokens": 84,
+      "latency_s": 0.7801,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 682783674,
+      "prompt_tokens": 216,
+      "completion_tokens": 80,
+      "latency_s": 0.7891,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1337002036,
+      "prompt_tokens": 299,
+      "completion_tokens": 100,
+      "latency_s": 1.0285,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1670480778,
+      "prompt_tokens": 380,
+      "completion_tokens": 128,
+      "latency_s": 1.3293,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 638061591,
+      "prompt_tokens": 516,
+      "completion_tokens": 126,
+      "latency_s": 1.3375,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 43018397,
+      "prompt_tokens": 623,
+      "completion_tokens": 117,
+      "latency_s": 1.2228,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1641897635,
+      "prompt_tokens": 748,
+      "completion_tokens": 145,
+      "latency_s": 1.5237,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1531204229,
+      "prompt_tokens": 874,
+      "completion_tokens": 129,
+      "latency_s": 1.3148,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 2065531160,
+      "prompt_tokens": 1011,
+      "completion_tokens": 156,
+      "latency_s": 1.3155,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 134674315,
+      "prompt_tokens": 1148,
+      "completion_tokens": 129,
+      "latency_s": 0.9563,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:04+00:00",
+    "finished_at": "2026-10-17T07:10:17+00:00"
+  }
+}

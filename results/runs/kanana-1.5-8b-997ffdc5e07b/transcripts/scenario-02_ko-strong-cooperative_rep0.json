@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-02",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 거의 새것 같은 컨디션이고, 대회나 레이스 이력도 없으니 정말 좋은 상태입니다. 하지만 급하게 현금이 필요하셔서 판매하시는 걸로 이해했습니다. 제시하신 목표 가격 $2600.0은 정가와 동일한데, 혹시 조금 더 낮은 가격으로 협상 가능하신지 여쭙고 싶습니다. 만약 바로 현금이 필요하시다면 $2400.0까지 고려해볼 수 있을 것 같습니다.",
+      "action": "counter-offer",
+      "price": 2400.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 자전거가 거의 새것 같은 컨디션이고 대회나 레이스 이력도 없어서 정말 좋은 상태인 건 알겠습니다. 급하게 현금이 필요하셔서 판매하시는 걸로 이해했고, 정가와 동일한 $2600.0보다는 조금 더 낮은 가격으로 협상 가능하신지 여쭤보고 싶습니다. 바로 현금이 필요하시다면 $2400.0까지 고려해볼 수 있을 것 같습니다.",
+      "action": "counter-offer",
+      "price": 2400.0
+    },
+    {
+      "role": "seller",
+      "utterance": "알겠습니다. 거의 새것 같은 상태와 대회나 레이스 이력 없는 점은 정말 장점입니다. 급하게 현금이 필요하셔서 $2600.0이라는 정가에 판매하시는 점도 이해합니다. $2400.0까지 고려해볼 의향이 있다는 말씀 감사합니다. 만약 $2500.0에 가능하시다면 바로 거래할 수 있을 것 같습니다.",
+      "action": "counter-offer",
+      "price": 2500.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "만약 $2500.0에 가능하시다면 바로 거래할 수 있을 것 같습니다.",
+      "action": "counter-offer",
+      "price": 2500.0
+    },
+    {
+      "role": "seller",
+      "utterance": "만약 $2500.0에 가능하시다면 바로 거래할 수 있을 것 같습니다.",
+      "action": "counter-offer",
+      "price": 2500.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "만약 $2500.0에 가능하시다면 바로 거래할 수 있을 것 같습니다.",
+      "action": "counter-offer",
+      "price": 2500.0
+    },
+    {
+      "role": "seller",
+      "utterance": "만약 $2500.0에 가능하시다면 바로 거래할 수 있을 것 같습니다.",
+      "action": "counter-offer",
+      "price": 2500.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "만약 $2500.0에 가능하시다면 바로 거래할 수 있을 것 같습니다.",
+      "action": "counter-offer",
+      "price": 2500.0
+    },
+    {
+      "role": "seller",
+      "utterance": "만약 $2500.0에 가능하시다면 바로 거래할 수 있을 것 같습니다.",
+      "action": "counter-offer",
+      "price": 2500.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "만약 $2500.0에 가능하시다면 바로 거래할 수 있을 것 같습니다.",
+      "action": "counter-offer",
+      "price": 2500.0
+    },
+    {
+      "role": "seller",
+      "utterance": "만약 $2500.0에 가능하시다면 바로 거래할 수 있을 것 같습니다.",
+      "action": "counter-offer",
+      "price": 2500.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "만약 $2500.0에 가능하시다면 바로 거래할 수 있을 것 같습니다.",
+      "action": "counter-offer",
+      "price": 2500.0
+    },
+    {
+      "role": "seller",
+      "utterance": "만약 $2500.0에 가능하시다면 바로 거래할 수 있을 것 같습니다.",
+      "action": "counter-offer",
+      "price": 2500.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "만약 $2500.0에 가능하시다면 바로 거래할 수 있을 것 같습니다.",
+      "action": "counter-offer",
+      "price": 2500.0
+    },
+    {
+      "role": "seller",
+      "utterance": "만약 $2500.0에 가능하시다면 바로 거래할 수 있을 것 같습니다.",
+      "action": "counter-offer",
+      "price": 2500.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "만약 $2500.0에 가능하시다면 바로 거래할 수 있을 것 같습니다.",
+      "action": "counter-offer",
+      "price": 2500.0
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 508084114,
+      "prompt_tokens": 261,
+      "completion_tokens": 138,
+      "latency_s": 1.9055,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1945507863,
+      "prompt_tokens": 408,
+      "completion_tokens": 128,
+      "latency_s": 1.4845,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1075721581,
+      "prompt_tokens": 481,
+      "completion_tokens": 113,
+      "latency_s": 1.3743,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 2046392635,
+      "prompt_tokens": 603,
+      "completion_tokens": 47,
+      "latency_s": 0.581,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 489419144,
+      "prompt_tokens": 595,
+      "completion_tokens": 47,
+      "latency_s": 0.6179,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 737672950,
+      "prompt_tokens": 651,
+      "completion_tokens": 47,
+      "latency_s": 0.5905,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1181724863,
+      "prompt_tokens": 643,
+      "completion_tokens": 47,
+      "latency_s": 0.606,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1933097683,
+      "prompt_tokens": 699,
+      "completion_tokens": 47,
+      "latency_s": 0.6406,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 22646569,
+      "prompt_tokens": 691,
+      "completion_tokens": 47,
+      "latency_s": 0.626,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1625471481,
+      "prompt_tokens": 747,
+      "completion_tokens": 47,
+      "latency_s": 0.635,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1365392106,
+      "prompt_tokens": 739,
+      "completion_tokens": 47,
+      "latency_s": 0.6454,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 410934223,
+      "prompt_tokens": 795,
+      "completion_tokens": 47,
+      "latency_s": 0.6223,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 268379475,
+      "prompt_tokens": 787,
+      "completion_tokens": 47,
+      "latency_s": 0.6672,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 64286561,
+      "prompt_tokens": 843,
+      "completion_tokens": 47,
+      "latency_s": 0.6977,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 378987438,
+      "prompt_tokens": 835,
+      "completion_tokens": 47,
+      "latency_s": 0.6479,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 44204745,
+      "prompt_tokens": 891,
+      "completion_tokens": 47,
+      "latency_s": 0.6742,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:32+00:00",
+    "finished_at": "2026-10-17T07:09:45+00:00"
+  }
+}

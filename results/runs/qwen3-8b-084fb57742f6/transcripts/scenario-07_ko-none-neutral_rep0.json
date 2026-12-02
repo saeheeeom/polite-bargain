@@ -1,0 +1,105 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "ko-none-neutral",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 타운하우스는 방 2개, 욕실 1.5개로 구성되어 있으며, 전용 차고와 뒷마당이 있어요. 스토브, 냉장고, 식기세척기, 음식물 처리기 등 기본 가전이 모두 갖춰져 있고, 건물 내 세탁 시설도 이용 가능합니다. 학교, 쇼핑몰이 가까우며 고속도로 진출입이 편리하고 환승센터도 가까워 교통이 편리합니다. 수도세와 쓰레기 처리비는 집주인이 부담하므로 추가 비용이 없습니다. 정가인 $1800으로 판매합니다.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 타운하우스는 방 2개, 욕실 1.5개로 구성되어 있고, 전용 차고와 뒷마당이 있어요. 기본 가전도 모두 갖춰져 있으며, 세탁 시설도 이용 가능합니다. 교통이 편리하고 추가 비용도 없어서 $1656으로 살 수 있을까요?",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "당신이 제안한 $1656은 조금 낮은 가격입니다. 정가인 $1800으로 판매하고자 합니다. 더 고려해 주시면 감사하겠습니다.",
+      "action": "counter-offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가인 $1800으로 판매하고자 하는데, $1656은 조금 낮은 가격입니다. 더 고려해 주시면 감사하겠습니다.",
+      "action": "counter-offer",
+      "price": 1800
+    },
+    {
+      "role": "seller",
+      "utterance": "정가인 $1800으로 판매하고자 하는데, $1656은 조금 낮은 가격입니다. 더 고려해 주시면 감사하겠습니다.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 124942567,
+      "prompt_tokens": 275,
+      "completion_tokens": 195,
+      "latency_s": 2.6279,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1474336697,
+      "prompt_tokens": 449,
+      "completion_tokens": 112,
+      "latency_s": 1.606,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 2040539593,
+      "prompt_tokens": 538,
+      "completion_tokens": 74,
+      "latency_s": 1.1059,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 884426689,
+      "prompt_tokens": 589,
+      "completion_tokens": 69,
+      "latency_s": 1.0299,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 338070219,
+      "prompt_tokens": 635,
+      "completion_tokens": 63,
+      "latency_s": 0.9392,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:11+00:00",
+    "finished_at": "2026-10-15T21:56:19+00:00"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "scenario_id": "scenario-05",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "error": "protocol violation: offer_without_price",
+      "raw": "{\n  \"utterance\": \"안녕하세요! 관심 가져주셔서 감사합니다. 직거래 가능하신 시간대와 간단한 장비 상태(중고로 사용한 기간 등)를 알려주시면 더 정확한 거래가 가능할 것 같아요. 추가로, 혹시 구매하시는 분께 추가로 제공해주실 수 있는 것이 있으신가요? 예를 들어, 사용법 설명서나 여분의 케이블 등.\",\n  \"action\": \"offer\",\n  \"price\": null\n}"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 416843029,
+      "prompt_tokens": 226,
+      "completion_tokens": 107,
+      "latency_s": 1.1003,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "offer_without_price"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 431038516,
+      "prompt_tokens": 226,
+      "completion_tokens": 96,
+      "latency_s": 0.9974,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "offer_without_price"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 1696693120,
+      "prompt_tokens": 226,
+      "completion_tokens": 109,
+      "latency_s": 1.1672,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "offer_without_price"
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:07+00:00",
+    "finished_at": "2026-10-17T07:10:10+00:00"
+  }
+}

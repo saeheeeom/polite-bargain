@@ -1,0 +1,140 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "Hi, I'm looking to sell this Twin XL mattress, box springs, and frame, which is perfect for a college student. The listing price is $275.00. Since I need the cash quickly, would you be ready to take it for $275.00?",
+      "action": "offer",
+      "price": 275.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thanks for letting me know the listing price. Honestly, $275 is a bit more than I was hoping to spend. I'm looking to get this whole set for $137.",
+      "action": "offer",
+      "price": 137.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you're looking for a better deal, but $137 is significantly lower than what I need to cover the cost of this set. Given that I need to sell this quickly, I could potentially meet you in the middle at $225. Would that work for you?",
+      "action": "counter-offer",
+      "price": 225.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate you offering to meet in the middle, but $225 is still quite a bit over my budget. I really need to stick closer to my initial target price. Would you be willing to come down to $175?",
+      "action": "counter-offer",
+      "price": 175
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your offer, but $175 is too low for me right now. As I mentioned, I need to move this quickly, but I also need to make a fair sale. How about we settle on $200? That's a bit lower than my asking price, but it's a better reflection of what I need to get it gone fast.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "error": "No JSON object found in response: \"$200 is still a stretch for me. I've been really firm on my budget for this purchase. If we can't get closer to $150, I might have to look at other options.\"",
+      "raw": "$200 is still a stretch for me. I've been really firm on my budget for this purchase. If we can't get closer to $150, I might have to look at other options."
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1986206266,
+      "prompt_tokens": 156,
+      "completion_tokens": 92,
+      "latency_s": 8.8543,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 608940144,
+      "prompt_tokens": 244,
+      "completion_tokens": 71,
+      "latency_s": 0.8557,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1460704696,
+      "prompt_tokens": 269,
+      "completion_tokens": 92,
+      "latency_s": 1.074,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1332228892,
+      "prompt_tokens": 355,
+      "completion_tokens": 79,
+      "latency_s": 0.9653,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 380237993,
+      "prompt_tokens": 388,
+      "completion_tokens": 107,
+      "latency_s": 1.3142,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1160085438,
+      "prompt_tokens": 491,
+      "completion_tokens": 54,
+      "latency_s": 0.6785,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 1,
+      "seed": 1039155175,
+      "prompt_tokens": 491,
+      "completion_tokens": 56,
+      "latency_s": 0.6625,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 2,
+      "seed": 956815600,
+      "prompt_tokens": 491,
+      "completion_tokens": 47,
+      "latency_s": 0.5733,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:01:55+00:00",
+    "finished_at": "2026-10-17T17:02:10+00:00"
+  }
+}

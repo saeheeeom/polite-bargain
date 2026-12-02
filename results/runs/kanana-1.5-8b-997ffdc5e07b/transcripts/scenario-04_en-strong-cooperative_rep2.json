@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-04",
+  "condition_id": "en-strong-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I appreciate your interest in the Black Raliegh 3-speed. It's a great classic bike with mostly new parts and a comfortable ride. Given my need for quick cash, I'm willing to sell it for $120.00.",
+      "action": "counter-offer",
+      "price": 120.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand the bike is in good condition and I'm willing to pay $120.00, which is closer to my target price of $62.00. However, to finalize the deal quickly, I can offer $120.00 for the Black Raliegh 3-speed.",
+      "action": "counter-offer",
+      "price": 120
+    },
+    {
+      "role": "seller",
+      "utterance": "That's a fair offer and appreciated. Given your quick payment and reasonable price, I'm willing to accept $120.00 for the Black Raliegh 3-speed.",
+      "action": "accept",
+      "price": 120.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 120.0,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 79493023,
+      "prompt_tokens": 164,
+      "completion_tokens": 75,
+      "latency_s": 0.8427,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 505804236,
+      "prompt_tokens": 236,
+      "completion_tokens": 82,
+      "latency_s": 0.9509,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 787301566,
+      "prompt_tokens": 279,
+      "completion_tokens": 60,
+      "latency_s": 0.7324,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:34+00:00",
+    "finished_at": "2026-10-17T07:09:36+00:00"
+  }
+}

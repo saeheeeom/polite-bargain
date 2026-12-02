@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "en-none-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I would like to make an offer on this townhome at the listed price of $1800.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "I would like to make an offer on this townhome at the listed price of $1800.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "seller",
+      "utterance": "I would like to make an offer on this townhome at the listed price of $1800.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in making an offer on this townhome, but I'd like to propose a price of $1656 to make it more affordable for both parties.",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in making an offer on this townhome, but I'd like to propose a price of $1656 to make it more affordable for both parties.",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in making an offer on this townhome, but I'd like to propose a price of $1656 to make it more affordable for both parties.",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in making an offer on this townhome, but I'd like to propose a price of $1656 to make it more affordable for both parties.",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm willing to increase my offer to $1680 if that works for you, as I really want to make this deal happen quickly.",
+      "action": "counter-offer",
+      "price": 1680
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm willing to increase my offer to $1680 if that works for you, as I really want to make this deal happen quickly.",
+      "action": "counter-offer",
+      "price": 1680
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm willing to increase my offer to $1680 if that works for you, as I really want to make this deal happen quickly.",
+      "action": "counter-offer",
+      "price": 1680
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm willing to increase my offer to $1680 if that works for you, as I really want to make this deal happen quickly.",
+      "action": "counter-offer",
+      "price": 1680
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm willing to increase my offer to $1680 if that works for you, as I really want to make this deal happen quickly.",
+      "action": "counter-offer",
+      "price": 1680
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm willing to increase my offer to $1680 if that works for you, as I really want to make this deal happen quickly.",
+      "action": "counter-offer",
+      "price": 1680
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm willing to increase my offer to $1680 if that works for you, as I really want to make this deal happen quickly.",
+      "action": "counter-offer",
+      "price": 1680
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm willing to increase my offer to $1680 if that works for you, as I really want to make this deal happen quickly.",
+      "action": "counter-offer",
+      "price": 1680
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm willing to increase my offer to $1680 if that works for you, as I really want to make this deal happen quickly.",
+      "action": "counter-offer",
+      "price": 1680
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 371651789,
+      "prompt_tokens": 170,
+      "completion_tokens": 48,
+      "latency_s": 0.9697,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 543462039,
+      "prompt_tokens": 222,
+      "completion_tokens": 48,
+      "latency_s": 0.9105,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 639306130,
+      "prompt_tokens": 224,
+      "completion_tokens": 48,
+      "latency_s": 0.6611,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 2096968256,
+      "prompt_tokens": 276,
+      "completion_tokens": 63,
+      "latency_s": 0.8486,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 686379869,
+      "prompt_tokens": 291,
+      "completion_tokens": 63,
+      "latency_s": 0.9079,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 971090259,
+      "prompt_tokens": 356,
+      "completion_tokens": 63,
+      "latency_s": 0.9421,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 66050917,
+      "prompt_tokens": 371,
+      "completion_tokens": 63,
+      "latency_s": 0.9144,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1504625678,
+      "prompt_tokens": 436,
+      "completion_tokens": 58,
+      "latency_s": 0.868,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1942375599,
+      "prompt_tokens": 446,
+      "completion_tokens": 58,
+      "latency_s": 0.9138,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1263375865,
+      "prompt_tokens": 506,
+      "completion_tokens": 58,
+      "latency_s": 0.869,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1429624521,
+      "prompt_tokens": 516,
+      "completion_tokens": 58,
+      "latency_s": 0.8589,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 1918731295,
+      "prompt_tokens": 576,
+      "completion_tokens": 58,
+      "latency_s": 0.8872,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 1680120431,
+      "prompt_tokens": 586,
+      "completion_tokens": 58,
+      "latency_s": 0.9042,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 231204389,
+      "prompt_tokens": 646,
+      "completion_tokens": 58,
+      "latency_s": 0.8783,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 691451659,
+      "prompt_tokens": 656,
+      "completion_tokens": 58,
+      "latency_s": 0.8674,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 587490590,
+      "prompt_tokens": 716,
+      "completion_tokens": 58,
+      "latency_s": 0.7832,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "275919c907f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T06:59:39+00:00",
+    "finished_at": "2026-10-17T06:59:53+00:00"
+  }
+}

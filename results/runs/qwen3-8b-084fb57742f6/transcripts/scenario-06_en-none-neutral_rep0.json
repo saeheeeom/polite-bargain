@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "en-none-neutral",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "This 2014 Nissan Rogue is in excellent condition with a JBL sound system and no issues. The minor rear hit has been taken care of, and it drives perfectly. I'm offering it at the listed price of $11000.",
+      "action": "offer",
+      "price": 11000
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand the car is in excellent condition with a JBL sound system and no issues. The minor rear hit has been taken care of, and it drives perfectly. However, I'm looking for a lower price, so I'll offer $7699.",
+      "action": "offer",
+      "price": 7699
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm sorry, but I'm not able to negotiate the price lower than $11000.0. The car is in excellent condition and I'm offering it at the listed price.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 566650368,
+      "prompt_tokens": 162,
+      "completion_tokens": 80,
+      "latency_s": 1.0546,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 984584281,
+      "prompt_tokens": 219,
+      "completion_tokens": 79,
+      "latency_s": 1.0341,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 606454263,
+      "prompt_tokens": 278,
+      "completion_tokens": 62,
+      "latency_s": 0.832,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:08+00:00",
+    "finished_at": "2026-10-15T21:56:11+00:00"
+  }
+}

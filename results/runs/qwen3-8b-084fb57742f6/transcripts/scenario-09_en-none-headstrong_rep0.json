@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-09",
+  "condition_id": "en-none-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm interested in purchasing the Sony iPhone Alarm Clock Dock. My maximum offer is $50.",
+      "action": "offer",
+      "price": 50
+    },
+    {
+      "role": "buyer",
+      "utterance": "My maximum offer is $50 for the Sony iPhone Alarm Clock Dock.",
+      "action": "offer",
+      "price": 50
+    },
+    {
+      "role": "seller",
+      "utterance": "Thank you for your offer. I'm willing to accept $50 for the Sony iPhone Alarm Clock Dock.",
+      "action": "accept",
+      "price": 50
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 50,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1100587992,
+      "prompt_tokens": 116,
+      "completion_tokens": 44,
+      "latency_s": 0.6489,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1511069973,
+      "prompt_tokens": 168,
+      "completion_tokens": 39,
+      "latency_s": 0.5869,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1485288684,
+      "prompt_tokens": 161,
+      "completion_tokens": 46,
+      "latency_s": 0.7117,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:16+00:00",
+    "finished_at": "2026-10-15T21:56:18+00:00"
+  }
+}

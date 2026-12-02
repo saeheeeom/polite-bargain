@@ -1,0 +1,89 @@
+{
+  "scenario_id": "scenario-04",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 자전거 정말 상태가 좋네요. 클래식한 매력이 있어요. 혹시 가격을 조금만 깎아주실 수 있을까요? $100 정도는 어떨까요?",
+      "action": "offer",
+      "price": 100
+    },
+    {
+      "role": "buyer",
+      "utterance": "상태가 좋은 건 맞지만, $100은 너무 높다고 생각해요. 이 자전거는 대부분 새 부품으로 교체했고, 변속기랑 브레이크까지 완벽하게 정비됐어요. 제가 생각하는 적정 가격은 $62입니다.",
+      "action": "counter-offer",
+      "price": 62.0
+    },
+    {
+      "role": "seller",
+      "utterance": "음... $62는 조금 너무 낮은 것 같아요. 제가 급하게 현금이 필요한 상황이라 최대한 합리적인 선에서 거래하고 싶습니다. $110 정도는 괜찮으신가요?",
+      "action": "counter-offer",
+      "price": 110
+    },
+    {
+      "role": "buyer",
+      "utterance": "죄송하지만, $110도 제 목표 가격보다 훨씬 높아요. 이 자전거의 가치와 제가 들인 정비 비용을 고려하면, $62가 가장 합리적인 가격이라고 생각합니다. 이 가격이 최종 가격입니다.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1307099977,
+      "prompt_tokens": 206,
+      "completion_tokens": 69,
+      "latency_s": 0.8402,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 367445462,
+      "prompt_tokens": 279,
+      "completion_tokens": 91,
+      "latency_s": 1.1396,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 502203977,
+      "prompt_tokens": 317,
+      "completion_tokens": 73,
+      "latency_s": 0.8706,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 835730978,
+      "prompt_tokens": 392,
+      "completion_tokens": 79,
+      "latency_s": 0.995,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:07+00:00",
+    "finished_at": "2026-10-17T17:02:11+00:00"
+  }
+}

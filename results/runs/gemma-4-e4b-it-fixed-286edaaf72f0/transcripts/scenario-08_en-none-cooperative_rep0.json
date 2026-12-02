@@ -1,0 +1,185 @@
+{
+  "scenario_id": "scenario-08",
+  "condition_id": "en-none-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "Hello! I'm selling an unlocked, brand new Apple iPhone 7 Plus with 128GB storage in Jet Black. It's fully unlocked, so it works with all GSM carriers, including AT&T and T-Mobile, and internationally. The listing price is $780.00, and I'm firm on that price.",
+      "action": "offer",
+      "price": 780.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thanks for the information! I'm very interested in the iPhone 7 Plus. While $780 is a bit higher than I was hoping to spend, I'm ready to buy today if we can meet closer to $717. Would you be willing to accept $717?",
+      "action": "offer",
+      "price": 717.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your interest and your offer. However, $717 is a bit too low for this brand new, unlocked phone. I've priced it competitively at $780 because of its condition and universal compatibility. Would you be able to meet me closer to the asking price, perhaps at $760?",
+      "action": "counter-offer",
+      "price": 760
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your position, and I appreciate you meeting me halfway at $760. To make this a quick and easy sale for both of us, how about we settle on $735? That's a significant jump from my last offer, and I can complete the purchase right away.",
+      "action": "counter-offer",
+      "price": 735.0
+    },
+    {
+      "role": "seller",
+      "utterance": "Thank you for coming up to $735. That's a much better offer, and I appreciate you being ready to buy today. While I was hoping to stick closer to $780, I value a quick and smooth sale. How about we meet in the middle at $750? That's a fair compromise for both of us.",
+      "action": "counter-offer",
+      "price": 750
+    },
+    {
+      "role": "buyer",
+      "utterance": "How about we meet right in the middle of $735 and $750? I can do $740, and we can finalize this purchase immediately.",
+      "action": "counter-offer",
+      "price": 740.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate you meeting me at $740. Since I'm firm on my target price of $780, I can't quite go down to $740. However, to close this deal today, I can accept $765. That's my absolute final offer.",
+      "action": "counter-offer",
+      "price": 765
+    },
+    {
+      "role": "buyer",
+      "utterance": "I really want to buy this phone today, and I see you're willing to come down from $780. To make this happen right now, I can agree to $745. That's the absolute best I can do on my end.",
+      "action": "counter-offer",
+      "price": 745.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you want to buy it today, and I do want to make this happen. $745 is still a bit lower than I was hoping for, but I see you're serious. Since you're ready to buy immediately, I can accept $755. That's the best I can do to finalize this sale right now.",
+      "action": "counter-offer",
+      "price": 755
+    },
+    {
+      "role": "buyer",
+      "utterance": "Okay, $755 is a very fair compromise given the urgency to close this today. I accept that price!",
+      "action": "accept",
+      "price": 755.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 755.0,
+  "n_turns": 10,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 698131431,
+      "prompt_tokens": 176,
+      "completion_tokens": 104,
+      "latency_s": 1.3869,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1494053066,
+      "prompt_tokens": 280,
+      "completion_tokens": 92,
+      "latency_s": 1.1282,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 542059372,
+      "prompt_tokens": 343,
+      "completion_tokens": 88,
+      "latency_s": 1.1146,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 509811640,
+      "prompt_tokens": 439,
+      "completion_tokens": 85,
+      "latency_s": 1.1117,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 428278451,
+      "prompt_tokens": 501,
+      "completion_tokens": 96,
+      "latency_s": 1.1964,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1434085922,
+      "prompt_tokens": 607,
+      "completion_tokens": 59,
+      "latency_s": 0.7902,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1902228972,
+      "prompt_tokens": 641,
+      "completion_tokens": 85,
+      "latency_s": 1.1168,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 647958496,
+      "prompt_tokens": 738,
+      "completion_tokens": 78,
+      "latency_s": 0.9855,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 456628731,
+      "prompt_tokens": 789,
+      "completion_tokens": 95,
+      "latency_s": 1.4442,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1732832904,
+      "prompt_tokens": 898,
+      "completion_tokens": 46,
+      "latency_s": 0.7582,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "286edaaf72f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:42+00:00",
+    "finished_at": "2026-10-17T17:02:53+00:00"
+  }
+}

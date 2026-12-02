@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I need to sell this townhouse quickly for cash, so I'm offering $1,700 right now. Can we make it?",
+      "action": "offer",
+      "price": 1700
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need a quick sale, but $1,700 is still $44 above my firm target of $1,656. Given the included appliances, the 1.5 bathrooms, the attached garage, and the excellent location near schools and highways, $1,656 is a fair price. I cannot go any lower than that.",
+      "action": "counter-offer",
+      "price": 1656.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I really need the cash immediately, so $1,656 is the absolute best I can do. Let's make it a deal at that price.",
+      "action": "accept",
+      "price": 1656
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 1656,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 910882783,
+      "prompt_tokens": 254,
+      "completion_tokens": 58,
+      "latency_s": 1.8568,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 956167164,
+      "prompt_tokens": 316,
+      "completion_tokens": 109,
+      "latency_s": 3.4163,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1202478603,
+      "prompt_tokens": 389,
+      "completion_tokens": 61,
+      "latency_s": 2.0609,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:26+00:00",
+    "finished_at": "2026-10-17T16:56:33+00:00"
+  }
+}

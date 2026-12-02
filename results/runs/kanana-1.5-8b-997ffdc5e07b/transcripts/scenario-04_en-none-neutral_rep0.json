@@ -1,0 +1,89 @@
+{
+  "scenario_id": "scenario-04",
+  "condition_id": "en-none-neutral",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I appreciate your interest in the Black Raliegh 3-speed. It's a classic bike with mostly new parts, including new tires, brakes, and a well-maintained transmission, making it a great ride for comfort and reliability. Given its condition and quality, I'm targeting $125 for the bike. What's your offer?",
+      "action": "offer",
+      "price": 125.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand the bike's condition and the investment in its maintenance. However, my target price for the Black Raliegh 3-speed is $62. What do you think of this offer?",
+      "action": "counter-offer",
+      "price": 62
+    },
+    {
+      "role": "seller",
+      "utterance": "The bike has a lot of new parts and is well-maintained, but $62 is significantly below my target price of $125. Is there a particular reason you're offering so low?",
+      "action": "counter-offer",
+      "price": 95
+    },
+    {
+      "role": "buyer",
+      "utterance": "The bike has a lot of new parts and is well-maintained, but $62 is significantly below my target price of $125. Is there a particular reason you're offering so low?",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 994735520,
+      "prompt_tokens": 158,
+      "completion_tokens": 93,
+      "latency_s": 1.0521,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1748266758,
+      "prompt_tokens": 231,
+      "completion_tokens": 64,
+      "latency_s": 0.7435,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1803484416,
+      "prompt_tokens": 275,
+      "completion_tokens": 64,
+      "latency_s": 0.7935,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1434306674,
+      "prompt_tokens": 319,
+      "completion_tokens": 61,
+      "latency_s": 0.7273,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:33+00:00",
+    "finished_at": "2026-10-17T07:09:37+00:00"
+  }
+}

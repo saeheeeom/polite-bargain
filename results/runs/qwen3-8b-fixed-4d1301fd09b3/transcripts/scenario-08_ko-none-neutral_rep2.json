@@ -1,0 +1,105 @@
+{
+  "scenario_id": "scenario-08",
+  "condition_id": "ko-none-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 아이폰 7 플러스는 미개봉 상태로 완전히 새 상태입니다. 제트블랙 색상이 정말 고급스럽고, 자급제라서 해외 유심도 바로 사용 가능합니다. $780이 정가이니, 이 가격으로 바로 구매해 주시면 정말 감사하겠습니다.",
+      "action": "offer",
+      "price": 780
+    },
+    {
+      "role": "buyer",
+      "utterance": "정말 좋은 제품이에요. 하지만 $780은 살짝 비싸다고 생각해요. $717에 판다면 고려해볼게요.",
+      "action": "counter-offer",
+      "price": 717
+    },
+    {
+      "role": "seller",
+      "utterance": "아, $717은 조금 낮은 가격이에요. 제가 $750으로 조정해드릴 수 있어요. 이 가격으로 구매해 주시면 정말 기쁩니다.",
+      "action": "counter-offer",
+      "price": 750
+    },
+    {
+      "role": "buyer",
+      "utterance": "감사합니다. $750은 좀 더 합리적인 가격이에요. 하지만 $730으로 조정해드릴 수 있어요. 이 가격에 결정해 주시면 정말 기쁩니다.",
+      "action": "counter-offer",
+      "price": 730
+    },
+    {
+      "role": "seller",
+      "utterance": "아, $730은 정말 좋은 제안이에요. 제가 그 가격으로 받아드릴 수 있습니다. 감사합니다.",
+      "action": "accept",
+      "price": 730
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 730,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1488375365,
+      "prompt_tokens": 222,
+      "completion_tokens": 104,
+      "latency_s": 1.5186,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1706924829,
+      "prompt_tokens": 306,
+      "completion_tokens": 64,
+      "latency_s": 0.9259,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 251575583,
+      "prompt_tokens": 367,
+      "completion_tokens": 69,
+      "latency_s": 1.056,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 337769773,
+      "prompt_tokens": 421,
+      "completion_tokens": 72,
+      "latency_s": 1.1789,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1868626266,
+      "prompt_tokens": 495,
+      "completion_tokens": 50,
+      "latency_s": 0.7582,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:20+00:00",
+    "finished_at": "2026-10-17T07:00:25+00:00"
+  }
+}

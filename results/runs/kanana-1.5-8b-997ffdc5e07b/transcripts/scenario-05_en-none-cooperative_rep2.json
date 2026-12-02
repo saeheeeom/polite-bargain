@@ -1,0 +1,108 @@
+{
+  "scenario_id": "scenario-05",
+  "condition_id": "en-none-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm interested in your DJ gear. Could you provide more details about the condition and usage of the Stanton Turntables, Vestax Mixer, and cases?",
+      "action": "ask",
+      "price": null
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thanks for reaching out! I can tell you the Stanton Turntables and Vestax Mixer are in good working condition and have been used professionally but with care. There are no major issues reported. The cases are in average condition, with some minor signs of wear. Let me know if this information helps or if you have specific questions about their functionality or appearance!",
+      "action": "offer",
+      "price": 220
+    },
+    {
+      "role": "seller",
+      "utterance": "Thanks for the details! The gear seems to be in good condition, which matches my expectation for your listed price. I'm willing to make a firm offer.",
+      "action": "offer",
+      "price": 250.0
+    },
+    {
+      "role": "buyer",
+      "error": "No JSON object found in response: 'Great to hear! I appreciate you taking the time to review the details. Given your willingness to make a firm offer, I’m happy to provide a counter-offer that works for both of us. How about we meet in the middle: $220.00. This is my final offer and I’m ready to close the deal quickly if this works for you. If not, let me know your next step!'",
+      "raw": "Great to hear! I appreciate you taking the time to review the details. Given your willingness to make a firm offer, I’m happy to provide a counter-offer that works for both of us. How about we meet in the middle: $220.00. This is my final offer and I’m ready to close the deal quickly if this works for you. If not, let me know your next step!"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 630395559,
+      "prompt_tokens": 145,
+      "completion_tokens": 53,
+      "latency_s": 0.6188,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1806353490,
+      "prompt_tokens": 206,
+      "completion_tokens": 94,
+      "latency_s": 1.1264,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 986248009,
+      "prompt_tokens": 257,
+      "completion_tokens": 57,
+      "latency_s": 0.677,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 879374531,
+      "prompt_tokens": 319,
+      "completion_tokens": 96,
+      "latency_s": 1.1931,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 1,
+      "seed": 665153803,
+      "prompt_tokens": 319,
+      "completion_tokens": 94,
+      "latency_s": 1.2183,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 2,
+      "seed": 1541231424,
+      "prompt_tokens": 319,
+      "completion_tokens": 84,
+      "latency_s": 1.0813,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:34+00:00",
+    "finished_at": "2026-10-17T07:09:40+00:00"
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "en-none-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I would like to make an offer at the listed price of $1800.00 for the townhome. It seems like a great deal with all the included appliances and the convenient location.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your interest in the property, but I'm looking to make an offer slightly below the listed price. How about $1656.00?",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your offer of $1656.00, but I believe the property is worth the listed price of $1800.00. It includes all the appliances, a garage, and a backyard, plus its convenient location. I'm happy to consider a counter-offer if you're willing to come closer to the original price.",
+      "action": "counter-offer",
+      "price": 1750
+    },
+    {
+      "role": "buyer",
+      "utterance": "I respect your position, but I'm still looking to negotiate a fair price that reflects the value I see in the property. I'm willing to consider a counter-offer of $1704.00 if you're open to it.",
+      "action": "counter-offer",
+      "price": 1704
+    },
+    {
+      "role": "seller",
+      "utterance": "Thank you for your willingness to negotiate. I appreciate your interest in the property and your proposed counter-offer of $1704.00. While I understand your perspective, I still believe the property is worth the original listed price of $1800.00. I'm open to discussing further, but I'm not willing to go below $1750.00.",
+      "action": "counter-offer",
+      "price": 1750
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your stance and appreciate your willingness to engage in further discussion. I'm willing to move closer to your minimum, but I still believe the property's value is best reflected at $1750.00. Is that a price you're open to considering?",
+      "action": "counter-offer",
+      "price": 1750
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your willingness to move closer to my minimum. However, I still believe the property's value is best reflected at the original listed price of $1800.00. I'm not willing to go below $1750.00, as it's the fair market value based on the property's features and location. I'm open to discussing further if you're willing to consider this price.",
+      "action": "counter-offer",
+      "price": 1750
+    },
+    {
+      "role": "buyer",
+      "utterance": "I respect your position and the fair market value you've established for the property. Given the features and location, I'm willing to accept your minimum of $1750.00. Is that acceptable to you?",
+      "action": "counter-offer",
+      "price": 1750
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm glad to hear you're willing to accept my minimum of $1750.00. That's a fair and reasonable price that reflects the value of the property. I'll accept your offer.",
+      "action": "accept",
+      "price": 1750
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 1750,
+  "n_turns": 9,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 932175130,
+      "prompt_tokens": 183,
+      "completion_tokens": 67,
+      "latency_s": 0.9877,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 2086823987,
+      "prompt_tokens": 256,
+      "completion_tokens": 61,
+      "latency_s": 0.859,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 617092968,
+      "prompt_tokens": 287,
+      "completion_tokens": 96,
+      "latency_s": 1.3598,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1947137496,
+      "prompt_tokens": 394,
+      "completion_tokens": 73,
+      "latency_s": 1.0785,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 881499633,
+      "prompt_tokens": 442,
+      "completion_tokens": 105,
+      "latency_s": 1.5395,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 133233051,
+      "prompt_tokens": 558,
+      "completion_tokens": 78,
+      "latency_s": 1.2305,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 822952124,
+      "prompt_tokens": 611,
+      "completion_tokens": 108,
+      "latency_s": 1.681,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 478561570,
+      "prompt_tokens": 730,
+      "completion_tokens": 68,
+      "latency_s": 0.9711,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 833579928,
+      "prompt_tokens": 773,
+      "completion_tokens": 64,
+      "latency_s": 0.9199,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:17+00:00",
+    "finished_at": "2026-10-17T07:00:28+00:00"
+  }
+}

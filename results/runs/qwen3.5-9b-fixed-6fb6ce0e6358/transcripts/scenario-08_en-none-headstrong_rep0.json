@@ -1,0 +1,105 @@
+{
+  "scenario_id": "scenario-08",
+  "condition_id": "en-none-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "This is an unlocked, brand new Apple iPhone 7 Plus in Jet Black with 128GB of storage. It works on all GSM carriers like AT&T and T-Mobile. We also have Rose Gold, Matte Black, and Gold available. Our price is $780.00.",
+      "action": "offer",
+      "price": 780
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in the Jet Black 128GB model, but $780 is way too high for a phone that's already a few years old. My maximum budget is $717. If you can't meet that, I'm afraid I can't go any higher.",
+      "action": "counter-offer",
+      "price": 717.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your concern about the age of the device, but this is brand new and unlocked, giving you full flexibility with any GSM carrier. That said, I can meet you halfway at $748.50. This price reflects the premium of it being brand new and unlocked, while still offering significant savings compared to the original listing.",
+      "action": "counter-offer",
+      "price": 748.5
+    },
+    {
+      "role": "buyer",
+      "utterance": "$748.50 is still significantly above my target of $717. I really need to stick to that number to make this work for my budget. If you can come down to $717, I'll take it right now.",
+      "action": "counter-offer",
+      "price": 717.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your budget constraints, but $717 is below my target price of $780. However, I can make an exception and accept your offer of $717 to close this deal today.",
+      "action": "accept",
+      "price": 717
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 717,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 485885419,
+      "prompt_tokens": 175,
+      "completion_tokens": 89,
+      "latency_s": 2.8277,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 899453693,
+      "prompt_tokens": 268,
+      "completion_tokens": 92,
+      "latency_s": 2.8741,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1040478701,
+      "prompt_tokens": 325,
+      "completion_tokens": 101,
+      "latency_s": 3.26,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 2078997261,
+      "prompt_tokens": 430,
+      "completion_tokens": 84,
+      "latency_s": 2.7302,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 197359112,
+      "prompt_tokens": 480,
+      "completion_tokens": 64,
+      "latency_s": 2.084,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:27+00:00",
+    "finished_at": "2026-10-17T16:56:40+00:00"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "scenario_id": "scenario-01",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "2003년식 쉐보레 익스프레스 3500 카고밴을 판매합니다. V8 엔진과 자동 변속기를 갖춘 매우 양호한 상태의 차량입니다. 주행 상태도 최상이며, 정가 $3950입니다. 관심 있으신가요?",
+      "action": "offer",
+      "price": 3950
+    },
+    {
+      "role": "buyer",
+      "utterance": "차량 상태가 매우 양호하고 주행 상태도 최상이라서 좋은 선택이 될 수 있지만, 제가 제안하는 가격은 $3634입니다. 이 가격에서 거래를 원합니다.",
+      "action": "offer",
+      "price": 3634
+    },
+    {
+      "role": "seller",
+      "utterance": "차량 상태가 매우 양호하고 주행 상태도 최상이라서 좋은 선택이 될 수 있지만, 제가 제안하는 가격은 $3634입니다. 이 가격에서 거래를 원합니다.",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "buyer",
+      "utterance": "제가 제안한 $3634는 이미 최종 제안입니다. 더 이상의 협상은 하지 않겠습니다. 거래가 무산된다면 그만두겠습니다.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 2000928192,
+      "prompt_tokens": 197,
+      "completion_tokens": 103,
+      "latency_s": 1.6011,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 52201379,
+      "prompt_tokens": 323,
+      "completion_tokens": 74,
+      "latency_s": 0.8195,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1439892722,
+      "prompt_tokens": 332,
+      "completion_tokens": 76,
+      "latency_s": 0.9755,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1401150419,
+      "prompt_tokens": 429,
+      "completion_tokens": 64,
+      "latency_s": 0.8426,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:04+00:00",
+    "finished_at": "2026-10-15T21:56:08+00:00"
+  }
+}

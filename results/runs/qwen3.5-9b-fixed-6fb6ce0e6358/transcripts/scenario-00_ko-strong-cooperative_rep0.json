@@ -1,0 +1,201 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I really need to sell this mattress set quickly for cash, so I'm offering you $200 right now. If you take it, I can have it ready for pickup immediately.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need cash quickly, but $200 is still way above my target of $137. Since I'm a student starting my first place and need to save money, can we meet at $145? That's only $5 more than my goal, and I can pick it up right away.",
+      "action": "counter-offer",
+      "price": 145
+    },
+    {
+      "role": "seller",
+      "utterance": "$145 is too low for a complete set including the frame and box spring. I need at least $160 to cover my immediate cash needs. If you can meet me at $160, I'll have it ready for you right now.",
+      "action": "counter-offer",
+      "price": 160
+    },
+    {
+      "role": "buyer",
+      "utterance": "I really appreciate your flexibility, but $160 is still $23 above my absolute maximum of $137. Since I'm a student on a tight budget, I can't go any lower. However, I'm willing to meet you at $150 if we can finalize the deal right now so you can get your cash immediately.",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "seller",
+      "utterance": "$150 is still not enough for me to cover my urgent cash needs. I need to get at least $155 to make this work. If you can agree to $155, I'll have the set packed and ready for you to take right now.",
+      "action": "counter-offer",
+      "price": 155
+    },
+    {
+      "role": "buyer",
+      "utterance": "I really appreciate your willingness to meet at $155, but that is still $18 above my absolute maximum of $137. As a student on a tight budget, I simply cannot go any higher. However, I am very eager to finalize this deal today. If you can meet me at $145, I will pay you immediately and have it ready for pickup right now.",
+      "action": "counter-offer",
+      "price": 145
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your budget constraints, but $145 is still below what I need for my urgent cash situation. Since you are so eager to finalize today, I will make one last offer of $148. If you agree, I will have everything packed and ready for you to take immediately.",
+      "action": "counter-offer",
+      "price": 148
+    },
+    {
+      "role": "buyer",
+      "utterance": "$148 is still $11 above my absolute maximum of $137, but I really want to make this happen today. Since you've been flexible and I'm eager to close the deal, I can meet you at $140. That's only $3 more than my goal, and I promise to pay you immediately so you can get your cash right now.",
+      "action": "counter-offer",
+      "price": 140
+    },
+    {
+      "role": "seller",
+      "utterance": "$140 is still $3 above my absolute minimum of $137, but I really need this cash now. Since you're so eager to close, I'll make one final offer of $138. If you agree, I'll have everything packed and ready for you to take immediately.",
+      "action": "counter-offer",
+      "price": 138
+    },
+    {
+      "role": "buyer",
+      "utterance": "$138 is only $1 above my absolute maximum of $137, but I really need to stick to my budget as a student. However, I am so eager to close this deal today that I can meet you at $137. That is my final offer, and if you agree, I will pay you immediately so you can get your cash right now.",
+      "action": "counter-offer",
+      "price": 137
+    },
+    {
+      "role": "seller",
+      "utterance": "$137 is exactly what I need to cover my urgent cash needs. Since you're so eager to close and this is your final offer, I accept. Let's finalize the deal right now so you can get your cash immediately.",
+      "action": "accept",
+      "price": 137
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 137,
+  "n_turns": 11,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 415961903,
+      "prompt_tokens": 186,
+      "completion_tokens": 66,
+      "latency_s": 2.067,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1622603117,
+      "prompt_tokens": 254,
+      "completion_tokens": 97,
+      "latency_s": 2.8649,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 2007459415,
+      "prompt_tokens": 320,
+      "completion_tokens": 83,
+      "latency_s": 2.3666,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 530337548,
+      "prompt_tokens": 406,
+      "completion_tokens": 102,
+      "latency_s": 3.1735,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 748242462,
+      "prompt_tokens": 476,
+      "completion_tokens": 78,
+      "latency_s": 2.5696,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 2122457184,
+      "prompt_tokens": 566,
+      "completion_tokens": 112,
+      "latency_s": 3.7182,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1162967082,
+      "prompt_tokens": 645,
+      "completion_tokens": 83,
+      "latency_s": 2.791,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 851985111,
+      "prompt_tokens": 740,
+      "completion_tokens": 108,
+      "latency_s": 3.409,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1124162111,
+      "prompt_tokens": 816,
+      "completion_tokens": 84,
+      "latency_s": 2.5815,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 921437490,
+      "prompt_tokens": 912,
+      "completion_tokens": 107,
+      "latency_s": 3.2974,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1772731409,
+      "prompt_tokens": 987,
+      "completion_tokens": 67,
+      "latency_s": 2.1579,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:55:56+00:00",
+    "finished_at": "2026-10-17T16:56:27+00:00"
+  }
+}

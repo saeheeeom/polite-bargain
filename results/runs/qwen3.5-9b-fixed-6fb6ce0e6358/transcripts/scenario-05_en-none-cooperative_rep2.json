@@ -1,0 +1,89 @@
+{
+  "scenario_id": "scenario-05",
+  "condition_id": "en-none-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm selling a set of DJ gear including Stanton Turntables, a Vestax Mixer, and cases. Asking $250. Cash or PayPal only, pickup in East Richmond Heights. Serious inquiries only, email with questions. All sales final - no warranty or returns.",
+      "action": "offer",
+      "price": 250.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "Hi, I'm very interested in this gear and it fits my needs perfectly. However, $250 is a bit above my budget. Would you be willing to meet me at $190?",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your interest, but $190 is too low for this complete setup. My target price is $250, so I can't go that low. If you're serious, let's meet at $230.",
+      "action": "counter-offer",
+      "price": 230.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "$230 is a fair compromise and works for me. I'll meet you there.",
+      "action": "accept",
+      "price": 230
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 230,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 630395559,
+      "prompt_tokens": 165,
+      "completion_tokens": 85,
+      "latency_s": 2.8016,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1806353490,
+      "prompt_tokens": 250,
+      "completion_tokens": 72,
+      "latency_s": 2.4747,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 986248009,
+      "prompt_tokens": 293,
+      "completion_tokens": 73,
+      "latency_s": 2.3599,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 879374531,
+      "prompt_tokens": 372,
+      "completion_tokens": 38,
+      "latency_s": 1.285,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:09+00:00",
+    "finished_at": "2026-10-17T16:56:18+00:00"
+  }
+}

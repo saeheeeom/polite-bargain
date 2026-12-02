@@ -1,0 +1,140 @@
+{
+  "scenario_id": "scenario-10",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "Hi, I'm interested in the vintage china hutch. Is the $329.0 price firm?",
+      "action": "offer",
+      "price": 329.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thanks for your interest! I appreciate you asking. To be honest, I was hoping to get it for closer to $230.00. Is there any flexibility on your end?",
+      "action": "offer",
+      "price": 230.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you're looking for a lower price, but $329.0 is my firm asking price. Since I need to sell it quickly, I'm hoping we can stick to that. Would you be able to meet me at $329.0?",
+      "action": "counter-offer",
+      "price": 329.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I really do appreciate you letting me know that $329 is firm, but that's quite a jump from what I was hoping to spend. Given the condition and the fact that it's a smaller piece, I was really hoping we could meet somewhere closer to $230.00. Could you possibly come down to $290?",
+      "action": "counter-offer",
+      "price": 290.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your offer, but I really need to stick close to my asking price since I need the cash quickly. How about we meet in the middle at $285?",
+      "action": "counter-offer",
+      "price": 285.0
+    },
+    {
+      "role": "buyer",
+      "error": "No JSON object found in response: \"$285 is still a bit higher than I was prepared to go. I'm really hoping we can find a price that works for both of us, because I do like the hutch. How about we meet at $250? That would be a stretch for me, but I'm trying to make this work.\"",
+      "raw": "$285 is still a bit higher than I was prepared to go. I'm really hoping we can find a price that works for both of us, because I do like the hutch. How about we meet at $250? That would be a stretch for me, but I'm trying to make this work."
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1621732390,
+      "prompt_tokens": 174,
+      "completion_tokens": 54,
+      "latency_s": 0.6381,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 2087984358,
+      "prompt_tokens": 224,
+      "completion_tokens": 69,
+      "latency_s": 0.856,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1679508100,
+      "prompt_tokens": 247,
+      "completion_tokens": 89,
+      "latency_s": 1.0652,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 505190265,
+      "prompt_tokens": 330,
+      "completion_tokens": 106,
+      "latency_s": 1.2313,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1440824034,
+      "prompt_tokens": 388,
+      "completion_tokens": 68,
+      "latency_s": 0.7233,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 270953925,
+      "prompt_tokens": 450,
+      "completion_tokens": 65,
+      "latency_s": 0.74,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 1,
+      "seed": 859755395,
+      "prompt_tokens": 450,
+      "completion_tokens": 58,
+      "latency_s": 0.6119,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 2,
+      "seed": 690054548,
+      "prompt_tokens": 450,
+      "completion_tokens": 70,
+      "latency_s": 0.5797,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:16+00:00",
+    "finished_at": "2026-10-17T17:02:23+00:00"
+  }
+}

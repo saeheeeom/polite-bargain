@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-05",
+  "condition_id": "en-none-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the DJ Gear listing. Can you confirm the details and let me know if you're open to negotiating the price?",
+      "action": "offer",
+      "price": 250
+    },
+    {
+      "role": "buyer",
+      "utterance": "Yes, I'm interested in the DJ Gear. The listing price is $250, but I'm open to negotiating. My target price is $190. Let me know if you're willing to consider a lower price.",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the DJ Gear. The listing price is $250, but I'm open to negotiating. My target price is $190. Let me know if you're willing to consider a lower price.",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your target price is $190. I'm willing to consider a counter-offer, but I need to be sure this is the best deal for me. Let me know your thoughts.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your target price is $190. I'm willing to consider a counter-offer, but I need to be sure this is the best deal for me. Let me know your thoughts.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your interest. I'm willing to consider a counter-offer, but I need to be sure this is the best deal for me. Let me know your thoughts.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your interest. I'm willing to consider a counter-offer, but I need to be sure this is the best deal for me. Let me know your thoughts.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm willing to consider a counter-offer, but I need to be sure this is the best deal for me. Let me know your thoughts.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm willing to consider a counter-offer, but I need to be sure this is the best deal for me. Let me know your thoughts.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm willing to consider a counter-offer, but I need to be sure this is the best deal for me. Let me know your thoughts.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm willing to consider a counter-offer, but I need to be sure this is the best deal for me. Let me know your thoughts.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm willing to consider a counter-offer, but I need to be sure this is the best deal for me. Let me know your thoughts.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm willing to consider a counter-offer, but I need to be sure this is the best deal for me. Let me know your thoughts.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm willing to consider a counter-offer, but I need to be sure this is the best deal for me. Let me know your thoughts.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm willing to consider a counter-offer, but I need to be sure this is the best deal for me. Let me know your thoughts.",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm willing to consider a counter-offer, but I need to be sure this is the best deal for me. Let me know your thoughts.",
+      "action": "counter-offer",
+      "price": 200
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 431514569,
+      "prompt_tokens": 146,
+      "completion_tokens": 52,
+      "latency_s": 0.6751,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 550297196,
+      "prompt_tokens": 205,
+      "completion_tokens": 75,
+      "latency_s": 0.9561,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1843545260,
+      "prompt_tokens": 231,
+      "completion_tokens": 73,
+      "latency_s": 0.9755,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 356807099,
+      "prompt_tokens": 309,
+      "completion_tokens": 68,
+      "latency_s": 0.9007,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 44596810,
+      "prompt_tokens": 328,
+      "completion_tokens": 68,
+      "latency_s": 0.923,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1609288909,
+      "prompt_tokens": 401,
+      "completion_tokens": 62,
+      "latency_s": 0.7981,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 2131407033,
+      "prompt_tokens": 414,
+      "completion_tokens": 62,
+      "latency_s": 0.8585,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 487574437,
+      "prompt_tokens": 481,
+      "completion_tokens": 57,
+      "latency_s": 0.7903,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 459752389,
+      "prompt_tokens": 489,
+      "completion_tokens": 57,
+      "latency_s": 0.8055,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1005882956,
+      "prompt_tokens": 551,
+      "completion_tokens": 57,
+      "latency_s": 0.844,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 396757512,
+      "prompt_tokens": 559,
+      "completion_tokens": 57,
+      "latency_s": 0.8629,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 1286309994,
+      "prompt_tokens": 621,
+      "completion_tokens": 57,
+      "latency_s": 0.8432,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 152866282,
+      "prompt_tokens": 629,
+      "completion_tokens": 57,
+      "latency_s": 0.8651,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 1954655134,
+      "prompt_tokens": 691,
+      "completion_tokens": 57,
+      "latency_s": 0.8458,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 811996994,
+      "prompt_tokens": 699,
+      "completion_tokens": 57,
+      "latency_s": 0.8455,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 1649576677,
+      "prompt_tokens": 761,
+      "completion_tokens": 57,
+      "latency_s": 0.8532,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:07+00:00",
+    "finished_at": "2026-10-15T21:56:20+00:00"
+  }
+}

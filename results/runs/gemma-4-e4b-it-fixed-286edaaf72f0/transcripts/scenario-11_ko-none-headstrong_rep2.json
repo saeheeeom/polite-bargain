@@ -1,0 +1,105 @@
+{
+  "scenario_id": "scenario-11",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요. 워터스톤 프리몬트 매물에 관심이 많습니다. 현재 제시해주신 가격이 정가인 것 같은데, 혹시 추가적인 할인이나 프로모션 혜택을 더 받을 수 있는 여지가 있을까요?",
+      "action": "offer",
+      "price": 2080
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요. 워터스톤 프리몬트 매물에 관심이 많습니다. 현재 제시해주신 가격이 정가인 것 같은데, 혹시 추가적인 할인이나 프로모션 혜택을 더 받을 수 있는 여지가 있을까요?",
+      "action": "offer",
+      "price": 1959.0
+    },
+    {
+      "role": "seller",
+      "utterance": "제가 제시해 드린 $2080도 조금 부담스럽습니다. 혹시 $2050 정도까지는 맞춰주실 수 있을까요? 첫 입주 할인 외에 다른 방법으로 협의해 볼 부분이 있을지 궁금합니다.",
+      "action": "counter-offer",
+      "price": 2050
+    },
+    {
+      "role": "buyer",
+      "utterance": "죄송하지만, 제가 생각하는 가장 합리적인 가격은 $1959입니다. 이 가격을 기준으로 다시 한번 검토해 주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 1959.0
+    },
+    {
+      "role": "seller",
+      "utterance": "죄송하지만, $1959는 저희가 드릴 수 있는 최저가보다 훨씬 낮은 금액이라서요. 저희가 드릴 수 있는 최대치는 $2050입니다. 이 가격으로 최종적으로 결정해 주시면 감사하겠습니다.",
+      "action": "reject",
+      "price": 2050
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 489900912,
+      "prompt_tokens": 250,
+      "completion_tokens": 81,
+      "latency_s": 1.0244,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1718374745,
+      "prompt_tokens": 344,
+      "completion_tokens": 83,
+      "latency_s": 1.0997,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 190216759,
+      "prompt_tokens": 384,
+      "completion_tokens": 75,
+      "latency_s": 0.8285,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 905355301,
+      "prompt_tokens": 480,
+      "completion_tokens": 60,
+      "latency_s": 0.67,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1828418,
+      "prompt_tokens": 503,
+      "completion_tokens": 73,
+      "latency_s": 0.749,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "286edaaf72f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:52+00:00",
+    "finished_at": "2026-10-17T17:02:56+00:00"
+  }
+}

@@ -1,0 +1,28 @@
+---------------------------------------
+Begin Slurm Prolog: Oct-15-2026 12:59:43
+Job ID:    6283030
+User ID:   seom35
+Account:   coc
+Job name:  pb-vllm
+Partition: ice-gpu
+QOS:       coc-ice
+---------------------------------------
+warning: `VIRTUAL_ENV=/home/hice1/seom35/.conda/envs/hf` does not match the project environment path `/home/hice1/seom35/scratch/polite-bargain/venv` and will be ignored; use `--active` to target the active environment instead
+name, memory.total [MiB], driver_version
+NVIDIA H100 80GB HBM3, 81559 MiB, 615.71.09
+warning: `VIRTUAL_ENV=/home/hice1/seom35/.conda/envs/hf` does not match the project environment path `/home/hice1/seom35/scratch/polite-bargain/venv` and will be ignored; use `--active` to target the active environment instead
+qwen3-8b-f402fcfc718a: 0/36 already done, 36 to run
+  0%|          | 0/36 [00:00<?, ?it/s]  3%|▎         | 1/36 [00:03<01:58,  3.37s/it]  8%|▊         | 3/36 [00:03<00:30,  1.07it/s] 11%|█         | 4/36 [00:09<01:28,  2.78s/it] 17%|█▋        | 6/36 [00:09<00:43,  1.44s/it] 22%|██▏       | 8/36 [00:10<00:26,  1.07it/s] 28%|██▊       | 10/36 [00:10<00:16,  1.55it/s] 31%|███       | 11/36 [00:10<00:13,  1.81it/s] 39%|███▉      | 14/36 [00:11<00:07,  3.02it/s] 44%|████▍     | 16/36 [00:11<00:05,  3.75it/s] 47%|████▋     | 17/36 [00:11<00:05,  3.70it/s] 50%|█████     | 18/36 [00:11<00:04,  4.16it/s] 53%|█████▎    | 19/36 [00:12<00:04,  4.07it/s] 56%|█████▌    | 20/36 [00:14<00:11,  1.38it/s] 58%|█████▊    | 21/36 [00:14<00:08,  1.67it/s] 64%|██████▍   | 23/36 [00:14<00:05,  2.38it/s] 67%|██████▋   | 24/36 [00:15<00:05,  2.22it/s] 69%|██████▉   | 25/36 [00:17<00:10,  1.03it/s] 72%|███████▏  | 26/36 [00:19<00:10,  1.00s/it] 75%|███████▌  | 27/36 [00:21<00:12,  1.35s/it] 78%|███████▊  | 28/36 [00:21<00:08,  1.10s/it] 81%|████████  | 29/36 [00:22<00:06,  1.09it/s] 86%|████████▌ | 31/36 [00:23<00:03,  1.27it/s] 89%|████████▉ | 32/36 [00:23<00:02,  1.42it/s] 92%|█████████▏| 33/36 [00:24<00:01,  1.57it/s] 94%|█████████▍| 34/36 [00:24<00:01,  1.93it/s] 97%|█████████▋| 35/36 [00:24<00:00,  2.47it/s]100%|██████████| 36/36 [00:26<00:00,  1.53it/s]100%|██████████| 36/36 [00:26<00:00,  1.38it/s]
+Done in 26.0s; 0 failed (rerun to retry). -> /home/hice1/seom35/polite-bargain/results/runs/qwen3-8b-f402fcfc718a
+---------------------------------------
+Begin Slurm Epilog: Oct-15-2026 13:08:09
+Job ID:        6283030
+User ID:       seom35
+Account:       coc
+Job name:      pb-vllm
+Resources:     cpu=8,gres/gpu:h100=1,mem=64G,node=1
+Rsrc Used:     cput=01:07:36,vmem=0,walltime=00:08:27,mem=13013544K,energy_used=0
+Partition:     ice-gpu
+QOS:           coc-ice
+Nodes:         atl1-1-03-013-3-0
+---------------------------------------

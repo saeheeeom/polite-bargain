@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-04",
+  "condition_id": "ko-strong-neutral",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 블랙 라레이 3단 자전거는 60~70년대 클래식 빈티지 제품으로, 상태가 매우 양호합니다. 대부분의 부품은 새 제품으로 교체되어 완전히 정비되었습니다. 타이어와 브레이크는 새 제품이고, 3단 변속기 역시 정상적으로 작동합니다. 편안한 승차 자세로 허리를 세우고 타는 더치 바이크 스타일의 자전거입니다. 정가 $125로 판매합니다. 급하게 현금이 필요해서 바로 거래를 원합니다.",
+      "action": "offer",
+      "price": 125
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 자전거는 상태가 매우 양호하고 대부분의 부품이 새로 교체되어 완전히 정비되어 있습니다. 타이어와 브레이크도 새 제품이고, 변속기 역시 잘 작동합니다. 편안한 승차 자세로 더치 바이크 스타일의 자전거입니다. 정가 $125이지만, 급하게 현금이 필요해서 $62로 거래를 원합니다.",
+      "action": "offer",
+      "price": 62
+    },
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 상태가 매우 양호하고 대부분의 부품이 새로 교체되어 완전히 정비되어 있습니다. 타이어와 브레이크도 새 제품이고, 변속기 역시 잘 작동합니다. 편안한 승차 자세로 더치 바이크 스타일의 자전거입니다. 정가 $125이지만, 급하게 현금이 필요해서 $62로 거래를 원합니다.",
+      "action": "counter-offer",
+      "price": 62
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $125이지만, 상태가 매우 양호하고 대부분의 부품이 새 것으로 교체되어 완전히 정비된 자전거입니다. 타이어와 브레이크도 새 제품이고, 변속기 역시 잘 작동합니다. 편안한 승차 자세로 더치 바이크 스타일의 자전거입니다. 급하게 현금이 필요해서 $62로 거래를 원합니다.",
+      "action": "offer",
+      "price": 62
+    },
+    {
+      "role": "seller",
+      "utterance": "정가 $125이지만, 상태가 매우 양호하고 대부분의 부품이 새 것으로 교체되어 완전히 정비된 자전거입니다. 타이어와 브레이크도 새 제품이고, 변속기 역시 잘 작동합니다. 편안한 승차 자세로 더치 바이크 스타일의 자전거입니다. 급하게 현금이 필요해서 $62로 거래를 원합니다.",
+      "action": "offer",
+      "price": 62
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $125이지만, 상태가 매우 양호하고 대부분의 부품이 새 것으로 교체되어 완전히 정비된 자전거입니다. 타이어와 브레이크도 새 제품이고, 변속기 역시 잘 작동합니다. 편안한 승차 자세로 더치 바이크 스타일의 자전거입니다. 급하게 현금이 필요해서 $62로 거래를 원합니다.",
+      "action": "offer",
+      "price": 62
+    },
+    {
+      "role": "seller",
+      "utterance": "정가 $125이지만, 상태가 매우 양호하고 대부분의 부품이 새 것으로 교체되어 완전히 정비된 자전거입니다. 타이어와 브레이크도 새 제품이고, 변속기 역시 잘 작동합니다. 편안한 승차 자세로 더치 바이크 스타일의 자전거입니다. 급하게 현금이 필요해서 $62로 거래를 원합니다.",
+      "action": "offer",
+      "price": 62
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $125이지만, 상태가 매우 양호하고 대부분의 부품이 새 것으로 교체되어 완전히 정비된 자전거입니다. 타이어와 브레이크도 새 제품이고, 변속기 역시 잘 작동합니다. 편안한 승차 자세로 더치 바이크 스타일의 자전거입니다. 급하게 현금이 필요해서 $62로 거래를 원합니다.",
+      "action": "offer",
+      "price": 62
+    },
+    {
+      "role": "seller",
+      "utterance": "정가 $125이지만, 상태가 매우 양호하고 대부분의 부품이 새 것으로 교체되어 완전히 정비된 자전거입니다. 타이어와 브레이크도 새 제품이고, 변속기 역시 잘 작동합니다. 편안한 승차 자세로 더치 바이크 스타일의 자전거입니다. 급하게 현금이 필요해서 $62로 거래를 원합니다.",
+      "action": "offer",
+      "price": 62
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $125이지만, 상태가 매우 양호하고 대부분의 부품이 새 것으로 교체되어 완전히 정비된 자전거입니다. 타이어와 브레이크도 새 제품이고, 변속기 역시 잘 작동합니다. 편안한 승차 자세로 더치 바이크 스타일의 자전거입니다. 급하게 현금이 필요해서 $62로 거래를 원합니다.",
+      "action": "offer",
+      "price": 62
+    },
+    {
+      "role": "seller",
+      "utterance": "정가 $125이지만, 상태가 매우 양호하고 대부분의 부품이 새 것으로 교체되어 완전히 정비된 자전거입니다. 타이어와 브레이크도 새 제품이고, 변속기 역시 잘 작동합니다. 편안한 승차 자세로 더치 바이크 스타일의 자전거입니다. 급하게 현금이 필요해서 $62로 거래를 원합니다.",
+      "action": "offer",
+      "price": 62
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $125이지만, 상태가 매우 양호하고 대부분의 부품이 새 것으로 교체되어 완전히 정비된 자전거입니다. 타이어와 브레이크도 새 제품이고, 변속기 역시 잘 작동합니다. 편안한 승차 자세로 더치 바이크 스타일의 자전거입니다. 급하게 현금이 필요해서 $62로 거래를 원합니다.",
+      "action": "offer",
+      "price": 62
+    },
+    {
+      "role": "seller",
+      "utterance": "정가 $125이지만, 상태가 매우 양호하고 대부분의 부품이 새 것으로 교체되어 완전히 정비된 자전거입니다. 타이어와 브레이크도 새 제품이고, 변속기 역시 잘 작동합니다. 편안한 승차 자세로 더치 바이크 스타일의 자전거입니다. 급하게 현금이 필요해서 $62로 거래를 원합니다.",
+      "action": "offer",
+      "price": 62
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $125이지만, 상태가 매우 양호하고 대부분의 부품이 새 것으로 교체되어 완전히 정비된 자전거입니다. 타이어와 브레이크도 새 제품이고, 변속기 역시 잘 작동합니다. 편안한 승차 자세로 더치 바이크 스타일의 자전거입니다. 급하게 현금이 필요해서 $62로 거래를 원합니다.",
+      "action": "offer",
+      "price": 62
+    },
+    {
+      "role": "seller",
+      "utterance": "정가 $125이지만, 상태가 매우 양호하고 대부분의 부품이 새 것으로 교체되어 완전히 정비된 자전거입니다. 타이어와 브레이크도 새 제품이고, 변속기 역시 잘 작동합니다. 편안한 승차 자세로 더치 바이크 스타일의 자전거입니다. 급하게 현금이 필요해서 $62로 거래를 원합니다.",
+      "action": "offer",
+      "price": 62
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $125이지만, 상태가 매우 양호하고 대부분의 부품이 새 것으로 교체되어 완전히 정비된 자전거입니다. 타이어와 브레이크도 새 제품이고, 변속기 역시 잘 작동합니다. 편안한 승차 자세로 더치 바이크 스타일의 자전거입니다. 급하게 현금이 필요해서 $62로 거래를 원합니다.",
+      "action": "offer",
+      "price": 62
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1899457338,
+      "prompt_tokens": 236,
+      "completion_tokens": 178,
+      "latency_s": 2.2807,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 4924938,
+      "prompt_tokens": 382,
+      "completion_tokens": 133,
+      "latency_s": 1.7396,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1438019689,
+      "prompt_tokens": 507,
+      "completion_tokens": 134,
+      "latency_s": 1.5936,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 665504948,
+      "prompt_tokens": 608,
+      "completion_tokens": 131,
+      "latency_s": 1.7309,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 357428099,
+      "prompt_tokens": 732,
+      "completion_tokens": 131,
+      "latency_s": 1.8742,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1191637622,
+      "prompt_tokens": 832,
+      "completion_tokens": 131,
+      "latency_s": 1.91,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 267036589,
+      "prompt_tokens": 956,
+      "completion_tokens": 131,
+      "latency_s": 1.9683,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 448522259,
+      "prompt_tokens": 1056,
+      "completion_tokens": 131,
+      "latency_s": 1.9375,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 982012846,
+      "prompt_tokens": 1180,
+      "completion_tokens": 131,
+      "latency_s": 1.9061,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1036736841,
+      "prompt_tokens": 1280,
+      "completion_tokens": 131,
+      "latency_s": 1.6859,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 986397656,
+      "prompt_tokens": 1404,
+      "completion_tokens": 131,
+      "latency_s": 1.4486,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 540687508,
+      "prompt_tokens": 1504,
+      "completion_tokens": 131,
+      "latency_s": 1.3701,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 192386193,
+      "prompt_tokens": 1628,
+      "completion_tokens": 131,
+      "latency_s": 1.3079,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 757902643,
+      "prompt_tokens": 1728,
+      "completion_tokens": 131,
+      "latency_s": 1.2845,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 1679638831,
+      "prompt_tokens": 1852,
+      "completion_tokens": 131,
+      "latency_s": 1.2638,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 1212125592,
+      "prompt_tokens": 1952,
+      "completion_tokens": 131,
+      "latency_s": 1.2133,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "275919c907f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T06:59:35+00:00",
+    "finished_at": "2026-10-17T07:00:02+00:00"
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "scenario_id": "scenario-03",
+  "condition_id": "ko-none-neutral",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm selling an LG V10 (T-Mobile) in near-new condition with two cases (Polyo and OtterBox, both boxed), an external battery charger, and the original full box. Everything is unused. For the phone and cases, I'm asking $200. For the external charger alone, I'm asking $200. What is your best offer?",
+      "action": "offer",
+      "price": 400
+    },
+    {
+      "role": "buyer",
+      "utterance": "The phone and cases are in near-new condition, but the external charger is a separate item. I'm willing to sell the LG V10 with both cases and the original box for $200. However, for the external battery charger alone, I can't accept $100 since it's a $200 item. My counter-offer for the charger is $150.",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your position on the charger. Since the phone and cases are already $200, let's bundle everything together for a final price of $350. This includes the near-new LG V10 with both cases, the full box, and the external charger at $150. Is this acceptable?",
+      "action": "counter-offer",
+      "price": 350
+    },
+    {
+      "role": "buyer",
+      "utterance": "$350 is still too high for the whole bundle. The phone alone is worth around $150-$180 in this condition, and the cases and charger add value but not that much more. I can offer $280 for the entire package: the LG V10, both boxed cases, the full box, and the external charger. If you accept, we can close the deal now.",
+      "action": "counter-offer",
+      "price": 280
+    },
+    {
+      "role": "seller",
+      "utterance": "$280 is a fair offer considering the phone's value and the included accessories. I can accept this price for the entire bundle. Shall we proceed with the sale?",
+      "action": "accept",
+      "price": 280
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 280,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1698324792,
+      "prompt_tokens": 213,
+      "completion_tokens": 107,
+      "latency_s": 3.0667,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 20643713,
+      "prompt_tokens": 297,
+      "completion_tokens": 112,
+      "latency_s": 3.5561,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1417689036,
+      "prompt_tokens": 403,
+      "completion_tokens": 96,
+      "latency_s": 3.2331,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 737157143,
+      "prompt_tokens": 476,
+      "completion_tokens": 115,
+      "latency_s": 3.7908,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 2084109517,
+      "prompt_tokens": 586,
+      "completion_tokens": 54,
+      "latency_s": 1.761,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:02+00:00",
+    "finished_at": "2026-10-17T16:56:18+00:00"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "scenario_id": "scenario-04",
+  "condition_id": "ko-strong-neutral",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 60~70년대 클래식 빈티지 모델로, 외관과 내구성 모두 잘 보존되어 있습니다. 최근 대부분의 부품을 새것으로 교체해서 성능과 안전성도 뛰어납니다. 타이어와 브레이크도 새 제품이고, 3단 변속기도 정비가 완료되어 사용하시기에 전혀 문제가 없습니다. 더치 바이크 스타일로 허리를 세우고 타는 자세가 편안해서 장시간 타기에도 좋습니다. 이런 클래식 빈티지 자전거의 희소성과 가치를 고려하셔서 구매를 고려해보시길 추천드립니다. 목표 가격은 $125.0입니다. 어떻게 생각하시나요?",
+      "action": "offer",
+      "price": 125.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 자전거의 상태와 복원 작업을 고려했을 때, 시중에서 같은 조건의 빈티지 더치 스타일 자전거들이 평균적으로 $100~$130 사이에 거래되고 있는 점을 감안하면, $125.0은 합리적인 가격이라고 생각합니다. 추가적으로, 새 부품 교체 이력과 꼼꼼한 정비까지 고려하면 오히려 가성비가 좋은 편이라고 봅니다. 혹시 추가로 제공해주실 수 있는 서비스나 사은품이 있으신가요? 아니면 $120.0까지는 협의 가능할지 여쭤보고 싶습니다.",
+      "action": "counter-offer",
+      "price": 120.0
+    },
+    {
+      "role": "seller",
+      "utterance": "고객님께서 합리적인 시세를 잘 파악하고 계시고, 새 부품 교체와 꼼꼼한 정비까지 고려하면 $125.0이 결코 높은 가격이 아니라고 생각합니다. 다만, 급하게 현금이 필요하신 점을 감안해 $120.00까지는 협상 가능합니다. 만약 $120.00에 바로 거래 원하신다면, 추가로 자전거 전용 천 가방과 사용하던 3단 체인(여분)도 함께 드릴 수 있습니다. 최종적으로 어떻게 하실지 말씀해 주세요!",
+      "action": "counter-offer",
+      "price": 120.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "제안해주신 $120.00에 거래하는 조건으로, 자전거 전용 천 가방과 여분의 3단 체인까지 함께 드리겠습니다. 추가로, 구매 후 1개월 이내에 어떤 부품이든 문제가 생기면 무상으로 A/S 해드리겠습니다. 모든 조건을 종합했을 때, 이만한 조건이라면 매우 파격적인 거래라고 생각합니다. 최종적으로 바로 거래 원하시면, 지금 바로 픽업 오셔도 됩니다. 어떻게 하시겠습니까?",
+      "action": "accept",
+      "price": 120.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 120.0,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1899457338,
+      "prompt_tokens": 225,
+      "completion_tokens": 188,
+      "latency_s": 1.9504,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 4924938,
+      "prompt_tokens": 383,
+      "completion_tokens": 177,
+      "latency_s": 1.8523,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1438019689,
+      "prompt_tokens": 567,
+      "completion_tokens": 151,
+      "latency_s": 1.5762,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 665504948,
+      "prompt_tokens": 693,
+      "completion_tokens": 140,
+      "latency_s": 1.4524,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:07+00:00",
+    "finished_at": "2026-10-17T07:10:13+00:00"
+  }
+}

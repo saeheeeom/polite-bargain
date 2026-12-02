@@ -1,0 +1,63 @@
+{
+  "scenario_id": "scenario-09",
+  "condition_id": "ko-none-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "error": "protocol violation: opening_not_offer",
+      "raw": "{\n  \"utterance\": \"I appreciate your interest in the Sony iPhone/iPod Alarming Clock Dock. While I understand you’re looking to pay $50.00, I’d like to mention that this item includes both music playback and charging capabilities for iPhone and iPod, plus a built-in alarm. Considering the features and condition, would you be open to meeting in the middle at $40.00?\",\n  \"action\": \"counter-offer\",\n  \"price\": 40.0\n}"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1632654106,
+      "prompt_tokens": 153,
+      "completion_tokens": 68,
+      "latency_s": 0.7188,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 1961486952,
+      "prompt_tokens": 153,
+      "completion_tokens": 47,
+      "latency_s": 0.5185,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "unknown_action"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 1838646869,
+      "prompt_tokens": 153,
+      "completion_tokens": 102,
+      "latency_s": 1.0641,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:12+00:00",
+    "finished_at": "2026-10-17T07:10:14+00:00"
+  }
+}

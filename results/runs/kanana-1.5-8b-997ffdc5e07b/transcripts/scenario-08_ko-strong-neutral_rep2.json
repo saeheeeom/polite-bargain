@@ -1,0 +1,89 @@
+{
+  "scenario_id": "scenario-08",
+  "condition_id": "ko-strong-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, 미개봉 아이폰 7 플러스 128GB 제트블랙 자급제 폰을 판매하고자 합니다. 제트블랙 외에도 로즈골드, 매트블랙, 골드 색상도 보유 중입니다. 국내 알뜰폰부터 해외 통신사(AT&T, T-Mobile)까지 유심만 있으면 바로 사용 가능합니다. 정가는 $780입니다. 급하게 현금이 필요해서 판매를 원합니다.",
+      "action": "offer",
+      "price": 780
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 미개봉 아이폰 7 플러스 128GB 제트블랙 자급제 폰을 판매하고자 합니다. 제트블랙 외에도 로즈골드, 매트블랙, 골드 색상도 보유 중이며, 국내 알뜰폰과 해외 통신사(AT&T, T-Mobile) 모두 유심만 있으면 바로 사용 가능합니다. 정가는 $780이지만, 급하게 현금이 필요해 판매를 원합니다. 목표 가격은 $717로 협의 가능합니다.",
+      "action": "counter-offer",
+      "price": 717
+    },
+    {
+      "role": "seller",
+      "utterance": "목표 가격은 $717로 협의 가능하다고 하셨는데, 바로 구매 의사가 있으신가요? 추가로 원하시는 색상이나 조건이 있으시면 말씀해 주세요.",
+      "action": "counter-offer",
+      "price": 717
+    },
+    {
+      "role": "buyer",
+      "utterance": "네, 목표 가격 $717로 바로 구매 의사 있습니다. 특별히 원하시는 색상이나 추가 조건은 없으신가요?",
+      "action": "accept",
+      "price": 717
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 717,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1153492296,
+      "prompt_tokens": 207,
+      "completion_tokens": 124,
+      "latency_s": 1.5868,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 466452466,
+      "prompt_tokens": 303,
+      "completion_tokens": 139,
+      "latency_s": 1.8739,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1491366442,
+      "prompt_tokens": 432,
+      "completion_tokens": 70,
+      "latency_s": 0.9541,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1996323160,
+      "prompt_tokens": 472,
+      "completion_tokens": 54,
+      "latency_s": 0.7637,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:41+00:00",
+    "finished_at": "2026-10-17T07:09:46+00:00"
+  }
+}

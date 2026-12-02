@@ -1,0 +1,127 @@
+{
+  "scenario_id": "scenario-11",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm interested in this unit at Waterstone Fremont, but I need to move quickly. Can you confirm if the $500 move-in special is still available? I'm ready to sign today if we can finalize the price at $2130.",
+      "action": "offer",
+      "price": 2130
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate the urgency, but $2130 is simply too high for my budget. I can offer $1959 right now, which aligns with my target. If you can't meet that, I'm afraid I won't be able to move forward today.",
+      "action": "offer",
+      "price": 1959
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your budget constraints, but $1959 is significantly below the listing price and doesn't account for the $500 move-in special which effectively lowers the cost. Given my urgent need to close, I can meet you in the middle at $2045, which still includes the move-in discount. Can we finalize this today?",
+      "action": "counter-offer",
+      "price": 2045
+    },
+    {
+      "role": "buyer",
+      "utterance": "I see you're trying to meet in the middle, but $2045 is still well above my target of $1959. I'm not comfortable going that high. However, I do want to close today if we can get closer to my number. Let's try $1980.",
+      "action": "counter-offer",
+      "price": 1980
+    },
+    {
+      "role": "seller",
+      "utterance": "$1980 is very close to my target, and I appreciate your flexibility. Given my urgent need to close today, I can accept $1980 if we can finalize the lease and move-in special right now. Shall we proceed?",
+      "action": "accept",
+      "price": 1980
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 1980,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 923313283,
+      "prompt_tokens": 216,
+      "completion_tokens": 69,
+      "latency_s": 2.23,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 438011197,
+      "prompt_tokens": 216,
+      "completion_tokens": 62,
+      "latency_s": 1.879,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 1673415692,
+      "prompt_tokens": 216,
+      "completion_tokens": 83,
+      "latency_s": 2.4367,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 495325119,
+      "prompt_tokens": 296,
+      "completion_tokens": 86,
+      "latency_s": 1.8901,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 529784186,
+      "prompt_tokens": 357,
+      "completion_tokens": 103,
+      "latency_s": 2.2962,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 992402673,
+      "prompt_tokens": 455,
+      "completion_tokens": 95,
+      "latency_s": 1.7803,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 674548990,
+      "prompt_tokens": 525,
+      "completion_tokens": 71,
+      "latency_s": 1.0964,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:38+00:00",
+    "finished_at": "2026-10-17T16:56:52+00:00"
+  }
+}

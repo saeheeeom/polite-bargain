@@ -1,0 +1,191 @@
+{
+  "scenario_id": "scenario-04",
+  "condition_id": "ko-strong-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I need cash urgently, so $125 is my absolute bottom line. If you can pay that right now, I'll sell it to you immediately.",
+      "action": "offer",
+      "price": 125
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need cash urgently, but $125 is significantly above my budget of $62. Given that the bike has new tires, brakes, and a serviced 3-speed system, I'm confident we can meet halfway at $93.50. If that's too far from your bottom line, I'd be willing to go as low as $75, but $62 is my absolute limit.",
+      "action": "counter-offer",
+      "price": 75
+    },
+    {
+      "role": "seller",
+      "utterance": "$75 is too low given the new parts and working condition, but I see you're serious. I can meet you at $90 if you pay cash right now.",
+      "action": "counter-offer",
+      "price": 90
+    },
+    {
+      "role": "buyer",
+      "utterance": "$90 is still above my $62 target, but I appreciate you meeting me halfway. Since you need cash now and I'm ready to pay immediately, let's settle at $78. That's a fair compromise for a bike in this condition.",
+      "action": "counter-offer",
+      "price": 78
+    },
+    {
+      "role": "seller",
+      "utterance": "$78 is still below my urgent cash need, but I'm willing to close the deal at $85 if you can pay me in full right now.",
+      "action": "counter-offer",
+      "price": 85
+    },
+    {
+      "role": "buyer",
+      "utterance": "$85 is still $23 over my $62 limit, which is difficult for me to justify given the market value. However, since you've been flexible and we're close to an agreement, I can make one final offer of $72. If you accept this and I pay cash immediately, we can wrap this up right now.",
+      "action": "counter-offer",
+      "price": 72
+    },
+    {
+      "role": "seller",
+      "utterance": "$72 is still too low for a bike with all new parts and a serviced transmission, but I really need this cash now. I'll take $70 if you hand over the money immediately.",
+      "action": "counter-offer",
+      "price": 70
+    },
+    {
+      "role": "buyer",
+      "utterance": "$70 is still $10 below my $62 target, but I see you're in a tight spot and I want to close this deal. Since the bike is in excellent condition with all new parts, I'll make one final offer of $65. If you accept this, I'll hand over the cash immediately.",
+      "action": "counter-offer",
+      "price": 65
+    },
+    {
+      "role": "seller",
+      "utterance": "$65 is still $5 below my absolute minimum, but I need this cash desperately and the bike is in great shape. I'll accept $65 if you pay me right now.",
+      "action": "accept",
+      "price": 65
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 65,
+  "n_turns": 9,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 728106278,
+      "prompt_tokens": 210,
+      "completion_tokens": 63,
+      "latency_s": 2.1857,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 79045041,
+      "prompt_tokens": 210,
+      "completion_tokens": 53,
+      "latency_s": 1.7634,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 228983706,
+      "prompt_tokens": 210,
+      "completion_tokens": 60,
+      "latency_s": 1.9769,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 646868,
+      "prompt_tokens": 239,
+      "completion_tokens": 116,
+      "latency_s": 3.7269,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 863258130,
+      "prompt_tokens": 358,
+      "completion_tokens": 64,
+      "latency_s": 2.0043,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1790656334,
+      "prompt_tokens": 392,
+      "completion_tokens": 81,
+      "latency_s": 2.4913,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1986364100,
+      "prompt_tokens": 476,
+      "completion_tokens": 61,
+      "latency_s": 1.8901,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1797304394,
+      "prompt_tokens": 507,
+      "completion_tokens": 99,
+      "latency_s": 3.2015,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 531430475,
+      "prompt_tokens": 609,
+      "completion_tokens": 61,
+      "latency_s": 2.0115,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 881447414,
+      "prompt_tokens": 648,
+      "completion_tokens": 96,
+      "latency_s": 3.1242,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1485099066,
+      "prompt_tokens": 747,
+      "completion_tokens": 57,
+      "latency_s": 1.8627,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:09+00:00",
+    "finished_at": "2026-10-17T16:56:35+00:00"
+  }
+}

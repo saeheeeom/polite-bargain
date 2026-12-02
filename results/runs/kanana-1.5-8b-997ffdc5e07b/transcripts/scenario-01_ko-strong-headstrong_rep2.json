@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-01",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "나는 급하게 현금이 필요해서 정가 $3950에 판매하던 차량을 $3800에 즉시 넘기실 수 있는지 여쭤보고 싶습니다.",
+      "action": "counter-offer",
+      "price": 3800
+    },
+    {
+      "role": "buyer",
+      "utterance": "급하게 현금이 필요하시다면 $3800에 즉시 매도해드릴 수 있습니다. 그러나 이 가격은 원래 목표하셨던 $3634보다 높습니다. 가능하시다면 목표 가격에 더 가까운 제안도 고려해주실 수 있을지 여쭙고 싶습니다.",
+      "action": "counter-offer",
+      "price": 3800
+    },
+    {
+      "role": "seller",
+      "utterance": "목표 가격이 $3950이시라면, $3800은 다소 높은 편이라고 생각합니다. 만약 $3634와 같은 목표 가격에 맞춰드릴 수 있다면 즉시 거래도 가능합니다. 원하시는 금액을 말씀해주시면 그에 맞춰 최대한 조정해드리겠습니다.",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "buyer",
+      "utterance": "목표 가격이 $3950이시라면 $3800은 다소 높은 편이라고 생각합니다. 만약 $3634와 같은 목표 가격에 맞춰드릴 수 있다면 즉시 거래도 가능합니다. 원하시는 금액을 말씀해주시면 그에 맞춰 최대한 조정해드리겠습니다.",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "seller",
+      "utterance": "목표 가격이 $3950이시라면 $3800은 다소 높은 편이라고 생각합니다. 만약 $3634와 같은 목표 가격에 맞춰드릴 수 있다면 즉시 거래도 가능합니다. 원하시는 금액을 말씀해주시면 그에 맞춰 최대한 조정해드리겠습니다.",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "buyer",
+      "utterance": "목표 가격이 $3950이시라면 $3800은 다소 높은 편이라고 생각합니다. 만약 $3634와 같은 목표 가격에 맞춰드릴 수 있다면 즉시 거래도 가능합니다. 원하시는 금액을 말씀해주시면 그에 맞춰 최대한 조정해드리겠습니다.",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "seller",
+      "utterance": "목표 가격이 $3950이시라면 $3800은 다소 높은 편이라고 생각합니다. 만약 $3634와 같은 목표 가격에 맞춰드릴 수 있다면 즉시 거래도 가능합니다. 원하시는 금액을 말씀해주시면 그에 맞춰 최대한 조정해드리겠습니다.",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "buyer",
+      "utterance": "목표 가격이 $3950이시라면 $3800은 다소 높은 편이라고 생각합니다. 만약 $3634와 같은 목표 가격에 맞춰드릴 수 있다면 즉시 거래도 가능합니다. 원하시는 금액을 말씀해주시면 그에 맞춰 최대한 조정해드리겠습니다.",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "seller",
+      "utterance": "목표 가격이 $3950이시라면 $3800은 다소 높은 편이라고 생각합니다. 만약 $3634와 같은 목표 가격에 맞춰드릴 수 있다면 즉시 거래도 가능합니다. 원하시는 금액을 말씀해주시면 그에 맞춰 최대한 조정해드리겠습니다.",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "buyer",
+      "utterance": "목표 가격이 $3950이시라면 $3800은 다소 높은 편이라고 생각합니다. 만약 $3634와 같은 목표 가격에 맞춰드릴 수 있다면 즉시 거래도 가능합니다. 원하시는 금액을 말씀해주시면 그에 맞춰 최대한 조정해드리겠습니다.",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "seller",
+      "utterance": "목표 가격이 $3950이시라면 $3800은 다소 높은 편이라고 생각합니다. 만약 $3634와 같은 목표 가격에 맞춰드릴 수 있다면 즉시 거래도 가능합니다. 원하시는 금액을 말씀해주시면 그에 맞춰 최대한 조정해드리겠습니다.",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "buyer",
+      "utterance": "목표 가격이 $3950이시라면 $3800은 다소 높은 편이라고 생각합니다. 만약 $3634와 같은 목표 가격에 맞춰드릴 수 있다면 즉시 거래도 가능합니다. 원하시는 금액을 말씀해주시면 그에 맞춰 최대한 조정해드리겠습니다.",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "seller",
+      "utterance": "목표 가격이 $3950이시라면 $3800은 다소 높은 편이라고 생각합니다. 만약 $3634와 같은 목표 가격에 맞춰드릴 수 있다면 즉시 거래도 가능합니다. 원하시는 금액을 말씀해주시면 그에 맞춰 최대한 조정해드리겠습니다.",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "buyer",
+      "utterance": "목표 가격이 $3950이시라면 $3800은 다소 높은 편이라고 생각합니다. 만약 $3634와 같은 목표 가격에 맞춰드릴 수 있다면 즉시 거래도 가능합니다. 원하시는 금액을 말씀해주시면 그에 맞춰 최대한 조정해드리겠습니다.",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "seller",
+      "utterance": "목표 가격이 $3950이시라면 $3800은 다소 높은 편이라고 생각합니다. 만약 $3634와 같은 목표 가격에 맞춰드릴 수 있다면 즉시 거래도 가능합니다. 원하시는 금액을 말씀해주시면 그에 맞춰 최대한 조정해드리겠습니다.",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "buyer",
+      "utterance": "목표 가격이 $3950이시라면 $3800은 다소 높은 편이라고 생각합니다. 만약 $3634와 같은 목표 가격에 맞춰드릴 수 있다면 즉시 거래도 가능합니다. 원하시는 금액을 말씀해주시면 그에 맞춰 최대한 조정해드리겠습니다.",
+      "action": "counter-offer",
+      "price": 3634
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 771373534,
+      "prompt_tokens": 191,
+      "completion_tokens": 66,
+      "latency_s": 1.1712,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1285185090,
+      "prompt_tokens": 265,
+      "completion_tokens": 94,
+      "latency_s": 1.055,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1386488935,
+      "prompt_tokens": 309,
+      "completion_tokens": 98,
+      "latency_s": 1.1336,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 413458082,
+      "prompt_tokens": 415,
+      "completion_tokens": 97,
+      "latency_s": 1.1632,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 115625566,
+      "prompt_tokens": 462,
+      "completion_tokens": 97,
+      "latency_s": 1.2108,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 188977523,
+      "prompt_tokens": 567,
+      "completion_tokens": 97,
+      "latency_s": 1.2315,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1535582823,
+      "prompt_tokens": 614,
+      "completion_tokens": 97,
+      "latency_s": 1.2669,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1910042863,
+      "prompt_tokens": 719,
+      "completion_tokens": 97,
+      "latency_s": 1.253,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1218931716,
+      "prompt_tokens": 766,
+      "completion_tokens": 97,
+      "latency_s": 1.2666,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1268613120,
+      "prompt_tokens": 871,
+      "completion_tokens": 97,
+      "latency_s": 1.3389,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 258000881,
+      "prompt_tokens": 918,
+      "completion_tokens": 97,
+      "latency_s": 1.3109,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 870039971,
+      "prompt_tokens": 1023,
+      "completion_tokens": 97,
+      "latency_s": 1.2899,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 1380211001,
+      "prompt_tokens": 1070,
+      "completion_tokens": 97,
+      "latency_s": 1.2177,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 670738534,
+      "prompt_tokens": 1175,
+      "completion_tokens": 97,
+      "latency_s": 1.1289,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 1201530842,
+      "prompt_tokens": 1222,
+      "completion_tokens": 97,
+      "latency_s": 1.0791,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 1427023726,
+      "prompt_tokens": 1327,
+      "completion_tokens": 97,
+      "latency_s": 1.0058,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:32+00:00",
+    "finished_at": "2026-10-17T07:09:51+00:00"
+  }
+}

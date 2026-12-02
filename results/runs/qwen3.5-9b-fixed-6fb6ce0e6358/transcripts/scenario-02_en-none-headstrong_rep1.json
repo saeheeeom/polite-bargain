@@ -1,0 +1,233 @@
+{
+  "scenario_id": "scenario-02",
+  "condition_id": "en-none-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "This 2014 Specialized Fate Expert is in like-new condition with never-raced carbon wheels, XTR rear derailleur, and RockShox SID w/ Brain. Given the pristine state and premium components, I am firm at $2600.",
+      "action": "offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate the bike's condition, but $2600 is way out of line for a 2014 model. Even with the XTR and carbon wheels, the market value is significantly lower. I can't go above $1560, which is a fair price given the age and that the pedals aren't included. That's my absolute limit.",
+      "action": "counter-offer",
+      "price": 1560
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your concern about the age, but this bike is in like-new condition with never-raced carbon wheels and XTR components, which are significantly more expensive than standard parts. The $2600 price reflects its pristine state and the premium value of the RockShox SID w/ Brain and Magura brakes. I can't go below $2600, but I'm willing to meet you at $2550 if we can close today.",
+      "action": "counter-offer",
+      "price": 2550
+    },
+    {
+      "role": "buyer",
+      "utterance": "$2550 is still far too high for a 2014 bike, even with these specs. I've done my research, and the depreciation on carbon wheels and XTR parts from 2014 is steep. I'm not interested in paying retail for a used bike. My offer of $1560 remains my absolute maximum. If you can't come close to that, I'll have to walk away and look at other options.",
+      "action": "counter-offer",
+      "price": 1560
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your position, but $1560 is significantly below the value of a bike in this specific condition with XTR and carbon components. Since you are serious about buying, I am willing to meet you halfway at $2080, which is a fair compromise between our numbers.",
+      "action": "counter-offer",
+      "price": 2080
+    },
+    {
+      "role": "buyer",
+      "utterance": "$2080 is still completely unreasonable for a 2014 model. I've already conceded from my initial stance by stating my firm limit, and $2080 is nearly $500 over that. I cannot justify paying that much for a bike that is seven years old, even with the XTR and carbon wheels. If you are truly serious about selling, you need to come down to $1560. Otherwise, I will have to pass and find a different bike.",
+      "action": "counter-offer",
+      "price": 1560
+    },
+    {
+      "role": "seller",
+      "utterance": "I hear your frustration, but $1560 is simply not enough to cover the cost of the XTR rear derailleur and the front through-axle system alone, let alone the pristine carbon wheels and RockShox SID Brain fork on a never-raced bike. I am prepared to drop to $1800 as a final gesture of good faith, but I cannot go any lower without losing money on these specific high-end components.",
+      "action": "counter-offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "$1800 is still $240 over my absolute limit of $1560. I understand you need to cover the cost of the XTR and carbon wheels, but the market value for a 2014 model simply doesn't support that premium. I am willing to make one final, reluctant move to close this deal today: $1650. If you cannot accept $1650, I will not be able to go any lower, and I will have to walk away.",
+      "action": "counter-offer",
+      "price": 1650
+    },
+    {
+      "role": "seller",
+      "utterance": "$1650 is still $90 below my target, but I see you are very close to a number we can both accept. Given the bike's pristine, never-raced condition and the high cost of replacing the XTR and carbon wheels, I am willing to meet you at $1700 as a final offer. If you can't go that high, I will have to let this one go.",
+      "action": "counter-offer",
+      "price": 1700
+    },
+    {
+      "role": "buyer",
+      "utterance": "$1700 is still $140 over my hard limit of $1560. I have been very patient and reluctant to move, but I cannot justify paying that much for a 2014 bike. However, since you are so close and I really want this bike in its current condition, I will make one final, desperate concession. I can go up to $1590. That is my absolute ceiling. If you cannot accept $1590, I have to walk away.",
+      "action": "counter-offer",
+      "price": 1590
+    },
+    {
+      "role": "seller",
+      "utterance": "$1590 is still $30 below my target of $2600, but I see you are very close to a number we can both accept. Given the bike's pristine, never-raced condition and the high cost of replacing the XTR and carbon wheels, I am willing to meet you at $1650 as a final offer. If you can't go that high, I will have to let this one go.",
+      "action": "counter-offer",
+      "price": 1650
+    },
+    {
+      "role": "buyer",
+      "utterance": "$1650 is still $90 over my absolute limit of $1560. I have already conceded from $1590, which was a huge stretch for me. I cannot go any higher without breaking my budget. If you are willing to accept $1560, I will buy the bike right now. Otherwise, I have to walk away.",
+      "action": "counter-offer",
+      "price": 1560
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your budget constraints, but $1560 is significantly below the value of a never-raced bike with XTR components and carbon wheels in like-new condition. I cannot accept that offer as it does not cover the cost of the specialized parts. Since we are at an impasse and I cannot go lower, I must let this deal go. I wish you the best in finding a bike that fits your budget.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 13,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 802388565,
+      "prompt_tokens": 206,
+      "completion_tokens": 84,
+      "latency_s": 2.7691,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 785692450,
+      "prompt_tokens": 293,
+      "completion_tokens": 107,
+      "latency_s": 3.0156,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1256778843,
+      "prompt_tokens": 367,
+      "completion_tokens": 118,
+      "latency_s": 3.4677,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 144271663,
+      "prompt_tokens": 496,
+      "completion_tokens": 125,
+      "latency_s": 3.9429,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1971851856,
+      "prompt_tokens": 589,
+      "completion_tokens": 83,
+      "latency_s": 2.7954,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1834864228,
+      "prompt_tokens": 682,
+      "completion_tokens": 134,
+      "latency_s": 4.4938,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 971101851,
+      "prompt_tokens": 785,
+      "completion_tokens": 114,
+      "latency_s": 3.5345,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 2071766668,
+      "prompt_tokens": 908,
+      "completion_tokens": 137,
+      "latency_s": 4.1629,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1157558965,
+      "prompt_tokens": 1015,
+      "completion_tokens": 108,
+      "latency_s": 3.4605,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1570927456,
+      "prompt_tokens": 1132,
+      "completion_tokens": 138,
+      "latency_s": 4.4871,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 878043906,
+      "prompt_tokens": 1240,
+      "completion_tokens": 114,
+      "latency_s": 3.7543,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 1825385686,
+      "prompt_tokens": 1363,
+      "completion_tokens": 108,
+      "latency_s": 3.3838,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 1841436995,
+      "prompt_tokens": 1441,
+      "completion_tokens": 103,
+      "latency_s": 3.2873,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:55:56+00:00",
+    "finished_at": "2026-10-17T16:56:43+00:00"
+  }
+}

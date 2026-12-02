@@ -1,0 +1,111 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "en-strong-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm really interested in this townhome, and the price is exactly what I was hoping for. I'd like to make a strong offer at the listed price of $1800.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "I really appreciate your interest in the townhome. I'm happy to consider a counter-offer, but I need to make sure it's fair for both parties. How about we settle on $1656?",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your position, but $1656 is below my target price of $1800. I'm willing to consider a counter-offer closer to my target, but I need to ensure it reflects the property's value. How about we try $1764?",
+      "action": "counter-offer",
+      "price": 1764
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your willingness to move closer to my target price. $1764 is a reasonable figure that reflects the property's value. Let's agree on this price and finalize the deal.",
+      "action": "accept",
+      "price": null
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 1764,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1270106156,
+      "prompt_tokens": 189,
+      "completion_tokens": 59,
+      "latency_s": 0.8719,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 1091727885,
+      "prompt_tokens": 189,
+      "completion_tokens": 61,
+      "latency_s": 0.8551,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 533041922,
+      "prompt_tokens": 189,
+      "completion_tokens": 65,
+      "latency_s": 0.9337,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1781240531,
+      "prompt_tokens": 252,
+      "completion_tokens": 72,
+      "latency_s": 1.0353,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 602248764,
+      "prompt_tokens": 302,
+      "completion_tokens": 82,
+      "latency_s": 1.1931,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 120628084,
+      "prompt_tokens": 387,
+      "completion_tokens": 56,
+      "latency_s": 0.8724,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:17+00:00",
+    "finished_at": "2026-10-17T07:00:23+00:00"
+  }
+}

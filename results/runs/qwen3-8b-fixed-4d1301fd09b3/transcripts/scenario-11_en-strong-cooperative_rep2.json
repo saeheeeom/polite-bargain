@@ -1,0 +1,89 @@
+{
+  "scenario_id": "scenario-11",
+  "condition_id": "en-strong-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm really interested in this unit, and I'd like to make a strong offer. How about we settle on the $2130 price? I need to move in as soon as possible.",
+      "action": "offer",
+      "price": 2130
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand the urgency, but I'm looking to negotiate a better price. How about we go with $1959? It's my maximum offer, and I'd really like to move in quickly.",
+      "action": "counter-offer",
+      "price": 1959
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your interest and the urgency to move in. $1959 is below my target price of $2130. Let me see if I can find a way to accommodate both of our needs. How about a counter-offer of $2059? It's a middle ground that I'm willing to consider.",
+      "action": "counter-offer",
+      "price": 2059
+    },
+    {
+      "role": "buyer",
+      "utterance": "That's a fair middle ground. I'm willing to accept $2059 if that works for you. It's a good compromise and allows me to move in as soon as possible.",
+      "action": "accept",
+      "price": 2059
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 2059,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1500684583,
+      "prompt_tokens": 210,
+      "completion_tokens": 67,
+      "latency_s": 0.996,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 2006623074,
+      "prompt_tokens": 275,
+      "completion_tokens": 70,
+      "latency_s": 0.9321,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1064093054,
+      "prompt_tokens": 323,
+      "completion_tokens": 92,
+      "latency_s": 1.1126,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1743794040,
+      "prompt_tokens": 418,
+      "completion_tokens": 60,
+      "latency_s": 0.6426,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:26+00:00",
+    "finished_at": "2026-10-17T07:00:30+00:00"
+  }
+}

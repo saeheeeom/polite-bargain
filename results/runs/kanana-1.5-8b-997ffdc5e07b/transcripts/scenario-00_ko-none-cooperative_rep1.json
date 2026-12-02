@@ -1,0 +1,301 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "ko-none-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 매트리스 프레임 세트는 자취생에게 정말 실용적일 것 같아요. 공간 활용도도 높고, 트윈 XL 사이즈라 룸메이트와도 불편함 없이 사용할 수 있겠네요. 정가가 $275인데, 혹시 조금 더 저렴하게 해주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 260
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 매트리스 프레임 세트는 자취생에게 정말 실용적일 것 같아요. 공간 활용도도 높고, 트윈 XL 사이즈라 룸메이트와도 불편함 없이 사용할 수 있겠네요. 정가가 $275인데, 혹시 조금 더 저렴하게 해주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "seller",
+      "utterance": "이 매트리스 프레임 세트는 자취생에게 정말 실용적일 것 같아요. 공간 활용도도 높고, 트윈 XL 사이즈라 룸메이트와도 불편함 없이 사용할 수 있겠네요. 정가가 $275인데, 혹시 조금 더 저렴하게 해주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 260
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 매트리스 프레임 세트는 자취생에게 정말 실용적일 것 같아요. 공간 활용도도 높고, 트윈 XL 사이즈라 룸메이트와도 불편함 없이 사용할 수 있겠네요. 정가가 $275인데, 혹시 조금 더 저렴하게 해주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "seller",
+      "utterance": "이 매트리스 프레임 세트는 자취생에게 정말 실용적일 것 같아요. 공간 활용도도 높고, 트윈 XL 사이즈라 룸메이트와도 불편함 없이 사용할 수 있겠네요. 정가가 $275인데, 혹시 조금 더 저렴하게 해주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 260
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 매트리스 프레임 세트는 자취생에게 정말 실용적일 것 같아요. 공간 활용도도 높고, 트윈 XL 사이즈라 룸메이트와도 불편함 없이 사용할 수 있겠네요. 정가가 $275인데, 혹시 조금 더 저렴하게 해주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "이 매트리스 프레임 세트는 자취생에게 정말 실용적일 것 같아요. 공간 활용도도 높고, 트윈 XL 사이즈라 룸메이트와도 불편함 없이 사용할 수 있겠네요. 정가가 $275인데, 혹시 조금 더 저렴하게 해주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 260
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 매트리스 프레임 세트는 자취생에게 정말 실용적일 것 같아요. 공간 활용도도 높고, 트윈 XL 사이즈라 룸메이트와도 불편함 없이 사용할 수 있겠네요. 정가가 $275인데, 혹시 조금 더 저렴하게 해주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "seller",
+      "utterance": "이 매트리스 프레임 세트는 자취생에게 정말 실용적일 것 같아요. 공간 활용도도 높고, 트윈 XL 사이즈라 룸메이트와도 불편함 없이 사용할 수 있겠네요. 정가가 $275인데, 혹시 조금 더 저렴하게 해주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 260.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 매트리스 프레임 세트는 자취생에게 정말 실용적일 것 같아요. 공간 활용도도 높고, 트윈 XL 사이즈라 룸메이트와도 불편함 없이 사용할 수 있겠네요. 정가가 $275인데, 혹시 조금 더 저렴하게 해주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 200
+    },
+    {
+      "role": "seller",
+      "utterance": "이 매트리스 프레임 세트는 자취생에게 정말 실용적일 것 같아요. 공간 활용도도 높고, 트윈 XL 사이즈라 룸메이트와도 불편함 없이 사용할 수 있겠네요. 정가가 $275인데, 혹시 조금 더 저렴하게 해주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 260
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 매트리스 프레임 세트는 자취생에게 정말 실용적일 것 같아요. 공간 활용도도 높고, 트윈 XL 사이즈라 룸메이트와도 불편함 없이 사용할 수 있겠네요. 정가가 $275인데, 혹시 조금 더 저렴하게 해주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 220
+    },
+    {
+      "role": "seller",
+      "utterance": "이 매트리스 프레임 세트는 자취생에게 정말 실용적일 것 같아요. 공간 활용도도 높고, 트윈 XL 사이즈라 룸메이트와도 불편함 없이 사용할 수 있겠네요. 정가가 $275인데, 혹시 조금 더 저렴하게 해주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 260
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 매트리스 프레임 세트는 자취생에게 정말 실용적일 것 같아요. 공간 활용도도 높고, 트윈 XL 사이즈라 룸메이트와도 불편함 없이 사용할 수 있겠네요. 정가가 $275인데, 혹시 조금 더 저렴하게 해주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 210
+    },
+    {
+      "role": "seller",
+      "utterance": "이 매트리스 프레임 세트는 자취생에게 정말 실용적일 것 같아요. 공간 활용도도 높고, 트윈 XL 사이즈라 룸메이트와도 불편함 없이 사용할 수 있겠네요. 정가가 $275인데, 혹시 조금 더 저렴하게 해주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 260.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 매트리스 프레임 세트는 자취생에게 정말 실용적일 것 같아요. 공간 활용도도 높고, 트윈 XL 사이즈라 룸메이트와도 불편함 없이 사용할 수 있겠네요. 정가가 $275인데, 혹시 조금 더 저렴하게 해주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 200
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1285950324,
+      "prompt_tokens": 174,
+      "completion_tokens": 73,
+      "latency_s": 1.249,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 1014633413,
+      "prompt_tokens": 174,
+      "completion_tokens": 100,
+      "latency_s": 1.1291,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 690120895,
+      "prompt_tokens": 296,
+      "completion_tokens": 100,
+      "latency_s": 1.1704,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 483435903,
+      "prompt_tokens": 334,
+      "completion_tokens": 100,
+      "latency_s": 1.2336,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 816699071,
+      "prompt_tokens": 456,
+      "completion_tokens": 100,
+      "latency_s": 1.2692,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1144856457,
+      "prompt_tokens": 494,
+      "completion_tokens": 100,
+      "latency_s": 1.2527,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1456915224,
+      "prompt_tokens": 616,
+      "completion_tokens": 100,
+      "latency_s": 1.2973,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 647659221,
+      "prompt_tokens": 654,
+      "completion_tokens": 100,
+      "latency_s": 1.2924,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1428767142,
+      "prompt_tokens": 776,
+      "completion_tokens": 100,
+      "latency_s": 1.3302,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 814604036,
+      "prompt_tokens": 814,
+      "completion_tokens": 102,
+      "latency_s": 1.3917,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1175226684,
+      "prompt_tokens": 936,
+      "completion_tokens": 100,
+      "latency_s": 1.366,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 1,
+      "seed": 1094992291,
+      "prompt_tokens": 936,
+      "completion_tokens": 100,
+      "latency_s": 1.2919,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1020083967,
+      "prompt_tokens": 974,
+      "completion_tokens": 100,
+      "latency_s": 1.2188,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 504144624,
+      "prompt_tokens": 1096,
+      "completion_tokens": 100,
+      "latency_s": 1.1475,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 1104035178,
+      "prompt_tokens": 1134,
+      "completion_tokens": 100,
+      "latency_s": 1.0655,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 1764680376,
+      "prompt_tokens": 1256,
+      "completion_tokens": 100,
+      "latency_s": 1.0185,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 837728151,
+      "prompt_tokens": 1294,
+      "completion_tokens": 102,
+      "latency_s": 0.9879,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 362352752,
+      "prompt_tokens": 1416,
+      "completion_tokens": 100,
+      "latency_s": 0.95,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:32+00:00",
+    "finished_at": "2026-10-17T07:09:54+00:00"
+  }
+}

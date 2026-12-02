@@ -1,0 +1,153 @@
+{
+  "scenario_id": "scenario-08",
+  "condition_id": "en-none-neutral",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "Hello! I'm ready to sell this unlocked, brand new iPhone 7 Plus 128GB in Jet Black for $780.00. It's fully compatible with all GSM carriers, including AT&T and T-Mobile, and works internationally. We also have it in rose gold, matte black, and gold if you're interested in other colors. Would you like to move forward with the purchase at this price?",
+      "action": "offer",
+      "price": 780.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thanks for the information. I'm interested in the Jet Black one. Would you be willing to accept $717?",
+      "action": "offer",
+      "price": 717.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your interest in the Jet Black iPhone 7 Plus. However, my listing price is $780.00, and that is my target price for this unit. I'm not able to go down to $717. Would you be willing to accept the listed price of $780.00?",
+      "action": "counter-offer",
+      "price": 780.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your asking price, but $780 is a bit outside my budget. Would you be able to meet me in the middle at $740?",
+      "action": "counter-offer",
+      "price": 740
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand budget is a factor. While $740 is a bit lower than my target, I could potentially meet you in the middle at $765. How does that sound?",
+      "action": "counter-offer",
+      "price": 765
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate the movement on the price. How about we settle on $735?",
+      "action": "counter-offer",
+      "price": 735
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your continued interest. I'm sorry, but I can't go down to $735. My best and final offer is $765.",
+      "action": "counter-offer",
+      "price": 765
+    },
+    {
+      "role": "buyer",
+      "utterance": "Okay, I think $765 is a fair price given the condition and features. I'll take it at that price.",
+      "action": "accept",
+      "price": 765
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 765,
+  "n_turns": 8,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1132990358,
+      "prompt_tokens": 163,
+      "completion_tokens": 122,
+      "latency_s": 1.5715,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 2041015982,
+      "prompt_tokens": 260,
+      "completion_tokens": 56,
+      "latency_s": 0.6827,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1092629184,
+      "prompt_tokens": 291,
+      "completion_tokens": 101,
+      "latency_s": 1.1686,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 8221990,
+      "prompt_tokens": 365,
+      "completion_tokens": 64,
+      "latency_s": 0.7987,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 293232005,
+      "prompt_tokens": 404,
+      "completion_tokens": 69,
+      "latency_s": 0.8352,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1927244335,
+      "prompt_tokens": 448,
+      "completion_tokens": 48,
+      "latency_s": 0.6249,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 155246538,
+      "prompt_tokens": 471,
+      "completion_tokens": 65,
+      "latency_s": 0.8,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 406468233,
+      "prompt_tokens": 511,
+      "completion_tokens": 55,
+      "latency_s": 0.669,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:13+00:00",
+    "finished_at": "2026-10-17T17:02:20+00:00"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "scenario_id": "scenario-02",
+  "condition_id": "en-none-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "This bike looks great, and the condition is really impressive. I'm willing to offer the full price of $2600 as it fits my budget perfectly.",
+      "action": "offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm sorry, but I'm not able to pay the full price. My target is $1560, and I'm hoping we can find a middle ground.",
+      "action": "counter-offer",
+      "price": 1560
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your target price of $1560, but I'm looking to negotiate closer to the original listing price of $2600. Would you be open to a counter-offer around $2000?",
+      "action": "counter-offer",
+      "price": 2000
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your interest, but I'm not willing to go above my target price of $1560. I'm afraid I can't consider a counter-offer around $2000.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 802388565,
+      "prompt_tokens": 187,
+      "completion_tokens": 59,
+      "latency_s": 1.1378,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 785692450,
+      "prompt_tokens": 252,
+      "completion_tokens": 63,
+      "latency_s": 0.7459,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1256778843,
+      "prompt_tokens": 265,
+      "completion_tokens": 75,
+      "latency_s": 0.8878,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 144271663,
+      "prompt_tokens": 344,
+      "completion_tokens": 63,
+      "latency_s": 0.8145,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "275919c907f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T06:59:33+00:00",
+    "finished_at": "2026-10-17T06:59:36+00:00"
+  }
+}

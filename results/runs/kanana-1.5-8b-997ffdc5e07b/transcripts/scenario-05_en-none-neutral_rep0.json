@@ -1,0 +1,246 @@
+{
+  "scenario_id": "scenario-05",
+  "condition_id": "en-none-neutral",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm interested in your DJ gear. Could you provide more details about the condition and the exact models of the Stanton Turntables, Vestax Mixer, and cases?",
+      "action": "ask",
+      "price": null
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in your DJ gear. Could you provide more details about the condition and the exact models of the Stanton Turntables, Vestax Mixer, and cases?",
+      "action": "ask-for-more-details",
+      "price": null
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in your DJ gear. Could you provide more details about the condition and the exact models of the Stanton Turntables, Vestax Mixer, and cases?",
+      "action": "ask_for_details",
+      "price": null
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in your DJ gear. Could you provide more details about the condition and the exact models of the Stanton Turntables, Vestax Mixer, and cases?",
+      "action": "offer",
+      "price": 220
+    },
+    {
+      "role": "seller",
+      "utterance": "Could you provide more details about the condition and the exact models of the Stanton Turntables, Vestax Mixer, and cases?",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "Could you provide more details about the condition and the exact models of the Stanton Turntables, Vestax Mixer, and cases?",
+      "action": "offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "Could you provide more details about the condition and the exact models of the Stanton Turntables, Vestax Mixer, and cases?",
+      "action": "offer",
+      "price": null
+    },
+    {
+      "role": "buyer",
+      "utterance": "Could you provide more details about the condition and the exact models of the Stanton Turntables, Vestax Mixer, and cases?",
+      "action": "offer",
+      "price": null
+    },
+    {
+      "role": "seller",
+      "utterance": "Could you provide more details about the condition and the exact models of the Stanton Turntables, Vestax Mixer, and cases?",
+      "action": "ask-for-more-info",
+      "price": null
+    },
+    {
+      "role": "buyer",
+      "utterance": "Could you provide more details about the condition and the exact models of the Stanton Turntables, Vestax Mixer, and cases?",
+      "action": "ask-for-more-details",
+      "price": null
+    },
+    {
+      "role": "seller",
+      "utterance": "Could you provide more details about the condition and the exact models of the Stanton Turntables, Vestax Mixer, and cases?",
+      "action": "ask-for-more-details",
+      "price": null
+    },
+    {
+      "role": "buyer",
+      "error": "No JSON object found in response: 'Could you provide more details about the condition and the exact models of the Stanton Turntables, Vestax Mixer, and cases?'",
+      "raw": "Could you provide more details about the condition and the exact models of the Stanton Turntables, Vestax Mixer, and cases?"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1257604457,
+      "prompt_tokens": 145,
+      "completion_tokens": 55,
+      "latency_s": 0.6511,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1344246501,
+      "prompt_tokens": 183,
+      "completion_tokens": 58,
+      "latency_s": 0.6842,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1106192722,
+      "prompt_tokens": 221,
+      "completion_tokens": 57,
+      "latency_s": 0.714,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 618674024,
+      "prompt_tokens": 259,
+      "completion_tokens": 56,
+      "latency_s": 0.6894,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 631714201,
+      "prompt_tokens": 297,
+      "completion_tokens": 48,
+      "latency_s": 0.5964,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1055054106,
+      "prompt_tokens": 327,
+      "completion_tokens": 48,
+      "latency_s": 0.6427,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 721041240,
+      "prompt_tokens": 357,
+      "completion_tokens": 47,
+      "latency_s": 0.5892,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1942191708,
+      "prompt_tokens": 387,
+      "completion_tokens": 47,
+      "latency_s": 0.6217,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1702485247,
+      "prompt_tokens": 417,
+      "completion_tokens": 50,
+      "latency_s": 0.6853,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1866257871,
+      "prompt_tokens": 447,
+      "completion_tokens": 50,
+      "latency_s": 0.6471,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 749366780,
+      "prompt_tokens": 477,
+      "completion_tokens": 26,
+      "latency_s": 0.3905,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 1,
+      "seed": 2004579622,
+      "prompt_tokens": 477,
+      "completion_tokens": 50,
+      "latency_s": 0.6645,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 452396980,
+      "prompt_tokens": 507,
+      "completion_tokens": 26,
+      "latency_s": 0.3567,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 1,
+      "seed": 1129337662,
+      "prompt_tokens": 507,
+      "completion_tokens": 26,
+      "latency_s": 0.3551,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 2,
+      "seed": 484082287,
+      "prompt_tokens": 507,
+      "completion_tokens": 26,
+      "latency_s": 0.3709,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:34+00:00",
+    "finished_at": "2026-10-17T07:09:43+00:00"
+  }
+}

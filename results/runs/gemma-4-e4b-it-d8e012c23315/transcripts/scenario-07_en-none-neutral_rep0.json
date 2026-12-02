@@ -1,0 +1,137 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "en-none-neutral",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm very interested in the townhome. I'd like to make an offer at the asking price of $1800.",
+      "action": "offer",
+      "price": 1800.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thank you for the information. I'm very interested in the townhome, but I was hoping to come in a bit lower. Would you be willing to consider an offer of $1656?",
+      "action": "offer",
+      "price": 1656.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your offer, but I'm firm on the listing price of $1800. Given the location, the included appliances, and the amenities like the garage and backyard, I feel that $1800 is a very fair price for this property.",
+      "action": "counter-offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your position, and I appreciate you clarifying your firm price. While $1800 is a bit outside my initial budget, I am very keen on this property. Would there be any flexibility at all, perhaps meeting somewhere in the middle, like $1725?",
+      "action": "counter-offer",
+      "price": 1725
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate you meeting me in the middle, but I'm really hoping we can stick to the asking price of $1800. It reflects the value of the home.",
+      "action": "counter-offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your perspective on the value, but I'm afraid $1800 is stretching my budget too far right now. If we can't meet closer to my target, I might have to pass on this one. Is there any room for negotiation at all?",
+      "action": "counter-offer",
+      "price": 1700
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your budget constraints, but as I mentioned, my target price is $1800, and I'm not in a position to go lower than that. I hope you can reconsider the value proposition of the townhome.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1067373325,
+      "prompt_tokens": 172,
+      "completion_tokens": 60,
+      "latency_s": 0.7092,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1709711394,
+      "prompt_tokens": 206,
+      "completion_tokens": 73,
+      "latency_s": 0.9123,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 599181143,
+      "prompt_tokens": 253,
+      "completion_tokens": 86,
+      "latency_s": 1.1018,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 48909033,
+      "prompt_tokens": 313,
+      "completion_tokens": 89,
+      "latency_s": 1.1056,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 182182954,
+      "prompt_tokens": 376,
+      "completion_tokens": 68,
+      "latency_s": 0.8065,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 495720758,
+      "prompt_tokens": 418,
+      "completion_tokens": 87,
+      "latency_s": 1.0354,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 260408991,
+      "prompt_tokens": 479,
+      "completion_tokens": 73,
+      "latency_s": 0.8949,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:11+00:00",
+    "finished_at": "2026-10-17T17:02:18+00:00"
+  }
+}

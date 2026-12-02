@@ -1,0 +1,217 @@
+{
+  "scenario_id": "scenario-04",
+  "condition_id": "ko-none-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요! 이 블랙 라레이 빈티지 자전거에 관심 가져주셔서 감사합니다. 이 자전거는 상태가 정말 좋고, 타이어와 브레이크는 새것으로 교체했으며, 3단 변속기도 완벽하게 정비되어 편안하게 타실 수 있습니다. 정가 $125.0에 판매하고 싶은데, 혹시 생각하고 계신 가격대가 있으신가요?",
+      "action": "offer",
+      "price": 125.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "자전거 상태가 정말 좋아 보이네요. 새 부품으로 교체된 점도 마음에 듭니다. 하지만 $125는 저에게는 조금 부담스럽습니다. 혹시 $75 정도는 가능할까요?",
+      "action": "offer",
+      "price": 75
+    },
+    {
+      "role": "seller",
+      "utterance": "가격 제안 감사합니다. $75는 제가 생각했던 가격보다는 조금 낮은데요. 이 자전거가 클래식 빈티지 모델이고, 주요 부품들을 새것으로 교체했다는 점을 고려하면, $100 정도는 괜찮지 않을까요? 이 정도면 서로 만족할 만한 선이라고 생각합니다.",
+      "action": "counter-offer",
+      "price": 100.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "음... $100도 매력적이긴 하지만, 저는 이 자전거를 정말 빨리 구매하고 싶고, 합리적인 가격에 거래하고 싶습니다. 제가 생각하는 가장 좋은 가격은 $62입니다. 이 가격으로 바로 거래를 마무리할 수 있을까요?",
+      "action": "counter-offer",
+      "price": 62
+    },
+    {
+      "role": "seller",
+      "utterance": "죄송하지만, $62는 이 자전거의 가치와 제가 들어간 정비 비용을 고려했을 때 너무 낮은 가격인 것 같습니다. 저는 이 자전거를 $125에 판매하는 것이 목표인데, 혹시 $90 정도까지는 고려해 주실 수 있을까요? 이 가격이면 제가 만족하고 바로 거래를 진행할 수 있을 것 같습니다.",
+      "action": "counter-offer",
+      "price": 90.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "제가 $62를 제시한 건 정말 진심이었어요. 하지만 $90도 여전히 저에게는 조금 높은 금액입니다. 저희 둘 다 만족할 수 있는 지점을 찾고 싶으니, 마지막으로 $70은 어떠신가요? 이 정도면 제가 기꺼이 지불할 수 있는 최대치입니다.",
+      "action": "counter-offer",
+      "price": 70
+    },
+    {
+      "role": "seller",
+      "utterance": "음... $70도 매력적인 제안이긴 합니다. 하지만 제가 이 자전거에 투자한 노력과 부품 교체 비용을 생각하면, $70으로는 조금 아쉽습니다. 제가 마지막으로 양보할 수 있는 선은 $110입니다. 이 가격으로 결정해 주시면 바로 거래를 마무리하겠습니다.",
+      "action": "counter-offer",
+      "price": 110.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "제가 정말 빨리 이 자전거를 타고 싶습니다. $110은 저에게는 정말 큰 금액이에요. 저희가 서로 양보하는 게 중요하다고 하셨으니, 제가 마지막으로 한 번만 더 부탁드려도 될까요? $80에 거래하면 정말 기쁘게 바로 가져가겠습니다. 이 가격이 저희 둘 다에게 가장 좋은 합의점이라고 생각합니다.",
+      "action": "counter-offer",
+      "price": 80
+    },
+    {
+      "role": "seller",
+      "utterance": "고객님의 열정은 잘 알겠습니다. 하지만 $80은 제가 이 자전거에 부여하는 가치에 비하면 너무 큰 폭의 하락입니다. 제가 $110까지 양보한 이유도 고객님과의 합의점을 찾기 위함인데, 이 이상은 어렵습니다. 하지만, 고객님께서 정말 급하게 필요하시다면, 제가 최종적으로 딱 한 번만 더 양보해서 $105에 판매하는 것은 어떨까요? 이 가격이 제가 드릴 수 있는 최고의 제안입니다.",
+      "action": "counter-offer",
+      "price": 105.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "음... $105도 정말 고민되네요. 하지만 저는 이 자전거를 정말 필요로 하고, 이 거래를 빨리 끝내고 싶습니다. $105는 저에게는 여전히 부담이 됩니다. 마지막으로, $90에 합의하면 제가 오늘 바로 현금으로 결제하고 가져가겠습니다. 이 가격으로 최종 결정해 주시면 감사하겠습니다.",
+      "action": "counter-offer",
+      "price": 90
+    },
+    {
+      "role": "seller",
+      "utterance": "고객님, 정말 마지막으로 부탁드립니다. $90은 제가 이 자전거의 상태와 가치를 고려했을 때 너무 낮은 가격입니다. 하지만 고객님께서 오늘 바로 현금으로 결제하시겠다는 점을 감안하여, 제가 정말 마지막으로 딱 한 번만 더 양보하겠습니다. $100에 거래하는 것으로 최종 합의하는 건 어떨까요? 이 가격이 제가 드릴 수 있는 최고의 마지노선입니다.",
+      "action": "counter-offer",
+      "price": 100.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "알겠습니다. $100이면 제가 생각했던 것보다는 높지만, 이 자전거를 빨리 얻고 싶고, 이 정도면 서로 합리적인 선이라고 생각합니다. $100에 구매하겠습니다!",
+      "action": "accept",
+      "price": 100
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 100,
+  "n_turns": 12,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1119817161,
+      "prompt_tokens": 210,
+      "completion_tokens": 119,
+      "latency_s": 1.4426,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1557045469,
+      "prompt_tokens": 338,
+      "completion_tokens": 76,
+      "latency_s": 0.9925,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 261887544,
+      "prompt_tokens": 379,
+      "completion_tokens": 94,
+      "latency_s": 1.246,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 156764250,
+      "prompt_tokens": 485,
+      "completion_tokens": 80,
+      "latency_s": 1.015,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 943044333,
+      "prompt_tokens": 541,
+      "completion_tokens": 103,
+      "latency_s": 1.4031,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 896541715,
+      "prompt_tokens": 654,
+      "completion_tokens": 92,
+      "latency_s": 1.1403,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 275540372,
+      "prompt_tokens": 724,
+      "completion_tokens": 96,
+      "latency_s": 1.4726,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1693701338,
+      "prompt_tokens": 827,
+      "completion_tokens": 103,
+      "latency_s": 1.5649,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1054991849,
+      "prompt_tokens": 911,
+      "completion_tokens": 135,
+      "latency_s": 1.6795,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 383082632,
+      "prompt_tokens": 1050,
+      "completion_tokens": 102,
+      "latency_s": 1.2808,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1200090432,
+      "prompt_tokens": 1136,
+      "completion_tokens": 118,
+      "latency_s": 1.5264,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 1962284343,
+      "prompt_tokens": 1255,
+      "completion_tokens": 66,
+      "latency_s": 0.8749,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "286edaaf72f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:33+00:00",
+    "finished_at": "2026-10-17T17:02:49+00:00"
+  }
+}

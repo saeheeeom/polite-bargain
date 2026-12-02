@@ -1,0 +1,41 @@
+{
+  "scenario_id": "scenario-11",
+  "condition_id": "ko-none-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "제안해주신 조건이 마음에 듭니다. 첫 입주 시 $500 할인 혜택과 럭셔리한 라이프를 누릴 수 있는 점이 매력적입니다. 바로 계약 진행하고 싶으나, 추가로 관리비나 포함 내역에 대해 더 자세히 알 수 있을까요? 그리고 최종 가격도 명확히 확인하고 싶습니다.",
+      "action": "accept",
+      "price": 2130
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 2130,
+  "n_turns": 1,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1209118217,
+      "prompt_tokens": 226,
+      "completion_tokens": 106,
+      "latency_s": 1.4117,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:46+00:00",
+    "finished_at": "2026-10-17T07:09:47+00:00"
+  }
+}

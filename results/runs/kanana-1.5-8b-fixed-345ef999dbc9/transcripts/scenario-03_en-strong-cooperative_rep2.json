@@ -1,0 +1,132 @@
+{
+  "scenario_id": "scenario-03",
+  "condition_id": "en-strong-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I appreciate your interest. I can offer the T-Mobile LG V10 with both a folio case and box, an otter box case and box, and an external charger for $200, all in brand new condition as described. I need the cash quickly, so I can't come down on the price, but I'm willing to include everything listed to help make the transaction worth your while.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thank you for including everything and being flexible! I understand you’re looking to sell everything together for $200. Since my target is $100, would you be willing to accept $150 if I pick everything up today, or is there room to meet somewhere in between for a quick sale?",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "seller",
+      "utterance": "I can definitely consider $150 if you pick up everything today, as I do need the cash quickly. That’s a good compromise for you and helps me meet my goal. Let me discuss with you—would you be willing to meet right in the middle at $175, or would you prefer $150 and I’ll include an extra charger as a bonus for the quick pickup?",
+      "action": "counter-offer",
+      "price": 175
+    },
+    {
+      "role": "buyer",
+      "utterance": "That sounds fair to me! I’d prefer $175 if we can include the extra charger as part of the deal, as that would still be a great value for everything you’re offering. If $175 works for you and you’re willing to include the extra charger, we can finalize the deal right away for a quick pickup. If not, $150 with the quick pickup and the extra charger is also a good alternative for me.",
+      "action": "counter-offer",
+      "price": 175
+    },
+    {
+      "role": "seller",
+      "utterance": "Great, it sounds like $175 with the extra charger included for a quick pickup works well for both of us. To make the deal even better for you, I’ll throw in a book box (which I previously listed as part of the folio and otter box packages) as an extra, making it four items brand new: both cases with their boxes, the external charger, and the book box. Would you like to accept $175 for all of that, or would you like to try for a different price?",
+      "action": "offer",
+      "price": 175
+    },
+    {
+      "role": "buyer",
+      "utterance": "That’s a fantastic addition and a very generous offer on your part! With all four items—both cases with their boxes, the external charger, and the book box—everything in brand new condition, $175 seems like a very fair price for everything. I’m happy to accept $175 for a quick pickup as discussed. Thank you for being so flexible and for adding the book box as a bonus!",
+      "action": "accept",
+      "price": 175
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 175,
+  "n_turns": 6,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 228785351,
+      "prompt_tokens": 156,
+      "completion_tokens": 70,
+      "latency_s": 0.8287,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 201581206,
+      "prompt_tokens": 156,
+      "completion_tokens": 103,
+      "latency_s": 0.9605,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1141588896,
+      "prompt_tokens": 260,
+      "completion_tokens": 83,
+      "latency_s": 0.8224,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1469245869,
+      "prompt_tokens": 321,
+      "completion_tokens": 96,
+      "latency_s": 0.972,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 219357934,
+      "prompt_tokens": 423,
+      "completion_tokens": 107,
+      "latency_s": 1.1231,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1122264540,
+      "prompt_tokens": 513,
+      "completion_tokens": 123,
+      "latency_s": 1.2992,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1911546856,
+      "prompt_tokens": 644,
+      "completion_tokens": 99,
+      "latency_s": 1.0401,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:04+00:00",
+    "finished_at": "2026-10-17T07:10:11+00:00"
+  }
+}

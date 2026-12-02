@@ -1,0 +1,217 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm interested in this townhome and would like to make an offer at the listed price of $1800.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in this townhome, but my target price is $1656. I'm willing to consider a counter-offer if you're open to negotiation.",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in this townhome, but my target price is $1656. I'm willing to consider a counter-offer if you're open to negotiation.",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your target price is $1656. I'm willing to consider a counter-offer, but I need to ensure it aligns with the value of the property and the market conditions.",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your target price is $1656. I'm willing to consider a counter-offer, but I need to ensure it aligns with the value of the property and the market conditions.",
+      "action": "counter-offer",
+      "price": 1700
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your understanding. Given the property's location, amenities, and market value, I'm willing to consider a counter-offer of $1704.",
+      "action": "counter-offer",
+      "price": 1704
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your understanding. Given the property's location, amenities, and market value, I'm willing to consider a counter-offer of $1704.",
+      "action": "counter-offer",
+      "price": 1704
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thank you for your counter-offer of $1704. I'm still below my target price of $1656, but I'm willing to move closer if there's flexibility. Let me know if you can adjust further.",
+      "action": "counter-offer",
+      "price": 1704
+    },
+    {
+      "role": "seller",
+      "utterance": "Thank you for your counter-offer of $1704. I'm still below my target price of $1656, but I'm willing to move closer if there's flexibility. Let me know if you can adjust further.",
+      "action": "counter-offer",
+      "price": 1704
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your willingness to move closer. Given the property's value and the market conditions, I'm prepared to offer $1680 as my final counter-offer.",
+      "action": "counter-offer",
+      "price": 1680
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your willingness to move closer. Given the property's value and the market conditions, I'm prepared to offer $1680 as my final counter-offer.",
+      "action": "counter-offer",
+      "price": 1680
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thank you for your final counter-offer of $1680. I'm sorry, but I'm not able to accept this price. I'm committed to my target price of $1656.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 12,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 888064278,
+      "prompt_tokens": 176,
+      "completion_tokens": 51,
+      "latency_s": 0.664,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1036058438,
+      "prompt_tokens": 227,
+      "completion_tokens": 63,
+      "latency_s": 0.8598,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 70490160,
+      "prompt_tokens": 246,
+      "completion_tokens": 63,
+      "latency_s": 0.8817,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1216523790,
+      "prompt_tokens": 307,
+      "completion_tokens": 69,
+      "latency_s": 0.9711,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1755038999,
+      "prompt_tokens": 332,
+      "completion_tokens": 69,
+      "latency_s": 0.9865,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1322312900,
+      "prompt_tokens": 399,
+      "completion_tokens": 61,
+      "latency_s": 0.9458,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1804849417,
+      "prompt_tokens": 416,
+      "completion_tokens": 61,
+      "latency_s": 0.8917,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 334268696,
+      "prompt_tokens": 475,
+      "completion_tokens": 77,
+      "latency_s": 1.1491,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 2126974064,
+      "prompt_tokens": 508,
+      "completion_tokens": 77,
+      "latency_s": 1.1382,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1954476469,
+      "prompt_tokens": 583,
+      "completion_tokens": 63,
+      "latency_s": 0.8935,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 691590742,
+      "prompt_tokens": 602,
+      "completion_tokens": 63,
+      "latency_s": 0.9371,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 580360217,
+      "prompt_tokens": 663,
+      "completion_tokens": 65,
+      "latency_s": 0.9204,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:11+00:00",
+    "finished_at": "2026-10-15T21:56:22+00:00"
+  }
+}

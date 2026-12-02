@@ -1,0 +1,137 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I need to sell this quickly as I require cash now. The car drives perfectly with zero issues and has a JBL sound system. I'm firm at $11,000.",
+      "action": "offer",
+      "price": 11000
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need cash quickly, but $11,000 is way above what this 2014 Rogue is worth in the current market, especially with that rear hit. I'm looking at a fair price of $7,699. If you can't meet me there, I'll have to walk away and find another car.",
+      "action": "offer",
+      "price": 7699.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your concern about the rear hit, but the car drives perfectly with zero mechanical issues and includes a premium JBL sound system. Given my urgent need for cash, I can't go lower than $10,500. If we can't agree on that, I'll have to take my chances elsewhere.",
+      "action": "counter-offer",
+      "price": 10500
+    },
+    {
+      "role": "buyer",
+      "utterance": "I really appreciate your flexibility on the price, but $10,500 is still significantly higher than my maximum of $7,699. I've already done my research on comparable 2014 Rogues with similar rear damage, and the numbers just don't support your asking price. I'm willing to meet you at $7,699 right now to close this deal today, but if that's not possible, I won't be able to proceed further.",
+      "action": "counter-offer",
+      "price": 7699.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I hear you, but $7,699 is simply too low given the car's condition and the JBL system. Since I need cash immediately and the car runs perfectly, I'm willing to meet you at $8,200. If you can't do that, I'll have to walk away.",
+      "action": "counter-offer",
+      "price": 8200
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate you coming down to $8,200, but that's still $501 over my absolute limit of $7,699. Given the rear damage and the fact that I can't verify the full service history without photos, I simply cannot go any higher. If you're serious about selling quickly, $7,699 is the only number that works for me. Otherwise, I'll have to pass.",
+      "action": "counter-offer",
+      "price": 7699.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your position, but $7,699 is just too low to cover the car's value and my urgent need for cash. Since we can't bridge the gap, I'm going to have to walk away and find another buyer.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1010618020,
+      "prompt_tokens": 187,
+      "completion_tokens": 69,
+      "latency_s": 2.2027,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 2021094019,
+      "prompt_tokens": 251,
+      "completion_tokens": 104,
+      "latency_s": 3.2049,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1255402358,
+      "prompt_tokens": 330,
+      "completion_tokens": 97,
+      "latency_s": 3.0875,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1634119578,
+      "prompt_tokens": 421,
+      "completion_tokens": 133,
+      "latency_s": 4.1581,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1817258787,
+      "prompt_tokens": 528,
+      "completion_tokens": 88,
+      "latency_s": 2.8279,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1044684127,
+      "prompt_tokens": 620,
+      "completion_tokens": 115,
+      "latency_s": 3.8175,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1232612199,
+      "prompt_tokens": 715,
+      "completion_tokens": 67,
+      "latency_s": 2.2545,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:18+00:00",
+    "finished_at": "2026-10-17T16:56:39+00:00"
+  }
+}

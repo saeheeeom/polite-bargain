@@ -1,0 +1,121 @@
+{
+  "scenario_id": "scenario-04",
+  "condition_id": "en-none-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I appreciate your interest in the Black Raliegh 3-speed. It's a great classic bike with mostly new parts and a comfortable ride. Given its condition and features, I'm targeting $125 for the sale. Is this a price that works for you?",
+      "action": "counter-offer",
+      "price": 125
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand the bike is in good condition with mostly new parts, and I appreciate you being open to a quick deal. However, my target price is $62. Is there any flexibility on the price or any additional value you can offer to meet my budget?",
+      "action": "counter-offer",
+      "price": 110
+    },
+    {
+      "role": "seller",
+      "utterance": "The bike is in excellent condition with mostly new parts and a comfortable upright seat, but I understand $62 is your target. While I'd like to keep the price at $125 to reflect its value and recent investments, I can offer a few extras to sweeten the deal: a set of spare tubes, a bike lock, and a quick release tool included with the purchase. Would you be interested in those extras, or do you have any other preferences for negotiating the price?",
+      "action": "counter-offer",
+      "price": 125
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thanks for offering the extras like spare tubes, a bike lock, and a quick release tool. Those add some value, but I'm still aiming for $62 due to my budget. Would you consider taking $75 outright, or are those extras worth the extra $25 to you?",
+      "action": "counter-offer",
+      "price": 75
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you're keen on saving money, and $75 is a generous offer above my initial target of $62. However, considering the bike's condition, the recent parts replacements, and the included extras (spare tubes, lock, quick release tool), $75 is close to my bottom line. I can consider parting with it for $75 if you're willing to pick up the bike today and take all the included accessories. Would you be available to pick up promptly, or do you have any further requests?",
+      "action": "counter-offer",
+      "price": 75
+    },
+    {
+      "role": "buyer",
+      "utterance": "I can pick up the bike today and take all the included accessories if you're okay with $75. I won't have any further requests; I appreciate the convenience and the good condition of the bike.",
+      "action": "accept",
+      "price": 75
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 75,
+  "n_turns": 6,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1878212125,
+      "prompt_tokens": 158,
+      "completion_tokens": 78,
+      "latency_s": 0.8827,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 687626109,
+      "prompt_tokens": 241,
+      "completion_tokens": 77,
+      "latency_s": 0.8918,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 873171684,
+      "prompt_tokens": 273,
+      "completion_tokens": 121,
+      "latency_s": 1.4302,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1471213728,
+      "prompt_tokens": 399,
+      "completion_tokens": 82,
+      "latency_s": 1.0299,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1840177047,
+      "prompt_tokens": 436,
+      "completion_tokens": 130,
+      "latency_s": 1.6432,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1771849176,
+      "prompt_tokens": 571,
+      "completion_tokens": 64,
+      "latency_s": 0.8462,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:33+00:00",
+    "finished_at": "2026-10-17T07:09:40+00:00"
+  }
+}

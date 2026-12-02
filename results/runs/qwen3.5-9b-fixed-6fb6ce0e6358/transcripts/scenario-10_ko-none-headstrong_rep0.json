@@ -1,0 +1,137 @@
+{
+  "scenario_id": "scenario-10",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm interested in this vintage chowder pot cabinet with its soft gray chalk paint finish. Given its compact size is perfect for my space, I'd like to offer $329.00 for it.",
+      "action": "offer",
+      "price": 329.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate the craftsmanship of this piece, but $329 is too high for a compact unit. I'm prepared to offer $230 right now. If that's not acceptable, I'll have to walk away.",
+      "action": "offer",
+      "price": 230.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your perspective on the price, but given the unique vintage condition, the soft gray chalk paint finish, and the fact that it's ready for immediate pickup at Shabby Creek on Main, $230 is below my target. However, I'm willing to meet you halfway at $280 to close this deal today.",
+      "action": "counter-offer",
+      "price": 280.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "$280 is still significantly above my target of $230. I've already offered my best price based on the compact size and condition. If you can't meet me at $230, I'm afraid I'll have to walk away and look elsewhere.",
+      "action": "counter-offer",
+      "price": 230.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you have your target, but $230 doesn't cover the cost of materials and labor for a piece with this specific vintage chalk paint finish. Since I'm flexible and ready to pick it up immediately, I can do $250 as a final offer. If that doesn't work, I'll have to let it go.",
+      "action": "counter-offer",
+      "price": 250.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "$250 is still $20 over my absolute limit of $230. I cannot go any higher. If you are willing to accept $230, we can finalize the deal now. Otherwise, I will have to walk away.",
+      "action": "counter-offer",
+      "price": 230.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your position, but $230 is simply below my minimum threshold for this specific piece. Since we are at an impasse and you are willing to walk away, I will have to let this opportunity go. Thank you for your time.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1596993505,
+      "prompt_tokens": 230,
+      "completion_tokens": 74,
+      "latency_s": 2.3718,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 571767415,
+      "prompt_tokens": 314,
+      "completion_tokens": 76,
+      "latency_s": 2.4938,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1580427279,
+      "prompt_tokens": 351,
+      "completion_tokens": 100,
+      "latency_s": 3.0498,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1801034299,
+      "prompt_tokens": 459,
+      "completion_tokens": 87,
+      "latency_s": 2.1175,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1343865550,
+      "prompt_tokens": 508,
+      "completion_tokens": 94,
+      "latency_s": 2.013,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1087776015,
+      "prompt_tokens": 617,
+      "completion_tokens": 75,
+      "latency_s": 1.576,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1713500104,
+      "prompt_tokens": 663,
+      "completion_tokens": 68,
+      "latency_s": 1.3445,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:36+00:00",
+    "finished_at": "2026-10-17T16:56:51+00:00"
+  }
+}

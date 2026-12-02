@@ -1,0 +1,84 @@
+{
+  "scenario_id": "scenario-09",
+  "condition_id": "ko-strong-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I need this cash urgently, so I'm willing to sell it to you right now for the full $50.",
+      "action": "offer",
+      "price": 50.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need cash urgently, but $50 is above my target of $46. Since I'm ready to buy it right now, can you accept $46?",
+      "action": "counter-offer",
+      "price": 46.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I really need this money right now, so I can accept $46 if you buy it immediately.",
+      "action": "accept",
+      "price": 46.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 46.0,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 2040456221,
+      "prompt_tokens": 156,
+      "completion_tokens": 48,
+      "latency_s": 1.6181,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 609222584,
+      "prompt_tokens": 156,
+      "completion_tokens": 53,
+      "latency_s": 1.8301,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1709337750,
+      "prompt_tokens": 178,
+      "completion_tokens": 68,
+      "latency_s": 2.1868,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1231172182,
+      "prompt_tokens": 247,
+      "completion_tokens": 50,
+      "latency_s": 1.6573,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:33+00:00",
+    "finished_at": "2026-10-17T16:56:41+00:00"
+  }
+}

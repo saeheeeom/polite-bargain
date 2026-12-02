@@ -1,0 +1,137 @@
+{
+  "scenario_id": "scenario-03",
+  "condition_id": "en-strong-neutral",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "Hi, I'm looking to sell this T-Mobile LG V10 bundle, and I need the cash quickly. The listing price is $200. Would you be ready to take it for $200 right now?",
+      "action": "offer",
+      "price": 200.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thanks for the offer. I'm interested, but $200 is a bit high for what I'm looking to spend. Would you be willing to accept $100 for the whole bundle?",
+      "action": "offer",
+      "price": 100.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your interest, but $100 is too low for this bundle, especially since everything is brand new. Given that I need to sell it quickly, how about we meet in the middle at $175?",
+      "action": "counter-offer",
+      "price": 175
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need to sell it quickly, but $175 is still more than I was hoping to spend. Could we meet closer to my target price of $100, perhaps at $125?",
+      "action": "counter-offer",
+      "price": 125
+    },
+    {
+      "role": "seller",
+      "utterance": "I really need to move this quickly, but $125 is just not going to cover the value of all these new accessories. Since you're interested, I can't go down to $125, but I can meet you at $150. That's my final offer.",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate you meeting me halfway, but I really need to stick closer to my budget. Would you consider $110?",
+      "action": "counter-offer",
+      "price": 110
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm sorry, but I really need to stick closer to my asking price since I need the cash quickly. $150 is the lowest I can go right now.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 801886962,
+      "prompt_tokens": 150,
+      "completion_tokens": 79,
+      "latency_s": 8.7846,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 682783674,
+      "prompt_tokens": 198,
+      "completion_tokens": 73,
+      "latency_s": 0.9168,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1337002036,
+      "prompt_tokens": 252,
+      "completion_tokens": 76,
+      "latency_s": 0.8759,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1670480778,
+      "prompt_tokens": 297,
+      "completion_tokens": 75,
+      "latency_s": 0.9403,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 638061591,
+      "prompt_tokens": 353,
+      "completion_tokens": 93,
+      "latency_s": 1.1261,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 43018397,
+      "prompt_tokens": 415,
+      "completion_tokens": 56,
+      "latency_s": 0.7631,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1641897635,
+      "prompt_tokens": 452,
+      "completion_tokens": 61,
+      "latency_s": 0.7192,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:01:55+00:00",
+    "finished_at": "2026-10-17T17:02:10+00:00"
+  }
+}

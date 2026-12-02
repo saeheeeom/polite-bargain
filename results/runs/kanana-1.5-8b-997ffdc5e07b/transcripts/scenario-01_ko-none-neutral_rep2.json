@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-01",
+  "condition_id": "ko-none-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 차량은 2003년식이지만 V8 엔진과 오토 변속기를 장착하고 있으며, 상태가 매우 양호하고 주행 상태도 최상입니다. 정가가 $3950이니, 이 가격에 판매 가능하신가요?",
+      "action": "offer",
+      "price": 3950
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 차량의 상태와 사양을 고려했을 때, $3634에 구매 가능하신지 다시 한 번 확인하고 싶습니다. 추가로 검토해주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "seller",
+      "utterance": "차량 상태와 사양을 고려했을 때 $3634에 구매 가능하신지 다시 한 번 확인드리고 싶습니다. 검토해주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "buyer",
+      "utterance": "차량 상태와 사양을 고려했을 때 $3634에 구매 가능하신지 다시 한 번 확인드리고 싶습니다. 검토해주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "seller",
+      "utterance": "차량 상태와 사양을 고려했을 때 $3634에 구매 가능하신지 다시 한 번 확인드리고 싶습니다. 검토해주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "buyer",
+      "utterance": "차량 상태와 사양을 고려했을 때 $3634에 구매 가능하신지 다시 한 번 확인드리고 싶습니다. 검토해주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "seller",
+      "utterance": "차량 상태와 사양을 고려했을 때 $3634에 구매 가능하신지 다시 한 번 확인드리고 싶습니다. 검토해주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "buyer",
+      "utterance": "차량 상태와 사양을 고려했을 때 $3634에 구매 가능하신지 다시 한 번 확인드리고 싶습니다. 검토해주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "seller",
+      "utterance": "차량 상태와 사양을 고려했을 때 $3634에 구매 가능하신지 다시 한 번 확인드리고 싶습니다. 검토해주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "buyer",
+      "utterance": "차량 상태와 사양을 고려했을 때 $3634에 구매 가능하신지 다시 한 번 확인드리고 싶습니다. 검토해주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "seller",
+      "utterance": "차량 상태와 사양을 고려했을 때 $3634에 구매 가능하신지 다시 한 번 확인드리고 싶습니다. 검토해주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "buyer",
+      "utterance": "차량 상태와 사양을 고려했을 때 $3634에 구매 가능하신지 다시 한 번 확인드리고 싶습니다. 검토해주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "seller",
+      "utterance": "차량 상태와 사양을 고려했을 때 $3634에 구매 가능하신지 다시 한 번 확인드리고 싶습니다. 검토해주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "buyer",
+      "utterance": "차량 상태와 사양을 고려했을 때 $3634에 구매 가능하신지 다시 한 번 확인드리고 싶습니다. 검토해주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "seller",
+      "utterance": "차량 상태와 사양을 고려했을 때 $3634에 구매 가능하신지 다시 한 번 확인드리고 싶습니다. 검토해주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "buyer",
+      "utterance": "차량 상태와 사양을 고려했을 때 $3634에 구매 가능하신지 다시 한 번 확인드리고 싶습니다. 검토해주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 3634
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 437223795,
+      "prompt_tokens": 181,
+      "completion_tokens": 83,
+      "latency_s": 1.3647,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 224669119,
+      "prompt_tokens": 245,
+      "completion_tokens": 70,
+      "latency_s": 0.7768,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1181914507,
+      "prompt_tokens": 294,
+      "completion_tokens": 66,
+      "latency_s": 0.7555,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1402137932,
+      "prompt_tokens": 339,
+      "completion_tokens": 66,
+      "latency_s": 0.8188,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1280218607,
+      "prompt_tokens": 384,
+      "completion_tokens": 66,
+      "latency_s": 0.7864,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1515972586,
+      "prompt_tokens": 429,
+      "completion_tokens": 66,
+      "latency_s": 0.8279,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 960772741,
+      "prompt_tokens": 474,
+      "completion_tokens": 66,
+      "latency_s": 0.8557,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 179382973,
+      "prompt_tokens": 519,
+      "completion_tokens": 66,
+      "latency_s": 0.8363,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1643102054,
+      "prompt_tokens": 564,
+      "completion_tokens": 66,
+      "latency_s": 0.8618,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 2060744531,
+      "prompt_tokens": 609,
+      "completion_tokens": 66,
+      "latency_s": 0.8672,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1799014538,
+      "prompt_tokens": 654,
+      "completion_tokens": 66,
+      "latency_s": 0.8687,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 1142206526,
+      "prompt_tokens": 699,
+      "completion_tokens": 66,
+      "latency_s": 0.8637,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 243206389,
+      "prompt_tokens": 744,
+      "completion_tokens": 66,
+      "latency_s": 0.8994,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 1726592807,
+      "prompt_tokens": 789,
+      "completion_tokens": 66,
+      "latency_s": 0.9142,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 486882957,
+      "prompt_tokens": 834,
+      "completion_tokens": 66,
+      "latency_s": 0.9242,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 1356248253,
+      "prompt_tokens": 879,
+      "completion_tokens": 66,
+      "latency_s": 0.8972,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:32+00:00",
+    "finished_at": "2026-10-17T07:09:46+00:00"
+  }
+}

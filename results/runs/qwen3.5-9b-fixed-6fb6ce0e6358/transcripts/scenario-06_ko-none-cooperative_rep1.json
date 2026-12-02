@@ -1,0 +1,63 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "ko-none-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "error": "protocol violation: opening_not_offer",
+      "raw": "{\n  \"utterance\": \"I'm interested in the 2014 Nissan Rogue, but I'm concerned about the rear accident history. Since you mentioned you bought it repaired, could you provide the repair records or an inspection report? Also, the JBL sound system is a nice feature, but I'd like to see the actual price of the vehicle first before we discuss the sound system's value.\",\n  \"action\": \"counter-offer\",\n  \"price\": 9500\n}"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1796294981,
+      "prompt_tokens": 211,
+      "completion_tokens": 91,
+      "latency_s": 2.7784,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 2087523031,
+      "prompt_tokens": 211,
+      "completion_tokens": 128,
+      "latency_s": 3.9595,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 698439060,
+      "prompt_tokens": 211,
+      "completion_tokens": 107,
+      "latency_s": 3.458,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:18+00:00",
+    "finished_at": "2026-10-17T16:56:28+00:00"
+  }
+}

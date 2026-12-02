@@ -1,0 +1,124 @@
+{
+  "scenario_id": "scenario-08",
+  "condition_id": "en-strong-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I can offer the unlocked Apple iPhone 7 Plus 128GB in Jet Black for $780, as you listed. Would you like to accept, reject, or make a counter-offer?",
+      "action": "offer",
+      "price": 780
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your listing, but my target price is $717. Would you accept $717 or make a counter-offer?",
+      "action": "offer",
+      "price": 780
+    },
+    {
+      "role": "seller",
+      "utterance": "My target price is $780, but I am open to accepting $717 or making a counter-offer if needed.",
+      "action": "counter-offer",
+      "price": 717
+    },
+    {
+      "role": "buyer",
+      "utterance": "I see your listed price is $780, but you are open to accepting $717. Would you like me to accept $717, or would you like to make a counter-offer for a price between $717 and $780?",
+      "action": "counter-offer",
+      "price": 717
+    },
+    {
+      "role": "seller",
+      "error": "No JSON object found in response: 'I would like to make a counter-offer for a price between $717 and $780. My counter-offer is $750.'",
+      "raw": "I would like to make a counter-offer for a price between $717 and $780. My counter-offer is $750."
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1603905456,
+      "prompt_tokens": 159,
+      "completion_tokens": 62,
+      "latency_s": 0.8043,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 645268349,
+      "prompt_tokens": 222,
+      "completion_tokens": 48,
+      "latency_s": 0.6396,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 2091555184,
+      "prompt_tokens": 233,
+      "completion_tokens": 49,
+      "latency_s": 0.6534,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 377168742,
+      "prompt_tokens": 281,
+      "completion_tokens": 72,
+      "latency_s": 0.9413,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 651465918,
+      "prompt_tokens": 314,
+      "completion_tokens": 55,
+      "latency_s": 0.7396,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 1,
+      "seed": 96828100,
+      "prompt_tokens": 314,
+      "completion_tokens": 25,
+      "latency_s": 0.3896,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 2,
+      "seed": 530454405,
+      "prompt_tokens": 314,
+      "completion_tokens": 28,
+      "latency_s": 0.4117,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:40+00:00",
+    "finished_at": "2026-10-17T07:09:44+00:00"
+  }
+}

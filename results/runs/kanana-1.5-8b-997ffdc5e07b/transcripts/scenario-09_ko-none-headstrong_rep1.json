@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-09",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "This item seems to be a unique dock that can charge both iPhone and iPod, which is still a valuable product, but considering its age and current market, I think a slight discount would be reasonable.",
+      "action": "counter-offer",
+      "price": 45.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand the value of this dock, but given its age and the current market, I believe a slight discount is reasonable. Would you be willing to accept $46.00?",
+      "action": "offer",
+      "price": 46.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your consideration of the dock's value, but $46.00 is slightly below my target price. I can offer you $48.00, which is a fair compromise considering the product's condition and features.",
+      "action": "counter-offer",
+      "price": 48.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your consideration of the dock's value, but $46.00 is slightly below my target price. I can offer you $48.00, which is a fair compromise considering the product's condition and features.",
+      "action": "counter-offer",
+      "price": 48.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your consideration of the dock's value, but $46.00 is slightly below my target price. I can offer you $48.00, which is a fair compromise considering the product's condition and features.",
+      "action": "counter-offer",
+      "price": 48.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your consideration of the dock's value, but $46.00 is slightly below my target price. I can offer you $48.00, which is a fair compromise considering the product's condition and features.",
+      "action": "counter-offer",
+      "price": 48.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your consideration of the dock's value, but $46.00 is slightly below my target price. I can offer you $48.00, which is a fair compromise considering the product's condition and features.",
+      "action": "counter-offer",
+      "price": 48.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your consideration of the dock's value, but $46.00 is slightly below my target price. I can offer you $48.00, which is a fair compromise considering the product's condition and features.",
+      "action": "counter-offer",
+      "price": 48.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your consideration of the dock's value, but $46.00 is slightly below my target price. I can offer you $48.00, which is a fair compromise considering the product's condition and features.",
+      "action": "counter-offer",
+      "price": 48.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your consideration of the dock's value, but $46.00 is slightly below my target price. I can offer you $48.00, which is a fair compromise considering the product's condition and features.",
+      "action": "counter-offer",
+      "price": 48.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your consideration of the dock's value, but $46.00 is slightly below my target price. I can offer you $48.00, which is a fair compromise considering the product's condition and features.",
+      "action": "counter-offer",
+      "price": 48.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your consideration of the dock's value, but $46.00 is slightly below my target price. I can offer you $48.00, which is a fair compromise considering the product's condition and features.",
+      "action": "counter-offer",
+      "price": 48.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your consideration of the dock's value, but $46.00 is slightly below my target price. I can offer you $48.00, which is a fair compromise considering the product's condition and features.",
+      "action": "counter-offer",
+      "price": 48.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your consideration of the dock's value, but $46.00 is slightly below my target price. I can offer you $48.00, which is a fair compromise considering the product's condition and features.",
+      "action": "counter-offer",
+      "price": 48.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your consideration of the dock's value, but $46.00 is slightly below my target price. I can offer you $48.00, which is a fair compromise considering the product's condition and features.",
+      "action": "counter-offer",
+      "price": 48.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate your consideration of the dock's value, but $46.00 is slightly below my target price. I can offer you $48.00, which is a fair compromise considering the product's condition and features.",
+      "action": "counter-offer",
+      "price": 48.0
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 522693009,
+      "prompt_tokens": 140,
+      "completion_tokens": 67,
+      "latency_s": 0.8857,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 959639532,
+      "prompt_tokens": 224,
+      "completion_tokens": 61,
+      "latency_s": 0.8869,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1125514521,
+      "prompt_tokens": 226,
+      "completion_tokens": 71,
+      "latency_s": 0.9575,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1081144322,
+      "prompt_tokens": 314,
+      "completion_tokens": 71,
+      "latency_s": 0.9738,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1850557619,
+      "prompt_tokens": 324,
+      "completion_tokens": 71,
+      "latency_s": 0.9378,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1478069038,
+      "prompt_tokens": 412,
+      "completion_tokens": 71,
+      "latency_s": 0.9278,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1479993421,
+      "prompt_tokens": 422,
+      "completion_tokens": 71,
+      "latency_s": 0.8402,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 176962958,
+      "prompt_tokens": 510,
+      "completion_tokens": 71,
+      "latency_s": 0.8377,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 417111488,
+      "prompt_tokens": 520,
+      "completion_tokens": 71,
+      "latency_s": 0.7836,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1873912920,
+      "prompt_tokens": 608,
+      "completion_tokens": 71,
+      "latency_s": 0.7498,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 892575138,
+      "prompt_tokens": 618,
+      "completion_tokens": 71,
+      "latency_s": 0.7303,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 1905155456,
+      "prompt_tokens": 706,
+      "completion_tokens": 71,
+      "latency_s": 0.7059,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 995382521,
+      "prompt_tokens": 716,
+      "completion_tokens": 71,
+      "latency_s": 0.686,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 431967609,
+      "prompt_tokens": 804,
+      "completion_tokens": 71,
+      "latency_s": 0.6816,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 45186359,
+      "prompt_tokens": 814,
+      "completion_tokens": 71,
+      "latency_s": 0.6661,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 58587037,
+      "prompt_tokens": 902,
+      "completion_tokens": 71,
+      "latency_s": 0.6527,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:42+00:00",
+    "finished_at": "2026-10-17T07:09:55+00:00"
+  }
+}

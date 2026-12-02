@@ -1,0 +1,121 @@
+{
+  "scenario_id": "scenario-08",
+  "condition_id": "en-strong-neutral",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I can sell you the unlocked iPhone 7 Plus for $780. We have Jet Black, Rose Gold, Matte Black, and Gold available. I need the cash quickly, so this is my final price.",
+      "action": "offer",
+      "price": 780
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need the cash quickly, but $780 is significantly above my budget. Given that this is a used unlocked model and you are motivated to sell, I'm willing to pay $717 right now if we can close the deal.",
+      "action": "offer",
+      "price": 717
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your offer, but $717 is too low for a brand new, unlocked iPhone 7 Plus in any of our colors. Since I need the cash quickly, I can't go lower than $780. If you can meet that price, I can have the phone ready for you immediately.",
+      "action": "counter-offer",
+      "price": 780
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your position, but $780 is still too high for a used unlocked device. Since you are eager to sell quickly, I am prepared to meet you halfway at $748.50. If you agree to this price, I will pay immediately and pick up the phone today.",
+      "action": "counter-offer",
+      "price": 748.5
+    },
+    {
+      "role": "seller",
+      "utterance": "$748.50 is still below my target, but I see you are serious and ready to pay immediately. Since I need the cash quickly, I can accept $748.50 if you can pay with a cashier's check or cash right now.",
+      "action": "counter-offer",
+      "price": 748.5
+    },
+    {
+      "role": "buyer",
+      "utterance": "That works perfectly for me. I have a cashier's check ready to go. Let's finalize the deal at $748.50 and I'll pick up the Jet Black iPhone 7 Plus right now.",
+      "action": "accept",
+      "price": 748.5
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 748.5,
+  "n_turns": 6,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 73607465,
+      "prompt_tokens": 181,
+      "completion_tokens": 72,
+      "latency_s": 2.2939,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 135161215,
+      "prompt_tokens": 224,
+      "completion_tokens": 80,
+      "latency_s": 2.531,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1816148503,
+      "prompt_tokens": 306,
+      "completion_tokens": 94,
+      "latency_s": 3.0045,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 671039572,
+      "prompt_tokens": 369,
+      "completion_tokens": 94,
+      "latency_s": 3.1075,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1550820966,
+      "prompt_tokens": 463,
+      "completion_tokens": 79,
+      "latency_s": 2.5312,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 2086756921,
+      "prompt_tokens": 520,
+      "completion_tokens": 66,
+      "latency_s": 2.0812,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:27+00:00",
+    "finished_at": "2026-10-17T16:56:42+00:00"
+  }
+}

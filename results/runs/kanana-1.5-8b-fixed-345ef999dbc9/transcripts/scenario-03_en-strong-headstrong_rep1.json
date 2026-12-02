@@ -1,0 +1,159 @@
+{
+  "scenario_id": "scenario-03",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I appreciate your interest. I can offer the T-Mobile LG V10 with both the folio and otter box cases, an external charger, and the book box, all in new condition, for $200. I need the cash quickly, so I cannot accept any lower than this price.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you need the money quickly, but $200 is significantly above my target. I'm willing to pay $150 if you can include both cases, the charger, and the book box. I'm not able to go above $160 for all of these items.",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your offer, but both cases, the charger, and the book box together are essential to the full value of the device in new condition. $150 is $50 less than my target price, and I'm not able to accept that for all items in new condition. However, I could consider letting you have everything for $160 if you pick up within the next few days.",
+      "action": "counter-offer",
+      "price": 160
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand that you want to sell everything in new condition, but $160 is still above my target price of $100. If you're willing to split the items up, I'd be willing to pay $60 for the folio case and box, $40 for the otter box and box, and $30 for the external charger and book box, for a total of $140. Otherwise, I'm not able to go above $100 for any single item or the full set at that price.",
+      "action": "counter-offer",
+      "price": 140
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you’re looking to save money by purchasing the items separately, but everything is being sold together in new condition, as a complete set. Splitting the items reduces their value in the eyes of a buyer since none of these (especially the two cases and the charger) function independently without the phone. If you’re set on buying separately, I can’t match that price for any single item at $60, $40, $30—those are far below market value for new condition. However, I am firm that the full set, as offered (both cases, charger, and box), is $200 or I can possibly go as low as $160 if you act quickly. Otherwise, I must insist on the full set at $200 or walk away.",
+      "action": "counter-offer",
+      "price": 160
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand that you see the value in keeping everything together, and I respect your position. However, $200 is still $100 above my target and more than I'm personally willing to spend for this set. If you're unwilling to split the items, I'm sorry but I can't meet $200. My absolute maximum for the complete set, as a one-time offer, is $130—this is my final offer on the full set. If you don't accept $130, I will have to reject the deal and look elsewhere.",
+      "action": "counter-offer",
+      "price": 130
+    },
+    {
+      "role": "seller",
+      "utterance": "Thank you for your final offer of $130. Given my need for quick cash and the fact that all items are in new condition, I must decline $130 as it is $70 below my target price and not enough to cover the full value, especially since everything is being sold together. If you are unable to meet $160 or $200, I will have to ask you to proceed with another buyer or look for a buyer who can meet my asking price for the set as a whole. I wish you the best of luck in finding a buyer who fits your needs.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1157419573,
+      "prompt_tokens": 156,
+      "completion_tokens": 61,
+      "latency_s": 0.7453,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 909685479,
+      "prompt_tokens": 156,
+      "completion_tokens": 83,
+      "latency_s": 0.7665,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "unknown_action"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 2085504973,
+      "prompt_tokens": 156,
+      "completion_tokens": 82,
+      "latency_s": 0.7845,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 126123223,
+      "prompt_tokens": 241,
+      "completion_tokens": 79,
+      "latency_s": 0.7774,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 2069784296,
+      "prompt_tokens": 296,
+      "completion_tokens": 98,
+      "latency_s": 1.0115,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 2015891058,
+      "prompt_tokens": 402,
+      "completion_tokens": 122,
+      "latency_s": 1.2803,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 355669410,
+      "prompt_tokens": 505,
+      "completion_tokens": 174,
+      "latency_s": 1.8038,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1892112734,
+      "prompt_tokens": 687,
+      "completion_tokens": 129,
+      "latency_s": 1.3442,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 994646167,
+      "prompt_tokens": 797,
+      "completion_tokens": 132,
+      "latency_s": 1.3829,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:04+00:00",
+    "finished_at": "2026-10-17T07:10:14+00:00"
+  }
+}

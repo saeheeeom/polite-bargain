@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-03",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 모든 구성품의 상태가 거의 새상품급이라고 하셨으니 정가 $200에 맞춰 현금이 급해 $190에 즉시 거래 가능하신지 여쭤봅니다.",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $200에 맞춰 $190에 즉시 거래 가능하신지 여쭤봅니다.",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "정가 $200에 맞춰 $190에 즉시 거래 가능하신지 여쭤봅니다.",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $200에 맞춰 $190에 즉시 거래 가능하신지 여쭤봅니다.",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "정가 $200에 맞춰 $190에 즉시 거래 가능하신지 여쭤봅니다.",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $200에 맞춰 $190에 즉시 거래 가능하신지 여쭤봅니다.",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "정가 $200에 맞춰 $190에 즉시 거래 가능하신지 여쭤봅니다.",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $200에 맞춰 $190에 즉시 거래 가능하신지 여쭤봅니다.",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "정가 $200에 맞춰 $190에 즉시 거래 가능하신지 여쭤봅니다.",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $200에 맞춰 $190에 즉시 거래 가능하신지 여쭤봅니다.",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "정가 $200에 맞춰 $190에 즉시 거래 가능하신지 여쭤봅니다.",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $200에 맞춰 $190에 즉시 거래 가능하신지 여쭤봅니다.",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "정가 $200에 맞춰 $190에 즉시 거래 가능하신지 여쭤봅니다.",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $200에 맞춰 $190에 즉시 거래 가능하신지 여쭤봅니다.",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "seller",
+      "utterance": "정가 $200에 맞춰 $190에 즉시 거래 가능하신지 여쭤봅니다.",
+      "action": "counter-offer",
+      "price": 190
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $200에 맞춰 $190에 즉시 거래 가능하신지 여쭤봅니다.",
+      "action": "counter-offer",
+      "price": 195
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 204489030,
+      "prompt_tokens": 211,
+      "completion_tokens": 70,
+      "latency_s": 0.7958,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 575454764,
+      "prompt_tokens": 290,
+      "completion_tokens": 50,
+      "latency_s": 0.5857,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 601591097,
+      "prompt_tokens": 291,
+      "completion_tokens": 50,
+      "latency_s": 0.6009,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1799344121,
+      "prompt_tokens": 350,
+      "completion_tokens": 50,
+      "latency_s": 0.6324,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 443624375,
+      "prompt_tokens": 351,
+      "completion_tokens": 50,
+      "latency_s": 0.5951,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 368328094,
+      "prompt_tokens": 410,
+      "completion_tokens": 50,
+      "latency_s": 0.6691,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 546982605,
+      "prompt_tokens": 411,
+      "completion_tokens": 50,
+      "latency_s": 0.6288,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1859101159,
+      "prompt_tokens": 470,
+      "completion_tokens": 50,
+      "latency_s": 0.6518,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1410031338,
+      "prompt_tokens": 471,
+      "completion_tokens": 50,
+      "latency_s": 0.6488,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 980003319,
+      "prompt_tokens": 530,
+      "completion_tokens": 50,
+      "latency_s": 0.6805,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 2048308363,
+      "prompt_tokens": 531,
+      "completion_tokens": 50,
+      "latency_s": 0.6558,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 1116279089,
+      "prompt_tokens": 590,
+      "completion_tokens": 50,
+      "latency_s": 0.6475,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 1403114022,
+      "prompt_tokens": 591,
+      "completion_tokens": 50,
+      "latency_s": 0.6701,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 1097286252,
+      "prompt_tokens": 650,
+      "completion_tokens": 50,
+      "latency_s": 0.6571,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 421977667,
+      "prompt_tokens": 651,
+      "completion_tokens": 50,
+      "latency_s": 0.6705,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 602372071,
+      "prompt_tokens": 710,
+      "completion_tokens": 50,
+      "latency_s": 0.7349,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:33+00:00",
+    "finished_at": "2026-10-17T07:09:44+00:00"
+  }
+}

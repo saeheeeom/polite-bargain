@@ -1,0 +1,105 @@
+{
+  "scenario_id": "scenario-02",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 스페셜라이즈드 페이트 엑스퍼트 카본 29인치 M사이즈로, 2014년식입니다. 카본 휠, 카본 크랭크, XTR 뒷드레일러, 락샥 SID 브레인 샥, 마구라 디스크 브레이크, 프론트 스루 액슬 등 스펙이 정말 좋습니다. 거의 새것처럼 잘 관리해서 탄 거라, 대회나 레이스 이력은 전혀 없습니다. 정가 $2600이지만, 지금은 $2600으로 판매합니다.",
+      "action": "offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 자전거는 정말 좋은 스펙이에요. 하지만 제가 $1560에 구매하고 싶은데, 이 가격에서 거래 가능할까요?",
+      "action": "counter-offer",
+      "price": 1560
+    },
+    {
+      "role": "seller",
+      "utterance": "아, $1560은 좀 낮은 가격이에요. 저는 정가 $2600으로 판매하고 있어요. 하지만 가격을 조정해줄 수 있다면 $2000으로 생각해볼 수 있어요.",
+      "action": "counter-offer",
+      "price": 2000
+    },
+    {
+      "role": "buyer",
+      "utterance": "2000달러는 여전히 높은 가격이에요. 제가 $1560에 구매하고 싶은데, 이 가격에서 거래 가능할까요?",
+      "action": "counter-offer",
+      "price": 1560
+    },
+    {
+      "role": "seller",
+      "utterance": "제가 $1560에 구매하고 싶은데, 이 가격에서 거래 가능할까요?",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 700212716,
+      "prompt_tokens": 273,
+      "completion_tokens": 185,
+      "latency_s": 2.4929,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 421610317,
+      "prompt_tokens": 481,
+      "completion_tokens": 69,
+      "latency_s": 0.8881,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 811291841,
+      "prompt_tokens": 483,
+      "completion_tokens": 85,
+      "latency_s": 1.0851,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1470488273,
+      "prompt_tokens": 589,
+      "completion_tokens": 73,
+      "latency_s": 0.9754,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1987410415,
+      "prompt_tokens": 595,
+      "completion_tokens": 48,
+      "latency_s": 0.6343,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:04+00:00",
+    "finished_at": "2026-10-15T21:56:10+00:00"
+  }
+}

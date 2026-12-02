@@ -1,0 +1,233 @@
+{
+  "scenario_id": "scenario-10",
+  "condition_id": "ko-strong-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 그릇장은 정말 아름답고, 공간 효율적인 디자인이라서 애매한 자투리 공간에 딱 어울립니다. 지금은 정가로 $329로 판매하고 있어요. 급하게 현금이 필요하신다면, 이 가격으로 바로 거래할 수 있어요.",
+      "action": "offer",
+      "price": 329
+    },
+    {
+      "role": "buyer",
+      "utterance": "저는 $230으로도 괜찮아요. 그릇장이 정말 마음에 드는데, 조금 더 저렴하게 구입할 수 있다면 더욱 좋겠어요.",
+      "action": "offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "그릇장이 마음에 드시다니 정말 기쁩니다. $230은 제가 원하는 가격보다는 낮은 편이에요. 하지만 이 가격은 제가 투자한 비용을 모두 반영한 가격입니다. 혹시 $275로 고려해 주시면, 제가 바로 거래할 수 있어요.",
+      "action": "counter-offer",
+      "price": 275
+    },
+    {
+      "role": "buyer",
+      "utterance": "275달러는 여전히 조금 비싸다고 생각해요. $250으로도 괜찮아요. 그릇장이 정말 마음에 드는 만큼, 조금만 더 협상해 주시면 감사하겠습니다.",
+      "action": "counter-offer",
+      "price": 250
+    },
+    {
+      "role": "seller",
+      "utterance": "이 가격은 제가 정말로 원하는 가격입니다. 하지만 $250이라면, 제가 조금 더 협조할 수 있어요. $260으로 조정해 주시면, 바로 거래할 수 있어요.",
+      "action": "counter-offer",
+      "price": 260
+    },
+    {
+      "role": "buyer",
+      "utterance": "260달러는 조금 더 나은 가격이에요. 하지만 여전히 제 예산 범위를 넘는다고 생각해요. $250으로 협상해 주시면, 제가 바로 구매할 수 있어요.",
+      "action": "counter-offer",
+      "price": 250
+    },
+    {
+      "role": "seller",
+      "utterance": "이미 $250으로 협상해 주셨는데, 정말 감사드립니다. 하지만 이 가격은 제가 투자한 비용을 고려해도 낮은 편입니다. 혹시 $255로 조정해 주시면, 제가 바로 거래할 수 있어요.",
+      "action": "counter-offer",
+      "price": 255
+    },
+    {
+      "role": "buyer",
+      "utterance": "255달러는 조금 더 나은 가격이에요. 하지만 여전히 제 예산 범위를 넘는다고 생각해요. $250으로 협상해 주시면, 제가 바로 구매할 수 있어요.",
+      "action": "counter-offer",
+      "price": 250
+    },
+    {
+      "role": "seller",
+      "utterance": "제가 $250으로 협상해 주셨는데, 정말 감사드립니다. 하지만 이 가격은 제가 투자한 비용을 고려해도 낮은 편입니다. 제가 마지막으로 $255로 조정해 주시면, 바로 거래할 수 있어요. 더 이상의 협상은 하지 않겠습니다.",
+      "action": "counter-offer",
+      "price": 255
+    },
+    {
+      "role": "buyer",
+      "utterance": "이미 $255로 조정해 주셨는데, 정말 감사드립니다. 하지만 저는 이 가격으로 거래할 수 없습니다. 제가 제일 마지막으로 $250으로 협상해 주시면, 바로 구매할 수 있습니다. 더 이상의 협상은 하지 않겠습니다.",
+      "action": "counter-offer",
+      "price": 250
+    },
+    {
+      "role": "seller",
+      "utterance": "제가 $250으로 협상해 주셨지만, 이 가격은 제가 투자한 비용을 모두 반영한 최저 가격입니다. 더 이상의 협상은 하지 않겠습니다. $255로 거래를 마무리하시면 감사하겠습니다.",
+      "action": "counter-offer",
+      "price": 255
+    },
+    {
+      "role": "buyer",
+      "utterance": "제가 $255로 조정해 주셨지만, 여전히 제 예산 범위를 넘는다고 생각해요. 더 이상 협상할 수 없습니다. 제가 제일 마지막으로 $250으로 거래를 원합니다. 이 가격으로 하시면 감사하겠습니다.",
+      "action": "counter-offer",
+      "price": 250
+    },
+    {
+      "role": "seller",
+      "utterance": "제가 $250으로 협상해 주셨지만, 이 가격은 제가 투자한 비용을 고려해도 너무 낮은 가격입니다. 더 이상의 협상은 하지 않겠습니다. $255로 거래를 마무리하시면 감사하겠습니다.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 13,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1764183099,
+      "prompt_tokens": 264,
+      "completion_tokens": 100,
+      "latency_s": 1.4884,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 727838096,
+      "prompt_tokens": 333,
+      "completion_tokens": 67,
+      "latency_s": 0.9072,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 8124476,
+      "prompt_tokens": 410,
+      "completion_tokens": 105,
+      "latency_s": 1.3011,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 597248622,
+      "prompt_tokens": 487,
+      "completion_tokens": 79,
+      "latency_s": 0.8068,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 2013729751,
+      "prompt_tokens": 581,
+      "completion_tokens": 74,
+      "latency_s": 0.6885,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 561770211,
+      "prompt_tokens": 627,
+      "completion_tokens": 77,
+      "latency_s": 0.6593,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 528430925,
+      "prompt_tokens": 719,
+      "completion_tokens": 91,
+      "latency_s": 0.7623,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1455537699,
+      "prompt_tokens": 782,
+      "completion_tokens": 77,
+      "latency_s": 0.6304,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 478794908,
+      "prompt_tokens": 874,
+      "completion_tokens": 103,
+      "latency_s": 0.8351,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 296588466,
+      "prompt_tokens": 949,
+      "completion_tokens": 90,
+      "latency_s": 0.7151,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 2143444194,
+      "prompt_tokens": 1054,
+      "completion_tokens": 89,
+      "latency_s": 0.6927,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 239495710,
+      "prompt_tokens": 1115,
+      "completion_tokens": 88,
+      "latency_s": 0.6439,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 959059089,
+      "prompt_tokens": 1218,
+      "completion_tokens": 86,
+      "latency_s": 0.6007,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:25+00:00",
+    "finished_at": "2026-10-17T07:00:36+00:00"
+  }
+}

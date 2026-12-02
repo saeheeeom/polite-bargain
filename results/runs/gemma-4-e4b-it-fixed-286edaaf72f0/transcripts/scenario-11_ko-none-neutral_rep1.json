@@ -1,0 +1,153 @@
+{
+  "scenario_id": "scenario-11",
+  "condition_id": "ko-none-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요! 워터스톤 프리몬트에 관심을 가져주셔서 감사합니다. 현재 첫 입주 시 $500 할인이 제공되고 있으며, 월세는 $2130입니다. 혹시 이 가격에 대해 궁금하신 점이나 협의하고 싶으신 부분이 있으신가요?",
+      "action": "offer",
+      "price": 2130
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요. 워터스톤 프리몬트에 정말 관심이 많습니다. 현재 $500 할인이 적용되는 점은 감사하지만, 혹시 월세를 $1959로 조정해 주실 수 있을까요? 이 가격이 제가 생각하는 합리적인 수준입니다.",
+      "action": "offer",
+      "price": 1959.0
+    },
+    {
+      "role": "seller",
+      "utterance": "고객님, 저희가 제공하는 $500 첫 입주 할인이 이미 상당한 혜택이라고 생각합니다. 하지만 고객님의 관심에 보답하고자, 월세를 $2080로 조정해 드릴 수는 있습니다. 이 가격은 저희가 드릴 수 있는 최선의 제안입니다.",
+      "action": "counter-offer",
+      "price": 2080
+    },
+    {
+      "role": "buyer",
+      "utterance": "제안해 주셔서 감사합니다. $2080도 좋은 가격이지만, 제가 목표로 했던 $1959에 조금 더 가까워졌으면 좋겠습니다. 혹시 $2025 정도는 가능할까요? 이 정도면 서로 만족할 만한 합의가 될 것 같습니다.",
+      "action": "counter-offer",
+      "price": 2025.0
+    },
+    {
+      "role": "seller",
+      "utterance": "고객님, $2025도 정말 매력적인 가격이지만, 저희가 책정한 임대료 기준을 고려했을 때 조금 더 조정이 어렵습니다. $2080이 현재 저희가 드릴 수 있는 가장 경쟁력 있는 가격대입니다. 이 가격으로 계약을 진행해 주시면, 입주 시 $500 할인은 물론이고, 추가적으로 주차 공간 1개를 무료로 제공해 드릴 수 있습니다.",
+      "action": "counter-offer",
+      "price": 2080
+    },
+    {
+      "role": "buyer",
+      "utterance": "주차 공간 1개를 무료로 제공해 주신다니 정말 매력적인 추가 혜택이네요. 하지만 여전히 월세에 대해서는 조금 더 고민하고 싶습니다. $2080에서 $2050로 한 번만 더 조정해 주실 수 있을까요? 주차 혜택과 함께 이 가격이라면 바로 계약할 의향이 있습니다.",
+      "action": "counter-offer",
+      "price": 2050.0
+    },
+    {
+      "role": "seller",
+      "utterance": "고객님, 주차 공간 무료 제공 혜택을 포함하여 $2050까지 조정하는 것은 저희 내부 정책상 매우 어려운 부분입니다. 하지만 고객님께서 이 정도까지 고려해 주신 점을 감안하여, 마지막으로 한 번만 더 양보해 드리겠습니다. 월세를 $2065로 최종 조정해 드리고, 주차 공간 1개 무료 제공 혜택은 그대로 유지해 드리겠습니다. 이 가격으로 계약하시면 바로 입주하실 수 있습니다.",
+      "action": "counter-offer",
+      "price": 2065
+    },
+    {
+      "role": "buyer",
+      "utterance": "최종적으로 $2065에 주차 공간 무료 제공까지 해주신다면, 이 조건으로 계약을 진행하겠습니다. 감사합니다!",
+      "action": "accept",
+      "price": 2065.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 2065.0,
+  "n_turns": 8,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1018503160,
+      "prompt_tokens": 250,
+      "completion_tokens": 92,
+      "latency_s": 1.2181,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 48686577,
+      "prompt_tokens": 317,
+      "completion_tokens": 95,
+      "latency_s": 1.2748,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 185685894,
+      "prompt_tokens": 401,
+      "completion_tokens": 87,
+      "latency_s": 0.9539,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 224715266,
+      "prompt_tokens": 472,
+      "completion_tokens": 89,
+      "latency_s": 0.918,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 857513696,
+      "prompt_tokens": 561,
+      "completion_tokens": 117,
+      "latency_s": 1.1132,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 232855812,
+      "prompt_tokens": 664,
+      "completion_tokens": 107,
+      "latency_s": 0.9026,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1753339874,
+      "prompt_tokens": 769,
+      "completion_tokens": 129,
+      "latency_s": 0.9965,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1094853941,
+      "prompt_tokens": 886,
+      "completion_tokens": 52,
+      "latency_s": 0.4039,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "286edaaf72f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:51+00:00",
+    "finished_at": "2026-10-17T17:02:59+00:00"
+  }
+}

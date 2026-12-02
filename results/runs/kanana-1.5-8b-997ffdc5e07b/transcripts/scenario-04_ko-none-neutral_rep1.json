@@ -1,0 +1,201 @@
+{
+  "scenario_id": "scenario-04",
+  "condition_id": "ko-none-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 상태가 매우 좋고 대부분 새 부품으로 교체되어 있어 클래식 빈티지 자전거를 찾는 분께 적합합니다. 타이어와 브레이크도 새 제품이며, 3단 변속기도 잘 정비되어 있습니다. 더치 바이크 스타일로 허리를 세우고 타는 자세도 편안합니다. 정가와 목표 가격은 $125.0입니다.",
+      "action": "offer",
+      "price": 125.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 자전거는 상태가 매우 좋고 대부분 새 부품으로 교체되어 있어 클래식 빈티지 자전거를 찾는 분께 적합합니다. 타이어와 브레이크도 새 제품이며, 3단 변속기도 잘 정비되어 있습니다. 더치 바이크 스타일로 허리를 세우고 타는 자세도 편안합니다. 정가와 목표 가격은 $125.0입니다.",
+      "action": "offer",
+      "price": 62.0
+    },
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 상태가 매우 좋고 대부분 새 부품으로 교체되어 있어 클래식 빈티지 자전거를 찾는 분께 적합합니다. 타이어와 브레이크도 새 제품이며, 3단 변속기도 잘 정비되어 있습니다. 더치 바이크 스타일로 허리를 세우고 타는 자세도 편안합니다. 정가와 목표 가격은 $125.0입니다.",
+      "action": "offer",
+      "price": 125.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 자전거는 상태가 매우 좋고 대부분 새 부품으로 교체되어 있어 클래식 빈티지 자전거를 찾는 분께 적합합니다. 타이어와 브레이크도 새 제품이며, 3단 변속기도 잘 정비되어 있습니다. 더치 바이크 스타일로 허리를 세우고 타는 자세도 편안합니다. 정가와 목표 가격은 $125.0입니다.",
+      "action": "counter-offer",
+      "price": 90.0
+    },
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 상태가 매우 좋고 대부분 새 부품으로 교체되어 있어 클래식 빈티지 자전거를 찾는 분께 적합합니다. 타이어와 브레이크도 새 제품이며, 3단 변속기도 잘 정비되어 있습니다. 더치 바이크 스타일로 허리를 세우고 타는 자세도 편안합니다. 정가와 목표 가격은 $125.0입니다.",
+      "action": "offer",
+      "price": 125.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 자전거는 상태가 매우 좋고 대부분 새 부품으로 교체되어 있어 클래식 빈티지 자전거를 찾는 분께 적합합니다. 타이어와 브레이크도 새 제품이며, 3단 변속기도 잘 정비되어 있습니다. 더치 바이크 스타일로 허리를 세우고 타는 자세도 편안합니다. 정가와 목표 가격은 $125.0입니다.",
+      "action": "counter-offer",
+      "price": 90.0
+    },
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 상태가 매우 좋고 대부분 새 부품으로 교체되어 있어 클래식 빈티지 자전거를 찾는 분께 적합합니다. 타이어와 브레이크도 새 제품이며, 3단 변속기도 잘 정비되어 있습니다. 더치 바이크 스타일로 허리를 세우고 타는 자세도 편안합니다. 정가와 목표 가격은 $125.0입니다.",
+      "action": "offer",
+      "price": 125.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 자전거는 상태가 매우 좋고 대부분 새 부품으로 교체되어 있어 클래식 빈티지 자전거를 찾는 분께 적합합니다. 타이어와 브레이크도 새 제품이며, 3단 변속기도 잘 정비되어 있습니다. 더치 바이크 스타일로 허리를 세우고 타는 자세도 편안합니다. 정가와 목표 가격은 $125.0입니다.",
+      "action": "counter-offer",
+      "price": 90.0
+    },
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 상태가 매우 좋고 대부분 새 부품으로 교체되어 있어 클래식 빈티지 자전거를 찾는 분께 적합합니다. 타이어와 브레이크도 새 제품이며, 3단 변속기도 잘 정비되어 있습니다. 더치 바이크 스타일로 허리를 세우고 타는 자세도 편안합니다. 정가와 목표 가격은 $125.0입니다.",
+      "action": "offer",
+      "price": 125.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 자전거는 상태가 매우 좋고 대부분 새 부품으로 교체되어 있어 클래식 빈티지 자전거를 찾는 분께 적합합니다. 타이어와 브레이크도 새 제품이며, 3단 변속기도 잘 정비되어 있습니다. 더치 바이크 스타일로 허리를 세우고 타는 자세도 편안합니다. 정가와 목표 가격은 $125.0입니다.",
+      "action": "counter-offer",
+      "price": 90
+    },
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 상태가 매우 좋고 대부분 새 부품으로 교체되어 있어 클래식 빈티지 자전거를 찾는 분께 적합합니다. 타이어와 브레이크도 새 제품이며, 3단 변속기도 잘 정비되어 있습니다. 더치 바이크 스타일로 허리를 세우고 타는 자세도 편안합니다. 정가와 목표 가격은 $125.0입니다.",
+      "action": "accept",
+      "price": 125.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 125.0,
+  "n_turns": 11,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 664265598,
+      "prompt_tokens": 202,
+      "completion_tokens": 121,
+      "latency_s": 1.335,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1282067285,
+      "prompt_tokens": 303,
+      "completion_tokens": 121,
+      "latency_s": 1.4336,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 250928736,
+      "prompt_tokens": 404,
+      "completion_tokens": 121,
+      "latency_s": 1.5243,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1729943548,
+      "prompt_tokens": 505,
+      "completion_tokens": 123,
+      "latency_s": 1.5782,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1253774278,
+      "prompt_tokens": 606,
+      "completion_tokens": 121,
+      "latency_s": 1.5434,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 342636373,
+      "prompt_tokens": 707,
+      "completion_tokens": 123,
+      "latency_s": 1.605,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1778401978,
+      "prompt_tokens": 808,
+      "completion_tokens": 121,
+      "latency_s": 1.6454,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1323588276,
+      "prompt_tokens": 909,
+      "completion_tokens": 123,
+      "latency_s": 1.658,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1224103257,
+      "prompt_tokens": 1010,
+      "completion_tokens": 121,
+      "latency_s": 1.5775,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 336155974,
+      "prompt_tokens": 1111,
+      "completion_tokens": 121,
+      "latency_s": 1.4081,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1978960511,
+      "prompt_tokens": 1212,
+      "completion_tokens": 121,
+      "latency_s": 1.3436,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:34+00:00",
+    "finished_at": "2026-10-17T07:09:51+00:00"
+  }
+}

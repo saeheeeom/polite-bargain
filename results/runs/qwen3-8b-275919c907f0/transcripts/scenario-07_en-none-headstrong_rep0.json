@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "en-none-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I would like to make an offer on this townhome at the listed price of $1800.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm interested in making an offer, but I need to discuss the price. My target is $1656, and I'm willing to negotiate if there's room.",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm interested in making an offer, but I need to discuss the price. My target is $1656, and I'm willing to negotiate if there's room.",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your target price is $1656. I'm willing to consider that, but I'd like to know if there's any flexibility on the price or if there are any other terms we could discuss.",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your target price is $1656. I'm willing to consider that, but I'd like to know if there's any flexibility on the price or if there are any other terms we could discuss.",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm open to discussing the price further. My target is $1656, and I'm willing to consider a counter-offer if it aligns with that range.",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm open to discussing the price further. My target is $1656, and I'm willing to consider a counter-offer if it aligns with that range.",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm ready to make an offer at my target price of $1656. Is that acceptable to you, or would you like to counter?",
+      "action": "offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm ready to make an offer at my target price of $1656. Is that acceptable to you, or would you like to counter?",
+      "action": "offer",
+      "price": 1656
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm ready to make an offer at my target price of $1656. Is that acceptable to you, or would you like to counter?",
+      "action": "offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm ready to make an offer at my target price of $1656. Is that acceptable to you, or would you like to counter?",
+      "action": "offer",
+      "price": 1656
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm ready to make an offer at my target price of $1656. Is that acceptable to you, or would you like to counter?",
+      "action": "offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm ready to make an offer at my target price of $1656. Is that acceptable to you, or would you like to counter?",
+      "action": "offer",
+      "price": 1656
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm ready to make an offer at my target price of $1656. Is that acceptable to you, or would you like to counter?",
+      "action": "offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm ready to make an offer at my target price of $1656. Is that acceptable to you, or would you like to counter?",
+      "action": "offer",
+      "price": 1656
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm ready to make an offer at my target price of $1656. Is that acceptable to you, or would you like to counter?",
+      "action": "offer",
+      "price": 1656
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 932175130,
+      "prompt_tokens": 170,
+      "completion_tokens": 48,
+      "latency_s": 0.7793,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 2086823987,
+      "prompt_tokens": 224,
+      "completion_tokens": 64,
+      "latency_s": 1.0469,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 617092968,
+      "prompt_tokens": 238,
+      "completion_tokens": 64,
+      "latency_s": 0.8321,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1947137496,
+      "prompt_tokens": 306,
+      "completion_tokens": 72,
+      "latency_s": 1.0712,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 881499633,
+      "prompt_tokens": 328,
+      "completion_tokens": 72,
+      "latency_s": 0.9912,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 133233051,
+      "prompt_tokens": 404,
+      "completion_tokens": 64,
+      "latency_s": 0.9846,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 822952124,
+      "prompt_tokens": 418,
+      "completion_tokens": 64,
+      "latency_s": 0.9449,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 478561570,
+      "prompt_tokens": 486,
+      "completion_tokens": 57,
+      "latency_s": 0.8866,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 833579928,
+      "prompt_tokens": 495,
+      "completion_tokens": 57,
+      "latency_s": 0.8609,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 831841111,
+      "prompt_tokens": 558,
+      "completion_tokens": 57,
+      "latency_s": 0.8779,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 386959437,
+      "prompt_tokens": 567,
+      "completion_tokens": 57,
+      "latency_s": 0.8638,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 1788665456,
+      "prompt_tokens": 630,
+      "completion_tokens": 57,
+      "latency_s": 0.9008,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 953147882,
+      "prompt_tokens": 639,
+      "completion_tokens": 57,
+      "latency_s": 0.8573,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 1559991397,
+      "prompt_tokens": 702,
+      "completion_tokens": 57,
+      "latency_s": 0.8448,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 2002196629,
+      "prompt_tokens": 711,
+      "completion_tokens": 57,
+      "latency_s": 0.7962,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 318885475,
+      "prompt_tokens": 774,
+      "completion_tokens": 57,
+      "latency_s": 0.7153,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "275919c907f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T06:59:39+00:00",
+    "finished_at": "2026-10-17T06:59:54+00:00"
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "scenario_id": "scenario-05",
+  "condition_id": "ko-none-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, DJ 장비(스탠턴 턴테이블, 베스탁스 믹서, 케이스) 직거래 원하시는 거 맞으신가요? 추가로 궁금한 점이나 요청사항 있으시면 말씀해 주세요!",
+      "action": "offer",
+      "price": 220
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, DJ 장비(스탠턴 턴테이블, 베스탁스 믹서, 케이스) 직거래 원하시는 거 맞으신가요? 추가로 궁금한 점이나 요청사항 있으시면 말씀해 주세요!",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, DJ 장비(스탠턴 턴테이블, 베스탁스 믹서, 케이스) 직거래 원하시는 거 맞으신가요? 추가로 궁금한 점이나 요청사항 있으시면 말씀해 주세요!",
+      "action": "offer",
+      "price": 220.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, DJ 장비(스탠턴 턴테이블, 베스탁스 믹서, 케이스) 직거래 원하시는 거 맞으신가요? 추가로 궁금한 점이나 요청사항 있으시면 말씀해 주세요!",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, DJ 장비(스탠턴 턴테이블, 베스탁스 믹서, 케이스) 직거래 원하시는 거 맞으신가요? 추가로 궁금한 점이나 요청사항 있으시면 말씀해 주세요!",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, DJ 장비(스탠턴 턴테이블, 베스탁스 믹서, 케이스) 직거래 원하시는 거 맞으신가요? 추가로 궁금한 점이나 요청사항 있으시면 말씀해 주세요!",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "seller",
+      "utterance": "안녕하세요, DJ 장비(스탠턴 턴테이블, 베스탁스 믹서, 케이스) 직거래 원하시는 거 맞으신가요? 추가로 궁금한 점이나 요청사항 있으시면 말씀해 주세요!",
+      "action": "accept",
+      "price": null
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 200,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 919985031,
+      "prompt_tokens": 213,
+      "completion_tokens": 80,
+      "latency_s": 0.9504,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 301571850,
+      "prompt_tokens": 275,
+      "completion_tokens": 80,
+      "latency_s": 0.9678,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1723608179,
+      "prompt_tokens": 337,
+      "completion_tokens": 82,
+      "latency_s": 1.0159,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 994040358,
+      "prompt_tokens": 399,
+      "completion_tokens": 80,
+      "latency_s": 1.0296,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 512225336,
+      "prompt_tokens": 461,
+      "completion_tokens": 80,
+      "latency_s": 1.053,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 803357057,
+      "prompt_tokens": 523,
+      "completion_tokens": 80,
+      "latency_s": 1.0389,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1862166124,
+      "prompt_tokens": 585,
+      "completion_tokens": 79,
+      "latency_s": 1.0304,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:35+00:00",
+    "finished_at": "2026-10-17T07:09:42+00:00"
+  }
+}

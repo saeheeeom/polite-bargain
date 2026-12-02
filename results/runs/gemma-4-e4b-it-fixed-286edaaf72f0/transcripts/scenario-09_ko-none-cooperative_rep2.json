@@ -1,0 +1,137 @@
+{
+  "scenario_id": "scenario-09",
+  "condition_id": "ko-none-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "제가 이 소니 아이폰 알람시계 독을 $50에 판매하고 싶은데, 이 가격이 괜찮으신가요?",
+      "action": "offer",
+      "price": 50.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "감사합니다. 제품은 마음에 드는데, 혹시 조금 더 할인해 주실 수 있을까요? $46 정도 생각하고 있었거든요.",
+      "action": "counter-offer",
+      "price": 46.0
+    },
+    {
+      "role": "seller",
+      "utterance": "음... $46은 조금 어렵네요. 하지만 제가 마지막으로 $48까지는 맞춰드릴 수 있을 것 같아요. 이 가격이 괜찮으신가요?",
+      "action": "counter-offer",
+      "price": 48.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "음... $48도 괜찮긴 하지만, 저희도 빨리 거래를 마무리하고 싶어서요. 혹시 $47.50은 어떠세요? 이 정도면 서로 만족할 수 있을 것 같아요.",
+      "action": "counter-offer",
+      "price": 47.5
+    },
+    {
+      "role": "seller",
+      "utterance": "죄송하지만, 제가 정가 $50에서 최대한 맞춰드리고 싶은데, $47.50은 조금 부담스럽네요. $48에 거래하시면 바로 처리해 드릴 수 있습니다.",
+      "action": "counter-offer",
+      "price": 48.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "알겠습니다. $48에 거래하는 것도 좋은 선택이긴 하지만, 저희도 이 제품을 정말 원하고 있어서요. $47에 최종적으로 맞춰주시면 바로 결제하겠습니다. 이 가격이 저희가 드릴 수 있는 최대치일 것 같습니다.",
+      "action": "counter-offer",
+      "price": 47.0
+    },
+    {
+      "role": "seller",
+      "utterance": "정말 죄송하지만, $47은 제가 드릴 수 있는 최저가보다 조금 낮은 것 같습니다. $48이 제가 드릴 수 있는 가장 좋은 조건입니다. 이 가격으로 결정해 주시면 감사하겠습니다.",
+      "action": "reject",
+      "price": 48.0
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1412176275,
+      "prompt_tokens": 153,
+      "completion_tokens": 59,
+      "latency_s": 0.7848,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1895288383,
+      "prompt_tokens": 223,
+      "completion_tokens": 63,
+      "latency_s": 0.8362,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 108764258,
+      "prompt_tokens": 245,
+      "completion_tokens": 58,
+      "latency_s": 0.7202,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1976931994,
+      "prompt_tokens": 322,
+      "completion_tokens": 68,
+      "latency_s": 0.9178,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1471358199,
+      "prompt_tokens": 357,
+      "completion_tokens": 66,
+      "latency_s": 0.8874,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1317225776,
+      "prompt_tokens": 442,
+      "completion_tokens": 78,
+      "latency_s": 0.9846,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1753547272,
+      "prompt_tokens": 487,
+      "completion_tokens": 67,
+      "latency_s": 1.0075,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "286edaaf72f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:46+00:00",
+    "finished_at": "2026-10-17T17:02:53+00:00"
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "scenario_id": "scenario-08",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "Hi, I'm looking to buy the iPhone 7 Plus. Is the $780.0 price firm, or is there any flexibility since I'm looking to purchase quickly?",
+      "action": "offer",
+      "price": 780.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate you letting me know you're looking to buy quickly. While $780 is the listed price, I was really hoping we could get closer to $717 for this phone. Would you be willing to meet me there?",
+      "action": "offer",
+      "price": 717.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you're hoping for a lower price, but my budget is set at the listed price of $780 since I need to close this deal quickly. Can you accept $780?",
+      "action": "counter-offer",
+      "price": 780.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your budget, but honestly, $780 is a bit higher than I was hoping to spend. I really feel that $717 is a fair price for this unlocked, brand new device. Could you reconsider that figure for me?",
+      "action": "counter-offer",
+      "price": 717.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I really need to move fast on this, and $780 is what I'm prepared to pay right now. If you can accept $780, we can finalize this immediately.",
+      "action": "counter-offer",
+      "price": 780
+    },
+    {
+      "role": "buyer",
+      "utterance": "I really do want to make this work for both of us, but $780 is stretching my budget quite a bit. If we could meet somewhere in the middle, say $750, would that be something you could consider? I'm willing to move a little, but I'm not quite at $780 yet.",
+      "action": "counter-offer",
+      "price": 750
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate you meeting me halfway, but since I need the cash quickly and the listing price is $780, I really need to stick to that to make this a fast sale for both of us. Can you accept $780?",
+      "action": "counter-offer",
+      "price": 780
+    },
+    {
+      "role": "buyer",
+      "error": "No JSON object found in response: \"(Sighs audibly) Look, I really want to get this done today, and I see you're firm on $780. To make this happen right now, I suppose I could stretch a little more, but I really don't want to go much higher than I initially hoped. How about we settle at $765? That's the absolute highest I can go while still feeling like a good deal for me.\"",
+      "raw": "(Sighs audibly) Look, I really want to get this done today, and I see you're firm on $780. To make this happen right now, I suppose I could stretch a little more, but I really don't want to go much higher than I initially hoped. How about we settle at $765? That's the absolute highest I can go while still feeling like a good deal for me."
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1243117902,
+      "prompt_tokens": 169,
+      "completion_tokens": 69,
+      "latency_s": 0.8299,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1754000808,
+      "prompt_tokens": 234,
+      "completion_tokens": 80,
+      "latency_s": 0.9835,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1205000966,
+      "prompt_tokens": 268,
+      "completion_tokens": 74,
+      "latency_s": 0.8249,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 2059391301,
+      "prompt_tokens": 336,
+      "completion_tokens": 83,
+      "latency_s": 1.0085,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1525826189,
+      "prompt_tokens": 371,
+      "completion_tokens": 70,
+      "latency_s": 0.858,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 362150011,
+      "prompt_tokens": 437,
+      "completion_tokens": 64,
+      "latency_s": 0.8032,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 1,
+      "seed": 425531407,
+      "prompt_tokens": 437,
+      "completion_tokens": 101,
+      "latency_s": 1.2082,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1484556482,
+      "prompt_tokens": 492,
+      "completion_tokens": 80,
+      "latency_s": 0.8541,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1175757473,
+      "prompt_tokens": 568,
+      "completion_tokens": 80,
+      "latency_s": 0.8939,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 1,
+      "seed": 584755732,
+      "prompt_tokens": 568,
+      "completion_tokens": 78,
+      "latency_s": 0.7742,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 2,
+      "seed": 1709216657,
+      "prompt_tokens": 568,
+      "completion_tokens": 93,
+      "latency_s": 0.7566,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:13+00:00",
+    "finished_at": "2026-10-17T17:02:23+00:00"
+  }
+}

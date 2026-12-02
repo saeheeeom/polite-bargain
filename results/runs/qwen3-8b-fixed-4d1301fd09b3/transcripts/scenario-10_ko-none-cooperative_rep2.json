@@ -1,0 +1,89 @@
+{
+  "scenario_id": "scenario-10",
+  "condition_id": "ko-none-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 그릇장은 정말 아름답고, 공간을 효율적으로 활용할 수 있는 디자인입니다. 제가 $329로 구입할 수 있을까요?",
+      "action": "offer",
+      "price": 329
+    },
+    {
+      "role": "buyer",
+      "utterance": "아, 정말 아름다운 그릇장이네요. 제가 $230에 구매할 수 있을까요? 이 가격이 조금은 저렴하지만, 상태가 정말 좋아서 마음에 듭니다.",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "아, $230은 조금 낮은 가격이에요. 하지만 당신이 진심이라면 $275로 조정해줄 수 있어요. 상태가 정말 좋은데, 이 가격으로 받아주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 275
+    },
+    {
+      "role": "buyer",
+      "utterance": "네, $275는 더 나은 가격이에요. 제가 그 가격으로 받아들일 수 있습니다. 감사합니다.",
+      "action": "accept",
+      "price": null
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 275,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1305595181,
+      "prompt_tokens": 253,
+      "completion_tokens": 64,
+      "latency_s": 1.0961,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 630412333,
+      "prompt_tokens": 349,
+      "completion_tokens": 75,
+      "latency_s": 1.1328,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 154545924,
+      "prompt_tokens": 369,
+      "completion_tokens": 76,
+      "latency_s": 0.9886,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1067380555,
+      "prompt_tokens": 482,
+      "completion_tokens": 48,
+      "latency_s": 0.5888,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:25+00:00",
+    "finished_at": "2026-10-17T07:00:29+00:00"
+  }
+}

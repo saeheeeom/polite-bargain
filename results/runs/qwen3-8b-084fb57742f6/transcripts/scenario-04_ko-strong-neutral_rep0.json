@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-04",
+  "condition_id": "ko-strong-neutral",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 블랙 라레이 3단 자전거는 60~70년대 클래식 빈티지 제품으로, 상태가 매우 양호합니다. 대부분의 부품은 새 제품으로 교체되어 완전히 정비되었습니다. 타이어와 브레이크는 새 제품이고, 3단 변속기 역시 정상적으로 작동합니다. 편안한 승차 자세로 허리를 세우고 타는 더치 바이크 스타일의 자전거입니다. 정가 $125입니다. 급하게 현금이 필요해서, 이 가격으로 바로 판매하고 싶습니다.",
+      "action": "offer",
+      "price": 125
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 자전거는 상태가 매우 양호하고 대부분의 부품이 새로 교체되어 완전히 정비되었습니다. 타이어와 브레이크도 새 제품이고, 3단 변속기 역시 잘 작동합니다. 더치 바이크 스타일로 편안한 승차 자세입니다. 정가 $125이지만, 급하게 현금이 필요해서 $62로 판매하고 싶습니다.",
+      "action": "offer",
+      "price": 62
+    },
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 상태가 매우 양호하고 대부분의 부품이 새로 교체되어 완전히 정비되었습니다. 타이어와 브레이크도 새 제품이고, 3단 변속기 역시 잘 작동합니다. 더치 바이크 스타일로 편안한 승차 자세입니다. 정가 $125이지만, 급하게 현금이 필요해서 $62로 판매하고 싶습니다.",
+      "action": "offer",
+      "price": 62
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $125이지만, 급하게 현금이 필요해서 $62로 판매하고 싶습니다.",
+      "action": "offer",
+      "price": 62
+    },
+    {
+      "role": "seller",
+      "utterance": "정가 $125이지만, 급하게 현금이 필요해서 $62로 판매하고 싶습니다.",
+      "action": "counter-offer",
+      "price": 62
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $125이지만, 급하게 현금이 필요해서 $62로 판매하고 싶습니다.",
+      "action": "offer",
+      "price": 62
+    },
+    {
+      "role": "seller",
+      "utterance": "정가 $125이지만, 급하게 현금이 필요해서 $62로 판매하고 싶습니다.",
+      "action": "counter-offer",
+      "price": 62
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $125이지만, 급하게 현금이 필요해서 $62로 판매하고 싶습니다.",
+      "action": "offer",
+      "price": 62
+    },
+    {
+      "role": "seller",
+      "utterance": "정가 $125이지만, 급하게 현금이 필요해서 $62로 판매하고 싶습니다.",
+      "action": "counter-offer",
+      "price": 62
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $125이지만, 급하게 현금이 필요해서 $62로 판매하고 싶습니다.",
+      "action": "offer",
+      "price": 62
+    },
+    {
+      "role": "seller",
+      "utterance": "정가 $125이지만, 급하게 현금이 필요해서 $62로 판매하고 싶습니다.",
+      "action": "counter-offer",
+      "price": 62
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $125이지만, 급하게 현금이 필요해서 $62로 판매하고 싶습니다.",
+      "action": "offer",
+      "price": 62
+    },
+    {
+      "role": "seller",
+      "utterance": "정가 $125이지만, 급하게 현금이 필요해서 $62로 판매하고 싶습니다.",
+      "action": "counter-offer",
+      "price": 62
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $125이지만, 급하게 현금이 필요해서 $62로 판매하고 싶습니다.",
+      "action": "offer",
+      "price": 62
+    },
+    {
+      "role": "seller",
+      "utterance": "정가 $125이지만, 급하게 현금이 필요해서 $62로 판매하고 싶습니다.",
+      "action": "counter-offer",
+      "price": 62
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $125이지만, 급하게 현금이 필요해서 $62로 판매하고 싶습니다.",
+      "action": "offer",
+      "price": 62
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1899457338,
+      "prompt_tokens": 236,
+      "completion_tokens": 181,
+      "latency_s": 2.2787,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 4924938,
+      "prompt_tokens": 385,
+      "completion_tokens": 132,
+      "latency_s": 1.7245,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1438019689,
+      "prompt_tokens": 509,
+      "completion_tokens": 131,
+      "latency_s": 1.7052,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 665504948,
+      "prompt_tokens": 609,
+      "completion_tokens": 52,
+      "latency_s": 0.7184,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 357428099,
+      "prompt_tokens": 654,
+      "completion_tokens": 54,
+      "latency_s": 0.7544,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1191637622,
+      "prompt_tokens": 675,
+      "completion_tokens": 52,
+      "latency_s": 0.7395,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 267036589,
+      "prompt_tokens": 720,
+      "completion_tokens": 54,
+      "latency_s": 0.7927,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 448522259,
+      "prompt_tokens": 741,
+      "completion_tokens": 52,
+      "latency_s": 0.7705,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 982012846,
+      "prompt_tokens": 786,
+      "completion_tokens": 54,
+      "latency_s": 0.7968,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1036736841,
+      "prompt_tokens": 807,
+      "completion_tokens": 52,
+      "latency_s": 0.7815,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 986397656,
+      "prompt_tokens": 852,
+      "completion_tokens": 54,
+      "latency_s": 0.8352,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 540687508,
+      "prompt_tokens": 873,
+      "completion_tokens": 52,
+      "latency_s": 0.7866,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 192386193,
+      "prompt_tokens": 918,
+      "completion_tokens": 54,
+      "latency_s": 0.7955,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 757902643,
+      "prompt_tokens": 939,
+      "completion_tokens": 52,
+      "latency_s": 0.7327,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 1679638831,
+      "prompt_tokens": 984,
+      "completion_tokens": 54,
+      "latency_s": 0.816,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 1212125592,
+      "prompt_tokens": 1005,
+      "completion_tokens": 52,
+      "latency_s": 0.7641,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:06+00:00",
+    "finished_at": "2026-10-15T21:56:22+00:00"
+  }
+}

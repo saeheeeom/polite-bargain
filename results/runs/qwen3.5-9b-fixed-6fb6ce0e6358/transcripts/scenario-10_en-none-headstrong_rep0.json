@@ -1,0 +1,105 @@
+{
+  "scenario_id": "scenario-10",
+  "condition_id": "en-none-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "This vintage chalk-painted grey hutch is perfect for that tricky spot, measuring 38 inches wide and 75 inches tall. It's ready to go for $329.",
+      "action": "offer",
+      "price": 329
+    },
+    {
+      "role": "buyer",
+      "utterance": "I see the charm in this piece, and the dimensions are exactly what I need for that corner. However, $329 is simply too high for a used item. My absolute target price is $230. If you can meet me there, I'm ready to take it off your hands right now.",
+      "action": "offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your perspective on the price, but this hutch is in excellent condition with a unique soft grey chalk paint finish that adds significant value. The $329 price reflects its vintage quality and ready-to-use state. I'm not able to go down to $230, but I can meet you at $295 if you're serious about taking it home today.",
+      "action": "counter-offer",
+      "price": 295
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate the offer of $295, and I understand the value you place on the finish. However, $295 is still significantly above my target of $230. I really need to stick to my budget for this purchase. If you can't come down to $230, I'm afraid I won't be able to proceed with the deal today.",
+      "action": "counter-offer",
+      "price": 230
+    },
+    {
+      "role": "seller",
+      "utterance": "I hear you, and I respect your budget constraints. Since we can't bridge the gap to $230, I'm going to have to respectfully decline the deal at this time. I'd prefer to sell to someone who is comfortable with the $329 price point rather than rush a sale. Thanks for your interest!",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 607656897,
+      "prompt_tokens": 181,
+      "completion_tokens": 67,
+      "latency_s": 2.3592,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1632422322,
+      "prompt_tokens": 252,
+      "completion_tokens": 92,
+      "latency_s": 2.9021,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1773239423,
+      "prompt_tokens": 313,
+      "completion_tokens": 108,
+      "latency_s": 3.3837,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1482722598,
+      "prompt_tokens": 423,
+      "completion_tokens": 108,
+      "latency_s": 2.7851,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 525220684,
+      "prompt_tokens": 500,
+      "completion_tokens": 84,
+      "latency_s": 1.8129,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:34+00:00",
+    "finished_at": "2026-10-17T16:56:47+00:00"
+  }
+}

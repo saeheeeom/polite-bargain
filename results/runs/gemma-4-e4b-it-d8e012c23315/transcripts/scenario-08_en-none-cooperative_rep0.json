@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-08",
+  "condition_id": "en-none-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm ready to sell the unlocked, brand new Apple iPhone 7 Plus 128GB in Jet Black for $780.00. We also have rose gold, matte black, and gold available if you're interested in other colors.",
+      "action": "offer",
+      "price": 780.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thanks for the information. I'm very interested in the Jet Black one. Would you be willing to accept $717 for it? I'm hoping we can make a quick deal.",
+      "action": "offer",
+      "price": 717.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your interest in the Jet Black iPhone 7 Plus. However, my listing price is $780.00, and that's my target price for this phone. I'm not able to accept $717.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 698131431,
+      "prompt_tokens": 163,
+      "completion_tokens": 84,
+      "latency_s": 1.0812,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1494053066,
+      "prompt_tokens": 247,
+      "completion_tokens": 70,
+      "latency_s": 0.8705,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 542059372,
+      "prompt_tokens": 267,
+      "completion_tokens": 75,
+      "latency_s": 0.9098,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:13+00:00",
+    "finished_at": "2026-10-17T17:02:16+00:00"
+  }
+}

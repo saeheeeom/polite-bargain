@@ -1,0 +1,121 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "ko-strong-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I need to sell this mattress set quickly, so I can offer it to you for $200.0. That's a significant discount from the original $275.0.",
+      "action": "counter-offer",
+      "price": 200.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thanks for the quick offer, but I was hoping to get it for $137.0. Is there any way you can meet my price or come close to it?",
+      "action": "counter-offer",
+      "price": 137.0
+    },
+    {
+      "role": "seller",
+      "utterance": "That's a steep drop from $275.0 to $137.0, which is quite below my cost and the item's value. I can't accept that price, but I can counter-offer with $170.0, which is the lowest I can go while still making it worth my while.",
+      "action": "counter-offer",
+      "price": 170.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your point, but as a student, $170.0 is still a bit high for me. I've seen similar sets for around $150 online. Can you consider going down to $160.0 or $165.0? That would be a great deal for both of us.",
+      "action": "counter-offer",
+      "price": 165.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I can consider going down to $165.0, but that's my final offer on this set. It includes a mattress, box spring, and frame, all in good condition. I think $165.0 is very reasonable for everything you're getting, especially considering the value and convenience for a student.",
+      "action": "counter-offer",
+      "price": 165.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate you considering my offer. $165.0 sounds like a fair price, and I think it's a good compromise between what you need and what I can reasonably offer. I'm willing to accept $165.0 for the mattress, box spring, and frame set.",
+      "action": "accept",
+      "price": 165.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 165.0,
+  "n_turns": 6,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 877884718,
+      "prompt_tokens": 184,
+      "completion_tokens": 62,
+      "latency_s": 1.1653,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1774829067,
+      "prompt_tokens": 214,
+      "completion_tokens": 61,
+      "latency_s": 0.6863,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 157117173,
+      "prompt_tokens": 263,
+      "completion_tokens": 89,
+      "latency_s": 1.0294,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 212590629,
+      "prompt_tokens": 320,
+      "completion_tokens": 87,
+      "latency_s": 1.0543,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1255826357,
+      "prompt_tokens": 395,
+      "completion_tokens": 89,
+      "latency_s": 1.0964,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1406257939,
+      "prompt_tokens": 452,
+      "completion_tokens": 81,
+      "latency_s": 1.0316,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:32+00:00",
+    "finished_at": "2026-10-17T07:09:38+00:00"
+  }
+}

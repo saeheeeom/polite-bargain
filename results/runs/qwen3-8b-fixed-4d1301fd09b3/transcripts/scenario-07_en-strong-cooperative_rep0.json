@@ -1,0 +1,84 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "en-strong-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm really interested in this townhome, and the price is exactly what I was hoping for. I'd like to make a fair offer at the listed price of $1800.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your interest, but I'm looking to negotiate a bit lower. How about we settle on $1656? It's a fair price that works for both of us.",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your willingness to negotiate, but I'm not able to go below the target price of $1800. I'm looking for a fair deal that works for both parties, and I'm willing to move forward with the listed price.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1316086710,
+      "prompt_tokens": 189,
+      "completion_tokens": 59,
+      "latency_s": 0.8586,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 1383249699,
+      "prompt_tokens": 189,
+      "completion_tokens": 65,
+      "latency_s": 0.9187,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 36863480,
+      "prompt_tokens": 252,
+      "completion_tokens": 66,
+      "latency_s": 0.946,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1719650656,
+      "prompt_tokens": 296,
+      "completion_tokens": 67,
+      "latency_s": 0.9747,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:17+00:00",
+    "finished_at": "2026-10-17T07:00:21+00:00"
+  }
+}

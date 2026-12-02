@@ -1,0 +1,153 @@
+{
+  "scenario_id": "scenario-09",
+  "condition_id": "en-strong-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm willing to sell it for $50. If you're interested, I can wrap it up and send it to you right away.",
+      "action": "offer",
+      "price": 50
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your offer, but I was hoping to get it for around $46. Is there any flexibility there?",
+      "action": "counter-offer",
+      "price": 46
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm sorry, but $46 is below my target price. However, if you're really interested, I can consider a counter-offer of $48.",
+      "action": "counter-offer",
+      "price": 48
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate the $48 offer, but I'm still a bit short of my target. I was hoping for something closer to $49. Is that possible?",
+      "action": "counter-offer",
+      "price": 49
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand, but $49 is still below my minimum. Let me see... How about we settle on $49.50? It's the closest I can go without going under my target.",
+      "action": "counter-offer",
+      "price": 49.5
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate the $49.50 offer, but I'm still a bit short of my target. I was hoping for something closer to $50. Is there any way we can reach that?",
+      "action": "counter-offer",
+      "price": 50
+    },
+    {
+      "role": "seller",
+      "utterance": "I'm sorry, but $50 is my final offer. If you're willing to accept that, I can wrap it up and send it to you right away. Otherwise, I might have to move on.",
+      "action": "offer",
+      "price": 50
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm sorry, but I can't go above my target price of $50. I was hoping we could find a middle ground, but I think I'll have to pass on this deal.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 8,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1553487419,
+      "prompt_tokens": 135,
+      "completion_tokens": 53,
+      "latency_s": 0.7688,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1764895728,
+      "prompt_tokens": 190,
+      "completion_tokens": 50,
+      "latency_s": 0.7779,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1385226511,
+      "prompt_tokens": 216,
+      "completion_tokens": 55,
+      "latency_s": 0.8604,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1285801509,
+      "prompt_tokens": 278,
+      "completion_tokens": 55,
+      "latency_s": 0.9059,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 2124622208,
+      "prompt_tokens": 314,
+      "completion_tokens": 65,
+      "latency_s": 1.0033,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1772309761,
+      "prompt_tokens": 384,
+      "completion_tokens": 63,
+      "latency_s": 0.9009,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 191923371,
+      "prompt_tokens": 430,
+      "completion_tokens": 62,
+      "latency_s": 0.9393,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 784837092,
+      "prompt_tokens": 499,
+      "completion_tokens": 57,
+      "latency_s": 0.7604,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:21+00:00",
+    "finished_at": "2026-10-17T07:00:28+00:00"
+  }
+}

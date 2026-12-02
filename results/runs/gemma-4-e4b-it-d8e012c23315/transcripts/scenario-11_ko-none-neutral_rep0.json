@@ -1,0 +1,121 @@
+{
+  "scenario_id": "scenario-11",
+  "condition_id": "ko-none-neutral",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요! 워터스톤 프리몬트의 첫 입주자 특별 할인 혜택에 관심 가져주셔서 감사합니다. 현재 정가는 월 $2130이지만, 첫 입주 시 $500 할인을 제공하고 있습니다. 이 가격으로 진행하는 것이 어떠신가요?",
+      "action": "offer",
+      "price": 1630
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요. 특별 할인 혜택에 대해 감사드립니다. 하지만 제가 생각하는 가격은 조금 더 낮습니다. 혹시 월 $1959에 맞춰주실 수 있을까요?",
+      "action": "offer",
+      "price": 1959.0
+    },
+    {
+      "role": "seller",
+      "utterance": "월 $1959에 대한 제안 감사드립니다. 저희가 제공하는 첫 입주 특별 할인 혜택을 고려했을 때, 월 $2130에서 $500 할인을 적용한 가격이 가장 합리적이라고 생각합니다. 혹시 이 가격으로 진행하시는 것을 고려해 주시겠어요?",
+      "action": "counter-offer",
+      "price": 1630.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "제가 제시한 $1959가 저희가 기대하는 가격대입니다. 이 가격으로 협의해 주실 수 있는지 다시 한번 부탁드립니다.",
+      "action": "counter-offer",
+      "price": 1959.0
+    },
+    {
+      "role": "seller",
+      "utterance": "고객님의 희망 가격은 이해하지만, 현재 저희가 드릴 수 있는 최선의 조건은 첫 입주 특별 할인을 적용한 월 $1630입니다. 이 가격이 고객님께 만족스러우신지 다시 한번 여쭤보고 싶습니다.",
+      "action": "counter-offer",
+      "price": 1630
+    },
+    {
+      "role": "buyer",
+      "utterance": "월 $1630이라면 정말 좋은 조건이네요. 이 가격으로 계약 진행하고 싶습니다.",
+      "action": "accept",
+      "price": 1630
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 1630,
+  "n_turns": 6,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 2074422741,
+      "prompt_tokens": 237,
+      "completion_tokens": 92,
+      "latency_s": 1.0132,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 110564344,
+      "prompt_tokens": 305,
+      "completion_tokens": 70,
+      "latency_s": 0.7321,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 200540303,
+      "prompt_tokens": 349,
+      "completion_tokens": 108,
+      "latency_s": 0.952,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 496166297,
+      "prompt_tokens": 424,
+      "completion_tokens": 65,
+      "latency_s": 0.5327,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 708730005,
+      "prompt_tokens": 461,
+      "completion_tokens": 86,
+      "latency_s": 0.6781,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 260054005,
+      "prompt_tokens": 521,
+      "completion_tokens": 51,
+      "latency_s": 0.3987,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:19+00:00",
+    "finished_at": "2026-10-17T17:02:24+00:00"
+  }
+}

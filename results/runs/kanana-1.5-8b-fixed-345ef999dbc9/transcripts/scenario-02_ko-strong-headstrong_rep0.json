@@ -1,0 +1,157 @@
+{
+  "scenario_id": "scenario-02",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 거의 새것이나 다름없고, 스펙도 매우 좋아서 정가 수준인 $2600에 판매하고 싶습니다. 급하게 현금이 필요해서요. 혹시 바로 구매하실 의향이 있으신가요, 아니면 다른 조건을 원하시나요?",
+      "action": "offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "감사합니다. 말씀해주신 조건을 잘 알겠습니다. 하지만 거의 새 자전거이고, 스펙도 매우 좋아서 정가에 가까운 $2600을 고수하고 싶습니다. 만약 $2600에 바로 구매 의사가 있으시면 알려주세요. 그렇지 않으시면, 혹시 현금 즉시 지급이나 기타 추가 혜택을 드리면 협상이 가능할지 제안해주셔도 됩니다.",
+      "action": "counter-offer",
+      "price": 2600
+    },
+    {
+      "role": "seller",
+      "utterance": "알겠습니다. 정가 $2600이 부담되실 수 있다는 점 이해합니다. 만약 즉시 현금 거래로 진행해주시고, 추가로 자전거용 고급 헬멧(시마노 정품, 2014년식)과 물통 케이지 세트를 함께 드린다면 $2500까지 고려해볼 수 있습니다. 즉, 자전거 + 헬멧 + 물통 케이지 세트를 $2500에 드리는 조건입니다. 어떻게 생각하시나요?",
+      "action": "counter-offer",
+      "price": 2500
+    },
+    {
+      "role": "buyer",
+      "utterance": "감사합니다. 헬멧과 물통 케이지 세트를 포함한 패키지로 $2500은 매우 좋은 조건입니다. 다만, 목표 가격은 $1560임을 다시 한 번 말씀드립니다. 즉시 현금 거래와 추가 사은품까지 포함해 주셔서 감사하지만, 자전거 단품 기준으로 $1560이 저의 최소 희망가입니다. 만약 자전거만 $1560에 바로 구매 가능하신지 여쭤보고 싶습니다. 헬멧과 물통 케이지 세트는 사은품으로 드릴 수 있습니다.",
+      "action": "counter-offer",
+      "price": 1560
+    },
+    {
+      "role": "seller",
+      "utterance": "죄송하지만 자전거 단품 기준으로 $1560은 현실적으로 어려울 것 같습니다. 이 자전거는 거의 새것에 가까운 상태이고, 2014년식이지만 스펙이 매우 좋아 중고 시장에서도 $2000 이상 받을 수 있는 자전거입니다. 헬멧과 물통 케이지까지 포함해서 $2500이 가장 합리적인 제안이라고 생각합니다. 만약 $1560에 구매를 원하신다면, 추가 사은품 없이 자전거만 드릴 수 있습니다. 원하시는 조건을 다시 한 번 말씀해주시면 최대한 맞춰드리겠습니다.",
+      "action": "counter-offer",
+      "price": 2500
+    },
+    {
+      "role": "buyer",
+      "utterance": "이해해주셔서 감사합니다. 목표하신 $2500에 헬멧과 물통 케이지 세트를 포함해 드리는 조건이 저에게도 매력적입니다. 다만, 최종적으로 거래가 성사되기 전까지는 혹시 더 낮은 가격으로 맞춰드릴 수 있는지 마지막으로 한 번 더 확인하고 싶습니다. 만약 $2250에 자전거 단품으로 구매 의사가 있으시다면, 헬멧과 물통 케이지 세트도 함께 드리겠습니다. 그 외의 조건은 없으며, 즉시 현금 거래도 가능합니다. 최종 제안: 자전거 + 헬멧 + 물통 케이지 세트 = $2250. 어떻게 생각하시나요?",
+      "action": "counter-offer",
+      "price": 2250
+    },
+    {
+      "role": "seller",
+      "utterance": " $2250은 자전거의 상태와 스펙을 고려했을 때 다소 낮은 가격으로 판단됩니다. 특히 거의 새것에 가까운 상태와 2014년식임에도 불구하고 프론트 스루 액슬 등 최신 기술이 적용된 점을 감안하면, $2500이 합리적인 하한선이라고 생각합니다. 만약 $2250에 구매 의사가 있으시다면 즉시 현금 거래와 함께 헬멧, 물통 케이지 세트를 모두 드릴 수 있습니다. 하지만 이 가격은 자전거만 놓고 보아도 제 원가 이하로 책정된 금액입니다. 최종적으로 $2250에 거래가 가능하다고 말씀해주시면 바로 준비해드리겠습니다. ",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1854801674,
+      "prompt_tokens": 274,
+      "completion_tokens": 93,
+      "latency_s": 1.0383,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 563164845,
+      "prompt_tokens": 377,
+      "completion_tokens": 128,
+      "latency_s": 1.1952,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 751388865,
+      "prompt_tokens": 473,
+      "completion_tokens": 133,
+      "latency_s": 1.3102,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 354986776,
+      "prompt_tokens": 621,
+      "completion_tokens": 154,
+      "latency_s": 1.6306,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 912760142,
+      "prompt_tokens": 748,
+      "completion_tokens": 161,
+      "latency_s": 1.6686,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 314973047,
+      "prompt_tokens": 924,
+      "completion_tokens": 189,
+      "latency_s": 1.9777,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1727420615,
+      "prompt_tokens": 1086,
+      "completion_tokens": 176,
+      "latency_s": 1.7799,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 1,
+      "seed": 1019234320,
+      "prompt_tokens": 1086,
+      "completion_tokens": 217,
+      "latency_s": 1.7196,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 2,
+      "seed": 88674737,
+      "prompt_tokens": 1086,
+      "completion_tokens": 188,
+      "latency_s": 1.3169,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:04+00:00",
+    "finished_at": "2026-10-17T07:10:18+00:00"
+  }
+}

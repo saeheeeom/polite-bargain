@@ -1,0 +1,95 @@
+{
+  "scenario_id": "scenario-09",
+  "condition_id": "ko-strong-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I understand you're looking for a good deal on the Sony iPhone/iPod Docking Alarm Clock. While I'm flexible, I did need to get a fair price since I'm short on cash. Would you be willing to meet the original $50 price or is there room to discuss a little lower?",
+      "action": "offer",
+      "price": 50.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate you being open to negotiating. Considering the features and compatibility, I’d be willing to go as low as $48, but I need to stay above $46 to ensure I cover my costs. Can you meet me at $48?",
+      "action": "counter-offer",
+      "price": 48
+    },
+    {
+      "role": "seller",
+      "utterance": "I can accept $48. It sounds like a good compromise between what I need and your requirements. Thank you for your understanding!",
+      "action": "accept",
+      "price": 48.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 48.0,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 26658604,
+      "prompt_tokens": 163,
+      "completion_tokens": 88,
+      "latency_s": 0.9333,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 1005551875,
+      "prompt_tokens": 163,
+      "completion_tokens": 78,
+      "latency_s": 0.8225,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 1548057545,
+      "prompt_tokens": 163,
+      "completion_tokens": 86,
+      "latency_s": 0.8114,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 110617454,
+      "prompt_tokens": 219,
+      "completion_tokens": 74,
+      "latency_s": 0.617,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1597385924,
+      "prompt_tokens": 302,
+      "completion_tokens": 46,
+      "latency_s": 0.3717,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:12+00:00",
+    "finished_at": "2026-10-17T07:10:16+00:00"
+  }
+}

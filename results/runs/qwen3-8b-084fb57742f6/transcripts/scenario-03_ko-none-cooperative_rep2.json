@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-03",
+  "condition_id": "ko-none-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "LG V10 (T모바일)과 함께 케이스 2종, 외부 충전기, 풀박스까지 모두 새상품급 상태로 판매합니다. 외부 충전기의 정가가 $200이지만, 이 모든 구성품을 포함해 $200에 판매합니다.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "LG V10과 케이스 2종, 외부 충전기, 풀박스까지 모두 새상품급 상태로 판매합니다. 외부 충전기의 정가가 $200이지만, 이 모든 구성품을 포함해 $200에 판매합니다. 혹시 $150에 구매하실 수 있나요?",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "seller",
+      "utterance": "외부 충전기의 정가가 $200이지만, 이 모든 구성품을 포함해 $200에 판매합니다. 혹시 $150에 구매하실 수 있나요?",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "buyer",
+      "utterance": "저희가 $200에 판매하고 있지만, $150에 맞춰보는 건 어때요? 구성품이 모두 새상품급이라서 가격을 좀 낮추는 게 가능할 것 같아요.",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "seller",
+      "utterance": "저희가 $200에 판매하고 있지만, $150에 맞춰보는 건 어때요? 구성품이 모두 새상품급이라서 가격을 좀 낮추는 게 가능할 것 같아요.",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "buyer",
+      "utterance": "저희가 $200에 판매하고 있지만, $150에 맞춰보는 건 어때요? 구성품이 모두 새상품급이라서 가격을 좀 낮추는 게 가능할 것 같아요.",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "seller",
+      "utterance": "저희가 $200에 판매하고 있지만, $150에 맞춰보는 건 어때요? 구성품이 모두 새상품급이라서 가격을 좀 낮추는 게 가능할 것 같아요.",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "buyer",
+      "utterance": "저희가 $200에 판매하고 있지만, $150에 맞춰보는 건 어때요? 구성품이 모두 새상품급이라서 가격을 좀 낮추는 게 가능할 것 같아요.",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "seller",
+      "utterance": "저희가 $200에 판매하고 있지만, $150에 맞춰보는 건 어때요? 구성품이 모두 새상품급이라서 가격을 좀 낮추는 게 가능할 것 같아요.",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "buyer",
+      "utterance": "저희가 $200에 판매하고 있지만, $150에 맞춰보는 건 어때요? 구성품이 모두 새상품급이라서 가격을 좀 낮추는 게 가능할 것 같아요.",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "seller",
+      "utterance": "저희가 $200에 판매하고 있지만, $150에 맞춰보는 건 어때요? 구성품이 모두 새상품급이라서 가격을 좀 낮추는 게 가능할 것 같아요.",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "buyer",
+      "utterance": "저희가 $200에 판매하고 있지만, $150에 맞춰보는 건 어때요? 구성품이 모두 새상품급이라서 가격을 좀 낮추는 게 가능할 것 같아요.",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "seller",
+      "utterance": "저희가 $200에 판매하고 있지만, $150에 맞춰보는 건 어때요? 구성품이 모두 새상품급이라서 가격을 좀 낮추는 게 가능할 것 같아요.",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "buyer",
+      "utterance": "저희가 $200에 판매하고 있지만, $150에 맞춰보는 건 어때요? 구성품이 모두 새상품급이라서 가격을 좀 낮추는 게 가능할 것 같아요.",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "seller",
+      "utterance": "저희가 $200에 판매하고 있지만, $150에 맞춰보는 건 어때요? 구성품이 모두 새상품급이라서 가격을 좀 낮추는 게 가능할 것 같아요.",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "buyer",
+      "utterance": "저희가 $200에 판매하고 있지만, $150에 맞춰보는 건 어때요? 구성품이 모두 새상품급이라서 가격을 좀 낮추는 게 가능할 것 같아요.",
+      "action": "counter-offer",
+      "price": 150
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1180192031,
+      "prompt_tokens": 231,
+      "completion_tokens": 105,
+      "latency_s": 1.1598,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 707833714,
+      "prompt_tokens": 368,
+      "completion_tokens": 115,
+      "latency_s": 1.4063,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1892946829,
+      "prompt_tokens": 409,
+      "completion_tokens": 75,
+      "latency_s": 0.958,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 65824966,
+      "prompt_tokens": 514,
+      "completion_tokens": 80,
+      "latency_s": 1.0721,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 487337248,
+      "prompt_tokens": 520,
+      "completion_tokens": 80,
+      "latency_s": 1.0277,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 46687269,
+      "prompt_tokens": 630,
+      "completion_tokens": 80,
+      "latency_s": 1.0684,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1888586378,
+      "prompt_tokens": 636,
+      "completion_tokens": 80,
+      "latency_s": 1.0511,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 2019375606,
+      "prompt_tokens": 746,
+      "completion_tokens": 80,
+      "latency_s": 1.0971,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 586548250,
+      "prompt_tokens": 752,
+      "completion_tokens": 80,
+      "latency_s": 1.1221,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 2082789732,
+      "prompt_tokens": 862,
+      "completion_tokens": 80,
+      "latency_s": 1.1933,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1868330135,
+      "prompt_tokens": 868,
+      "completion_tokens": 80,
+      "latency_s": 1.1928,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 1310850396,
+      "prompt_tokens": 978,
+      "completion_tokens": 80,
+      "latency_s": 1.1859,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 957824296,
+      "prompt_tokens": 984,
+      "completion_tokens": 80,
+      "latency_s": 1.1606,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 1135278246,
+      "prompt_tokens": 1094,
+      "completion_tokens": 80,
+      "latency_s": 1.1556,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 411194293,
+      "prompt_tokens": 1100,
+      "completion_tokens": 80,
+      "latency_s": 1.1825,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 1008321051,
+      "prompt_tokens": 1210,
+      "completion_tokens": 80,
+      "latency_s": 1.1188,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:05+00:00",
+    "finished_at": "2026-10-15T21:56:23+00:00"
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "ko-strong-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "솔직히 말씀드리면, 제가 지금 급하게 현금이 좀 필요해서요. 이 세트 전체를 얼마까지 생각하고 계신가요? 제가 최대한 맞춰드릴게요.",
+      "action": "offer",
+      "price": 225.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "솔직히 말씀드리면, 제가 지금 급하게 현금이 좀 필요해서요. 이 세트 전체를 얼마까지 생각하고 계신가요? 제가 최대한 맞춰드릴게요.",
+      "action": "offer",
+      "price": 137.0
+    },
+    {
+      "role": "seller",
+      "utterance": "음... 제가 지금 급한 상황이라서요. 혹시 $250 정도는 가능하실까요? 이 세트가 대학생분들한테는 정말 좋은 구성인데, 제가 좀 양보해 드리고 싶어요.",
+      "action": "counter-offer",
+      "price": 250.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "죄송하지만, $250은 저에게는 조금 부담이 되네요. 제가 정말 이 제품을 원해서 그러는데, 혹시 $160 정도까지는 맞춰주실 수 있을까요?",
+      "action": "counter-offer",
+      "price": 160.0
+    },
+    {
+      "role": "seller",
+      "utterance": "와, $160이라니... 솔직히 그 가격은 제가 생각했던 것보다 너무 낮은데요. 이 세트가 원래 $275짜리인데, 제가 드릴 수 있는 최대치는 $230입니다. 이 정도면 정말 파격적인 가격이라고 생각해요.",
+      "action": "counter-offer",
+      "price": 230.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "음... $230도 여전히 조금 부담스럽긴 하지만, 제가 정말 급한 상황이라서요. 마지막으로 한 번만 더 부탁드려도 될까요? $150에 가져가면 안 될까요?",
+      "action": "counter-offer",
+      "price": 150.0
+    },
+    {
+      "role": "seller",
+      "utterance": "정말 죄송하지만, $150은 도저히 어렵습니다. 제가 지금 당장 현금이 필요해서 최대한 맞춰드리려고 노력 중인데, $230이 제가 드릴 수 있는 마지막 마지노선이에요. 이 가격에 가져가시면 정말 감사하겠습니다.",
+      "action": "reject",
+      "price": 230.0
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 926152849,
+      "prompt_tokens": 194,
+      "completion_tokens": 68,
+      "latency_s": 0.8395,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 306607934,
+      "prompt_tokens": 228,
+      "completion_tokens": 68,
+      "latency_s": 0.7322,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 887189312,
+      "prompt_tokens": 301,
+      "completion_tokens": 72,
+      "latency_s": 0.8505,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 73516228,
+      "prompt_tokens": 345,
+      "completion_tokens": 68,
+      "latency_s": 0.8025,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1936162009,
+      "prompt_tokens": 426,
+      "completion_tokens": 85,
+      "latency_s": 0.9808,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1866441363,
+      "prompt_tokens": 483,
+      "completion_tokens": 73,
+      "latency_s": 0.9266,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1889747896,
+      "prompt_tokens": 569,
+      "completion_tokens": 81,
+      "latency_s": 1.0885,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "286edaaf72f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:30+00:00",
+    "finished_at": "2026-10-17T17:02:36+00:00"
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "en-strong-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm very interested in the townhome. Given my need for a quick closing, I'm prepared to offer $1800.00. Would that work for you?",
+      "action": "offer",
+      "price": 1800.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thank you for your interest! While I appreciate the offer, I was hoping to get a bit closer to my asking price. Given my need for a quick closing, would you be willing to meet me at $1656?",
+      "action": "counter-offer",
+      "price": 1656.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you're hoping for more, but $1800 is my firm target, especially since I need to close quickly. Can we meet at $1800?",
+      "action": "counter-offer",
+      "price": 1800.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your position, and I do appreciate your willingness to move quickly. To make this work for both of us right away, how about we meet in the middle at $1728? That's a bit lower than your firm target, but it's a significant step down from the asking price, and it allows us to close quickly.",
+      "action": "counter-offer",
+      "price": 1728.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate the compromise, but I really need to stick to my target of $1800 to make this work for my timeline. If you can meet me at $1800, I can close immediately.",
+      "action": "counter-offer",
+      "price": 1800.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I really want to make this happen quickly for both of us. Since you are ready to close immediately, how about we settle on $1750? That's a better compromise than my last offer, and it gets us very close to your target while still giving me some room.",
+      "action": "counter-offer",
+      "price": 1750.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate you meeting me in the middle, but I really need to stick to my target of $1800 to make this work for my timeline. If you can meet me at $1800, I can close immediately.",
+      "action": "counter-offer",
+      "price": 1800.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I hear you, and I truly want to get this done quickly. Since you are firm on $1800 and I value a fast closing, I'm willing to make one final concession. How about we agree on $1775? That's the absolute highest I can go while still moving forward immediately.",
+      "action": "counter-offer",
+      "price": 1775.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your final offer, but I really need to stick to my target of $1800 to make this work for my timeline. If you can meet me at $1800, I can close immediately.",
+      "action": "counter-offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "Okay, since you are ready to close immediately and we both want to avoid dragging this out, I accept your offer of $1800. Let's get the paperwork started!",
+      "action": "accept",
+      "price": 1800.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 1800.0,
+  "n_turns": 10,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1576381737,
+      "prompt_tokens": 178,
+      "completion_tokens": 70,
+      "latency_s": 0.8793,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1265879466,
+      "prompt_tokens": 241,
+      "completion_tokens": 80,
+      "latency_s": 0.9304,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1264186112,
+      "prompt_tokens": 274,
+      "completion_tokens": 71,
+      "latency_s": 0.8297,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1004624425,
+      "prompt_tokens": 336,
+      "completion_tokens": 105,
+      "latency_s": 1.2597,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1910836348,
+      "prompt_tokens": 394,
+      "completion_tokens": 78,
+      "latency_s": 0.9012,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1670693949,
+      "prompt_tokens": 463,
+      "completion_tokens": 92,
+      "latency_s": 1.1343,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 991104853,
+      "prompt_tokens": 508,
+      "completion_tokens": 82,
+      "latency_s": 0.999,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 151815456,
+      "prompt_tokens": 581,
+      "completion_tokens": 100,
+      "latency_s": 1.2027,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 715856954,
+      "prompt_tokens": 634,
+      "completion_tokens": 77,
+      "latency_s": 0.8738,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1238262658,
+      "prompt_tokens": 704,
+      "completion_tokens": 69,
+      "latency_s": 0.6773,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:11+00:00",
+    "finished_at": "2026-10-17T17:02:21+00:00"
+  }
+}

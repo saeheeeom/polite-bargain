@@ -1,0 +1,41 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "주행 상태도 좋고 문제도 없으며, 이미 수리 완료된 차량이라니 안심이 되네요. JBL 사운드 시스템도 장착되어 있어 매력적입니다. 급하게 현금이 필요하셔서 목표 가격 $11,000에 맞춰드리고 싶습니다. 가능하다면 $11,000에 구매하시는 건 어떠신가요?",
+      "action": "accept",
+      "price": 11000
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 11000,
+  "n_turns": 1,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1446056374,
+      "prompt_tokens": 206,
+      "completion_tokens": 108,
+      "latency_s": 1.3486,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:37+00:00",
+    "finished_at": "2026-10-17T07:09:39+00:00"
+  }
+}

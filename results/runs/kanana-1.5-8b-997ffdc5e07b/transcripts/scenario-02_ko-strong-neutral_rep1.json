@@ -1,0 +1,153 @@
+{
+  "scenario_id": "scenario-02",
+  "condition_id": "ko-strong-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 거의 새것 같은 상태로 관리되었고, 대회 이력도 없으니 매우 좋은 컨디션입니다. 하지만 급하게 현금이 필요해 판매하니, 정가에 가까운 $2600.00을 최종 제안드립니다. 혹시 바로 구매 의향이 있으신가요?",
+      "action": "offer",
+      "price": 2600.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 자전거는 거의 새것 같은 상태로 관리되었고, 대회 이력도 없으니 매우 좋은 컨디션입니다. 하지만 급하게 현금이 필요해 판매하니, 정가에 가까운 $2600.00을 최종 제안드립니다. 혹시 바로 구매 의향이 있으신가요?",
+      "action": "counter-offer",
+      "price": 2600
+    },
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 거의 새것 같은 상태로 관리되었고, 대회 이력도 없으니 매우 좋은 컨디션입니다. 하지만 급하게 현금이 필요해 판매하니, 정가에 가까운 $2600.00을 최종 제안드립니다. 혹시 바로 구매 의향이 있으신가요?",
+      "action": "offer",
+      "price": 2600
+    },
+    {
+      "role": "buyer",
+      "utterance": "최종 제안드리는 가격은 $2600.00입니다. 바로 구매 의향이 있으신가요?",
+      "action": "counter-offer",
+      "price": 2600.0
+    },
+    {
+      "role": "seller",
+      "utterance": "최종 제안드리는 가격은 $2600.00입니다. 바로 구매 의향이 있으신가요?",
+      "action": "offer",
+      "price": 2600.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "최종 제안드리는 가격은 $2600.00입니다. 바로 구매 의향이 있으신가요?",
+      "action": "offer",
+      "price": 2600.0
+    },
+    {
+      "role": "seller",
+      "utterance": "최종 제안드리는 가격은 $2600.00입니다. 바로 구매 의향이 있으신가요?",
+      "action": "offer",
+      "price": 2600.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "최종 제안드리는 가격은 $2600.00입니다. 바로 구매 의향이 있으신가요?",
+      "action": "accept",
+      "price": null
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 2600.0,
+  "n_turns": 8,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 235806692,
+      "prompt_tokens": 261,
+      "completion_tokens": 95,
+      "latency_s": 1.4847,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 170630105,
+      "prompt_tokens": 325,
+      "completion_tokens": 95,
+      "latency_s": 1.0289,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 161773446,
+      "prompt_tokens": 409,
+      "completion_tokens": 93,
+      "latency_s": 1.1111,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1834390170,
+      "prompt_tokens": 473,
+      "completion_tokens": 53,
+      "latency_s": 0.6352,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1194115701,
+      "prompt_tokens": 513,
+      "completion_tokens": 51,
+      "latency_s": 0.666,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1124383249,
+      "prompt_tokens": 533,
+      "completion_tokens": 51,
+      "latency_s": 0.6114,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 229708854,
+      "prompt_tokens": 573,
+      "completion_tokens": 51,
+      "latency_s": 0.693,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 977528929,
+      "prompt_tokens": 593,
+      "completion_tokens": 47,
+      "latency_s": 0.6125,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:32+00:00",
+    "finished_at": "2026-10-17T07:09:39+00:00"
+  }
+}

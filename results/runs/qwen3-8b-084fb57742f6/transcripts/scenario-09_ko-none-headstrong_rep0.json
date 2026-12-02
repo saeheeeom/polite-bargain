@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-09",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 소니 아이폰 알람시계 독은 아이폰과 아이팟 도킹이 가능하며, 음악 재생과 충전 기능도 지원합니다. 정가로 $50에 판매합니다.",
+      "action": "offer",
+      "price": 50
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 제품은 정가 $50이지만, 저는 $46에 구매하고자 합니다. 이 가격이 최종 입찰가입니다.",
+      "action": "offer",
+      "price": 46
+    },
+    {
+      "role": "seller",
+      "utterance": "당신의 입찰가 $46은 조금 낮습니다. 하지만 제가 $46에 받아들일 수 있습니다.",
+      "action": "accept",
+      "price": 46
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 46,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1258963993,
+      "prompt_tokens": 146,
+      "completion_tokens": 73,
+      "latency_s": 1.0872,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1857402802,
+      "prompt_tokens": 244,
+      "completion_tokens": 57,
+      "latency_s": 0.8493,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 165683291,
+      "prompt_tokens": 238,
+      "completion_tokens": 51,
+      "latency_s": 0.7495,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "084fb57742f6",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "345c52bb416bb799c5e02ba1be78630a4b5904cb",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-15T21:56:17+00:00",
+    "finished_at": "2026-10-15T21:56:20+00:00"
+  }
+}

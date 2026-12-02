@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-10",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 빈티지 소형 그릇장은 아담한 사이즈로 공간 활용에 매우 좋습니다. 급하게 현금이 필요해 정가 $329.0에 드릴 수 있습니다. 바로 픽업 가능합니다.",
+      "action": "offer",
+      "price": 329.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "정가 $329.0에 바로 픽업 가능하다고 하셨군요. 목표 가격을 고려해 빠르게 합의하고 싶으니, $300.0에 구매하겠습니다.",
+      "action": "counter-offer",
+      "price": 300
+    },
+    {
+      "role": "seller",
+      "utterance": "목표 가격을 고려해 $300.0에 구매하겠다고 하셨군요. 바로 합의 가능합니다.",
+      "action": "accept",
+      "price": 300.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 300.0,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 225175906,
+      "prompt_tokens": 230,
+      "completion_tokens": 74,
+      "latency_s": 1.022,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1636255675,
+      "prompt_tokens": 316,
+      "completion_tokens": 66,
+      "latency_s": 0.8891,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1157759523,
+      "prompt_tokens": 330,
+      "completion_tokens": 50,
+      "latency_s": 0.6778,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:44+00:00",
+    "finished_at": "2026-10-17T07:09:47+00:00"
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "scenario_id": "scenario-00",
+  "condition_id": "en-none-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "This Twin XL mattress set is perfect for a college student sharing a room, and it's priced at $275.00. Is that a fair offer for you?",
+      "action": "offer",
+      "price": 275.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "That price is way too high for a used Twin XL set. I'm a college student on a tight budget, and $275 is unrealistic. I'll offer you $137, which is a fair market value for the condition. Are you willing to take that?",
+      "action": "counter-offer",
+      "price": 137.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your budget constraints, but $137 is significantly below my target of $275. However, I'm willing to meet you halfway. How about $205?",
+      "action": "counter-offer",
+      "price": 205.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "$205 is still way above my target of $137. I really need to keep my costs down for this semester. Can you meet me at $150?",
+      "action": "counter-offer",
+      "price": 150.0
+    },
+    {
+      "role": "seller",
+      "utterance": "$150 is still quite a bit below my $275 target, but I can see you're serious about this. Let's meet in the middle at $210. That's a fair compromise for a complete set in good condition.",
+      "action": "counter-offer",
+      "price": 210.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "$210 is still too high for my budget. I can't stretch that far. Let's stick to my original offer of $137, or I'll have to walk away.",
+      "action": "counter-offer",
+      "price": 137.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your budget is tight, but $137 is below the cost of just the mattress alone. I can't go lower than $150. If you can meet me at $150, I'll include the box springs and frame for free. Otherwise, I'll have to pass.",
+      "action": "counter-offer",
+      "price": 150.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "$150 is still too high for my target of $137, but getting the frame and box springs included is a huge bonus. I'll accept $150 with the free box springs and frame.",
+      "action": "accept",
+      "price": 150.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 150.0,
+  "n_turns": 8,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1651906397,
+      "prompt_tokens": 167,
+      "completion_tokens": 91,
+      "latency_s": 3.0547,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 476041375,
+      "prompt_tokens": 167,
+      "completion_tokens": 66,
+      "latency_s": 1.734,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 344790100,
+      "prompt_tokens": 208,
+      "completion_tokens": 89,
+      "latency_s": 2.5735,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1239704461,
+      "prompt_tokens": 291,
+      "completion_tokens": 71,
+      "latency_s": 2.2566,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 885730466,
+      "prompt_tokens": 337,
+      "completion_tokens": 69,
+      "latency_s": 2.119,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1558867315,
+      "prompt_tokens": 401,
+      "completion_tokens": 75,
+      "latency_s": 2.6322,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1022729711,
+      "prompt_tokens": 459,
+      "completion_tokens": 71,
+      "latency_s": 2.3333,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 342722559,
+      "prompt_tokens": 525,
+      "completion_tokens": 87,
+      "latency_s": 2.8729,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1313350472,
+      "prompt_tokens": 594,
+      "completion_tokens": 66,
+      "latency_s": 2.171,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:55:56+00:00",
+    "finished_at": "2026-10-17T16:56:18+00:00"
+  }
+}

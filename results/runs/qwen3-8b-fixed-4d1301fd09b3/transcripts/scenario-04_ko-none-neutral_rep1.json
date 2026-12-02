@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-04",
+  "condition_id": "ko-none-neutral",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 60~70년대 클래식 빈티지 블랙 라레이 3단 자전거입니다. 상태가 매우 양호하고, 대부분의 부품은 새 제품으로 교체되었습니다. 타이어와 브레이크는 새 제품이며, 3단 변속기도 정비가 완료되어 원활하게 작동합니다. 허리를 세우고 타는 편안한 승차 자세로, 더치 바이크 스타일이 특징입니다. 정가로 $125입니다.",
+      "action": "offer",
+      "price": 125
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 자전거는 정말 멋진 클래식 빈티지 제품이에요. 상태도 매우 양호하고, 타이어와 브레이크도 새 제품이니 안전하게 탈 수 있을 것 같아요. 변속기까지 정비가 완료되어 원활하게 작동하니, 정말 좋은 상태입니다. 하지만 $125는 조금 비싸다고 생각해요. $62로 살 수 있을까요?",
+      "action": "offer",
+      "price": 62
+    },
+    {
+      "role": "seller",
+      "utterance": "당신이 $62로 살 수 있을까요? 그 가격은 제가 설정한 정가보다 반으로 낮은 금액이에요. 자전거의 상태와 부품 교체 상황을 고려하면, $62는 너무 낮은 가격이에요. $125가 정가이니, 그 가격으로 거래해 주시면 감사하겠습니다.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 664265598,
+      "prompt_tokens": 238,
+      "completion_tokens": 163,
+      "latency_s": 2.0957,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1282067285,
+      "prompt_tokens": 379,
+      "completion_tokens": 128,
+      "latency_s": 1.746,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 250928736,
+      "prompt_tokens": 508,
+      "completion_tokens": 106,
+      "latency_s": 1.5195,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:13+00:00",
+    "finished_at": "2026-10-17T07:00:18+00:00"
+  }
+}

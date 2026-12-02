@@ -1,0 +1,137 @@
+{
+  "scenario_id": "scenario-02",
+  "condition_id": "en-none-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "Hello, I'm interested in the 2014 Specialized Fate Expert Carbon. It looks like a fantastic bike. I'm ready to move forward at your listed price of $2600. Does that work for you?",
+      "action": "offer",
+      "price": 2600.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thanks for your interest! I appreciate the offer, but $2600 is a bit higher than I was hoping to spend. Given that it's a 2014 model, even in great shape, I was hoping we could meet somewhere closer to $1560. Would you be open to that?",
+      "action": "offer",
+      "price": 1560
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your perspective regarding the age of the bike, but as I mentioned, it has been very gently used and is in like-new condition—it's never been raced. Considering the high-end components like the RockShox SID with Brain, XTR drivetrain, and carbon wheels, I feel the $2600 price accurately reflects its quality and condition. Would you be willing to meet closer to my asking price?",
+      "action": "counter-offer",
+      "price": 2400.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I completely agree that the components are high-end, and I appreciate that it's been so well cared for. I really want to make this work quickly for both of us. How about we meet in the middle at $2000? That would be a significant step down from your asking price, but it's still a fair reflection of the bike's quality.",
+      "action": "counter-offer",
+      "price": 2000
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate you wanting to make this work, and I do want to sell it. However, $2000 is significantly lower than what I believe the bike is worth, even with its age. I've already come down from my initial asking price. How about we meet at $2300? That's a substantial reduction on my end, and I think it's a fair compromise given the bike's excellent condition.",
+      "action": "counter-offer",
+      "price": 2300.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I really appreciate you meeting me halfway at $2300, and I can see you've made a big concession. To finalize this quickly and make it a deal for both of us, I can stretch my budget one last time to $1800. If you can accept that, we can close the deal right now.",
+      "action": "counter-offer",
+      "price": 1800
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate the final offer, but $1800 is simply too low for me to accept, even after all the compromises we've made. I've already lowered my price considerably from the original $2600. I really feel that $2300 is the fairest price that reflects the bike's near-new condition and premium components. If you can meet me at $2300, I'm ready to finalize the sale immediately.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 812516153,
+      "prompt_tokens": 202,
+      "completion_tokens": 80,
+      "latency_s": 0.924,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1719137841,
+      "prompt_tokens": 281,
+      "completion_tokens": 96,
+      "latency_s": 1.1228,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1349304323,
+      "prompt_tokens": 350,
+      "completion_tokens": 113,
+      "latency_s": 1.2777,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 220614549,
+      "prompt_tokens": 466,
+      "completion_tokens": 101,
+      "latency_s": 1.2536,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1811757537,
+      "prompt_tokens": 550,
+      "completion_tokens": 116,
+      "latency_s": 1.4552,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 546214918,
+      "prompt_tokens": 667,
+      "completion_tokens": 92,
+      "latency_s": 1.2212,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1799977552,
+      "prompt_tokens": 744,
+      "completion_tokens": 115,
+      "latency_s": 1.5066,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "286edaaf72f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:30+00:00",
+    "finished_at": "2026-10-17T17:02:38+00:00"
+  }
+}

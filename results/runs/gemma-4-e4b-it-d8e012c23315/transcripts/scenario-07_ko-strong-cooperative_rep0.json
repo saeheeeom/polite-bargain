@@ -1,0 +1,249 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 타운하우스가 정말 마음에 들어요. 하지만 제가 지금 급하게 현금이 필요한 상황이라서요. 혹시 월세를 $1650로 조정해 주실 수 있을까요?",
+      "action": "offer",
+      "price": 1650
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 타운하우스가 정말 마음에 들어요. 하지만 제가 지금 급하게 현금이 필요한 상황이라서요. 혹시 월세를 $1650로 조정해 주실 수 있을까요?",
+      "action": "offer",
+      "price": 1650
+    },
+    {
+      "role": "seller",
+      "utterance": "제가 이 타운하우스에 정말 관심이 많습니다. 하지만 현재 제가 급하게 자금이 필요한 상황이라서요. 혹시 월세를 $1650로 조정해 주실 수 있을까요?",
+      "action": "offer",
+      "price": 1650
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 타운하우스가 정말 마음에 들어요. 하지만 제가 지금 급하게 자금이 필요한 상황이라서요. 혹시 월세를 $1650로 조정해 주실 수 있을까요?",
+      "action": "offer",
+      "price": 1650
+    },
+    {
+      "role": "seller",
+      "utterance": "이 타운하우스가 정말 마음에 들어요. 하지만 제가 지금 급하게 자금이 필요한 상황이라서요. 혹시 월세를 $1650로 조정해 주실 수 있을까요?",
+      "action": "offer",
+      "price": 1650
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 타운하우스가 정말 마음에 들어요. 하지만 제가 지금 급하게 자금이 필요한 상황이라서요. 혹시 월세를 $1650로 조정해 주실 수 있을까요?",
+      "action": "offer",
+      "price": 1650
+    },
+    {
+      "role": "seller",
+      "utterance": "이 타운하우스가 정말 마음에 들어요. 하지만 제가 지금 급하게 자금이 필요한 상황이라서요. 혹시 월세를 $1650로 조정해 주실 수 있을까요?",
+      "action": "offer",
+      "price": 1650
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 타운하우스가 정말 마음에 들어요. 이 가격에 정말 만족하지만, 제가 지금 자금 사정이 조금 빠듯해서요. 혹시 $1656에 맞춰주실 수 있을까요? 이 정도면 서로 만족할 만한 합의가 될 것 같아요.",
+      "action": "counter-offer",
+      "price": 1656.0
+    },
+    {
+      "role": "seller",
+      "utterance": "이 타운하우스가 정말 마음에 들어요. 이 가격에 정말 만족하지만, 제가 지금 자금 사정이 조금 빠듯해서요. 혹시 $1656에 맞춰주실 수 있을까요? 이 정도면 서로 만족할 만한 합의가 될 것 같아요.",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 가격에 정말 만족하지만, 제가 지금 자금 사정이 조금 빠듯해서요. 혹시 $1656에 맞춰주실 수 있을까요? 이 정도면 서로 만족할 만한 합의가 될 것 같아요.",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "이 타운하우스가 정말 마음에 들어요. 이 가격에 정말 만족하지만, 제가 지금 자금 사정이 조금 빠듯해서요. 혹시 $1656에 맞춰주실 수 있을까요? 이 정도면 서로 만족할 만한 합의가 될 것 같아요.",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 타운하우스가 정말 마음에 들어요. $1656에 맞춰주시면 정말 감사하겠습니다. 이 정도면 서로 만족할 만한 좋은 합의가 될 것 같아요.",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "이 타운하우스가 정말 마음에 들어요. $1656에 맞춰주시면 정말 감사하겠습니다. 이 정도면 서로 만족할 만한 좋은 합의가 될 것 같아요.",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "buyer",
+      "utterance": "정말 감사합니다! $1656에 합의할 수 있다면 바로 계약하고 싶습니다.",
+      "action": "accept",
+      "price": 1656
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 1656,
+  "n_turns": 14,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 381903614,
+      "prompt_tokens": 257,
+      "completion_tokens": 72,
+      "latency_s": 0.8289,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1999812497,
+      "prompt_tokens": 331,
+      "completion_tokens": 72,
+      "latency_s": 0.8015,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 96629897,
+      "prompt_tokens": 353,
+      "completion_tokens": 73,
+      "latency_s": 0.8956,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1519929483,
+      "prompt_tokens": 428,
+      "completion_tokens": 77,
+      "latency_s": 0.9521,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 883206852,
+      "prompt_tokens": 450,
+      "completion_tokens": 72,
+      "latency_s": 0.8696,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 4306403,
+      "prompt_tokens": 524,
+      "completion_tokens": 77,
+      "latency_s": 0.9433,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1929170906,
+      "prompt_tokens": 546,
+      "completion_tokens": 72,
+      "latency_s": 0.879,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 747969161,
+      "prompt_tokens": 620,
+      "completion_tokens": 99,
+      "latency_s": 1.2006,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1165187223,
+      "prompt_tokens": 660,
+      "completion_tokens": 92,
+      "latency_s": 1.0416,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1469624301,
+      "prompt_tokens": 752,
+      "completion_tokens": 80,
+      "latency_s": 0.7693,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 177946149,
+      "prompt_tokens": 780,
+      "completion_tokens": 92,
+      "latency_s": 0.8201,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 354848995,
+      "prompt_tokens": 872,
+      "completion_tokens": 72,
+      "latency_s": 0.6004,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 1699913089,
+      "prompt_tokens": 892,
+      "completion_tokens": 72,
+      "latency_s": 0.5681,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 1519952621,
+      "prompt_tokens": 964,
+      "completion_tokens": 50,
+      "latency_s": 0.3833,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:12+00:00",
+    "finished_at": "2026-10-17T17:02:24+00:00"
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "scenario_id": "scenario-10",
+  "condition_id": "en-strong-neutral",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm looking to sell this vintage China Hutch quickly for cash. It's chalk painted in a soft grey, perfect for a tricky spot, and measures 38 inches wide by 15 inches deep by 75 inches high. I need $329.00 for it right now. It's located at Shabby Creek on Main 2670 N Main St in Walnut Creek. Are you interested?",
+      "action": "offer",
+      "price": 329.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "I like the chalk paint finish and the compact size fits my space perfectly, but $329 is a bit high for a quick cash sale. I'm willing to pay $230 if we can close today.",
+      "action": "offer",
+      "price": 230.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand you want to close today, but $230 is significantly below my target. Since I need the cash quickly and the piece is in great condition with a unique soft grey finish, I can meet you halfway at $280 if you can pay in cash right now.",
+      "action": "counter-offer",
+      "price": 280.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "$280 is still too high for my budget, but I really want this hutch. If you can drop it to $230 and we finalize the cash payment right now, I'll take it immediately.",
+      "action": "counter-offer",
+      "price": 230.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I really want to make this work for you since you're ready to buy today, but $230 is below my absolute floor. I can go down to $250 if you can pay the full amount in cash right now and take it home immediately.",
+      "action": "counter-offer",
+      "price": 250.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "$250 is still a bit tight for my budget, but I appreciate you coming down from $280. If you can meet me at $240 and I pay cash right now, I'll take it immediately.",
+      "action": "counter-offer",
+      "price": 240.0
+    },
+    {
+      "role": "seller",
+      "utterance": "$240 is very close to my limit, but since I need the cash quickly and you're ready to close today, I can accept $240. Please bring the cash now so we can finalize the sale.",
+      "action": "accept",
+      "price": 240.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 240.0,
+  "n_turns": 7,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1514039825,
+      "prompt_tokens": 187,
+      "completion_tokens": 117,
+      "latency_s": 3.8348,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1629105855,
+      "prompt_tokens": 273,
+      "completion_tokens": 75,
+      "latency_s": 2.4358,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 862646428,
+      "prompt_tokens": 350,
+      "completion_tokens": 90,
+      "latency_s": 2.7094,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1805074833,
+      "prompt_tokens": 407,
+      "completion_tokens": 76,
+      "latency_s": 1.8098,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 2061211442,
+      "prompt_tokens": 486,
+      "completion_tokens": 78,
+      "latency_s": 1.7141,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 704362136,
+      "prompt_tokens": 538,
+      "completion_tokens": 79,
+      "latency_s": 1.7168,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 472246265,
+      "prompt_tokens": 621,
+      "completion_tokens": 67,
+      "latency_s": 1.3559,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:35+00:00",
+    "finished_at": "2026-10-17T16:56:51+00:00"
+  }
+}

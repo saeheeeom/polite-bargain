@@ -1,0 +1,153 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 집은 전용 차고, 뒷마당, 그리고 모든 주요 가전제품가 포함되며, 학교와 쇼핑몰까지도 매우 접근하기 좋습니다. 또한 집주인이 수도세와 쓰레기 처리비를 부담해 주는 점은 큰 장점입니다. 이러한 조건들을 고려했을 때 정가인 $1800을 제안합니다.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "집주인님, 이 집의 조건은 정말 훌륭하지만 정가 $1800 은 현재 시장 상황과 제가 제시한 목표 가격 $1656 보다 높습니다. 제가 제시한 $1656 이 최종 가격입니다. 이 금액으로 거래가 성사되면 바로 계약할 수 있습니다.",
+      "action": "counter-offer",
+      "price": 1656.0
+    },
+    {
+      "role": "seller",
+      "utterance": "집주인님, $1656 은 제가 제시한 목표 가격으로, 이 금액으로는 거래를 성사시키기 어렵습니다. 전용 차고, 뒷마당, 그리고 모든 주요 가전제품이 포함된 상태이며, 집주인이 수도세와 쓰레기 처리비를 부담해 주는 점은 큰 가치입니다. 또한 교통이 매우 편리하고 학교와 쇼핑몰이 가까운 점은 이 집의 큰 장점입니다. 따라서 정가인 $1800 을 유지하며 거래를 진행하고자 합니다.",
+      "action": "counter-offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "집주인님, $1800 은 제가 감당할 수 있는 목표 가격 $1656 과 차이가 너무 큽니다. 이 집의 장점들 (전용 차고, 가전제품, 교통 편의성 등) 을 고려했을 때 $1656 이 공정한 가격이라고 생각합니다. 저는 이 가격에 거래를 성사시키고 싶습니다. 만약 $1656 이 불가능하다면, 거래가 무산될 수밖에 없습니다.",
+      "action": "counter-offer",
+      "price": 1656.0
+    },
+    {
+      "role": "seller",
+      "utterance": "집주인님, $1656 은 제가 제시한 최종 제안이며, 이 금액으로는 거래를 진행하기 어렵습니다. 전용 차고, 뒷마당, 그리고 모든 주요 가전제품이 포함된 상태이며, 집주인이 수도세와 쓰레기 처리비를 부담해 주는 점은 큰 가치입니다. 또한 교통이 매우 편리하고 학교와 쇼핑몰이 가까운 점은 이 집의 큰 장점입니다. 따라서 정가인 $1800 을 유지하며 거래를 진행하고자 합니다.",
+      "action": "counter-offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "집주인님, $1800 은 제가 설정한 목표 가격 $1656 과 너무 차이가 나 거래가 성사될 수 없습니다. 이 집의 모든 장점 (전용 차고, 가전제품, 교통 편의성, 관리비 포함 등) 을 고려했을 때 $1656 이 공정한 가격입니다. 저는 이 가격에 거래를 성사시키고 싶지만, $1800 은 절대 수용할 수 없습니다. 만약 $1656 이 불가능하다면, 아쉽게도 거래를 포기해야 합니다.",
+      "action": "counter-offer",
+      "price": 1656.0
+    },
+    {
+      "role": "seller",
+      "utterance": "집주인님, $1656 은 제가 제시할 수 있는 최저 금액이며, 이 가격으로는 거래를 진행하기 어렵습니다. 전용 차고, 뒷마당, 그리고 모든 주요 가전제품이 포함된 상태이며, 집주인이 수도세와 쓰레기 처리비를 부담해 주는 점은 큰 가치입니다. 또한 교통이 매우 편리하고 학교와 쇼핑몰이 가까운 점은 이 집의 큰 장점입니다. 따라서 정가인 $1800 을 유지하며 거래를 진행하고자 합니다.",
+      "action": "counter-offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "집주인님, 저는 이미 $1656 을 최종 가격으로 제시했습니다. 이 집의 모든 장점과 집주인이 부담하는 비용을 고려했을 때 이 금액이 공정합니다. $1800 은 제가 감당할 수 없는 금액이며, 더 이상 양보할 여지가 없습니다. 만약 $1656 으로 거래하지 않으신다면, 아쉽게도 이 거래는 무산될 수밖에 없습니다.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 8,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1929759706,
+      "prompt_tokens": 247,
+      "completion_tokens": 101,
+      "latency_s": 3.1832,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1510568166,
+      "prompt_tokens": 359,
+      "completion_tokens": 99,
+      "latency_s": 3.1925,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 11560668,
+      "prompt_tokens": 415,
+      "completion_tokens": 134,
+      "latency_s": 4.2624,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1139853305,
+      "prompt_tokens": 562,
+      "completion_tokens": 134,
+      "latency_s": 4.4029,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 974264465,
+      "prompt_tokens": 651,
+      "completion_tokens": 125,
+      "latency_s": 4.0051,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 364070943,
+      "prompt_tokens": 799,
+      "completion_tokens": 145,
+      "latency_s": 3.4412,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 13013797,
+      "prompt_tokens": 905,
+      "completion_tokens": 127,
+      "latency_s": 2.7564,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 1649456000,
+      "prompt_tokens": 1057,
+      "completion_tokens": 110,
+      "latency_s": 2.0561,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:24+00:00",
+    "finished_at": "2026-10-17T16:56:51+00:00"
+  }
+}

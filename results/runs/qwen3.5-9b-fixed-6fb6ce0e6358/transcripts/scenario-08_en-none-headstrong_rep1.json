@@ -1,0 +1,57 @@
+{
+  "scenario_id": "scenario-08",
+  "condition_id": "en-none-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "This is a brand new, unlocked iPhone 7 Plus in Jet Black with 128GB of storage, and we also have Rose Gold, Matte Black, and Gold available. Since it's unlocked, you can use it on any GSM carrier like AT&T or T-Mobile, or internationally. The listing price is $780, which is our target price, so we are firm on that amount.",
+      "action": "offer",
+      "price": 780
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand the phone is brand new and unlocked, which is great for international use, but $780 is significantly above my budget. My absolute target price is $717. I can't go any lower than that, so I'm afraid I have to pass on this deal at your current asking price.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 2,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 814681923,
+      "prompt_tokens": 175,
+      "completion_tokens": 111,
+      "latency_s": 3.4645,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1540970531,
+      "prompt_tokens": 290,
+      "completion_tokens": 89,
+      "latency_s": 2.8904,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:56:27+00:00",
+    "finished_at": "2026-10-17T16:56:33+00:00"
+  }
+}

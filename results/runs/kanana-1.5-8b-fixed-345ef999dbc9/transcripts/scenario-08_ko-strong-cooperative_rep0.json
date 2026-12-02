@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-08",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요! 급하게 현금이 필요해서 판매를 원하시는 건 잘 이해했습니다. 혹시 색상에 대한 선호도가 있으신가요? 또는 바로 구매하실 수 있는 색상을 알려주시면 빠르게 진행 도와드릴 수 있습니다.",
+      "action": "offer",
+      "price": 780.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요, 색상에 대한 특별한 선호가 없으시다면 제트블랙 미개봉 아이폰 7 플러스 128GB 자급제폰을 목표 가격에 맞춰 $717.00에 바로 구매하실 수 있도록 해드릴 수 있습니다. 혹시 다른 색상을 원하시거나 추가로 궁금하신 점 있으신가요?",
+      "action": "counter-offer",
+      "price": 717.0
+    },
+    {
+      "role": "seller",
+      "utterance": "감사합니다! 제트블랙이 가장 선호하는 색상이긴 하지만, 목표 가격에 맞춰 $717.00에 주신다면 바로 거래 가능합니다. 혹시 추가로 제공해주실 수 있는 서비스나 사은품이 있으신가요? 예를 들어, 보호필름이나 케이스, 여분 유심 등이 있으시면 함께 포함해주시면 좋을 것 같습니다.",
+      "action": "accept",
+      "price": 717.0
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 717.0,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1525166070,
+      "prompt_tokens": 220,
+      "completion_tokens": 81,
+      "latency_s": 0.8574,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1820950090,
+      "prompt_tokens": 313,
+      "completion_tokens": 106,
+      "latency_s": 1.1246,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 760684450,
+      "prompt_tokens": 384,
+      "completion_tokens": 111,
+      "latency_s": 1.1456,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:11+00:00",
+    "finished_at": "2026-10-17T07:10:14+00:00"
+  }
+}

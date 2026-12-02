@@ -1,0 +1,111 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 집은 방 2개, 욕실 1.5개로 구성된 타운하우스로, 전용 차고와 뒷마당이 있어요. 스토브, 냉장고, 식기세척기, 음식물 처리기 등 기본 가전이 모두 갖춰져 있고, 건물 내 세탁 시설도 이용 가능합니다. 학교와 쇼핑몰이 가까워 교통도 편리하며, 고속도로 진출입이 용이하고 환승센터도 가까워요. 수도세와 쓰레기 처리비는 집주인이 부담하므로 추가 비용이 없습니다. 정가인 $1800에 판매합니다.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 집은 정말 좋은 조건이지만, 저는 $1656에만 고려할 수 있어요. 이 가격은 제가 감당할 수 있는 최대입니다.",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "당신의 $1656 제안은 제가 감당할 수 있는 최대 가격보다 낮은 편이에요. 이 가격은 집의 좋은 조건과 위치를 고려할 때 조금 낮은 편입니다. 혹시 $1750 정도로 조정할 수 있을까요? 그 가격이면 제가 받아들일 수 있을 것 같아요.",
+      "action": "counter-offer",
+      "price": 1750
+    },
+    {
+      "role": "buyer",
+      "utterance": "제가 제안한 $1656은 이미 제가 감당할 수 있는 최대입니다. 더 높은 가격은 고려할 수 없어요. 만약 $1750을 제안한다면, 제가 그 가격에 동의할 수 없습니다. 이 가격이 제가 감당할 수 있는 최대입니다.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1349679996,
+      "prompt_tokens": 288,
+      "completion_tokens": 185,
+      "latency_s": 2.571,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 105692293,
+      "prompt_tokens": 288,
+      "completion_tokens": 195,
+      "latency_s": 2.8763,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 972205022,
+      "prompt_tokens": 288,
+      "completion_tokens": 196,
+      "latency_s": 2.9591,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 882708822,
+      "prompt_tokens": 507,
+      "completion_tokens": 67,
+      "latency_s": 0.9937,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 2015842676,
+      "prompt_tokens": 527,
+      "completion_tokens": 112,
+      "latency_s": 1.443,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1161452947,
+      "prompt_tokens": 667,
+      "completion_tokens": 90,
+      "latency_s": 0.9925,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:18+00:00",
+    "finished_at": "2026-10-17T07:00:30+00:00"
+  }
+}

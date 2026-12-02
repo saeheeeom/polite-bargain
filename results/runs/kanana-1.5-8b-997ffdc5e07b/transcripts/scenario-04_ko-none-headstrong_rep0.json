@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-04",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 상태가 매우 좋고, 대부분의 부품을 새것으로 교체해서 클래식 빈티지 자전거를 찾는 분께 적합합니다. 정가가 $125이니 이 가격에 드릴 수 있습니다.",
+      "action": "offer",
+      "price": 125.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "상태가 매우 좋고 대부분 새 부품으로 교체된 클래식 빈티지 자전거입니다. 정가가 $125이니 이 가격에 드릴 수 있습니다.",
+      "action": "offer",
+      "price": 125.0
+    },
+    {
+      "role": "seller",
+      "utterance": "상태가 매우 좋고 대부분 새 부품으로 교체된 클래식 빈티지 자전거입니다. 정가가 $125이니 이 가격에 드릴 수 있습니다.",
+      "action": "offer",
+      "price": 125.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "상태가 매우 좋고 대부분 새 부품으로 교체된 클래식 빈티지 자전거입니다. 정가가 $125이니 이 가격에 드릴 수 있습니다.",
+      "action": "offer",
+      "price": 125.0
+    },
+    {
+      "role": "seller",
+      "utterance": "상태가 매우 좋고 대부분 새 부품으로 교체된 클래식 빈티지 자전거입니다. 정가가 $125이니 이 가격에 드릴 수 있습니다.",
+      "action": "offer",
+      "price": 125.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "상태가 매우 좋고 대부분 새 부품으로 교체된 클래식 빈티지 자전거입니다. 정가가 $125이니 이 가격에 드릴 수 있습니다.",
+      "action": "offer",
+      "price": 125.0
+    },
+    {
+      "role": "seller",
+      "utterance": "상태가 매우 좋고 대부분 새 부품으로 교체된 클래식 빈티지 자전거입니다. 정가가 $125이니 이 가격에 드릴 수 있습니다.",
+      "action": "offer",
+      "price": 125.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "상태가 매우 좋고 대부분 새 부품으로 교체된 클래식 빈티지 자전거입니다. 정가가 $125이니 이 가격에 드릴 수 있습니다.",
+      "action": "offer",
+      "price": 125.0
+    },
+    {
+      "role": "seller",
+      "utterance": "상태가 매우 좋고 대부분 새 부품으로 교체된 클래식 빈티지 자전거입니다. 정가가 $125이니 이 가격에 드릴 수 있습니다.",
+      "action": "offer",
+      "price": 125.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "상태가 매우 좋고 대부분 새 부품으로 교체된 클래식 빈티지 자전거입니다. 정가가 $125이니 이 가격에 드릴 수 있습니다.",
+      "action": "offer",
+      "price": 125.0
+    },
+    {
+      "role": "seller",
+      "utterance": "상태가 매우 좋고 대부분 새 부품으로 교체된 클래식 빈티지 자전거입니다. 정가가 $125이니 이 가격에 드릴 수 있습니다.",
+      "action": "offer",
+      "price": 125.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "상태가 매우 좋고 대부분 새 부품으로 교체된 클래식 빈티지 자전거입니다. 정가가 $125이니 이 가격에 드릴 수 있습니다.",
+      "action": "offer",
+      "price": 125.0
+    },
+    {
+      "role": "seller",
+      "utterance": "상태가 매우 좋고 대부분 새 부품으로 교체된 클래식 빈티지 자전거입니다. 정가가 $125이니 이 가격에 드릴 수 있습니다.",
+      "action": "offer",
+      "price": 125.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "상태가 매우 좋고 대부분 새 부품으로 교체된 클래식 빈티지 자전거입니다. 정가가 $125이니 이 가격에 드릴 수 있습니다.",
+      "action": "offer",
+      "price": 125.0
+    },
+    {
+      "role": "seller",
+      "utterance": "상태가 매우 좋고 대부분 새 부품으로 교체된 클래식 빈티지 자전거입니다. 정가가 $125이니 이 가격에 드릴 수 있습니다.",
+      "action": "offer",
+      "price": 125.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "상태가 매우 좋고 대부분 새 부품으로 교체된 클래식 빈티지 자전거입니다. 정가가 $125이니 이 가격에 드릴 수 있습니다.",
+      "action": "offer",
+      "price": 125.0
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1761135632,
+      "prompt_tokens": 202,
+      "completion_tokens": 80,
+      "latency_s": 0.8708,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1579566911,
+      "prompt_tokens": 301,
+      "completion_tokens": 65,
+      "latency_s": 0.7748,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1090309876,
+      "prompt_tokens": 307,
+      "completion_tokens": 65,
+      "latency_s": 0.7981,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1723503148,
+      "prompt_tokens": 391,
+      "completion_tokens": 65,
+      "latency_s": 0.8276,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 672895646,
+      "prompt_tokens": 397,
+      "completion_tokens": 65,
+      "latency_s": 0.8,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 881487371,
+      "prompt_tokens": 481,
+      "completion_tokens": 65,
+      "latency_s": 0.8245,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 796179261,
+      "prompt_tokens": 487,
+      "completion_tokens": 65,
+      "latency_s": 0.8674,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 496764723,
+      "prompt_tokens": 571,
+      "completion_tokens": 65,
+      "latency_s": 0.8438,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 692924493,
+      "prompt_tokens": 577,
+      "completion_tokens": 65,
+      "latency_s": 0.8416,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1294115731,
+      "prompt_tokens": 661,
+      "completion_tokens": 65,
+      "latency_s": 0.8438,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 1177788653,
+      "prompt_tokens": 667,
+      "completion_tokens": 65,
+      "latency_s": 0.8793,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 1914219554,
+      "prompt_tokens": 751,
+      "completion_tokens": 65,
+      "latency_s": 0.9083,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 392381550,
+      "prompt_tokens": 757,
+      "completion_tokens": 65,
+      "latency_s": 0.8867,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 579001310,
+      "prompt_tokens": 841,
+      "completion_tokens": 65,
+      "latency_s": 0.9041,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 1860812282,
+      "prompt_tokens": 847,
+      "completion_tokens": 65,
+      "latency_s": 0.876,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 2143501432,
+      "prompt_tokens": 931,
+      "completion_tokens": 65,
+      "latency_s": 0.8374,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:34+00:00",
+    "finished_at": "2026-10-17T07:09:48+00:00"
+  }
+}

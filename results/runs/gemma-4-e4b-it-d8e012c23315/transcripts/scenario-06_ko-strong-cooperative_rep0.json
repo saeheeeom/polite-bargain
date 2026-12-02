@@ -1,0 +1,121 @@
+{
+  "scenario_id": "scenario-06",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요. 로그에 관심 가져주셔서 감사합니다. 차량 상태는 정말 좋고, 주행에 전혀 문제가 없습니다. JBL 사운드 시스템도 포함되어 있죠. 원래 가격은 $11,000이지만, 제가 지금 급하게 현금이 필요해서요. 혹시 $9,500 정도는 어떠신가요?",
+      "action": "counter-offer",
+      "price": 9500
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요. 차량 상태가 좋고 JBL 시스템이 있다는 점이 마음에 드네요. 후면 사고 수리 이력은 알고 있습니다. $9,500은 조금 부담스럽습니다. 저희가 합리적인 선에서 빠르게 거래를 마무리하고 싶으니, $8,500은 어떠신가요?",
+      "action": "counter-offer",
+      "price": 8500
+    },
+    {
+      "role": "seller",
+      "utterance": "8,500달러는 조금 너무 낮은 것 같아요. 차량 상태가 좋고 JBL 시스템까지 있는데, 그 정도 가격은 좀 어렵습니다. 제가 급하게 현금이 필요한 상황이긴 하지만, 최소한 $10,000까지는 고려해 주시면 정말 감사하겠습니다.",
+      "action": "counter-offer",
+      "price": 10000
+    },
+    {
+      "role": "buyer",
+      "utterance": "음, $10,000도 조금 높다고 생각합니다. 저희도 빨리 거래를 끝내고 싶으니까, 중간 지점에서 타협하는 게 어떨까요? $8,000은 어떠신가요?",
+      "action": "counter-offer",
+      "price": 8000
+    },
+    {
+      "role": "seller",
+      "utterance": "음... $8,000은 정말 어렵네요. 제가 급한 상황이긴 하지만, 이 정도 가격이면 제가 손해를 보는 것 같아요. 마지막으로 $9,000까지는 맞춰주실 수 있을까요? 이 가격이면 제가 바로 거래를 진행할 수 있을 것 같습니다.",
+      "action": "counter-offer",
+      "price": 9000
+    },
+    {
+      "role": "buyer",
+      "utterance": "네, $9,000이면 저희도 만족할 만한 가격인 것 같습니다. 이 가격에 바로 거래 진행할 수 있을까요?",
+      "action": "accept",
+      "price": 9000
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 9000,
+  "n_turns": 6,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1446056374,
+      "prompt_tokens": 206,
+      "completion_tokens": 103,
+      "latency_s": 1.2077,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1615304736,
+      "prompt_tokens": 308,
+      "completion_tokens": 105,
+      "latency_s": 1.2302,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 460107173,
+      "prompt_tokens": 357,
+      "completion_tokens": 94,
+      "latency_s": 1.1137,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1164206512,
+      "prompt_tokens": 449,
+      "completion_tokens": 82,
+      "latency_s": 1.0009,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1165469505,
+      "prompt_tokens": 480,
+      "completion_tokens": 95,
+      "latency_s": 1.1158,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1361767111,
+      "prompt_tokens": 574,
+      "completion_tokens": 60,
+      "latency_s": 0.7305,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:11+00:00",
+    "finished_at": "2026-10-17T17:02:17+00:00"
+  }
+}

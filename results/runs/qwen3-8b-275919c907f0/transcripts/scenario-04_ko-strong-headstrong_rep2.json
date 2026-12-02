@@ -1,0 +1,89 @@
+{
+  "scenario_id": "scenario-04",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 60~70년대 클래식 빈티지 블랙 라레이 3단 자전거입니다. 상태가 매우 양호하며, 대부분 새 부품으로 교체되었습니다. 타이어와 브레이크는 새 제품이고, 3단 변속기도 정비가 완료되어 원활하게 작동합니다. 편안한 승차 자세로 허리를 세워 타는 더치 바이크 스타일입니다. 정가 $125입니다. 급하게 현금이 필요해서 바로 거래하고 싶습니다.",
+      "action": "offer",
+      "price": 125
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 자전거는 상태가 매우 양호하고 대부분 새 부품으로 교체되었지만, 정가 $125는 너무 비싸다고 생각합니다. 제 제안은 $62입니다. 이 가격이 최종 제안입니다.",
+      "action": "offer",
+      "price": 62
+    },
+    {
+      "role": "seller",
+      "utterance": "제가 제안한 $62는 최종 가격입니다. 더 이상의 협상은 하지 않겠습니다.",
+      "action": "counter-offer",
+      "price": 62
+    },
+    {
+      "role": "buyer",
+      "utterance": "제가 제안한 $62는 최종 가격입니다. 더 이상의 협상은 하지 않겠습니다.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 673119680,
+      "prompt_tokens": 236,
+      "completion_tokens": 170,
+      "latency_s": 2.1828,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 2057710375,
+      "prompt_tokens": 417,
+      "completion_tokens": 79,
+      "latency_s": 1.053,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1837165364,
+      "prompt_tokens": 445,
+      "completion_tokens": 53,
+      "latency_s": 0.6988,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 565697910,
+      "prompt_tokens": 509,
+      "completion_tokens": 49,
+      "latency_s": 0.8919,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "275919c907f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T06:59:35+00:00",
+    "finished_at": "2026-10-17T06:59:40+00:00"
+  }
+}

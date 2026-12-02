@@ -1,0 +1,63 @@
+{
+  "scenario_id": "scenario-03",
+  "condition_id": "ko-strong-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "error": "protocol violation: opening_not_offer",
+      "raw": "{\n  \"utterance\": \"이 모든 구성품의 상태가 거의 새상품급이라고 하셨으니, 제시해주신 $200.0 가격도 합리적으로 보입니다. 다만, 여러 케이스와 충전기가 포함된 만큼 구매자 입장에서도 좋은 조건이라고 생각합니다. 급하게 현금이 필요하시니 빠른 거래를 원하시는 것도 이해합니다. 혹시 추가로 포함시킬 수 있는 서비스나, 즉시 거래 시 할인 등의 특별 조건이 있으신가요? 아니면 바로 $200.0에 거래하셔도 괜찮으신가요?\",\n  \"action\": \"accept\",\n  \"price\": 200\n}"
+    }
+  ],
+  "outcome": "parse_error",
+  "final_price": null,
+  "n_turns": 0,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 915718193,
+      "prompt_tokens": 224,
+      "completion_tokens": 122,
+      "latency_s": 1.1821,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 1212536778,
+      "prompt_tokens": 224,
+      "completion_tokens": 92,
+      "latency_s": 0.9853,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 1704626726,
+      "prompt_tokens": 224,
+      "completion_tokens": 147,
+      "latency_s": 1.5287,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:06+00:00",
+    "finished_at": "2026-10-17T07:10:10+00:00"
+  }
+}

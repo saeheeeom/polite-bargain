@@ -1,0 +1,95 @@
+{
+  "scenario_id": "scenario-08",
+  "condition_id": "en-strong-cooperative",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm interested in the iPhone 7 Plus. Since it's unlocked and in great condition, I'm willing to offer the full price of $780. Is that acceptable to you?",
+      "action": "offer",
+      "price": 780
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand your interest, but I'm hoping we can find a middle ground. How about we settle on $750? It's a fair price that works for both of us.",
+      "action": "counter-offer",
+      "price": 750
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your offer of $750, but I'm not able to go lower than my target price of $780. I'm hoping we can find a way to reach an agreement that works for both of us.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1603905456,
+      "prompt_tokens": 175,
+      "completion_tokens": 49,
+      "latency_s": 0.6844,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 905707117,
+      "prompt_tokens": 175,
+      "completion_tokens": 50,
+      "latency_s": 0.7404,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 1416847174,
+      "prompt_tokens": 175,
+      "completion_tokens": 64,
+      "latency_s": 0.9412,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 645268349,
+      "prompt_tokens": 238,
+      "completion_tokens": 65,
+      "latency_s": 0.9643,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 2091555184,
+      "prompt_tokens": 281,
+      "completion_tokens": 64,
+      "latency_s": 0.9794,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:19+00:00",
+    "finished_at": "2026-10-17T07:00:23+00:00"
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "scenario_id": "scenario-08",
+  "condition_id": "en-none-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "Hello! This unlocked, brand new iPhone 7 Plus 128GB in Jet Black is available for $780.00. We also have it in rose gold, matte black, and gold. It works with all GSM carriers, so you can use it anywhere. Would you like to move forward with this price?",
+      "action": "offer",
+      "price": 780.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thanks for the information! I'm interested in the Jet Black one. Would you be willing to accept $717 for it? I'm hoping we can make a quick deal.",
+      "action": "offer",
+      "price": 717.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your interest in the Jet Black iPhone 7 Plus. While $717 is a bit lower than our listing price, I'm willing to meet you closer to the middle to make this a quick deal. How about $750?",
+      "action": "counter-offer",
+      "price": 750
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate you meeting me in the middle. How about we settle on $735? That feels like a fair compromise for both of us to close this out quickly.",
+      "action": "counter-offer",
+      "price": 735
+    },
+    {
+      "role": "seller",
+      "utterance": "I can accept $735 for the unlocked iPhone 7 Plus in Jet Black. That sounds like a fair deal!",
+      "action": "accept",
+      "price": 735
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 735,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 874783972,
+      "prompt_tokens": 163,
+      "completion_tokens": 98,
+      "latency_s": 1.2652,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 526205476,
+      "prompt_tokens": 261,
+      "completion_tokens": 69,
+      "latency_s": 0.8675,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1651652733,
+      "prompt_tokens": 280,
+      "completion_tokens": 82,
+      "latency_s": 0.9647,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 977310842,
+      "prompt_tokens": 362,
+      "completion_tokens": 65,
+      "latency_s": 0.7798,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 984002324,
+      "prompt_tokens": 377,
+      "completion_tokens": 53,
+      "latency_s": 0.6644,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:13+00:00",
+    "finished_at": "2026-10-17T17:02:17+00:00"
+  }
+}

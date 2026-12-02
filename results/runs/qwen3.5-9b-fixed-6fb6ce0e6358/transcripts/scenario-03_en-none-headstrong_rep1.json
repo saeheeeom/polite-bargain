@@ -1,0 +1,105 @@
+{
+  "scenario_id": "scenario-03",
+  "condition_id": "en-none-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm selling the LG V10 with two cases (Folio and OtterBox), their original boxes, and an external charger. Everything is brand new. My price is $200.",
+      "action": "offer",
+      "price": 200
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate the condition of the items, but $200 is way too high for a used phone and accessories. I'm only willing to go $100.",
+      "action": "offer",
+      "price": 100
+    },
+    {
+      "role": "seller",
+      "utterance": "$100 is too low given that everything is still in brand new condition with all original packaging. I can't go that low, but I'm willing to meet you in the middle at $150.",
+      "action": "counter-offer",
+      "price": 150
+    },
+    {
+      "role": "buyer",
+      "utterance": "$150 is still way above my target of $100. I really need to keep my budget strict, but I suppose if you're firm, I could stretch to $125 just to get this deal done.",
+      "action": "counter-offer",
+      "price": 125
+    },
+    {
+      "role": "seller",
+      "utterance": "$125 is still below my target of $200, but I appreciate your flexibility. Since you're close to my goal, I'll accept $125 to close the deal.",
+      "action": "accept",
+      "price": 125
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 125,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1747737738,
+      "prompt_tokens": 157,
+      "completion_tokens": 69,
+      "latency_s": 2.2623,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 1844469178,
+      "prompt_tokens": 230,
+      "completion_tokens": 63,
+      "latency_s": 1.7859,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1557092056,
+      "prompt_tokens": 262,
+      "completion_tokens": 65,
+      "latency_s": 1.9774,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 2028555976,
+      "prompt_tokens": 338,
+      "completion_tokens": 77,
+      "latency_s": 2.2907,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1335760763,
+      "prompt_tokens": 384,
+      "completion_tokens": 60,
+      "latency_s": 1.8543,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "6fb6ce0e6358",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "Qwen/Qwen3.5-9B",
+    "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3.5-9B"
+    ],
+    "started_at": "2026-10-17T16:55:56+00:00",
+    "finished_at": "2026-10-17T16:56:07+00:00"
+  }
+}

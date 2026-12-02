@@ -1,0 +1,111 @@
+{
+  "scenario_id": "scenario-11",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요! 워터스톤 프리몬트 아파트에 관심을 가져주셔서 감사합니다. 첫 입주 시 $500 할인을 적용해드리면, 최종적으로 $2130 - $500 = $1630에 매물이 진행될 수 있습니다. 이 조건으로 바로 계약 진행이 가능할까요, 아니면 추가로 원하시는 조건이 있으신가요?",
+      "action": "offer",
+      "price": 1630
+    },
+    {
+      "role": "buyer",
+      "utterance": "감사합니다! 첫 입주 $500 할인 조건이 마음에 드시나요? 혹시 추가로 제공해주실 수 있는 서비스나 혜택이 있을까요? 예를 들어, 입주 청소 서비스, 관리비 일부 지원, 가전제품 제공 등 어떤 것이든 말씀해주시면 반영해드릴 수 있습니다.",
+      "action": "offer",
+      "price": 1630
+    },
+    {
+      "role": "seller",
+      "utterance": "고객님, 정말 감사합니다. 첫 입주 $500 할인 외에도 몇 가지 추가 혜택을 제안드릴 수 있습니다. 예를 들어, 1개월 관리비 무료, 입주 후 1년간 주차비 면제, 그리고 새 가구 패키지(침대, 소파, 테이블 등) 무상 제공을 포함시킬 수 있습니다. 이러한 혜택을 포함하여 최종 가격은 $1630으로 진행하는 것이 어떠신가요?",
+      "action": "counter-offer",
+      "price": 1630
+    },
+    {
+      "role": "buyer",
+      "utterance": "제안해주신 1개월 관리비 무료, 1년간 주차비 면제, 새 가구 패키지 무상 제공 모두 정말 좋은 조건입니다. 다만, 가구 패키지의 경우 실제 필요 여부에 따라 선택하실 수 있도록 옵션으로 두고, 나머지 혜택을 모두 포함해 $1630에 진행하는 조건이 저에게도 매우 매력적으로 다가옵니다. 바로 계약 진행이 가능할까요?",
+      "action": "accept",
+      "price": 1630
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 1630,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1215053507,
+      "prompt_tokens": 249,
+      "completion_tokens": 94,
+      "latency_s": 0.919,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 1688202748,
+      "prompt_tokens": 249,
+      "completion_tokens": 103,
+      "latency_s": 0.8446,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "opening_not_offer"
+    },
+    {
+      "turn": 0,
+      "attempt": 2,
+      "seed": 404228069,
+      "prompt_tokens": 249,
+      "completion_tokens": 108,
+      "latency_s": 0.7984,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 578140498,
+      "prompt_tokens": 370,
+      "completion_tokens": 99,
+      "latency_s": 0.705,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 2074494764,
+      "prompt_tokens": 435,
+      "completion_tokens": 127,
+      "latency_s": 0.8611,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 2110575402,
+      "prompt_tokens": 578,
+      "completion_tokens": 125,
+      "latency_s": 0.8428,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "345ef999dbc9",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:10:14+00:00",
+    "finished_at": "2026-10-17T07:10:19+00:00"
+  }
+}

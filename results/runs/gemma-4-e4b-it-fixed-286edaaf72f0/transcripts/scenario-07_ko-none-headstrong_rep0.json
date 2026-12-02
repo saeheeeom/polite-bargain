@@ -1,0 +1,89 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 타운하우스는 정말 훌륭한 기회라고 생각합니다. 전용 차고와 뒷마당, 그리고 모든 필수 가전제품이 갖춰져 있고, 학교와 쇼핑몰 접근성도 최고 수준이죠. 저희가 생각하는 가격은 정가인 $1800입니다. 이 가격에 계약할 의향이 있으신가요?",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 집의 장점들은 정말 매력적이지만, 저희 예산 범위 내에서 논의하고 싶습니다. 저희가 생각하는 합리적인 가격은 $1656입니다. 이 가격으로 진행하는 것에 대해 어떻게 생각하시나요?",
+      "action": "offer",
+      "price": 1656.0
+    },
+    {
+      "role": "seller",
+      "utterance": "제안해 주신 가격은 저희가 기대했던 것보다 상당히 낮은 편입니다. 이 집의 모든 장점들, 특히 수도세와 쓰레기 처리비가 집주인 부담이라는 점을 고려하면, $1656은 저희가 받아들이기 어렵습니다. 저희는 $1750까지는 고려해 볼 수 있습니다. 이 가격은 어떠신가요?",
+      "action": "counter-offer",
+      "price": 1750
+    },
+    {
+      "role": "buyer",
+      "utterance": "집의 장점들은 분명히 인정합니다. 하지만 저희가 제시한 $1656이 이 집의 가치를 정확히 반영한다고 생각합니다. 저희는 이 가격을 고수하고 싶습니다. $1750은 저희 예산을 초과합니다.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1349679996,
+      "prompt_tokens": 261,
+      "completion_tokens": 108,
+      "latency_s": 1.5365,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 882708822,
+      "prompt_tokens": 382,
+      "completion_tokens": 83,
+      "latency_s": 1.0152,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 2015842676,
+      "prompt_tokens": 422,
+      "completion_tokens": 107,
+      "latency_s": 1.3124,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1161452947,
+      "prompt_tokens": 550,
+      "completion_tokens": 74,
+      "latency_s": 0.9921,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "286edaaf72f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:42+00:00",
+    "finished_at": "2026-10-17T17:02:47+00:00"
+  }
+}

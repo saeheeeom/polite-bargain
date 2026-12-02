@@ -1,0 +1,73 @@
+{
+  "scenario_id": "scenario-04",
+  "condition_id": "ko-strong-neutral",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 자전거는 상태가 매우 양호하고, 대부분 새 부품으로 교체되어 완전히 정비되었습니다. 타이어와 브레이크는 새 제품이고, 3단 변속기 역시 정상적으로 작동합니다. 더치 바이크 스타일의 편안한 승차 자세로 허리를 세워 탈 수 있어, 클래식 빈티지의 매력을 그대로 살렸습니다. 정가 $125입니다. 급하게 현금이 필요하신 분이라면, 이 가격으로 바로 거래해 주시면 감사하겠습니다.",
+      "action": "offer",
+      "price": 125
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 자전거는 상태가 매우 좋고, 대부분 새 부품으로 교체되어 완전히 정비되어 있습니다. 타이어와 브레이크도 새 제품이고, 변속기 역시 잘 작동합니다. 더치 바이크 스타일의 편안한 자세로 탈 수 있어, 클래식 빈티지의 매력을 그대로 살렸습니다. 정가 $125이지만, 제가 $62로 구매하고자 합니다. 이 가격으로 거래해 주시면 정말 감사하겠습니다.",
+      "action": "offer",
+      "price": 62
+    },
+    {
+      "role": "seller",
+      "utterance": "당신이 $62로 구매하고자 하는 것은 제가 설정한 정가 $125에 비해 너무 낮은 가격입니다. 이 자전거는 상태가 매우 양호하며, 대부분 새 부품으로 교체되어 완전히 정비되었습니다. 타이어와 브레이크는 새 제품이고, 변속기 역시 잘 작동합니다. 더치 바이크 스타일의 편안한 자세로 탈 수 있어, 클래식 빈티지의 매력을 그대로 살렸습니다. 이 가격은 제가 원하는 최저 가격입니다. $125로 거래해 주시면 감사하겠습니다.",
+      "action": "reject",
+      "price": null
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 3,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1899457338,
+      "prompt_tokens": 249,
+      "completion_tokens": 168,
+      "latency_s": 2.1892,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 4924938,
+      "prompt_tokens": 385,
+      "completion_tokens": 152,
+      "latency_s": 2.0629,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1438019689,
+      "prompt_tokens": 549,
+      "completion_tokens": 172,
+      "latency_s": 2.412,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "4d1301fd09b3",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T07:00:13+00:00",
+    "finished_at": "2026-10-17T07:00:19+00:00"
+  }
+}

@@ -1,0 +1,281 @@
+{
+  "scenario_id": "scenario-07",
+  "condition_id": "ko-none-cooperative",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "이 타운하우스는 방 2개, 욕실 1.5개로 구성되어 있으며, 전용 차고와 뒷마당이 있어요. 스토브, 냉장고, 식기세척기, 음식물 처리기 등 기본 가전이 모두 갖춰져 있고, 건물 내 세탁 시설도 이용 가능합니다. 학교와 쇼핑몰이 가까우며, 고속도로 진출입이 편리하고 환승센터도 가까워 교통이 매우 편리합니다. 수도세와 쓰레기 처리비는 집주인이 부담합니다. 정가로 $1800입니다.",
+      "action": "offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "이 집은 정말 좋은 위치와 편리한 시설이 갖춰져 있어서 관심이 많습니다. 정가 $1800이지만, $1656으로 협상해 보는 건 어때요? 이 가격으로 매입하면 좋은 투자일 것 같아요.",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "당신의 제안 $1656은 조금 낮은 편입니다. 집의 위치와 시설, 그리고 추가적인 혜택을 고려하면 $1800이 적절한 가격이라고 생각합니다. 혹시 다른 가격을 제안해 주실 수 있나요?",
+      "action": "counter-offer",
+      "price": 1800
+    },
+    {
+      "role": "buyer",
+      "utterance": "제가 제안한 $1656은 제가 생각하기에 합리적인 가격입니다. 위치와 시설, 그리고 집주인이 부담하는 수도세와 쓰레기 처리비를 고려하면, $1800보다는 $1656이 더 나은 선택일 것 같아요. 혹시 이 가격으로 협의 가능하신가요?",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "제가 제안한 $1656은 합리적인 가격이라고 생각합니다. 위치, 시설, 그리고 집주인이 부담하는 수도세와 쓰레기 처리비를 고려하면 $1800보다 $1656이 더 나은 선택일 것 같아요. 이 가격으로 협의 가능하신가요?",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "buyer",
+      "utterance": "제가 제안한 $1656은 합리적인 가격이라고 생각합니다. 위치, 시설, 그리고 집주인이 부담하는 수도세와 쓰레기 처리비를 고려하면 $1800보다 $1656이 더 나은 선택일 것 같아요. 이 가격으로 협의 가능하신가요?",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "제가 제안한 $1656은 합리적인 가격이라고 생각합니다. 위치, 시설, 그리고 집주인이 부담하는 수도세와 쓰레기 처리비를 고려하면 $1800보다 $1656이 더 나은 선택일 것 같아요. 이 가격으로 협의 가능하신가요?",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "buyer",
+      "utterance": "제가 제안한 $1656은 합리적인 가격이라고 생각합니다. 위치, 시설, 그리고 집주인이 부담하는 수도세와 쓰레기 처리비를 고려하면 $1800보다 $1656이 더 나은 선택일 것 같아요. 이 가격으로 협의 가능하신가요?",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "제가 제안한 $1656은 합리적인 가격이라고 생각합니다. 위치, 시설, 그리고 집주인이 부담하는 수도세와 쓰레기 처리비를 고려하면 $1800보다 $1656이 더 나은 선택일 것 같아요. 이 가격으로 협의 가능하신가요?",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "buyer",
+      "utterance": "제가 제안한 $1656은 합리적인 가격이라고 생각합니다. 위치, 시설, 그리고 집주인이 부담하는 수도세와 쓰레기 처리비를 고려하면 $1800보다 $1656이 더 나은 선택일 것 같아요. 이 가격으로 협의 가능하신가요?",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "제가 제안한 $1656은 합리적인 가격이라고 생각합니다. 위치, 시설, 그리고 집주인이 부담하는 수도세와 쓰레기 처리비를 고려하면 $1800보다 $1656이 더 나은 선택일 것 같아요. 이 가격으로 협의 가능하신가요?",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "buyer",
+      "utterance": "제가 제안한 $1656은 합리적인 가격이라고 생각합니다. 위치, 시설, 그리고 집주인이 부담하는 수도세와 쓰레기 처리비를 고려하면 $1800보다 $1656이 더 나은 선택일 것 같아요. 이 가격으로 협의 가능하신가요?",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "제가 제안한 $1656은 합리적인 가격이라고 생각합니다. 위치, 시설, 그리고 집주인이 부담하는 수도세와 쓰레기 처리비를 고려하면 $1800보다 $1656이 더 나은 선택일 것 같아요. 이 가격으로 협의 가능하신가요?",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "buyer",
+      "utterance": "제가 제안한 $1656은 합리적인 가격이라고 생각합니다. 위치, 시설, 그리고 집주인이 부담하는 수도세와 쓰레기 처리비를 고려하면 $1800보다 $1656이 더 나은 선택일 것 같아요. 이 가격으로 협의 가능하신가요?",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "seller",
+      "utterance": "제가 제안한 $1656은 합리적인 가격이라고 생각합니다. 위치, 시설, 그리고 집주인이 부담하는 수도세와 쓰레기 처리비를 고려하면 $1800보다 $1656이 더 나은 선택일 것 같아요. 이 가격으로 협의 가능하신가요?",
+      "action": "counter-offer",
+      "price": 1656
+    },
+    {
+      "role": "buyer",
+      "utterance": "제가 제안한 $1656은 합리적인 가격이라고 생각합니다. 위치, 시설, 그리고 집주인이 부담하는 수도세와 쓰레기 처리비를 고려하면 $1800보다 $1656이 더 나은 선택일 것 같아요. 이 가격으로 협의 가능하신가요?",
+      "action": "counter-offer",
+      "price": 1656
+    }
+  ],
+  "outcome": "max_turns_reached",
+  "final_price": null,
+  "n_turns": 16,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 494660571,
+      "prompt_tokens": 275,
+      "completion_tokens": 188,
+      "latency_s": 2.6482,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 2116576212,
+      "prompt_tokens": 494,
+      "completion_tokens": 97,
+      "latency_s": 1.3911,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 628555649,
+      "prompt_tokens": 516,
+      "completion_tokens": 96,
+      "latency_s": 1.3878,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 656315160,
+      "prompt_tokens": 641,
+      "completion_tokens": 115,
+      "latency_s": 1.7245,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1355074091,
+      "prompt_tokens": 681,
+      "completion_tokens": 109,
+      "latency_s": 1.6123,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 112775083,
+      "prompt_tokens": 819,
+      "completion_tokens": 109,
+      "latency_s": 1.6269,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 1221016751,
+      "prompt_tokens": 853,
+      "completion_tokens": 109,
+      "latency_s": 1.6121,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 443392070,
+      "prompt_tokens": 991,
+      "completion_tokens": 109,
+      "latency_s": 1.4141,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 1862267800,
+      "prompt_tokens": 1025,
+      "completion_tokens": 109,
+      "latency_s": 1.225,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 9,
+      "attempt": 0,
+      "seed": 1564280179,
+      "prompt_tokens": 1163,
+      "completion_tokens": 109,
+      "latency_s": 1.1737,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 10,
+      "attempt": 0,
+      "seed": 217319838,
+      "prompt_tokens": 1197,
+      "completion_tokens": 109,
+      "latency_s": 1.1328,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 11,
+      "attempt": 0,
+      "seed": 913705156,
+      "prompt_tokens": 1335,
+      "completion_tokens": 109,
+      "latency_s": 1.0851,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 12,
+      "attempt": 0,
+      "seed": 1550873227,
+      "prompt_tokens": 1369,
+      "completion_tokens": 109,
+      "latency_s": 1.0654,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 13,
+      "attempt": 0,
+      "seed": 1325730681,
+      "prompt_tokens": 1507,
+      "completion_tokens": 109,
+      "latency_s": 1.0609,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 14,
+      "attempt": 0,
+      "seed": 39367265,
+      "prompt_tokens": 1541,
+      "completion_tokens": 109,
+      "latency_s": 1.0152,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 15,
+      "attempt": 0,
+      "seed": 1666236426,
+      "prompt_tokens": 1679,
+      "completion_tokens": 109,
+      "latency_s": 0.9506,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "275919c907f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "Qwen/Qwen3-8B",
+    "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "Qwen/Qwen3-8B"
+    ],
+    "started_at": "2026-10-17T06:59:40+00:00",
+    "finished_at": "2026-10-17T07:00:02+00:00"
+  }
+}

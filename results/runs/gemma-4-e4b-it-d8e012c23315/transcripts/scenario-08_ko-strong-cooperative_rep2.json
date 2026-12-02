@@ -1,0 +1,153 @@
+{
+  "scenario_id": "scenario-08",
+  "condition_id": "ko-strong-cooperative",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요. 이 아이폰 7 플러스 정말 좋은 조건에 판매하고 싶습니다. 혹시 얼마 정도 생각하고 계신가요? 제가 급하게 현금이 필요해서요.",
+      "action": "offer",
+      "price": 650
+    },
+    {
+      "role": "buyer",
+      "utterance": "안녕하세요. 판매해 주셔서 감사합니다. 제가 생각하는 가격은 $717입니다. 혹시 이 가격에 맞춰주실 수 있을까요? 빠른 거래를 원해서요.",
+      "action": "offer",
+      "price": 717.0
+    },
+    {
+      "role": "seller",
+      "utterance": "음... $717은 조금 어렵네요. 제가 급하게 현금이 필요해서 최대한 맞춰드리고 싶은데, 혹시 $750 정도는 가능할까요? 이 가격이면 바로 거래할 수 있을 것 같아요.",
+      "action": "counter-offer",
+      "price": 750
+    },
+    {
+      "role": "buyer",
+      "utterance": "음, $750도 조금 부담스럽네요. 제가 $717을 제시했는데, 혹시 $730 정도는 가능하실까요? 이 정도면 서로 만족할 만한 합의가 될 것 같습니다.",
+      "action": "counter-offer",
+      "price": 730
+    },
+    {
+      "role": "seller",
+      "utterance": "음... $730도 조금 망설여지네요. 제가 정말 급하게 현금이 필요해서 최대한 맞춰드리고 싶은데, 마지막으로 $740까지는 해드릴 수 있을 것 같아요. 이 가격에 바로 거래하시면 어떨까요?",
+      "action": "counter-offer",
+      "price": 740
+    },
+    {
+      "role": "buyer",
+      "utterance": "음... $740도 조금 고민되네요. 저희가 서로 빠르게 합의하고 싶으니, $725는 어떠신가요? 이 가격이면 저도 만족하고 바로 거래할 수 있을 것 같습니다.",
+      "action": "counter-offer",
+      "price": 725
+    },
+    {
+      "role": "seller",
+      "utterance": "솔직히 말씀드리면, $725는 제가 원하는 가격보다는 조금 낮은데요. 하지만 정말 빠른 거래를 원하시고, 제가 급한 상황이라... 딱 한 번만 더 양보해 주시면 안 될까요? $735는 어떠세요?",
+      "action": "counter-offer",
+      "price": 735
+    },
+    {
+      "role": "buyer",
+      "utterance": "알겠습니다. $735라면 괜찮습니다. 이 가격에 바로 거래 진행할까요?",
+      "action": "accept",
+      "price": 735
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 735,
+  "n_turns": 8,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 248843625,
+      "prompt_tokens": 212,
+      "completion_tokens": 65,
+      "latency_s": 0.7855,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 2083825502,
+      "prompt_tokens": 280,
+      "completion_tokens": 68,
+      "latency_s": 0.8373,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 2101757065,
+      "prompt_tokens": 297,
+      "completion_tokens": 78,
+      "latency_s": 0.955,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1364015975,
+      "prompt_tokens": 376,
+      "completion_tokens": 78,
+      "latency_s": 0.9298,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 115679458,
+      "prompt_tokens": 403,
+      "completion_tokens": 84,
+      "latency_s": 1.0118,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 641020814,
+      "prompt_tokens": 488,
+      "completion_tokens": 78,
+      "latency_s": 0.9543,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 234465552,
+      "prompt_tokens": 515,
+      "completion_tokens": 88,
+      "latency_s": 0.9651,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 2099890289,
+      "prompt_tokens": 604,
+      "completion_tokens": 48,
+      "latency_s": 0.5136,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:14+00:00",
+    "finished_at": "2026-10-17T17:02:21+00:00"
+  }
+}

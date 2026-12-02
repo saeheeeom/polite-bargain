@@ -1,0 +1,115 @@
+{
+  "scenario_id": "scenario-01",
+  "condition_id": "en-none-neutral",
+  "repetition": 0,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I appreciate your interest in the 2003 Chevy Express 3500 Cargo Van. It's a great vehicle with a V8 engine and automatic transmission. I'm willing to sell it for my listed price of $3950. Let me know if you're interested or if you have any questions.",
+      "action": "offer",
+      "price": 3950
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thank you for sharing the details about the van. It seems like a good option for me. Could you please let me know if you are open to negotiating the price?",
+      "action": "ask",
+      "price": null
+    },
+    {
+      "role": "seller",
+      "utterance": "Thank you for your interest and for sharing the details about the van. The van is in good condition and runs great, and I am listing it at $3950, which is already a competitive price considering its condition and features. I am open to discussing if you have any specific needs or budget in mind, but I would need to know what you are willing to pay to consider a negotiation.",
+      "action": "counter-offer",
+      "price": 3900
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand the van is in good condition and I appreciate you considering my offer. To help us find a mutually beneficial price, could you let me know if you would be willing to accept $3634, as this is my target price for the vehicle?",
+      "action": "counter-offer",
+      "price": 3634
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand your offer of $3634. However, considering the van's condition, features, and my target price, I would like to keep the listing at $3950 if possible. If $3950 is not within your budget, I am open to discussing further or considering a counter-offer. Let me know how you would like to proceed.",
+      "action": "reject",
+      "price": 3950
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 5,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1430410848,
+      "prompt_tokens": 134,
+      "completion_tokens": 84,
+      "latency_s": 1.3625,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 967098883,
+      "prompt_tokens": 199,
+      "completion_tokens": 56,
+      "latency_s": 0.6133,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 854870516,
+      "prompt_tokens": 238,
+      "completion_tokens": 105,
+      "latency_s": 1.2086,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 181249037,
+      "prompt_tokens": 322,
+      "completion_tokens": 77,
+      "latency_s": 0.9425,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 38550231,
+      "prompt_tokens": 378,
+      "completion_tokens": 111,
+      "latency_s": 1.3554,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 1,
+      "seed": 27166573,
+      "prompt_tokens": 378,
+      "completion_tokens": 95,
+      "latency_s": 1.2062,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "997ffdc5e07b",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "a2c2e627cac7968d477e75e9b3b2fe467da4e5e9",
+    "model": "kakaocorp/kanana-1.5-8b-instruct-2505",
+    "model_revision": "c963a5f4f6496c749f94064a20b33028b0db9f19",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "kakaocorp/kanana-1.5-8b-instruct-2505"
+    ],
+    "started_at": "2026-10-17T07:09:32+00:00",
+    "finished_at": "2026-10-17T07:09:39+00:00"
+  }
+}

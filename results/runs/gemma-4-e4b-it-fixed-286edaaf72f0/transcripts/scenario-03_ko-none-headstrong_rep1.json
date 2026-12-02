@@ -1,0 +1,100 @@
+{
+  "scenario_id": "scenario-03",
+  "condition_id": "ko-none-headstrong",
+  "repetition": 1,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "안녕하세요. LG V10 (T모바일용)과 모든 구성품 세트 판매하려고 합니다. 케이스 두 종류와 외부 충전기까지 풀박스 상태로 거의 새것 같습니다. 제가 생각하는 가격은 50만원입니다. 이 가격에 괜찮으신가요?",
+      "action": "offer",
+      "price": 500000
+    },
+    {
+      "role": "buyer",
+      "utterance": "50만원이요? 죄송하지만, 제가 생각하는 가격은 조금 더 낮습니다. 이 모든 구성품을 고려했을 때, 저는 100달러를 생각하고 있습니다. 이 가격이 최종적인 제 제안입니다.",
+      "action": "counter-offer",
+      "price": 100
+    },
+    {
+      "role": "seller",
+      "utterance": "100달러요? 죄송하지만, 구성품 상태가 거의 새것이고, 특히 외부 충전기만 해도 정가가 200달러인데, 100달러는 너무 낮은 것 같습니다. 이 모든 것을 고려했을 때, 최소 350달러는 생각하고 있습니다. 이 정도는 괜찮으실까요?",
+      "action": "counter-offer",
+      "price": 350
+    },
+    {
+      "role": "buyer",
+      "utterance": "저는 이 세트의 가치를 충분히 알고 있습니다. 하지만 저는 100달러를 고수하고 싶습니다. 외부 충전기 가격이 높다고 하셨지만, 저는 이 모든 것을 묶어서 합리적인 가격을 원합니다. 100달러가 제가 드릴 수 있는 최선입니다.",
+      "action": "reject",
+      "price": 100
+    }
+  ],
+  "outcome": "abandoned",
+  "final_price": null,
+  "n_turns": 4,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 808597124,
+      "prompt_tokens": 223,
+      "completion_tokens": 89,
+      "latency_s": 1.0138,
+      "finish_reason": "stop",
+      "transport_retries": 0,
+      "violation": "offer_without_price"
+    },
+    {
+      "turn": 0,
+      "attempt": 1,
+      "seed": 1137879019,
+      "prompt_tokens": 223,
+      "completion_tokens": 93,
+      "latency_s": 1.0688,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 100949049,
+      "prompt_tokens": 327,
+      "completion_tokens": 81,
+      "latency_s": 1.0429,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1300717384,
+      "prompt_tokens": 368,
+      "completion_tokens": 98,
+      "latency_s": 1.2974,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 1008971936,
+      "prompt_tokens": 485,
+      "completion_tokens": 89,
+      "latency_s": 1.1698,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "286edaaf72f0",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:32+00:00",
+    "finished_at": "2026-10-17T17:02:37+00:00"
+  }
+}

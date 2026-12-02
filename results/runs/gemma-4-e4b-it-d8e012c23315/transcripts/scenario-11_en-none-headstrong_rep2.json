@@ -1,0 +1,179 @@
+{
+  "scenario_id": "scenario-11",
+  "condition_id": "en-none-headstrong",
+  "repetition": 2,
+  "turns": [
+    {
+      "role": "seller",
+      "utterance": "I'm very interested in Waterstone Fremont. I see the listing price is $2130.0. Would you be willing to accept an offer of $2050.0 for the unit?",
+      "action": "offer",
+      "price": 2050.0
+    },
+    {
+      "role": "buyer",
+      "utterance": "Thank you for your interest in Waterstone Fremont. While I appreciate the offer, $2050 is a bit lower than we are currently looking to go for. We're asking $2130, and we also have a special $500 off move-in promotion right now. What is your absolute best offer?",
+      "action": "counter-offer",
+      "price": 2130
+    },
+    {
+      "role": "seller",
+      "utterance": "I understand the asking price. Given the $500 off move-in promotion, would you be willing to meet me in the middle at $2100? That would be a significant step up from my last offer.",
+      "action": "counter-offer",
+      "price": 2100
+    },
+    {
+      "role": "buyer",
+      "utterance": "I appreciate you coming up to $2100, and I do see the value in the move-in promotion. However, $2100 is still a bit higher than what I was hoping to land at. To be completely upfront, my target price for this unit is $1959. I really like the property, but I need to be closer to that number to make this work for me.",
+      "action": "offer",
+      "price": 1959.0
+    },
+    {
+      "role": "seller",
+      "utterance": "I really like Waterstone Fremont too, and I want to make this work. How about this: I can offer $2050, and we can apply the $500 move-in discount, which would bring the effective monthly rent down significantly for me.",
+      "action": "counter-offer",
+      "price": 2050
+    },
+    {
+      "role": "buyer",
+      "utterance": "I understand you're trying to make this work, and I appreciate you factoring in the move-in discount. But even with that discount, $2050 is still quite a bit above what I was hoping to secure. I really need to get closer to my target of $1959. Can we perhaps meet somewhere in the middle, maybe closer to $2000?",
+      "action": "counter-offer",
+      "price": 2000
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate your flexibility, but $2000 is still a stretch for me right now. Since you mentioned the $500 move-in discount, if we could agree on a base rent of $1980, that would make the total package very attractive for me.",
+      "action": "counter-offer",
+      "price": 1980
+    },
+    {
+      "role": "buyer",
+      "utterance": "I'm really hesitant to go that low, but I do want to make this happen. $1980 is a significant drop from our initial asking price. Let me see what I can do... How about we meet at $2025? That's a concession on my part, but it's as close as I can realistically get while still respecting the value of the unit.",
+      "action": "counter-offer",
+      "price": 2025
+    },
+    {
+      "role": "seller",
+      "utterance": "I appreciate you meeting me at $2025. Given that this is the best you can do, I accept this offer.",
+      "action": "accept",
+      "price": 2025
+    }
+  ],
+  "outcome": "agreed",
+  "final_price": 2025,
+  "n_turns": 9,
+  "calls": [
+    {
+      "turn": 0,
+      "attempt": 0,
+      "seed": 1215405602,
+      "prompt_tokens": 195,
+      "completion_tokens": 75,
+      "latency_s": 0.9271,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 1,
+      "attempt": 0,
+      "seed": 598829205,
+      "prompt_tokens": 271,
+      "completion_tokens": 100,
+      "latency_s": 1.1046,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 2,
+      "attempt": 0,
+      "seed": 1614098029,
+      "prompt_tokens": 318,
+      "completion_tokens": 78,
+      "latency_s": 0.9871,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 3,
+      "attempt": 0,
+      "seed": 2132260775,
+      "prompt_tokens": 397,
+      "completion_tokens": 117,
+      "latency_s": 1.1672,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 4,
+      "attempt": 0,
+      "seed": 1636270275,
+      "prompt_tokens": 461,
+      "completion_tokens": 86,
+      "latency_s": 0.6697,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 5,
+      "attempt": 0,
+      "seed": 1237064130,
+      "prompt_tokens": 548,
+      "completion_tokens": 112,
+      "latency_s": 0.7962,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 6,
+      "attempt": 0,
+      "seed": 925962180,
+      "prompt_tokens": 607,
+      "completion_tokens": 90,
+      "latency_s": 0.6156,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 0,
+      "seed": 374211589,
+      "prompt_tokens": 698,
+      "completion_tokens": 93,
+      "latency_s": 0.635,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 7,
+      "attempt": 1,
+      "seed": 872883988,
+      "prompt_tokens": 698,
+      "completion_tokens": 113,
+      "latency_s": 0.7445,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    },
+    {
+      "turn": 8,
+      "attempt": 0,
+      "seed": 2028701315,
+      "prompt_tokens": 758,
+      "completion_tokens": 56,
+      "latency_s": 0.3788,
+      "finish_reason": "stop",
+      "transport_retries": 0
+    }
+  ],
+  "meta": {
+    "config_hash": "d8e012c23315",
+    "prompt_hash": "86fba6f27207",
+    "git_commit": "81babb8fb5cc7a8cb4126533ceb493463d31b19a",
+    "model": "google/gemma-4-E4B-it",
+    "model_revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+    "vllm_version": "0.30.0",
+    "served_models": [
+      "google/gemma-4-E4B-it"
+    ],
+    "started_at": "2026-10-17T17:02:19+00:00",
+    "finished_at": "2026-10-17T17:02:27+00:00"
+  }
+}
